@@ -1,0 +1,123 @@
+=== T1
+sc | Renewable energy is becoming more ___ in many countries. | *popular | popularly | popularity | popularise | After 'become more' we need an adjective: popular.
+sc | The researchers worked ___ to finish the report. | careful | *carefully | care | careless | A verb (worked) is described by an adverb: carefully.
+sc | The ___ of the new bridge took three years. | construct | constructive | *construction | constructed | After 'The' and before 'of' we need a noun: construction.
+sc | Many cities want to ___ air pollution. | reduction | *reduce | reduced | reducing | After 'want to' we need the base verb: reduce.
+sc | There has been a ___ increase in online shopping. | significantly | *significant | significance | signify | Before a noun (increase) we need an adjective: significant.
+sc | Students should think ___ about their future careers. | serious | *seriously | seriousness | more serious | 'think' is a verb, so use the adverb seriously.
+we | {A:The} {B:government} made an {C:importance} {D:decision}. | C | Before a noun (decision) use the adjective important.
+we | Scientists {A:have} {B:recent} {C:discovered} a {D:new} species. | B | 'discovered' is a verb, so use the adverb recently.
+we | The {A:develop} of {B:new} technology {C:has} changed {D:education}. | A | After 'The' and before 'of' use the noun development.
+we | {A:Many} people find {B:it} {C:difficulty} to {D:save} money. | C | 'find it + adjective': difficult.
+sc | Online learning offers great ___ for working adults. | flexible | *flexibility | flexibly | flex | After 'great' as the object of 'offers' we need a noun: flexibility.
+sc | The new policy will ___ affect small businesses. | negative | *negatively | negativity | negate | An adverb describes the verb 'affect': negatively.
+=== T3
+sc | ___ in the city centre. | Lives my sister | *My sister lives | Lives in my sister | My sister living | English statements use subject + verb: My sister lives.
+sc | The students ___ every morning. | the library visit | *visit the library | visit every the library | library visit | Subject + verb + object: visit the library.
+sc | We ___ last week. | finished quickly the project | *finished the project | the project finished us | finished the quickly project | Put the object straight after the verb: finished the project.
+sc | She ___. | speaks very well English | *speaks English very well | very well speaks English | speaks English well very | Verb + object + adverb: speaks English very well.
+sc | They ___ in 2019. | to London moved | *moved to London | moved London to | London moved to | Verb + place + time: moved to London in 2019.
+sc | I ___ coffee in the morning. | drink usually | *usually drink | drink usual | usually drinking | Frequency adverbs go before the main verb: usually drink.
+we | {A:The} report {B:published} {C:yesterday} {D:the government}. | B | Word order: The government published the report yesterday.
+we | {A:My brother} {B:always is} {C:late} {D:for class}. | B | Frequency adverbs go after 'be': is always.
+we | He {A:bought} {B:last week} {C:a new laptop} {D:online}. | B | Object before time: He bought a new laptop online last week.
+sc | ___ are important for children's development. | *Good books | Books good | Good the books | Is good books | Adjective before noun: good books.
+=== T4
+sc | The library ___ open until 9 p.m. | are | *is | be | am | 'The library' is singular: is.
+sc | My parents ___ teachers. | is | *are | am | be | 'My parents' is plural: are.
+sc | I ___ a student at the University of Indonesia. | is | are | *am | be | With I, use am.
+sc | There ___ many reasons for this trend. | is | *are | be | was | 'many reasons' is plural: are.
+sc | ___ you ready for the test? | Is | *Are | Am | Be | With you, use are; questions put the verb first.
+sc | The weather ___ very hot yesterday. | is | *was | were | be | Past (yesterday) and singular subject: was.
+we | The {A:students} {B:was} very {C:tired} after {D:the exam}. | B | Plural subject: were.
+we | {A:She} {B:not is} a {C:doctor}; she {D:is} a nurse. | B | Negative of be: is not / isn't.
+we | {A:Is} {B:the} new buildings {C:taller} than {D:the old ones}? | A | 'buildings' is plural: Are.
+sc | The results of the survey ___ surprising. | was | *were | is | be | The subject is 'results' (plural): were.
+=== T5
+sc | Many ___ were damaged in the storm. | house | *houses | housies | house's | Many + plural noun: houses.
+sc | The ___ played in the park. | childs | *children | childrens | child | Irregular plural: children.
+sc | Several ___ took part in the study. | woman | womans | *women | womens | Irregular plural: women.
+sc | The museum has many ___ from ancient Egypt. | statue | *statues | statuees | statue's | Plural: statues.
+sc | Two ___ were found in the kitchen. | mouses | *mice | mices | mouse | Irregular plural: mice.
+sc | Most ___ need clean water to survive. | *species | specie | specieses | specy | 'species' is the same in singular and plural.
+we | The {A:city} has {B:three} new {C:librarys} and a {D:museum}. | C | Consonant + y → -ies: libraries.
+we | {A:Many} {B:person} {C:prefer} to work {D:from home}. | B | Plural of person: people.
+we | The {A:farmer} keeps forty {B:sheeps} and {C:two} {D:horses}. | B | 'sheep' has the same plural form.
+sc | Scientists studied the ___ of 500 patients. | tooth | *teeth | tooths | teeths | Irregular plural: teeth.
+=== T11
+sc | ___ books on the top shelf are mine. | This | That | *Those | These here | Plural and far away: those.
+sc | Look at ___ chart here. | these | those | *this | that there | Singular and near: this.
+sc | ___ results show a clear upward trend. | This | That | *These | It | Plural and near (in this report): these.
+sc | Who was ___ man you were talking to yesterday? | this | these | those | *that | Singular, far in time/place: that.
+sc | ___ is a very good question. | These | Those | *That | They | 'That' refers to a single idea just mentioned.
+we | {A:These} {B:information} is {C:very} {D:useful}. | A | 'information' is uncountable and singular: This information.
+we | {A:Those} {B:student} over {C:there} {D:are} new. | B | 'Those' needs a plural noun: students.
+we | I like {A:this} {B:shoes}, but {C:those} ones are {D:cheaper}. | A | 'shoes' is plural: these shoes.
+sc | In ___ days, people rarely travelled abroad. | these | *those | this | that | Distant past: in those days.
+sc | ___ two graphs compare energy use in 1990 and 2020. | This | That | *These | Theirs | Plural and near: these.
+=== T13
+sc | Water ___ at 100 degrees Celsius. | boil | *boils | is boiling | boiled | General fact, he/she/it: boils.
+sc | My brother ___ in a bank. | work | *works | working | is work | Third person singular: works.
+sc | They ___ to the gym every weekend. | goes | *go | going | is go | Plural subject: go.
+sc | She ___ coffee in the evening. | don't drink | *doesn't drink | not drinks | doesn't drinks | Negative with she: doesn't + base verb.
+sc | ___ your teacher speak Japanese? | Do | *Does | Is | Are | Question with he/she/it: Does.
+sc | The museum ___ at 9 a.m. every day. | open | *opens | opening | is open at | Timetable fact, singular: opens.
+we | My sister {A:study} {B:medicine} at a university {C:in} {D:Jakarta}. | A | Third person singular: studies.
+we | He {A:don't} {B:like} {C:spicy} {D:food}. | A | With he: doesn't.
+we | {A:Do} the bus {B:leaves} {C:at} {D:seven}? | A | Question with singular subject: Does … leave.
+sc | The sun ___ in the east. | rise | *rises | is rise | rising | General truth: rises.
+=== T14
+sc | Look! It ___. | rains | *is raining | rain | raining | Action happening now: is raining.
+sc | I ___ for my IELTS exam this month. | study | *am studying | studies | am study | Temporary situation around now: am studying.
+sc | They ___ dinner at the moment. | have | *are having | has | having | 'at the moment' → present continuous.
+sc | ___ you listening to me? | Do | *Are | Is | Does | Present continuous question: Are you … ing.
+sc | More people ___ electric cars these days. | buy | *are buying | buys | is buying | A changing trend now: are buying.
+sc | She ___ right now. | doesn't work | *isn't working | not working | don't work | Negative present continuous: isn't working.
+we | I {A:am} {B:knowing} the {C:answer} {D:now}. | B | 'know' is a state verb: I know.
+we | The students {A:is} {B:preparing} {C:for} the {D:exam}. | A | Plural subject: are preparing.
+we | {A:Listen}! Someone {B:knock} {C:at} the {D:door}. | B | Happening now: is knocking.
+sc | The population of the city ___ rapidly. | grows now | *is growing | grow | growing | Ongoing change: is growing.
+=== T19
+sc | ___ a park near my house. | There are | *There is | It is | It has | Singular noun: There is.
+sc | ___ many reasons for this decision. | There is | *There are | It is | They are | Plural noun: There are.
+sc | ___ any milk in the fridge? | Are there | *Is there | Has it | There is | Uncountable noun: Is there.
+sc | ___ a lot of traffic this morning. | There were | *There was | It was | It were | Uncountable (traffic), past: There was.
+sc | There ___ two hundred students in the hall. | is | *are | be | has | Plural: are.
+sc | ___ will be a meeting tomorrow. | It | *There | They | Here | Future existence: There will be.
+we | {A:There} {B:is} {C:three} {D:libraries} in our town. | B | 'three libraries' is plural: There are.
+we | {A:It} {B:are} many {C:problems} with {D:the plan}. | A | Existence: There are.
+we | There {A:have} been {B:a} {C:sharp} rise {D:in prices}. | A | Singular 'a sharp rise': There has been.
+sc | ___ some information about the course on the website. | There are | *There is | It is | They are | 'information' is uncountable: There is.
+=== T26
+sc | I ___ like horror films. | not | *don't | doesn't | no | Negative present simple with I: don't.
+sc | She ___ to the party last night. | didn't went | *didn't go | not went | doesn't go | Past negative: didn't + base verb.
+sc | They ___ finished the project yet. | didn't | *haven't | don't | aren't | Present perfect negative with yet: haven't.
+sc | He ___ come to class because he was ill. | can't | *couldn't | doesn't | won't | Past inability: couldn't.
+sc | There ___ enough time to finish. | no was | *wasn't | didn't | not | Negative of 'there was': wasn't.
+sc | The results were ___ what we expected. | no | *not | none | nor | not + phrase: not what we expected.
+we | She {A:doesn't} {B:likes} {C:waking up} {D:early}. | B | After doesn't use the base verb: like.
+we | We {A:didn't} {B:saw} {C:anyone} {D:there}. | B | After didn't use the base verb: see.
+we | I {A:don't} have {B:no} {C:money} {D:left}. | B | Avoid double negatives: any money.
+sc | ___ students passed the test; it was very easy. | Not | *All | No | None | Meaning: everyone passed.
+=== T30
+sc | We ___ to Bali last year. | go | *went | goed | gone | Irregular past: went.
+sc | The company ___ 200 new staff in 2020. | hire | *hired | hiring | has hire | Regular past: hired.
+sc | She ___ her keys at home this morning. | leaved | *left | leave | lefted | Irregular past: left.
+sc | ___ you see the news yesterday? | Do | *Did | Were | Have | Past question: Did + base verb.
+sc | The museum ___ in 1902. | built | *was built | build | is built | Passive past: was built.
+sc | I ___ him a message, but he didn't reply. | send | *sent | sended | have send | Irregular past: sent.
+we | Yesterday I {A:buyed} {B:a} new {C:book} {D:online}. | A | Irregular past: bought.
+we | Prices {A:rised} {B:sharply} {C:in} {D:2021}. | A | Irregular past: rose.
+we | {A:Did} you {B:went} {C:to} the {D:lecture}? | B | After did use the base verb: go.
+sc | The team ___ the match after a difficult second half. | winned | *won | win | wins | Irregular past: won.
+=== T31
+sc | I ___ TV when the phone rang. | watched | *was watching | watch | am watching | Longer action interrupted: past continuous.
+sc | While they ___, it started to rain. | walked | *were walking | walk | are walking | 'While' + background action: past continuous.
+sc | At 8 p.m. yesterday, we ___ dinner. | had | *were having | have | are having | Action in progress at a past time.
+sc | She ___ when I arrived. | slept | *was sleeping | sleeps | is sleeping | In progress when another action happened.
+sc | What ___ you doing at midnight? | did | *were | was | are | Past continuous question with you: were.
+sc | The sun ___ and birds were singing. | shone | *was shining | shines | is shining | Background description: past continuous.
+we | He {A:was} {B:read} a book {C:when} the lights {D:went out}. | B | Past continuous: was reading.
+we | They {A:were} {B:playing} football {C:when} it {D:was starting} to rain. | D | Short interrupting action: started.
+we | {A:While} I {B:cooked}, I {C:burned} my {D:hand}. | B | Background action: was cooking.
+sc | Prices ___ steadily throughout 2019. | were rise | *were rising | rising | rised | Ongoing change over a past period: were rising (or rose).

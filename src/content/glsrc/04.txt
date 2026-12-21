@@ -1,0 +1,426 @@
+=== T44
+## rules
+#### Rule 1: another = one more / a different one (singular)
+- *Can I have another chance?* / *Let's try another method.*
+- another + singular countable noun, or another + number + plural: *another five years*
+
+#### Rule 2: other + plural or uncountable noun
+- *other countries*, *other information*
+
+#### Rule 3: others = other + noun (a pronoun)
+- *Some people agree; others disagree.* (others = other people)
+
+#### Rule 4: the other = the last one of two, or the remaining ones
+- *One graph shows sales; the other shows profits.* / *Two students passed; the other students failed.*
+
+#### Rule 5: the others = the remaining people or things
+- *Three students came early; the others came late.*
+
+#### Rule 6: each other / one another
+- *The two companies compete with each other.*
+## tables
+| Word | Followed by | Example |
+| --- | --- | --- |
+| another | singular noun | *another option* |
+| other | plural / uncountable noun | *other options* |
+| others | nothing (pronoun) | *Some like it; others don't.* |
+| the other | singular or plural noun | *the other graph / the other graphs* |
+| the others | nothing (pronoun) | *One passed; the others failed.* |
+## examples
+- **Some people** prefer cities, while **others** prefer the countryside. (cities)
+- The first chart shows exports; **the other** shows imports. (charts)
+- Governments should consider **other solutions**. (opinion)
+- It will take **another ten years** to finish the railway. (cities)
+- Japan spent the most, while **the other countries** spent less than 5%. (charts)
+- Online learning is **another option** for busy adults. (education)
+- Four students chose science; **the others** chose art. (education)
+- Neighbours rarely talk to **each other** in big cities. (cities)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| another countries | **other** countries | another + singular. |
+| others people | **other** people | other + noun has no -s. |
+| Some agree, other disagree. | Some agree; **others** disagree. | Pronoun: others. |
+| One is red and another is blue. (only two) | One is red and **the other** is blue. | Last of two: the other. |
+| the another graph | **the other** graph | No the before another. |
+| an other idea | **another** idea | One word. |
+## ielts
+#### Writing Task 1
+- Two charts: *The first chart … The other chart …* / More: *the other three countries*.
+
+#### Writing Task 2
+- Discussion essays: *Some people argue that … Others believe that …*
+
+#### Speaking
+- *On the other hand, …* is a fixed phrase for contrast.
+## questions
+sc | Some people work from home, while ___ prefer the office. | other | another | *others | the another | Pronoun meaning other people: others.
+sc | Could you give me ___ example? | other | *another | others | the others | another + singular noun.
+sc | One chart shows imports; ___ shows exports. | another | other | *the other | others | The second of two: the other.
+sc | We should look at ___ ways to save energy. | another | *other | others | an other | other + plural noun.
+sc | It will take ___ two years to finish. | other | others | *another | the others | another + number + plural noun.
+sc | Two students failed, but all ___ passed. | others | *the others | another | the other one | The remaining people: the others.
+sc | The two countries trade with ___. | other | another | *each other | the others | Mutual action: each other.
+we | {A:Many} {B:another} {C:countries} {D:have similar laws}. | B | other countries.
+we | {A:Some people} like tea; {B:other} {C:prefer} {D:coffee}. | B | Pronoun: others.
+we | {A:The first} graph shows cars and {B:another} graph {C:shows} {D:buses}. | B | The second of two: the other.
+we | {A:We} need {B:an other} {C:solution} {D:to this problem}. | B | One word: another.
+we | {A:Others} {B:students} {C:prefer} {D:online classes}. | A | Before a noun: Other.
+we | {A:The another} {B:option} {C:is} {D:cheaper}. | A | The other option.
+we | {A:Three} people agreed, {B:but} {C:the other} {D:disagreed}. | C | The remaining people: the others.
+=== T45
+## rules
+#### Rule 1: Opinion before fact
+- *a beautiful old house*, *an interesting new study*
+
+#### Rule 2: The usual order of fact adjectives
+- size → age → shape → colour → origin → material → purpose + noun
+- *a large old round wooden table*, *a small modern Japanese car*
+
+#### Rule 3: Do not usually use more than three adjectives
+- Two or three is natural; in writing, use a relative clause for more.
+
+#### Rule 4: -ed adjectives describe feelings
+- *I am interested in history.* / *Students feel bored in long lectures.*
+
+#### Rule 5: -ing adjectives describe the thing that causes the feeling
+- *History is interesting.* / *The lecture was boring.*
+
+#### Rule 6: Common pairs
+- interested/interesting, bored/boring, tired/tiring, confused/confusing, surprised/surprising, worried/worrying, satisfied/satisfying, excited/exciting
+## tables
+| Order | Type | Example |
+| --- | --- | --- |
+| 1 | opinion | *beautiful, useful* |
+| 2 | size | *large, tiny* |
+| 3 | age | *old, new, modern* |
+| 4 | shape | *round, square* |
+| 5 | colour | *green, white* |
+| 6 | origin | *Indonesian, French* |
+| 7 | material | *wooden, plastic* |
+| 8 | purpose | *sports (car), dining (table)* |
+## examples
+- The town built **a large modern sports centre**. (maps)
+- The results were **surprising**: sales doubled. (charts)
+- Many workers feel **exhausted** after a long commute. (work)
+- It was **an interesting new study** on sleep. (health)
+- Long lectures can be **boring** for students. (education)
+- Parents are **worried** about screen time. (technology)
+- I bought **a beautiful old Javanese wooden mask**. (speaking)
+- The trend is **worrying** for the government. (charts)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| I am boring in class. | I am **bored** in class. | Feeling: -ed. |
+| The film was bored. | The film was **boring**. | The cause: -ing. |
+| a wooden big table | a **big wooden** table | size before material. |
+| a red beautiful car | a **beautiful red** car | opinion first. |
+| I am interesting in art. | I am **interested** in art. | Feeling: -ed. |
+| The results were satisfied. | The results were **satisfying**. | The cause: -ing. |
+| an Indonesian old song | an **old Indonesian** song | age before origin. |
+## ielts
+#### Writing Task 1
+- Use *-ing* adjectives for data you comment on: *a surprising rise*, *a worrying decline*.
+
+#### Speaking Part 2
+- Describing objects: *It's a small, round, silver watch that my grandfather gave me.*
+- Feelings: *I was really excited / disappointed / amazed.*
+
+#### Tip
+- Indonesian learners often say *I am boring*. It means people find you boring! Say *I am bored*.
+## questions
+sc | Many students find grammar ___. | confused | *confusing | confuse | confusedly | The thing causes the feeling: -ing.
+sc | I was really ___ when I heard the results. | surprising | *surprised | surprise | surprisingly | Feeling: -ed.
+sc | The town built ___ near the river. | a modern large stadium | *a large modern stadium | a stadium large modern | modern a large stadium | size before age.
+sc | The rapid rise in prices is ___. | worried | *worrying | worry | worries | The cause: -ing.
+sc | She bought ___. | a cotton white beautiful dress | *a beautiful white cotton dress | a white beautiful cotton dress | a cotton beautiful white dress | opinion, colour, material.
+sc | Are you ___ in joining the club? | interesting | *interested | interest | interests | Feeling: interested in.
+sc | After the long journey, we were ___. | tiring | *exhausted | exhausting | tire | Feeling: -ed.
+we | {A:I} {B:am} {C:boring} {D:in maths lessons}. | C | Feeling: bored.
+we | {A:It was} {B:a} {C:wooden old} {D:house}. | C | age before material: old wooden.
+we | {A:The} {B:news} was {C:very} {D:shocked}. | D | The cause: shocking.
+we | {A:Students} {B:are} {C:interesting} {D:in the new course}. | C | Feeling: interested.
+we | {A:We stayed} in {B:a} {C:Balinese lovely} {D:villa}. | C | opinion first: lovely Balinese.
+we | {A:The} {B:fall in sales} was {C:disappointed} {D:for the company}. | C | The cause: disappointing.
+we | {A:Most} {B:people} {C:feel} {D:relaxing} at the beach. | D | Feeling: relaxed.
+=== T49
+## rules
+#### Rule 1: too + adjective/adverb = more than is good
+- *The rent is too high.* / *He spoke too quickly.*
+- too + adjective + for someone + to-infinitive: *The test was too hard for me to finish.*
+
+#### Rule 2: too much / too many + noun
+- *too much traffic* (uncountable), *too many cars* (countable)
+
+#### Rule 3: adjective + enough; enough + noun
+- *The room isn't big enough.* / *There isn't enough space.*
+
+#### Rule 4: so + adjective/adverb; such + (a/an) + adjective + noun
+- *The city is so crowded.* / *It is such a crowded city.* / *They are such kind people.*
+
+#### Rule 5: so / such … that for results
+- *The traffic was so bad that we missed the flight.* / *It was such a long queue that we left.*
+
+#### Rule 6: very vs too
+- *very hot* = a lot; *too hot* = a problem
+## tables
+| Word | Pattern | Example |
+| --- | --- | --- |
+| too | too + adj | *too expensive* |
+| too much / many | + noun | *too many students* |
+| enough | adj + enough | *old enough* |
+| enough | enough + noun | *enough money* |
+| so | so + adj (+ that) | *so cold that …* |
+| such | such (a) + adj + noun (+ that) | *such a cold day that …* |
+## examples
+- Housing in big cities is **too expensive** for young people. (cities)
+- There are **too many cars** on the roads. (environment)
+- The school doesn't have **enough teachers**. (education)
+- The air was **so polluted that** schools closed. (environment)
+- It was **such a successful campaign that** sales doubled. (charts)
+- Many children do not get **enough exercise**. (health)
+- The buses are **not frequent enough**. (cities)
+- Fast food is **so cheap that** many families rely on it. (health)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| enough big | big **enough** | Adjective before enough. |
+| too much people | too **many** people | Countable: many. |
+| so a good film | **such** a good film | such + a + adj + noun. |
+| such beautiful | **so** beautiful | so + adjective alone. |
+| It is too nice! (meaning very nice) | It is **very** nice! | too = a problem. |
+| too hard for me finish | too hard for me **to** finish | too … to + verb. |
+| There isn't money enough. | There isn't **enough money**. | enough before nouns. |
+## ielts
+#### Writing Task 2
+- Problems: *Public transport is not reliable enough.* / *There are too many vehicles in city centres.*
+- Results: *Rents are so high that many graduates live with their parents.*
+
+#### Speaking
+- *It was such an amazing experience that I want to go back.*
+
+#### Tip
+- *too* almost always shows a problem. For praise use *very*, *really*, *extremely*.
+## questions
+sc | The flat is ___ for a family of five. | enough small | *too small | small enough | such small | Problem: too + adjective.
+sc | There are ___ tourists in the old town. | too much | *too many | enough much | so much | Countable: too many.
+sc | The streets aren't ___ for bicycles. | enough wide | *wide enough | too wide enough | such wide | adjective + enough.
+sc | It was ___ difficult test that many people failed. | so | so a | *such a | a such | such + a + adjective + noun.
+sc | The lecture was ___ long that some students fell asleep. | such | *so | too | very much | so + adjective + that.
+sc | Many workers don't earn ___ to rent a flat. | money enough | *enough money | too money | so money | enough + noun.
+sc | The coffee was too hot for me ___. | drink | drinking | *to drink | for drinking it | too … for someone to + verb.
+we | {A:The} room {B:isn't} {C:enough big} {D:for us}. | C | big enough.
+we | {A:There} {B:is} {C:too many} {D:traffic} in Jakarta. | C | Uncountable: too much.
+we | {A:It was} {B:so} {C:a long} {D:journey}. | B | such a long journey.
+we | {A:The} {B:view} is {C:such} {D:beautiful}. | C | so beautiful.
+we | {A:They} {B:don't} have {C:time enough} {D:to rest}. | C | enough time.
+we | {A:The test} was too hard {B:for} {C:most students} {D:finish}. | D | to finish.
+we | {A:The weather} {B:was} {C:so hot} {D:what} we stayed inside. | D | so … that.
+=== T52
+## rules
+#### Rule 1: A question tag repeats the auxiliary and the subject as a pronoun
+- *You are a student, aren't you?* / *She can swim, can't she?*
+
+#### Rule 2: Positive sentence → negative tag; negative sentence → positive tag
+- *It's cold, isn't it?* / *It isn't cold, is it?*
+
+#### Rule 3: No auxiliary → use do / does / did
+- *You live here, don't you?* / *He passed, didn't he?*
+
+#### Rule 4: Special tags
+- *I am …, aren't I?* / *Let's …, shall we?* / Imperative: *Open the door, will you?* / *There is …, isn't there?*
+
+#### Rule 5: Words like never, hardly, nobody make the sentence negative
+- *She never complains, does she?* / *Nobody came, did they?*
+
+#### Rule 6: Intonation
+- Falling tone = you expect agreement. Rising tone = a real question.
+## tables
+| Sentence | Tag |
+| --- | --- |
+| It is …. | isn't it? |
+| They have finished … | haven't they? |
+| You work … | don't you? |
+| She went … | didn't she? |
+| I am … | aren't I? |
+| Let's … | shall we? |
+| There are … | aren't there? |
+| He never … | does he? |
+## examples
+- The weather is lovely today, **isn't it**? (speaking)
+- You haven't been to Bali, **have you**? (speaking)
+- The rent has gone up again, **hasn't it**? (cities)
+- Let's start with Part 1, **shall we**? (speaking)
+- There are a lot of cars, **aren't there**? (cities)
+- You studied in Malang, **didn't you**? (speaking)
+- Nobody likes traffic jams, **do they**? (cities)
+- I'm next, **aren't I**? (listening)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| You live here, isn't it? | You live here, **don't you**? | Match the auxiliary and subject. |
+| She can drive, doesn't she? | … **can't she**? | Repeat can. |
+| I am right, am not I? | I am right, **aren't I**? | Special tag. |
+| He never calls, doesn't he? | He never calls, **does he**? | never = negative sentence. |
+| Let's go, won't we? | Let's go, **shall we**? | Let's → shall we. |
+| There is a bank, isn't it? | … **isn't there**? | Repeat there. |
+## ielts
+#### Listening Part 1 and 3
+- Speakers check details with tags: *You said Tuesday, didn't you?* The answer that follows is often the correct one.
+
+#### Speaking
+- Tags are rare in your answers. You do not need them, but they show natural, friendly English if used correctly.
+
+#### Writing
+- Do not use question tags in essays.
+## questions
+sc | You're from Medan, ___? | isn't it | *aren't you | don't you | are you | Repeat be and the subject: aren't you.
+sc | She passed the exam, ___? | doesn't she | *didn't she | wasn't she | hasn't she | Past simple: didn't she.
+sc | Let's take a break, ___? | won't we | do we | *shall we | aren't we | Let's → shall we.
+sc | I'm on the list, ___? | am not I | *aren't I | isn't it | don't I | Special tag: aren't I.
+sc | He never eats meat, ___? | doesn't he | *does he | isn't he | is he | never makes the sentence negative.
+sc | There's a library near here, ___? | isn't it | *isn't there | is there | hasn't it | Repeat there.
+sc | They have finished the project, ___? | didn't they | *haven't they | don't they | have they | Repeat have.
+we | {A:You} {B:work} {C:in a bank}, {D:isn't it}? | D | don't you.
+we | {A:She} {B:can} {C:speak} French, {D:doesn't she}? | D | can't she.
+we | {A:I am} {B:late}, {C:am not} {D:I}? | C | aren't I.
+we | {A:Nobody} {B:called}, {C:didn't} {D:they}? | C | Positive tag after nobody: did they.
+we | {A:Let's} {B:start} {C:now}, {D:will we}? | D | shall we.
+we | {A:There} are {B:many} {C:parks}, {D:aren't they}? | D | aren't there.
+we | {A:You} {B:haven't} {C:seen} it, {D:haven't you}? | D | Negative sentence, positive tag: have you.
+=== T54
+## rules
+#### Rule 1: So + auxiliary + subject = me too (positive)
+- *I like coffee. – So do I.* / *She can swim. – So can I.*
+
+#### Rule 2: Neither / Nor + auxiliary + subject = me neither (negative)
+- *I don't eat meat. – Neither do I.* / *He can't drive. – Nor can I.*
+
+#### Rule 3: Use the same auxiliary as the first sentence
+- be → be; have (perfect) → have; modal → modal; no auxiliary → do/does/did.
+
+#### Rule 4: Short answers repeat the auxiliary
+- *Do you like it? – Yes, I do. / No, I don't.* / *Have you finished? – Yes, I have.*
+
+#### Rule 5: Disagreeing
+- *I like it. – Oh, I don't.* / *I don't like it. – Really? I do.*
+
+#### Rule 6: I think so / I hope so / I'm afraid not
+- *Will it rain? – I think so. / I hope not.*
+## tables
+| First speaker | Agree | Disagree |
+| --- | --- | --- |
+| I love jazz. | So do I. | I don't. |
+| I'm tired. | So am I. | I'm not. |
+| I've been there. | So have I. | I haven't. |
+| I can't cook. | Neither can I. | I can. |
+| I didn't go. | Neither did I. | I did. |
+## examples
+- *My city has heavy traffic. – So does mine.* (speaking)
+- *I didn't enjoy the lecture. – Neither did I.* (speaking)
+- *Have you ever lived abroad? – No, I haven't.* (speaking)
+- *Is it going to rain? – I'm afraid so.* (speaking)
+- Germany's exports rose, and **so did** Japan's. (charts)
+- France didn't increase spending, and **neither did** Italy. (charts)
+- *Can you swim? – Yes, I can.* (speaking)
+- *Will prices fall? – I doubt it.* (speaking)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| So I do. | So **do I**. | Inversion: auxiliary before subject. |
+| Neither I do. | Neither **do I**. | Inversion. |
+| I don't like it. – So do I. | … – **Neither do I.** | Negative: neither. |
+| I am tired. – So do I. | So **am** I. | Match the auxiliary. |
+| Neither don't I. | Neither **do** I. | neither is already negative. |
+| Yes, I like. | Yes, I **do**. | Short answer: auxiliary. |
+## ielts
+#### Writing Task 1
+- Compare countries in a short way: *Exports from China rose sharply, and so did those from India.* / *Spain did not change much, and neither did Portugal.*
+
+#### Speaking Part 1
+- Never answer only *Yes.* Use the short answer, then add more: *Yes, I do. I play football every Sunday.*
+## questions
+sc | I love spicy food. – ___. | So I do | *So do I | So am I | Neither do I | Inversion with do.
+sc | I can't sing. – ___. | So can I | Neither I can | *Neither can I | Neither can't I | Negative: neither + can.
+sc | I've never been to Paris. – ___. | So have I | *Neither have I | Neither I have | So I have | never = negative, auxiliary have.
+sc | Sales in Japan fell, and ___ sales in Korea. | so fell | *so did | neither did | so were | Past simple: so did.
+sc | Do you live alone? – No, I ___. | not | doesn't | *don't | haven't | Short answer: don't.
+sc | I'm hungry. – ___. | So do I | *So am I | Neither am I | I'm so | Match be.
+sc | Will it rain tomorrow? – I hope ___. | no | *not | don't | neither | I hope not.
+we | {A:I} like {B:reading}. – {C:So I} {D:do}. | C | So do I.
+we | {A:I} {B:didn't} go. – {C:Neither} {D:didn't I}. | D | Neither did I.
+we | {A:She} is {B:tired}, and {C:so} {D:do I}. | D | so am I.
+we | {A:Italy} {B:didn't} grow, and {C:so} {D:did Spain}. | C | Negative: neither did Spain.
+we | Have you {A:finished}? – {B:Yes}, {C:I} {D:finished}. | D | Short answer: I have.
+we | {A:My brother} {B:can't} swim, {C:and neither} {D:can't I}. | D | neither can I.
+we | Do you {A:like} {B:jazz}? – {C:Yes}, {D:I like}. | D | Yes, I do.
+=== T59
+## rules
+#### Rule 1: Commas in lists
+- *Cars, buses and trains.* (British English usually has no comma before and; both styles are accepted.)
+
+#### Rule 2: Comma after an introductory word or clause
+- *However, prices rose.* / *In 2010, sales fell.* / *Although it was cheap, few people bought it.*
+
+#### Rule 3: Commas around extra information
+- *My brother, who lives in Bali, is a chef.* (non-defining clause)
+
+#### Rule 4: Apostrophe for possession and short forms
+- *the student's book*, *the students' books*, *it's = it is*, *don't*, *I've*
+- No apostrophe for plurals: *1990s*, *CDs*, *apples*
+
+#### Rule 5: Question marks for direct questions only
+- *Why do people move to cities?* / *I wonder why people move to cities.* (indirect: full stop)
+
+#### Rule 6: Avoid contractions in essays
+- Write *do not*, *it is*, *cannot* in Writing Task 2.
+## tables
+| Mark | Use | Example |
+| --- | --- | --- |
+| , | list | *rice, noodles and bread* |
+| , | after an opening phrase | *In contrast, …* |
+| , , | extra information | *Jakarta, the capital, is …* |
+| ' | possession | *the city's parks* |
+| ' | contraction | *it's, don't* |
+| ? | direct question | *What are the causes?* |
+## examples
+- **However,** many people still prefer cars. (opinion)
+- **In 2020,** online sales reached a peak. (charts)
+- The chart shows cars, buses**,** and bicycles. (charts)
+- Bali**,** which is famous for its beaches**,** attracts millions of tourists. (travel)
+- The **company's** profits doubled. (charts)
+- Many people ask why prices are so high**.** (indirect question)
+- **Although** the course was short**,** it was useful. (education)
+- Governments **cannot** solve this problem alone. (essay style)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| However prices rose. | **However,** prices rose. | Comma after however at the start. |
+| I wonder why it is so expensive? | I wonder why it is so expensive**.** | Indirect question. |
+| apple's for sale | **apples** for sale | No apostrophe for plurals. |
+| The city has it's own airport. | … **its** own airport. | its = possessive. |
+| (Essay) It's clear that … | **It is** clear that … | Avoid contractions. |
+| My sister who lives in Bali is a chef. (only one sister) | My sister**,** who lives in Bali**,** is a chef. | Extra information needs commas. |
+## ielts
+#### Writing Task 1 and 2
+- A comma after linking words at the start: *However, …*, *In addition, …*, *Overall, …*
+- No contractions in either task.
+- Indirect questions in essays end with a full stop: *This essay will discuss why …*
+
+#### Tip
+- Comma errors alone rarely change your band, but many of them make your writing harder to follow.
+## questions
+sc | ___ the number of visitors fell sharply. | However | *However, | However; | However: | Comma after however at the start.
+sc | I wonder how many people use the library ___ | ? | *. | ! | ; | Indirect question: full stop.
+sc | The ___ profits rose by 10%. | companys | company | *company's | companys' | One company: company's.
+sc | In essays, write ___ instead of can't. | can not't | *cannot | can'not | cant | Avoid contractions; cannot is one word.
+sc | Sales rose in the ___. | 1990's | *1990s | 1990s' | 1990'ss | No apostrophe for plural years.
+sc | Jakarta ___ the capital of Indonesia ___ is very crowded. | : / : | *, / , | ; / ; | . / . | Extra information inside commas.
+sc | ___ the city is expensive, many people want to live there. | Although, | *Although | However | Despite | Although + clause, then a comma after the clause.
+we | {A:In 2010} {B:sales} {C:rose} {D:sharply}. | A | Comma after the opening phrase: In 2010,
+we | {A:Many} {B:student's} {C:use} {D:laptops}. | B | Plural: students.
+we | {A:I} {B:don't} {C:know} {D:why it is so expensive?} | D | Indirect question: full stop.
+we | {A:The} {B:city} has {C:it's} {D:own airport}. | C | its.
+we | {A:However} {B:more} {C:people} {D:now cycle}. | A | However, with a comma.
+we | {A:The} {B:childrens'} {C:playground} {D:was closed}. | B | children's.
+we | {A:My} {B:parents house} {C:is} {D:in Bogor}. | B | parents' house.

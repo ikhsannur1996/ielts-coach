@@ -1,0 +1,425 @@
+=== T16
+## rules
+#### Rule 1: The imperative is the base verb with no subject
+- *Open your books.* / *Read the question carefully.*
+
+#### Rule 2: Negative imperative: Don't + base verb
+- *Don't write more than two words.* / *Don't forget your passport.*
+
+#### Rule 3: Let's for suggestions that include the speaker
+- *Let's start with the first question.* / *Let's not waste time.*
+
+#### Rule 4: Make imperatives polite
+- Add *please*, or use *Could you …?* / *Would you mind …?* for requests to people.
+- *Please sit down.* / *Could you repeat that, please?*
+
+#### Rule 5: Always / never + imperative
+- *Always check your spelling.* / *Never leave a question blank.*
+
+#### Rule 6: Imperatives are for instructions, not for formal essays
+- In Writing Task 2, use *should*, *it is advisable to*, or *governments need to* instead.
+## tables
+| Purpose | Form | Example |
+| --- | --- | --- |
+| Instruction | base verb | *Write at least 250 words.* |
+| Warning | Don't + verb | *Don't touch the wire.* |
+| Suggestion | Let's + verb | *Let's compare the two charts.* |
+| Polite request | Could you / please | *Could you spell your name, please?* |
+| Advice | Always / Never + verb | *Never ignore the word limit.* |
+## examples
+- **Choose** NO MORE THAN TWO WORDS from the passage. (test instructions)
+- **Don't spend** more than 20 minutes on Task 1. (test tips)
+- **Turn left** at the bank and the museum is on your right. (maps)
+- **Let's look at** the second graph. (charts)
+- **Mix** the ingredients and **leave** them for an hour. (processes)
+- **Please write** your answers on the answer sheet. (test instructions)
+- **Never leave** an answer blank in Reading. (test tips)
+- **Could you tell** me more about the course? (speaking)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| You don't forget your ID. | **Don't forget** your ID. | Imperatives have no subject. |
+| Not write in pen. | **Don't write** in pen. | Negative imperative: Don't. |
+| Let's to go now. | **Let's go** now. | Let's + base verb. |
+| Please to wait here. | Please **wait** here. | Base verb after please. |
+| Don't to worry. | **Don't worry.** | No to. |
+| Let's don't argue. | **Let's not** argue. | Negative of let's: let's not. |
+| (Essay) Stop using plastic bags. | People **should** stop using plastic bags. | Essays need formal advice language. |
+## ielts
+#### Listening
+- Instructions on recordings and maps use imperatives: *go past*, *take the second left*, *don't park here*. Listen for the verb that tells the direction.
+
+#### Reading and Writing
+- Read every instruction imperative carefully: *Write NO MORE THAN TWO WORDS*, *Choose TWO letters*.
+- In Task 2 essays, turn imperatives into recommendations: *Schools should …*, *It is essential to …*
+
+#### Speaking
+- Part 2 describing a process or a recipe: *First, wash the rice. Then, add water.*
+## questions
+sc | ___ more than three words in each answer. | You don't write | *Don't write | Not write | No write | Negative imperative: Don't + base verb.
+sc | ___ at the first map together. | Let's to look | Let us looking | *Let's look | Lets look | Let's + base verb, with an apostrophe.
+sc | ___ your answers before the time ends. | *Check | To check | Checking | You checking | Imperative = base verb.
+sc | ___ me where the library is, please? | Tell | *Could you tell | You tell | Telling | A polite question to a stranger.
+sc | ___ argue about it now. | Let's don't | *Let's not | Not let's | Don't let's to | Negative of let's: let's not.
+sc | Please ___ here until your name is called. | to wait | waiting | *wait | waits | Please + base verb.
+sc | ___ leave a question blank in the Reading test. | Not ever | *Never | No | Don't never | Never + imperative.
+we | {A:Please} {B:to write} {C:your name} {D:at the top}. | B | Please + base verb: write.
+we | {A:Not} {B:use} {C:a pencil} {D:in this section}. | A | Negative imperative: Don't use.
+we | {A:Let's} {B:to compare} {C:the two} {D:diagrams}. | B | Let's + base verb: compare.
+we | {A:Don't} {B:to forget} {C:your} {D:passport}. | B | Don't + base verb: forget.
+we | {A:Turn} {B:right} at the bank and {C:walking} {D:straight on}. | C | Parallel imperatives: walk.
+we | {A:You don't} {B:open} the box {C:until} {D:the end}. | A | Imperative has no subject: Don't open.
+we | {A:First}, {B:washes} {C:the fruit} {D:carefully}. | B | Imperative = base verb: wash.
+=== T17
+## rules
+#### Rule 1: have and have got mean the same for possession
+- *I have two sisters.* = *I've got two sisters.* (have got is more British and informal)
+
+#### Rule 2: Questions and negatives
+- have: *Do you have a car? / I don't have a car.*
+- have got: *Have you got a car? / I haven't got a car.*
+
+#### Rule 3: he / she / it
+- *She has a laptop.* = *She's got a laptop.* / *Does she have …? / Has she got …?*
+
+#### Rule 4: Past and future: use have
+- *I had a cold last week.* (not *had got* in this meaning) / *We will have a test tomorrow.*
+
+#### Rule 5: have for actions is not have got
+- *have breakfast, have a shower, have a meeting, have fun* (these can be continuous: *I'm having lunch*)
+
+#### Rule 6: In formal writing use have, not have got
+- *Many cities have serious traffic problems.*
+## tables
+| Meaning | have | have got |
+| --- | --- | --- |
+| Positive | *She has a car.* | *She's got a car.* |
+| Negative | *She doesn't have a car.* | *She hasn't got a car.* |
+| Question | *Does she have a car?* | *Has she got a car?* |
+| Past | *She had a car.* | (not used) |
+| Actions | *have lunch, have a meeting* | (not used) |
+## examples
+- Many families **have** two or more cars. (cities)
+- **Do** most students **have** a laptop? (education)
+- The city **doesn't have** enough green space. (environment)
+- I**'ve got** a big family: three brothers and a sister. (speaking)
+- We **had** a long meeting about the budget. (work)
+- Older people often **have** health problems. (health)
+- Japan **has** one of the oldest populations in the world. (charts)
+- I usually **have** breakfast at seven. (speaking)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| Do you have got a car? | **Have you got** a car? / **Do you have** a car? | Do not mix the two forms. |
+| She don't have time. | She **doesn't** have time. | he/she/it: doesn't. |
+| He haves two children. | He **has** two children. | has for he/she/it. |
+| I am having a car. | I **have** a car. | Possession is not continuous. |
+| I had got a fever yesterday. | I **had** a fever yesterday. | Past: had. |
+| I haven't a car. | I **don't have** a car. / I **haven't got** a car. | Modern negative forms. |
+| (Essay) Cities have got many problems. | Cities **have** many problems. | have got is informal. |
+## ielts
+#### Writing
+- Use *have* (not *have got*) in both tasks: *The country has the highest rate …*
+
+#### Speaking Part 1
+- *I've got a younger brother.* sounds natural; *I have a younger brother* is also fine.
+- Actions: *We usually have dinner together.*
+
+#### Tip
+- Check the third person: *has*, *doesn't have*, *has got*, *hasn't got*.
+## questions
+sc | ___ a lot of homework this week? | *Do you have | Have you | Do you have got | Are you having got | Question with have: Do you have.
+sc | My hometown ___ a big shopping centre. | don't have | *doesn't have | hasn't | haven't got | Third person negative: doesn't have.
+sc | She ___ three languages at university. | had got | *had | have had got | has got | Past: had.
+sc | We ___ a meeting at the moment. | have got | *are having | has | have got having | have for an action can be continuous.
+sc | ___ your brother got a job? | Does | Do | *Has | Have | Third person have got question: Has … got.
+sc | Many developing countries ___ young populations. | has | *have | are having | have got to | Formal writing, plural subject: have.
+sc | I ___ a car, so I take the bus. | *don't have | haven't | not have | am not having | Modern negative: don't have.
+we | {A:Do} {B:you} {C:have got} {D:any pets}? | C | Do you have or Have you got, not both.
+we | {A:My sister} {B:don't} {C:have} {D:a laptop}. | B | Third person: doesn't.
+we | {A:He} {B:haves} {C:two} {D:children}. | B | Third person: has.
+we | {A:I} {B:am having} {C:a big family} {D:in Medan}. | B | Possession: have.
+we | {A:Last week} {B:we} {C:had got} {D:a test}. | C | Past: had.
+we | {A:The city} {B:have} {C:many} {D:old buildings}. | B | Singular subject: has.
+we | {A:Has} {B:your parents} {C:got} {D:a car}? | A | Plural subject: Have your parents got.
+=== T18
+## rules
+#### Rule 1: can / can't + base verb for present ability
+- *She can speak three languages.* / *I can't swim.*
+- No -s and no to: *He can drive.* not *He cans to drive.*
+
+#### Rule 2: Questions
+- *Can you use Excel?* / *Yes, I can. No, I can't.*
+
+#### Rule 3: could / couldn't for general past ability
+- *I could read when I was four.* / *I couldn't understand fast speech at first.*
+
+#### Rule 4: was able to for one success in the past
+- *The firefighters were able to rescue everyone.* (not *could* for one specific success)
+- Negative is fine with both: *We couldn't / weren't able to find it.*
+
+#### Rule 5: be able to for other tenses
+- *I will be able to apply next year.* / *I have been able to save money.* / *to be able to drive*
+
+#### Rule 6: can for possibility and permission
+- *Pollution can cause asthma.* (possible) / *You can leave early.* (allowed)
+## tables
+| Time | Ability | Example |
+| --- | --- | --- |
+| Present | can / can't | *I can use Python.* |
+| Past (general) | could / couldn't | *I could swim at five.* |
+| Past (one success) | was / were able to | *We were able to finish on time.* |
+| Future | will be able to | *You will be able to read faster.* |
+| Present perfect | have been able to | *I have been able to improve.* |
+## examples
+- Smartphones **can perform** many tasks. (technology)
+- Many older people **cannot use** online banking. (technology)
+- In the past, few women **could vote**. (history)
+- Scientists **were able to reduce** the cost of solar panels. (environment)
+- After the course, students **will be able to write** clear essays. (education)
+- Air pollution **can cause** serious illness. (health)
+- **Can you describe** a place you visited recently? (speaking)
+- I **couldn't understand** the lecture at first. (speaking)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| She cans speak French. | She **can** speak French. | Modals have no -s. |
+| I can to swim. | I can **swim**. | No to after can. |
+| I will can come. | I **will be able to** come. | Two modals cannot go together. |
+| He could pass the test yesterday. (one success) | He **was able to** pass the test. | One specific success: was able to. |
+| Can she speaks English? | Can she **speak** English? | Base verb after can. |
+| I can't not drive. | I **can't** drive. | One negative only. |
+## ielts
+#### Writing Task 2
+- *Can* for possibility: *Technology can help elderly people live independently.*
+- *Be able to* after other words: *Children need to be able to think critically.*
+
+#### Speaking
+- Part 1: *I can cook a few simple dishes.* Part 2: *We were able to see the sunrise.*
+
+#### Tip
+- Never write *will can*, *must can*, or *should can*: use *be able to*.
+## questions
+sc | My grandmother ___ use a smartphone. | not can | *can't | cans not | don't can | Negative: can't.
+sc | After this course, you ___ write a clear overview. | will can | *will be able to | can will | are can | Future ability: will be able to.
+sc | The team ___ finish the project on time, despite the problems. | could | *was able to | can | cans | One specific past success: was able to.
+sc | When I was young, I ___ run very fast. | *could | was able | can | am able to | General past ability: could.
+sc | ___ you speak any other languages? | Do | Are | *Can | Does | Ability question: Can you.
+sc | Too much sugar ___ lead to health problems. | *can | cans | is able | could to | Possibility: can.
+sc | I have ___ save some money this year. | can | could | *been able to | be able | Present perfect: have been able to.
+we | {A:She} {B:cans} {C:play} {D:the piano}. | B | Modals do not take -s: can.
+we | {A:Many} people {B:can} {C:to work} {D:from home}. | C | can + base verb: work.
+we | {A:I} {B:will} {C:can} {D:visit you next year}. | C | will be able to.
+we | {A:Can} {B:your brother} {C:drives} {D:a car}? | C | Base verb: drive.
+we | {A:Rescuers} {B:could} {C:save} {D:all the passengers yesterday}. | B | One specific success: were able to.
+we | {A:Students} {B:should} {C:can} {D:use dictionaries}. | C | should be able to.
+we | {A:In 1990}, few people {B:can} {C:afford} {D:a computer}. | B | Past: could.
+=== T21
+## rules
+#### Rule 1: in for enclosed spaces and areas
+- *in the room, in the box, in Jakarta, in Asia, in the park, in the picture*
+
+#### Rule 2: on for surfaces and lines
+- *on the table, on the wall, on the floor, on the second floor, on the river, on the coast, on the map*
+
+#### Rule 3: at for points and places of activity
+- *at the bus stop, at the door, at school, at work, at home, at the airport, at the end of the road*
+
+#### Rule 4: Other common prepositions
+- *next to / beside, between (two), among (many), opposite, in front of, behind, above, below, under, near*
+
+#### Rule 5: Maps and plans
+- *in the north of* (inside), *to the north of* (outside), *in the corner*, *at the corner of two streets*, *on the left / right*
+## tables
+| Preposition | Use | Example |
+| --- | --- | --- |
+| in | inside an area | *in the city centre* |
+| on | surface, floor, line, coast | *on the third floor* |
+| at | point, building for its purpose | *at the station* |
+| between | two things | *between the bank and the café* |
+| opposite | facing | *opposite the library* |
+| to the north of | outside, in that direction | *The airport is to the north of the city.* |
+## examples
+- The new library is **opposite the town hall**. (maps)
+- There are fewer trees **in the north of the town**. (maps)
+- The hotel is **on the coast**, **next to** the harbour. (maps)
+- Students can study **at the library** until 10 p.m. (education)
+- The car park is **between** the sports hall and the school. (maps)
+- The office is **on the fifth floor**. (work)
+- A new airport was built **to the east of** the city. (maps)
+- The café is **at the end of** the road. (listening)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| in the second floor | **on** the second floor | Floors use on. |
+| at Indonesia | **in** Indonesia | Countries and cities use in. |
+| between the three shops | **among** the three shops / between the bank and the shop | between usually for two named things. |
+| in the bus stop | **at** the bus stop | A point: at. |
+| The school is in front the park. | in front **of** the park | in front of. |
+| The farm is in the north of the town (outside it). | **to the north of** the town | Outside the area. |
+| on the corner of the room | **in** the corner of the room | Inside a room: in the corner. |
+## ielts
+#### Listening Part 2: maps and plans
+- Learn opposite, next to, between, behind, in the corner, at the end of. Answers often come right after these words.
+
+#### Writing Task 1: maps
+- *A park was built in the south of the town.* / *The factory to the east of the river was demolished.*
+
+#### Speaking
+- *I live in a small house on a quiet street in Surabaya.*
+## questions
+sc | The museum is ___ the bank and the post office. | among | *between | at | on | Two places: between.
+sc | My office is ___ the tenth floor. | in | at | *on | to | Floors use on.
+sc | A new hospital was built ___ the north of the city, outside it. | in | *to | at | on | Outside the area: to the north of.
+sc | I'll meet you ___ the bus stop. | in | on | *at | between | A point: at.
+sc | The café is directly ___ the library, across the street. | *opposite | between | among | in | Facing: opposite.
+sc | The village is ___ the coast. | in | at | *on | to | Coasts and rivers: on.
+sc | She grew up ___ Bandung. | at | on | *in | to | Cities: in.
+we | {A:The gym} {B:is} {C:in} {D:the third floor}. | C | Floors: on.
+we | {A:The park} is {B:in front} {C:the} {D:station}. | B | in front of.
+we | {A:We} {B:waited} {C:in} {D:the bus stop}. | C | A point: at.
+we | {A:My cousin} {B:lives} {C:at} {D:Malaysia}. | C | Countries: in.
+we | {A:The toilets} are {B:at} the end {C:to} {D:the corridor}. | C | at the end of.
+we | {A:The car park} is {B:among} {C:the school} and {D:the hall}. | B | Two places: between.
+we | {A:The desk} {B:is} {C:on} {D:the corner of the room}. | C | Inside a room: in the corner.
+=== T22
+## rules
+#### Rule 1: Prepositions of movement show direction
+- *to, into, out of, onto, off, from … to, towards, through, across, along, past, over, under, up, down, around*
+
+#### Rule 2: into / out of for entering and leaving spaces
+- *walk into the hall*, *get out of the car*
+
+#### Rule 3: across, along, through
+- across = from one side to the other: *walk across the bridge*
+- along = following a line: *walk along the river*
+- through = inside, from one end to the other: *drive through the tunnel*
+
+#### Rule 4: past and towards
+- *Go past the bank* (do not stop) / *Walk towards the station* (in that direction)
+
+#### Rule 5: Transport
+- get on / off a bus, train, plane; get into / out of a car or taxi
+- go **to** a place, but go **home** (no to)
+## tables
+| Preposition | Meaning | Example |
+| --- | --- | --- |
+| across | side to side | *across the road* |
+| along | following a line | *along the beach* |
+| through | inside, end to end | *through the forest* |
+| past | going beyond | *past the church* |
+| towards | in the direction of | *towards the exit* |
+| into / out of | enter / leave | *into the building* |
+| up / down | higher / lower | *up the hill* |
+## examples
+- Walk **along** the river until you reach the bridge. (maps)
+- Go **past** the supermarket and turn left. (maps)
+- The new road goes **through** the old town centre. (maps)
+- Tourists can take a boat **across** the lake. (travel)
+- Water flows **into** the tank and **out of** the pipe. (processes)
+- The path leads **up** the hill **to** the castle. (maps)
+- Passengers **get off** the train at the last stop. (cities)
+- Many young people move **from** villages **to** cities. (cities)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| go to home | go **home** | No to before home. |
+| get out the bus | get **off** the bus | Bus, train: get on/off. |
+| walk trough the park | walk **through** the park | Spelling: through. |
+| He came in the room. | He came **into** the room. | Movement into a space. |
+| Go pass the bank. | Go **past** the bank. | past is the preposition. |
+| arrive to the airport | arrive **at** the airport | arrive at / in, never to. |
+| enter into the building | **enter** the building | enter needs no preposition. |
+## ielts
+#### Listening maps
+- Directions use these words all the time: *go along, cross, go past, turn into, it's through the gate*. Follow the route with your pencil.
+
+#### Writing Task 1: processes and maps
+- *Water is pumped into the tank.* / *A new road was built through the forest.*
+
+#### Speaking
+- Describing a journey: *We drove along the coast and then through the mountains.*
+## questions
+sc | Go ___ the bank, then take the first right. | pass | *past | through | into | Go beyond without stopping: past.
+sc | The train goes ___ a long tunnel. | across | along | *through | over | Inside, from end to end: through.
+sc | We walked ___ the beach for an hour. | through | *along | into | across of | Following a line: along.
+sc | Passengers should get ___ the bus at the back door. | out | *off | out of | from | Buses and trains: get off.
+sc | After work, I usually go ___. | to home | at home | *home | into home | No preposition before home.
+sc | The water flows ___ the tank through a pipe. | *into | in | at | onto of | Movement into a container: into.
+sc | They swam ___ the river to the other side. | along | *across | through | past | Side to side: across.
+we | {A:We} {B:arrived} {C:to} {D:the airport} late. | C | arrive at.
+we | {A:Walk} {B:pass} {C:the church} {D:and turn left}. | B | The preposition is past.
+we | {A:She} {B:got} {C:out} {D:the train}. | C | Trains: got off.
+we | {A:He} {B:walked} {C:in} {D:the meeting room} and sat down. | C | Movement: into.
+we | {A:Most students} {B:go} {C:to home} {D:by bus}. | C | go home.
+we | {A:The new road} {B:passes} {C:trough} {D:the village}. | C | Spelling: through.
+we | {A:Visitors} {B:enter into} {C:the museum} {D:through the main gate}. | B | enter needs no preposition.
+=== T24
+## rules
+#### Rule 1: The frequency scale
+- always (100%), usually, normally, often, sometimes, occasionally, rarely, seldom, hardly ever, never (0%)
+
+#### Rule 2: Position: before the main verb
+- *I usually walk to work.* / *She rarely eats meat.*
+
+#### Rule 3: After be and after the first auxiliary
+- *He is always late.* / *I have never been to Japan.* / *You can often see deer here.*
+
+#### Rule 4: sometimes, usually, often can also start a sentence
+- *Sometimes I study at night.*
+
+#### Rule 5: Expressions of frequency go at the end
+- *every day, once a week, twice a month, three times a year, from time to time*
+- *I go to the gym three times a week.*
+
+#### Rule 6: never and hardly ever are already negative
+- *I never smoke.* not *I don't never smoke.*
+## tables
+| Verb type | Position | Example |
+| --- | --- | --- |
+| Main verb | before it | *People often shop online.* |
+| be | after it | *Traffic is always heavy.* |
+| Auxiliary + verb | after the auxiliary | *I have rarely seen such a view.* |
+| Expression (once a week) | end of sentence | *I swim twice a week.* |
+## examples
+- Young people **often use** social media to get news. (technology)
+- Traffic **is usually** worst at 8 a.m. (cities)
+- Many people **rarely eat** fresh vegetables. (health)
+- I **have never been** to a music festival. (speaking)
+- Students **should always check** their answers. (education)
+- Sales **were seldom** above 500 units. (charts)
+- I visit my grandparents **once a month**. (speaking)
+- Office workers **hardly ever** walk to work. (health)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| I go always to school by bus. | I **always go** to school by bus. | Before the main verb. |
+| She always is late. | She **is always** late. | After be. |
+| I don't never eat meat. | I **never** eat meat. | never is already negative. |
+| I every day study English. | I study English **every day**. | Expressions go at the end. |
+| I have been never to Bali. | I **have never been** to Bali. | After the auxiliary. |
+| He hardly never calls. | He **hardly ever** calls. | The phrase is hardly ever. |
+## ielts
+#### Speaking Part 1
+- Frequency questions are everywhere: *How often do you read?* Answer with an adverb and a reason: *I usually read in the evening, mainly because it helps me relax.*
+
+#### Writing Task 1
+- *Sales were rarely above 200 units* and *usually peaked in December*.
+
+#### Tip
+- Vary the words: instead of *often* every time, use *frequently*, *regularly*, *from time to time*.
+## questions
+sc | My father ___ coffee in the morning. | drinks always | *always drinks | always drink | drink always | Before the main verb, third person -s.
+sc | The roads ___ busy on Friday evenings. | usually are | *are usually | usually is | are usual | After be.
+sc | I have ___ to Europe. | been never | *never been | never be | ever never been | After the auxiliary.
+sc | She ___ eats fast food; maybe once a year. | *hardly ever | hardly never | ever hardly | don't hardly | The phrase is hardly ever.
+sc | I go to the cinema ___. | always once a month | *once a month | a month once | every once | Expressions of frequency go at the end.
+sc | Students ___ forget to check the word limit. | often are | *often | are often | oftenly | Before the main verb.
+sc | We ___ see such high figures in this market. | don't rarely | *rarely | rarely don't | not rarely | rarely is already negative in meaning.
+we | {A:I} {B:go} {C:usually} {D:to bed at 11}. | C | Before the main verb: usually go.
+we | {A:Trains} {B:always are} {C:late} {D:in winter}. | B | After be: are always.
+we | {A:She} {B:doesn't} {C:never} {D:complain}. | C | never already makes it negative: She never complains.
+we | {A:I} {B:every week} {C:play} {D:football}. | B | Put every week at the end.
+we | {A:We} {B:have} {C:been never} {D:to Lombok}. | C | have never been.
+we | {A:My brother} {B:hardly} {C:never} {D:calls me}. | C | hardly ever.
+we | {A:Children} {B:should} {C:wash always} {D:their hands}. | C | should always wash.

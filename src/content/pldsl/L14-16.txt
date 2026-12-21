@@ -1,0 +1,374 @@
+=== L14
+## learn
+#### 🎯 The big idea
+Note and table completion gives you a **framework**: headings, rows and columns. The framework tells you what kind of word is missing before you hear anything. Use it to predict, then write exactly what you hear within the word limit.
+
+#### 🇮🇩 Penjelasan singkat
+Soal melengkapi catatan atau tabel: lihat judul kolom dan baris dulu. Dari situ kamu bisa menebak jenis jawabannya (angka, nama, kata benda jamak). Perhatikan batas kata, misalnya ONE WORD ONLY. Tulis kata persis seperti yang kamu dengar, dengan ejaan yang benar.
+
+#### 🧩 Why it matters in the test
+- Appears in every part of the test, especially Parts 1 and 4.
+- Mistakes often come from the word limit, plurals and spelling, not from listening.
+
+#### 🪜 Step by step
+1. **Read the instructions**: ONE WORD ONLY, NO MORE THAN TWO WORDS AND/OR A NUMBER.
+2. **Use the headings** to predict the type: *Cost* → a number with £ or $; *Location* → a place.
+3. **Check the grammar around the gap**: *a ___* = singular noun; *several ___* = plural.
+4. **Listen for the words before the gap** (often paraphrased).
+5. **Check spelling and plurals** at the end.
+
+#### 📋 Useful language and patterns
+| Gap context | Likely answer |
+| --- | --- |
+| *£ ___ per week* | a number |
+| *Bring a ___* | singular noun |
+| *Visitors must wear ___* | plural or uncountable noun |
+| *Opens at ___* | a time |
+| *Contact: Ms ___* | a name, often spelled |
+
+#### ⚡ Life hacks
+- **Hack:** ONE WORD ONLY -> never write *a* or *the*; *a helmet* = two words = wrong.
+- **Hack:** Table rows follow the recording left to right, top to bottom -> read in that order.
+- **Hack:** Plural noun in the gap? -> check the *-s* at the end; it is often the only difference.
+- **Hack:** Numbers -> write digits (*15*), they count as one number, not a word.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Writing too many words | Obey the word limit exactly |
+| Missing plural -s | Check the grammar of the note |
+| Writing a synonym | Write the word you hear |
+| Misspelling common words | Practise spelling: *accommodation, necessary* |
+
+#### ✅ Quick checklist
+- I know the word limit.
+- I predicted the type of each gap.
+- I checked plurals and spelling.
+
+#### 🚀 Going further
+In Part 4, notes follow a lecture. The words before the gap are usually paraphrased, but the answer word is said exactly.
+## model
+title: Notes on a weekend cycling course
+text:
+Instructor: Right, here's the information about the weekend course. It runs on Saturdays from nine until one. The cost is forty-five pounds, and that includes the bike hire. You'll need to bring a helmet; we don't provide those, I'm afraid. Also, please wear gloves, because the handlebars get cold in the morning. On the first day we'll focus on balance, and on the second we'll practise road safety. If you have questions, contact the organiser, Mrs Penrose. That's P-E-N-R-O-S-E.
+notes:
+- Notes: Time: Saturdays 9–1 / Cost: £45 (includes bike hire) / Bring: a helmet / Wear: gloves / Day 1: balance / Day 2: road safety / Contact: Mrs Penrose
+## practice
+Q: Cost: £___ (includes bike hire). Write ONE NUMBER.
+O: 40 | *45 | 54
+T: Note completion · number
+H: Price after 'The cost is' -> write digits
+EV: [K]The cost is [A]forty-five pounds, [P]and that includes the bike hire.
+K: K=The cost is: signal ;; A=forty-five = 45 ;; P=includes the bike hire: matches the note
+C: Which number follows 'The cost is'?
+TS: Number in a note
+W: The instructor says forty-five pounds.
+M: 54 swaps the digits; 40 is not said.
+F: Cost: **£45**.
+TR: 54, the digits swapped || forty-five = 45
+WR: not said | | digits swapped
+Q: Bring a ___. Write ONE WORD ONLY.
+O: *helmet | a helmet | helmets
+T: Note completion · word limit
+H: 'a ___' already has the article -> one singular noun
+EV: [A]You'll need to bring a helmet;
+K: A=bring a helmet: the note uses a, so write helmet
+C: Is the article already in the note?
+TS: Word limit + singular
+W: The note already has a; the answer is helmet.
+M: a helmet is two words; helmets is plural after a.
+F: Bring a **helmet**.
+TR: a helmet, two words || helmet, one word
+WR: | two words: breaks the limit | plural does not fit after a
+Q: Wear ___ (because the handlebars get cold). Write ONE WORD ONLY.
+O: glove | *gloves | a glove
+T: Note completion · plural
+H: Wear + things for two hands -> plural
+EV: [A]please wear gloves, [P]because the handlebars get cold in the morning.
+K: A=gloves: plural ;; P=reason matches the note
+C: Singular or plural?
+TS: Plural -s
+W: The instructor says gloves, plural.
+M: glove misses the -s; a glove breaks the limit.
+F: Wear **gloves**.
+TR: glove without -s || gloves
+WR: missing -s | | two words
+Q: Day 1 focus: ___. Write ONE WORD ONLY.
+O: *balance | safety | brakes
+T: Note completion · order
+H: 'first day' -> Day 1; 'second' -> Day 2
+EV: [K]On the first day [A]we'll focus on balance, [D]and on the second we'll practise road safety.
+K: K=first day ;; A=balance ;; D=road safety is Day 2
+C: Which topic is for the first day?
+TS: Order of information
+W: The first day focuses on balance.
+M: Road safety is for the second day.
+F: Day 1: **balance**.
+TR: safety, Day 2 || balance, Day 1
+WR: | Day 2 | not mentioned
+Q: Contact: Mrs ___. Write ONE WORD ONLY.
+O: Penrows | *Penrose | Penross
+T: Note completion · spelling
+H: Name spelled letter by letter -> copy each letter
+EV: [K]contact the organiser, [A]Mrs Penrose. That's P-E-N-R-O-S-E.
+K: K=contact the organiser ;; A=P-E-N-R-O-S-E
+C: Write the letters you hear.
+TS: Spelling a name
+W: The name is spelled P-E-N-R-O-S-E.
+M: Similar spellings are wrong; names must be exact.
+F: Contact: Mrs **Penrose**.
+TR: a spelling that sounds the same || the spelled letters
+WR: wrong letters | | wrong letters
+=== L15
+## learn
+#### 🎯 The big idea
+Part 2 is a **monologue**: one speaker, often a guide, organiser or radio presenter, giving practical information. There are no pauses between ideas, so you must **stay one question ahead** and use the speaker's signposts to keep your place.
+
+#### 🇮🇩 Penjelasan singkat
+Part 2 adalah satu orang berbicara (pemandu, panitia, penyiar). Tidak ada lawan bicara yang membuat jeda. Baca soal berikutnya sebelum pembicara sampai ke sana, dan gunakan kata penanda seperti *Now, moving on to…* agar tidak tersesat.
+
+#### 🧩 Why it matters in the test
+- 10 questions, usually two task types (e.g. multiple choice + map).
+- Losing your place in a monologue can cost several answers in a row.
+
+#### 🪜 Step by step
+1. **Use the 30-second preview** to read both task types and underline keywords.
+2. **Listen to the introduction**: it tells you the topic and order.
+3. **Read one question ahead**: while answering Q12, keep Q13 in view.
+4. **Use signposts**: *Now, let's turn to …*, *As for …*, *Finally …*.
+5. **If you miss one**, the next keyword tells you to move on.
+
+#### 📋 Useful language and patterns
+| Signpost | Function |
+| --- | --- |
+| *First of all, …* | first point |
+| *As for the …, …* | new topic |
+| *Moving on to …* | next section |
+| *One thing to bear in mind is …* | important detail |
+| *And lastly …* | final point |
+
+#### ⚡ Life hacks
+- **Hack:** Two task types -> mark where the second starts so you switch on time.
+- **Hack:** Speaker says 'I'll come back to that' -> the answer comes later, not now.
+- **Hack:** You missed a question -> leave a guess and listen for the next keyword.
+- **Hack:** Practical announcements -> numbers, times and rules are common answers.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Reading only the current question | Read one ahead |
+| Panicking after a miss | Move on at the next signpost |
+| Writing during the whole sentence | Listen to the end of the point |
+| Ignoring the second task type | Check the preview |
+
+#### ✅ Quick checklist
+- I read both task types in the preview.
+- I used signposts to keep my place.
+- I always had the next question in view.
+
+#### 🚀 Going further
+Practise with radio announcements and museum audio guides at normal speed; aim to note 5 facts per minute.
+## model
+title: An organiser talks about a charity fun run
+text:
+Organiser: Hello and thanks for coming. I'll explain how the charity fun run works. First of all, registration. You can register online until the 30th of June; after that, you can only sign up on the day, and it costs ten pounds more.
+As for the route, it starts at the town hall and finishes in Victoria Park. It's five kilometres, so it's suitable for beginners.
+Moving on to what to bring. Water is provided at the halfway point, so you don't need to carry a bottle. One thing to bear in mind is that there's no bag storage, so please leave valuables at home.
+And lastly, the prizes. There are medals for everyone who finishes, and the fastest runner in each age group wins a voucher for a sports shop.
+notes:
+- Signposts: First of all / As for / Moving on to / One thing to bear in mind / And lastly.
+## practice
+Q: What is the last day to register online?
+O: 13 June | *30 June | 30 July
+T: Part 2 · date
+H: 'until' -> the last date
+EV: [K]First of all, registration. [A]You can register online until the 30th of June;
+K: K=registration: topic ;; A=until 30 June: deadline
+C: Which date follows 'until'?
+TS: Date after a signpost
+W: Online registration is open until 30 June.
+M: 13 and July are not said.
+F: Register online by **30 June**.
+TR: 13, which sounds like 30 || thirtieth
+WR: 13 is not said | | wrong month
+Q: What happens if you register on the day?
+O: it is free | *it costs more | it is not possible
+T: Part 2 · consequence
+H: 'after that … costs ten pounds more' -> extra cost
+EV: [A]after that, you can only sign up on the day, and it costs ten pounds more.
+K: A=costs ten pounds more
+C: What changes after the deadline?
+TS: Condition and result
+W: Signing up on the day costs ten pounds more.
+M: It is possible, but not free.
+F: Registering on the day **costs more**.
+TR: not possible || possible but costs more
+WR: it costs more | | you can sign up on the day
+Q: Where does the run finish?
+O: at the town hall | *in Victoria Park | at a sports shop
+T: Part 2 · place
+H: 'starts at X and finishes in Y' -> Y is the end
+EV: [K]As for the route, [D]it starts at the town hall [A]and finishes in Victoria Park.
+K: K=As for the route ;; D=town hall: start ;; A=Victoria Park: finish
+C: Start or finish?
+TS: Start vs finish
+W: The run finishes in Victoria Park.
+M: The town hall is the start.
+F: The run finishes **in Victoria Park**.
+TR: the town hall, the start || Victoria Park, the finish
+WR: start point | | prize voucher, not a place on the route
+Q: What should runners NOT bring?
+O: a water bottle only | *valuables | running shoes
+T: Part 2 · advice
+H: 'bear in mind … no bag storage' -> leave valuables at home
+EV: [K]One thing to bear in mind is that [A]there's no bag storage, so please leave valuables at home.
+K: K=bear in mind: important point ;; A=leave valuables at home
+C: What does the organiser ask people to leave at home?
+TS: Advice after a signpost
+W: There is no bag storage, so valuables should stay at home.
+M: A bottle is not necessary, but the organiser says "please leave valuables at home".
+F: Runners should not bring **valuables**.
+TR: water bottle, 'don't need' || valuables, 'leave at home'
+WR: not needed, but not forbidden | | not mentioned
+Q: What do the fastest runners in each age group win?
+O: a medal | a cash prize | *a shop voucher
+T: Part 2 · prize
+H: 'everyone' vs 'the fastest' -> different prizes
+EV: [D]There are medals for everyone who finishes, [A]and the fastest runner in each age group wins a voucher for a sports shop.
+K: D=medals: everyone ;; A=voucher: the fastest
+C: Who gets what?
+TS: Everyone vs winners
+W: The fastest runner in each age group wins a voucher.
+M: Medals are for everyone; cash is not mentioned.
+F: The fastest runners win **a shop voucher**.
+TR: medal, for everyone || voucher, for the fastest
+WR: everyone gets one | not mentioned |
+=== L16
+## learn
+#### 🎯 The big idea
+In Parts 3 and 4, many questions ask what a speaker **thinks or feels**, not what happened. Opinions are often **implied** through tone, stress and careful phrases, so you need to recognise attitude language.
+
+#### 🇮🇩 Penjelasan singkat
+Soal tentang sikap atau pendapat: apakah pembicara setuju, ragu, terkejut, atau kecewa? Pendapat sering tidak disampaikan langsung. Perhatikan frasa seperti *I'm not convinced*, *to be fair*, *I was taken aback*, dan nada suara.
+
+#### 🧩 Why it matters in the test
+- Part 3 discussions (two students and a tutor) are full of agreeing and disagreeing.
+- Part 4 lecturers evaluate research: *surprisingly*, *a flawed study*.
+
+#### 🪜 Step by step
+1. **Underline the attitude word** in the question: *feel, opinion, agree, surprised, concerned*.
+2. **Know the scale**: strongly agree → partly agree → doubtful → disagree.
+3. **Listen to the response**, not only the first speaker: *Exactly!* vs *Hmm, I'm not so sure.*
+4. **Notice softeners**: *I suppose*, *to some extent*, *in a way* = partial agreement.
+5. **Notice contrast**: *It's interesting, but …* = the real opinion is after but.
+
+#### 📋 Useful language and patterns
+| Phrase | Attitude |
+| --- | --- |
+| *I'm not convinced / I have my doubts* | doubtful |
+| *To be fair, …* | partly defending |
+| *I couldn't agree more* | strong agreement |
+| *That's a fair point, but …* | partial agreement, then disagree |
+| *I was taken aback* | surprised |
+| *It's a bit of a let-down* | disappointed |
+| *It's worth a try* | cautiously positive |
+
+#### ⚡ Life hacks
+- **Hack:** 'but' after praise -> the real opinion is negative.
+- **Hack:** Question asks what BOTH speakers think -> wait for the second speaker's reaction.
+- **Hack:** Stress on a word (*it WAS useful*) -> contrast with an earlier doubt.
+- **Hack:** 'I suppose' -> agreement without enthusiasm.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Choosing the first speaker's view | Check whose opinion the question asks for |
+| Missing softeners | Partial agreement is not strong agreement |
+| Ignoring tone | Listen to stress and hesitation |
+| Taking facts as opinions | Opinions use evaluating words |
+
+#### ✅ Quick checklist
+- I underlined whose opinion is asked.
+- I listened for contrast after praise.
+- I separated strong and partial agreement.
+
+#### 🚀 Going further
+Watch short debates or podcasts and note each speaker's position in one word: *for, against, unsure*.
+## model
+title: Two students discuss their field trip
+text:
+Maya: So what did you think of the field trip to the wetlands?
+Tom: Honestly, I was taken aback by how many bird species we saw. I expected maybe ten, but we counted over forty.
+Maya: Me too. The guide was good, but I'm not convinced the questionnaire was useful. Half the questions were too vague.
+Tom: That's a fair point, but to be fair, it was the first time they'd used it.
+Maya: I suppose so. What about the presentation? Should we use a video?
+Tom: It's worth a try. It might take longer, though.
+Maya: I couldn't agree more that it'd be more interesting. Let's do it.
+notes:
+- Attitude phrases: taken aback, not convinced, fair point but, to be fair, I suppose, worth a try, couldn't agree more.
+## practice
+Q: How did Tom feel about the number of bird species?
+O: disappointed | *surprised | uninterested
+T: Attitude · feeling
+H: 'taken aback' -> surprised
+EV: [A]Honestly, I was taken aback [P]by how many bird species we saw. I expected maybe ten, but we counted over forty.
+K: A=taken aback = surprised ;; P=expected ten, saw forty: reason
+C: What feeling does taken aback show?
+TS: Attitude phrase
+W: Taken aback means surprised; he expected ten but saw forty.
+M: Nothing suggests disappointment or lack of interest.
+F: Tom was **surprised**.
+TR: disappointed, from 'expected' || taken aback = surprised
+WR: the result was better than expected | | he was clearly interested
+Q: What is Maya's opinion of the questionnaire?
+O: very useful | *of doubtful value | too long
+T: Attitude · opinion
+H: 'not convinced' -> doubtful
+EV: [D]The guide was good, [X]but [A]I'm not convinced the questionnaire was useful. Half the questions were too vague.
+K: D=guide was good: different topic ;; X=but: contrast ;; A=not convinced = doubtful
+C: Does Maya think it helped?
+TS: Doubt
+W: Not convinced it was useful = doubtful value; the questions were vague.
+M: Length is not mentioned; vague is not long.
+F: Maya thinks the questionnaire was **of doubtful value**.
+TR: useful, the word you hear || not convinced it was useful
+WR: the opposite | | vague, not long
+Q: How does Tom respond to Maya's criticism?
+O: He agrees completely. | *He partly defends the questionnaire. | He changes the subject.
+T: Attitude · response
+H: 'fair point, but to be fair' -> partial agreement + defence
+EV: [P]That's a fair point, [X]but [A]to be fair, it was the first time they'd used it.
+K: P=fair point: accepts partly ;; X=but ;; A=to be fair: defends
+C: Agree fully, partly, or not at all?
+TS: Partial agreement
+W: He accepts her point but defends it: it was the first time.
+M: Agreeing completely would be 'Exactly' or 'I couldn't agree more'.
+F: Tom **partly defends** the questionnaire.
+TR: agrees completely, from 'fair point' || but to be fair
+WR: he adds 'but' | | he stays on the topic
+Q: What is Tom's attitude to using a video?
+O: strongly against | *cautiously positive | very enthusiastic
+T: Attitude · degree
+H: 'worth a try … though' -> positive with a doubt
+EV: [A]It's worth a try. [X]It might take longer, though.
+K: A=worth a try: positive ;; X=though: small doubt
+C: How strong is his support?
+TS: Degree of attitude
+W: Worth a try plus a concern = cautiously positive.
+M: He is not against it, and not very enthusiastic.
+F: Tom is **cautiously positive** about the video.
+TR: very enthusiastic || worth a try, with 'though'
+WR: he supports trying it | | he mentions a drawback
+Q: What do they decide about the presentation?
+O: to use slides only | *to use a video | to ask the guide
+T: Attitude · decision
+H: 'Let's do it' -> decision made
+EV: [A]I couldn't agree more that it'd be more interesting. Let's do it.
+K: A=couldn't agree more + let's do it = decision for the video
+C: What do they agree to do?
+TS: Final decision
+W: Maya strongly agrees and says let's do it: they will use a video.
+M: Slides and the guide are not discussed for the presentation.
+F: They decide **to use a video**.
+TR: slides, not mentioned || let's do it (the video)
+WR: not mentioned | | not mentioned

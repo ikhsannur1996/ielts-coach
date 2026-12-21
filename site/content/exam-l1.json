@@ -1,0 +1,554 @@
+{
+"id": "L1",
+"skill": "L",
+"title": "Listening Test 1",
+"parts": [
+{
+"n": 1,
+"title": "Part 1",
+"about": "A phone call to book a children's holiday course",
+"text": "Receptionist: Good morning, Hillcrest Sports Centre. How can I help you?\nDavid: Hi. I'd like to book my son onto one of your holiday courses for children.\nReceptionist: Of course. I'll just take a few details. Can I have your name, please?\nDavid: Yes, it's David Lawson.\nReceptionist: Could you spell your surname for me?\nDavid: Sure. L, A, W, S, O, N.\nReceptionist: Thank you. And how old is your son?\nDavid: He's seven. Oh, sorry, he had his birthday last week, so he's eight now.\nReceptionist: Eight. That's fine, the courses are for children from six to twelve. And what's your address?\nDavid: It's 14 Marlow Road, here in Hillcrest.\nReceptionist: Is that M, A, R, L, O, W?\nDavid: That's right.\nReceptionist: And a contact phone number?\nDavid: My mobile is best. It's 07985 336 412.\nReceptionist: Let me read that back. 07985 336 412.\nDavid: Yes, that's it.\nReceptionist: Does your son have any medical conditions or allergies that we should know about?\nDavid: He's allergic to peanuts. His sister can't eat eggs, but he's fine with those. It's just peanuts.\nReceptionist: I'll make a note of that. And can I ask how you heard about the centre?\nDavid: I think it was on your website. No, actually, I remember now. I saw an advert in the newspaper.\nReceptionist: Lovely. Now, let me tell you about the courses we have this summer. The beginners' swimming course is on Monday mornings at half past nine. It cost forty pounds last year, but it's now forty-five pounds for the week.\nDavid: That's still reasonable.\nReceptionist: Then there's tennis. That used to be on Tuesdays, but this year it's on Wednesday afternoons at two o'clock, and it costs sixty pounds.\nDavid: Hmm, that's a bit more.\nReceptionist: It does include the use of a racket, so you don't need to buy one. And finally, we have gymnastics on Friday mornings at ten. That's thirty-five pounds.\nDavid: Gymnastics. He'd love that.\nReceptionist: One more thing. Every child needs to bring a packed lunch and a towel, even if they're not swimming, because they all shower after the activities. They don't need a hat, though. We provide sun hats for the outdoor sessions.\nDavid: Great. Thanks very much.",
+"groups": [
+{
+"t": "form",
+"in": "gap",
+"q": [
+1,
+6
+],
+"instr": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+"lim": 1,
+"title": "Hillcrest Sports Centre: holiday course booking",
+"tpl": "Parent's name: David {1}\nChild's age: {2}\nAddress: 14 {3} Road, Hillcrest\nPhone: {4}\nAllergic to: {5}\nHeard about the centre from: an advert in the {6}",
+"qs": [
+{
+"n": 1,
+"a": [
+"lawson"
+],
+"ev": "L, A, W, S, O, N"
+},
+{
+"n": 2,
+"a": [
+"8",
+"eight"
+],
+"ev": "so he's eight now"
+},
+{
+"n": 3,
+"a": [
+"marlow"
+],
+"ev": "M, A, R, L, O, W"
+},
+{
+"n": 4,
+"a": [
+"07985336412"
+],
+"ev": "My mobile is best. It's 07985 336 412."
+},
+{
+"n": 5,
+"a": [
+"peanuts",
+"peanut"
+],
+"ev": "It's just peanuts."
+},
+{
+"n": 6,
+"a": [
+"newspaper",
+"newspapers"
+],
+"ev": "I saw an advert in the newspaper."
+}
+]
+},
+{
+"t": "table",
+"in": "gap",
+"q": [
+7,
+10
+],
+"instr": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+"lim": 1,
+"tpl": "Course | Day | Time | Cost\nBeginners' swimming | Monday | 9.30 am | £{7}\nTennis | {8} | 2 pm | £60\n{9} | Friday | 10 am | £35\nEvery child must bring: | a packed lunch and a {10} | |",
+"qs": [
+{
+"n": 7,
+"a": [
+"45",
+"forty-five",
+"forty five"
+],
+"ev": "it's now forty-five pounds for the week"
+},
+{
+"n": 8,
+"a": [
+"wednesday",
+"wednesdays"
+],
+"ev": "this year it's on Wednesday afternoons at two o'clock"
+},
+{
+"n": 9,
+"a": [
+"gymnastics"
+],
+"ev": "we have gymnastics on Friday mornings at ten"
+},
+{
+"n": 10,
+"a": [
+"towel"
+],
+"ev": "a packed lunch and a towel"
+}
+]
+}
+]
+},
+{
+"n": 2,
+"title": "Part 2",
+"about": "A ranger's welcome talk at a wetland park",
+"text": "Ranger: Good morning, everyone, and welcome to Riverside Wetland Park. My name is Sarah, and I'm one of the rangers here. Before you set off, I'd like to tell you a little about the park and how to find your way around.\nFirst, some of you have asked about our new visitor centre. A lot of people assume we rebuilt it so that we'd have more room for school groups. It's true that it's bigger now, and schools do love it, but the real reason was the flooding two winters ago. The old building was under water for nearly a month, so the new one stands on raised wooden legs.\nIf you're planning to come back, my advice is to arrive early. Parking is rarely a problem here, even at weekends, and the school groups don't usually arrive until about ten. But the birds are at their most active in the first hours after sunrise, so that's when you'll see the most.\nOur guided walks leave from the visitor centre at eleven and at two. In the past we charged five pounds for these, but from this year they're included free in your entry ticket, so do join one.\nYou'll also meet some of our volunteers. A few of them help in the shop at weekends, and some occasionally lead tours, but most of their time is spent counting and recording the birds on the lake, which gives us very valuable data.\nNow, if you look at the map, you'll see the entrance at the bottom, where we are now. As soon as you come through the entrance, the café is right there on your right-hand side, so you can't miss it.\nThe main path goes up to the lake and then all the way around it. The best place to watch birds is the bird hide. That's on the far side of the lake, on the north shore, right at the top of the map, facing back towards us.\nIf you'd like to have lunch outdoors, follow the path round the east side of the lake and cross the wooden bridge over the stream. The picnic area is just beyond the bridge, in the north-east corner of the park.\nFor families, the children's play area used to be next to the car park, but we've moved it away from the traffic. It's now on the west side of the lake, right beside the main path.\nFinally, a few rules. You're welcome to cycle on the main path, and please take as many photos as you like. However, please don't feed the ducks, because bread makes them ill. And dogs aren't allowed beyond the car park, I'm afraid, as they disturb the nesting birds. Thank you, and enjoy your visit.",
+"groups": [
+{
+"t": "mc",
+"in": "mc",
+"q": [
+11,
+14
+],
+"instr": "Choose the correct letter, A, B or C.",
+"qs": [
+{
+"n": 11,
+"q": "The visitor centre was rebuilt mainly because",
+"o": [
+"the old building had flooded.",
+"schools needed more space.",
+"the park wanted to save energy."
+],
+"a": 0,
+"ev": "the real reason was the flooding two winters ago"
+},
+{
+"n": 12,
+"q": "The ranger advises visitors to arrive early in order to",
+"o": [
+"find a parking space.",
+"see the most birds.",
+"avoid the school groups."
+],
+"a": 1,
+"ev": "the birds are at their most active in the first hours after sunrise"
+},
+{
+"n": 13,
+"q": "The guided walks now cost",
+"o": [
+"nothing extra.",
+"three pounds.",
+"five pounds."
+],
+"a": 0,
+"ev": "from this year they're included free in your entry ticket"
+},
+{
+"n": 14,
+"q": "Most of the volunteers' time is spent",
+"o": [
+"working in the shop.",
+"leading tours.",
+"recording bird numbers."
+],
+"a": 2,
+"ev": "most of their time is spent counting and recording the birds on the lake"
+}
+]
+},
+{
+"t": "map",
+"in": "select",
+"q": [
+15,
+18
+],
+"instr": "Label the map below. Choose FOUR answers from the letters A–G next to Questions 15–18.",
+"map": "<svg viewBox='0 0 320 270' class='exmap' role='img' aria-label='Map of Riverside Wetland Park'><rect x='4' y='4' width='312' height='262' rx='10' fill='none' stroke='currentColor' stroke-opacity='.35'/><path d='M215 112 C 250 100, 280 92, 316 86' stroke='var(--accent)' stroke-width='6' fill='none' stroke-opacity='.5'/><text x='250' y='126' font-size='10' fill='var(--muted)' text-anchor='middle'>stream</text><ellipse cx='165' cy='120' rx='110' ry='78' fill='none' stroke='currentColor' stroke-opacity='.45' stroke-dasharray='5 4'/><ellipse cx='165' cy='120' rx='62' ry='40' fill='var(--accent)' fill-opacity='.18' stroke='var(--accent)' stroke-opacity='.6'/><text x='165' y='124' font-size='12' font-weight='600' fill='currentColor' text-anchor='middle'>LAKE</text><path d='M165 262 L165 198' stroke='currentColor' stroke-opacity='.45' stroke-dasharray='5 4'/><rect x='262' y='76' width='22' height='16' rx='2' fill='none' stroke='currentColor'/><text x='262' y='70' font-size='9' fill='var(--muted)' text-anchor='end'>bridge</text><rect x='30' y='214' width='96' height='34' rx='4' fill='none' stroke='currentColor'/><text x='78' y='235' font-size='10' fill='currentColor' text-anchor='middle'>Visitor centre</text><rect x='236' y='212' width='72' height='42' rx='4' fill='none' stroke='currentColor' stroke-dasharray='3 3'/><text x='272' y='237' font-size='10' fill='currentColor' text-anchor='middle'>Car park</text><text x='165' y='262' font-size='10' font-weight='600' fill='currentColor' text-anchor='middle'>ENTRANCE ▲</text><circle cx='36' cy='128' r='11' fill='var(--card)' stroke='currentColor'/><text x='36' y='132' font-size='12' font-weight='700' fill='currentColor' text-anchor='middle'>A</text><circle cx='165' cy='28' r='11' fill='var(--card)' stroke='currentColor'/><text x='165' y='32' font-size='12' font-weight='700' fill='currentColor' text-anchor='middle'>B</text><circle cx='298' cy='40' r='11' fill='var(--card)' stroke='currentColor'/><text x='298' y='44' font-size='12' font-weight='700' fill='currentColor' text-anchor='middle'>C</text><circle cx='222' cy='190' r='11' fill='var(--card)' stroke='currentColor'/><text x='222' y='194' font-size='12' font-weight='700' fill='currentColor' text-anchor='middle'>D</text><circle cx='196' cy='236' r='11' fill='var(--card)' stroke='currentColor'/><text x='196' y='240' font-size='12' font-weight='700' fill='currentColor' text-anchor='middle'>E</text><circle cx='80' cy='186' r='11' fill='var(--card)' stroke='currentColor'/><text x='80' y='190' font-size='12' font-weight='700' fill='currentColor' text-anchor='middle'>F</text><circle cx='56' cy='48' r='11' fill='var(--card)' stroke='currentColor'/><text x='56' y='52' font-size='12' font-weight='700' fill='currentColor' text-anchor='middle'>G</text></svg>",
+"opts": [
+[
+"A",
+"A"
+],
+[
+"B",
+"B"
+],
+[
+"C",
+"C"
+],
+[
+"D",
+"D"
+],
+[
+"E",
+"E"
+],
+[
+"F",
+"F"
+],
+[
+"G",
+"G"
+]
+],
+"showOpts": false,
+"qs": [
+{
+"n": 15,
+"q": "Café",
+"a": "E",
+"ev": "the café is right there on your right-hand side"
+},
+{
+"n": 16,
+"q": "Bird hide",
+"a": "B",
+"ev": "on the north shore, right at the top of the map"
+},
+{
+"n": 17,
+"q": "Picnic area",
+"a": "C",
+"ev": "The picnic area is just beyond the bridge, in the north-east corner of the park."
+},
+{
+"n": 18,
+"q": "Children's play area",
+"a": "A",
+"ev": "It's now on the west side of the lake, right beside the main path."
+}
+]
+},
+{
+"t": "mc2",
+"in": "multi",
+"q": [
+19,
+20
+],
+"instr": "Choose TWO letters, A–E.",
+"pick": 2,
+"q2": "Which TWO things are visitors asked NOT to do?",
+"o": [
+"feed the ducks",
+"use cameras",
+"bring dogs past the car park",
+"cycle on the main path",
+"walk around the lake"
+],
+"a": [
+0,
+2
+],
+"ev": "please don't feed the ducks|dogs aren't allowed beyond the car park"
+}
+]
+},
+{
+"n": 3,
+"title": "Part 3",
+"about": "Two students and their tutor discuss a project on food waste",
+"text": "Tutor: So, Maya and Jake, how is your project on food waste in the canteen going?\nMaya: Quite well, I think. We used four different methods to collect data.\nTutor: Good. Let's go through them. What about the questionnaire?\nJake: Well, it was easy to hand out, but students said they hardly wasted anything. Then we compared their answers with what was actually in the bins.\nMaya: So we don't think we can trust it. People just didn't answer honestly.\nTutor: That's a common problem when people report on their own behaviour. And weighing the bins?\nMaya: That gave us the most reliable data. The numbers don't lie. It was messy, though.\nJake: And it didn't take as long as we expected, actually.\nTutor: What about the interviews with the kitchen staff?\nJake: Those were really interesting. We expected them to say the portions were too small, but in fact they said students often take far more than they can eat. That really surprised us.\nTutor: And the photographs of the trays?\nMaya: That took ages. We photographed over three hundred trays and then had to go through every single picture.\nJake: It wasn't expensive, though. We just used our phones.\nTutor: Right. So what's your plan for the next stage?\nMaya: We thought we'd collect data for another month.\nTutor: I think a month is too long. Another week would be enough to confirm the pattern.\nJake: OK, one more week. Then we want to present our results to the student union.\nTutor: They'll be interested, but the person who can actually change things is the catering manager. Show it to her first.\nMaya: Good idea. And then we'd like to test a solution. We considered putting up posters, but\nJake: we decided a trial of smaller plates would have more effect. People fill whatever plate they're given.\nTutor: Sensible. Then measure the waste again and compare. There's also an article you should read. It's about food waste in hospitals. They had very similar problems with portion sizes.\nMaya: Thanks. Jake, you're better at statistics, so you could do the results section, and I'll write the conclusion.\nJake: Fine by me.\nTutor: And I'd like a first draft by Thursday. Actually, I'm away on Thursday. Let's say Friday.\nMaya: Friday. Thank you.",
+"groups": [
+{
+"t": "match",
+"in": "select",
+"q": [
+21,
+24
+],
+"instr": "What do the students say about each method of collecting data? Choose FOUR answers from the box and write the correct letter, A–E, next to Questions 21–24.",
+"opts": [
+[
+"A",
+"It gave surprising results."
+],
+[
+"B",
+"It took too long."
+],
+[
+"C",
+"It was too expensive."
+],
+[
+"D",
+"The answers could not be trusted."
+],
+[
+"E",
+"It gave the most reliable data."
+]
+],
+"qs": [
+{
+"n": 21,
+"q": "the questionnaire",
+"a": "D",
+"ev": "So we don't think we can trust it."
+},
+{
+"n": 22,
+"q": "weighing the bins",
+"a": "E",
+"ev": "That gave us the most reliable data."
+},
+{
+"n": 23,
+"q": "interviews with kitchen staff",
+"a": "A",
+"ev": "That really surprised us."
+},
+{
+"n": 24,
+"q": "photographs of trays",
+"a": "B",
+"ev": "That took ages."
+}
+]
+},
+{
+"t": "flow",
+"in": "select",
+"q": [
+25,
+27
+],
+"instr": "Complete the flow-chart below. Choose THREE answers from the box and write the correct letter, A–G, next to Questions 25–27.",
+"opts": [
+[
+"A",
+"one week"
+],
+[
+"B",
+"one month"
+],
+[
+"C",
+"the student union"
+],
+[
+"D",
+"the catering manager"
+],
+[
+"E",
+"posters"
+],
+[
+"F",
+"smaller plates"
+],
+[
+"G",
+"lower prices"
+]
+],
+"title": "Next stage of the project",
+"tpl": "Collect data for another {25}\nPresent the results to {26}\nRun a trial of {27}\nMeasure the waste again and compare",
+"qs": [
+{
+"n": 25,
+"a": "A",
+"ev": "Another week would be enough"
+},
+{
+"n": 26,
+"a": "D",
+"ev": "the person who can actually change things is the catering manager"
+},
+{
+"n": 27,
+"a": "F",
+"ev": "we decided a trial of smaller plates would have more effect"
+}
+]
+},
+{
+"t": "sentence",
+"in": "gap",
+"q": [
+28,
+30
+],
+"instr": "Complete the sentences below. Write ONE WORD ONLY for each answer.",
+"lim": 1,
+"tpl": "The tutor recommends an article about food waste in {28}.\nMaya will write the {29} of the report.\nThe first draft must be handed in by {30}.",
+"qs": [
+{
+"n": 28,
+"a": [
+"hospitals",
+"hospital"
+],
+"ev": "It's about food waste in hospitals."
+},
+{
+"n": 29,
+"a": [
+"conclusion"
+],
+"ev": "I'll write the conclusion"
+},
+{
+"n": 30,
+"a": [
+"friday"
+],
+"ev": "Let's say Friday."
+}
+]
+}
+]
+},
+{
+"n": 4,
+"title": "Part 4",
+"about": "A lecture on bamboo as a building material",
+"text": "Lecturer: Today I'd like to look at a material that has been used for thousands of years but is now attracting serious attention from engineers: bamboo.\nAlthough most people think of bamboo as a kind of tree, it is in fact a grass, the largest member of the grass family. This explains one of its most remarkable features, its speed of growth. Some species can grow almost one metre in a single day, and a stem can reach its full height in just a few months. A hardwood tree, by comparison, may need fifty years.\nWhat interests engineers most is its strength. When bamboo is pulled or stretched, what we call tension, its strength is similar to that of steel, although it is of course far lighter. It is not as strong under compression, but it still performs well.\nHowever, bamboo has an important weakness. Because the stems contain a lot of sugar and starch, they are very attractive to insects, which can destroy an untreated building within a few years. Fungus can also be a problem, but insects are the main threat.\nTraditional builders in Asia solved this in a simple way. They soaked the freshly cut stems in water, often in a river or a pond, for several weeks. This washed out much of the sugar. Some communities also smoked the stems over a fire, but soaking was the most common method.\nIn the last twenty years, a new product has appeared: engineered bamboo. The stems are cut into thin strips, and the strips are then glued together under pressure to form boards and beams of a standard size. This makes bamboo much easier to use in modern construction. At the moment, the most common use of engineered bamboo is in flooring, although it is increasingly used for walls and even for structural beams. Its main environmental advantage is that the growing plants absorb large amounts of carbon from the atmosphere.\nBamboo houses have another advantage, which became clear after several disasters in Latin America and Asia. Because the material is light and flexible, bamboo houses are very good at surviving earthquakes. They bend rather than collapse.\nOf course, bamboo still needs protection. Builders usually raise bamboo houses off the ground and give them wide roofs, because the material must be protected from rain, which causes it to rot. With good design, a bamboo building can last for more than fifty years.",
+"groups": [
+{
+"t": "note",
+"in": "gap",
+"q": [
+31,
+35
+],
+"instr": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+"lim": 1,
+"title": "Bamboo as a building material",
+"tpl": "• Belongs to the {31} family, not a tree\n• Some species grow almost one metre in a {32}\n• Under tension, its strength is similar to {33}\n• Main threat: {34}, attracted by sugar and starch\n• Traditional treatment: soaking in {35} for several weeks",
+"qs": [
+{
+"n": 31,
+"a": [
+"grass"
+],
+"ev": "it is in fact a grass"
+},
+{
+"n": 32,
+"a": [
+"day"
+],
+"ev": "almost one metre in a single day"
+},
+{
+"n": 33,
+"a": [
+"steel"
+],
+"ev": "its strength is similar to that of steel"
+},
+{
+"n": 34,
+"a": [
+"insects",
+"insect"
+],
+"ev": "insects are the main threat"
+},
+{
+"n": 35,
+"a": [
+"water"
+],
+"ev": "They soaked the freshly cut stems in water"
+}
+]
+},
+{
+"t": "summary",
+"in": "gap",
+"q": [
+36,
+38
+],
+"instr": "Complete the summary below. Write ONE WORD ONLY for each answer.",
+"lim": 1,
+"title": "Engineered bamboo",
+"tpl": "Engineered bamboo is made by cutting stems into thin strips that are {36} together under pressure. Today it is mainly used for {37}, and the growing plants take in large amounts of {38} from the atmosphere.",
+"qs": [
+{
+"n": 36,
+"a": [
+"glued"
+],
+"ev": "the strips are then glued together under pressure"
+},
+{
+"n": 37,
+"a": [
+"flooring",
+"floors"
+],
+"ev": "the most common use of engineered bamboo is in flooring"
+},
+{
+"n": 38,
+"a": [
+"carbon"
+],
+"ev": "absorb large amounts of carbon from the atmosphere"
+}
+]
+},
+{
+"t": "short",
+"in": "gap",
+"q": [
+39,
+40
+],
+"instr": "Answer the questions below. Write NO MORE THAN TWO WORDS for each answer.",
+"lim": 2,
+"tpl": "What kind of disaster are bamboo houses very good at surviving? {39}\nWhat must bamboo be protected from to stop it rotting? {40}",
+"qs": [
+{
+"n": 39,
+"a": [
+"earthquakes",
+"earthquake",
+"an earthquake"
+],
+"ev": "very good at surviving earthquakes"
+},
+{
+"n": 40,
+"a": [
+"rain",
+"the rain",
+"rainwater"
+],
+"ev": "the material must be protected from rain, which causes it to rot"
+}
+]
+}
+]
+}
+]
+}

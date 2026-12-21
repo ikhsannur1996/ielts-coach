@@ -1,0 +1,497 @@
+=== W13
+## learn
+#### 🎯 The big idea
+A strong body paragraph follows **PEEL**: **P**oint (topic sentence), **E**xplain (why/how), **E**xample (specific case), **L**ink (back to the question). This turns a list of ideas into **developed** ideas, which Band 7 requires.
+
+#### 🇮🇩 Penjelasan singkat
+Setiap paragraf isi: kalimat pertama berisi ide utama (Point), lalu jelaskan alasannya (Explain), beri contoh nyata atau hipotetis (Example), dan tutup dengan kalimat yang mengaitkan kembali ke pertanyaan (Link).
+
+#### 🧩 Why it matters in the test
+- Band 6: ideas are 'relevant but may be insufficiently developed'.
+- Band 7: 'extends and supports main ideas'. PEEL is how you extend.
+
+#### 🪜 Step by step
+1. **Point:** one clear sentence answering part of the question.
+2. **Explain:** 2–3 sentences with *This is because… / As a result…*.
+3. **Example:** one concrete example (*For instance, in Singapore…*).
+4. **Link:** one sentence connecting back (*Therefore, …*).
+5. **Check:** does every sentence support the point?
+
+#### 📋 Useful language and patterns
+| Step | Phrases |
+| --- | --- |
+| Point | *The main advantage of … is that …* |
+| Explain | *This is because … / This means that … / As a result, …* |
+| Example | *For instance, … / A good example of this is …* |
+| Link | *Therefore, … / This clearly shows that …* |
+
+#### ⚡ Life hacks
+- **Hack:** If your paragraph is under 80 words, the Explain step is probably missing.
+- **Hack:** Examples can be realistic hypotheticals; you do not need real statistics.
+- **Hack:** Ask 'so what?' after your point -> the answer is your explanation.
+- **Hack:** The link sentence often echoes words from the question.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Point with no explanation | Add *This is because…* |
+| Vague example (*many people*) | Name a place, group or situation |
+| Two different points in one paragraph | One point per paragraph |
+| Ending with an unrelated idea | Link back to the question |
+
+#### ✅ Quick checklist
+- My first sentence is the point.
+- I explained why it is true.
+- I gave a specific example and linked back.
+
+#### 🚀 Going further
+Take one of your old paragraphs and label each sentence P, E, E or L. Any sentence with no label should be removed or rewritten.
+## model
+title: PEEL Paragraph: Working from Home
+text:
+The main advantage of working from home is that it saves employees a great deal of time. This is because they no longer need to commute, which in large cities can take up to two hours a day. As a result, workers have more time for rest, exercise or family, which can improve both their health and their productivity. For instance, a survey in Jakarta found that remote staff used their saved travel time mainly for sleep and childcare. Therefore, the time saved is a strong reason why many employees prefer remote work.
+notes:
+- P = first sentence. E = This is because … As a result … E = For instance … L = Therefore …
+## task
+Write one PEEL body paragraph (90–110 words) for: 'Some people think that students should wear school uniforms. Do you agree or disagree?'
+## practice
+Q: Which sentence is the Point?
+O: For instance, a survey in Jakarta found … | *The main advantage of working from home is that it saves time. | Therefore, the time saved is a strong reason …
+T: PEEL · point
+H: Point = first, general claim
+EV: [A]The main advantage of working from home [K]is that it saves employees a great deal of time.
+K: A=topic ;; K=main claim
+C: Which sentence states the main idea?
+TS: Topic sentence
+W: The first sentence states the paragraph's main claim.
+M: The others are the example and the link.
+F: Point: **The main advantage … is that it saves time.**
+TR: Therefore … || that is the link
+WR: this is the example | | this is the link
+Q: Which phrase starts an explanation?
+O: For instance, | *This is because | In conclusion,
+T: PEEL · explain
+H: Explain = why the point is true
+EV: [A]This is because [K]they no longer need to commute.
+K: A=explanation signal ;; K=reason
+C: Which phrase gives a reason?
+TS: Explaining
+W: 'This is because' introduces the reason.
+M: For instance = example; In conclusion = final paragraph.
+F: **This is because** …
+TR: For instance || that introduces an example
+WR: this introduces an example | | this begins a conclusion
+Q: Which is the strongest example?
+O: Many people like this. | *For instance, a survey in Jakarta found that remote staff used saved time for sleep. | Everyone knows this is true.
+T: PEEL · example
+H: Specific place / group / situation
+EV: [A]For instance, [K]a survey in Jakarta found that remote staff used their saved travel time mainly for sleep.
+K: A=example signal ;; K=specific case
+C: Which is the most specific?
+TS: Concrete support
+W: It names a place and a specific finding.
+M: The others are vague claims.
+F: **For instance, a survey in Jakarta …**
+TR: Everyone knows || vague claims don't support
+WR: too vague | | not evidence
+Q: What is missing? 'Uniforms reduce bullying. For example, in my school nobody was teased about clothes. Therefore, uniforms are good.'
+O: the Point | *the Explanation | the Example
+T: PEEL · find the gap
+H: Point → ? → Example → Link
+EV: [K]Uniforms reduce bullying. [D]( … why? … ) [K]For example, in my school …
+K: K=point and example ;; D=missing why
+C: Does it say why uniforms reduce bullying?
+TS: Missing development
+W: It needs to explain how uniforms reduce bullying (no visible difference in wealth).
+M: Add: This is because students cannot judge each other by expensive clothes.
+F: Add an **explanation**: This is because …
+TR: the Example || there is an example
+WR: the point is the first sentence | | the example is there
+Q: Which is the best Link sentence for a paragraph about saving time?
+O: Also, working from home is cheaper. | *Therefore, saving time is a key reason why people prefer remote work. | Offices are often noisy.
+T: PEEL · link
+H: Link = back to the point and the question, no new idea
+EV: [A]Therefore, [K]saving time is a key reason why people prefer remote work.
+K: A=conclusion signal ;; K=echo of point
+C: Which sentence closes, not opens, an idea?
+TS: Linking back
+W: It summarises the point and connects to the question.
+M: The other two introduce new ideas.
+F: **Therefore, …** (echo the point)
+TR: Also, it is cheaper || a new idea needs a new paragraph
+WR: new idea | | new idea
+=== W14
+## learn
+#### 🎯 The big idea
+A **discussion essay** asks you to *discuss both views and give your opinion*. You must **explain both sides fairly** and make **your own position clear** from the introduction to the conclusion.
+
+#### 🇮🇩 Penjelasan singkat
+Bahas pandangan pertama di paragraf 1, pandangan kedua di paragraf 2, dan sebutkan pendapatmu di pendahuluan dan kesimpulan. Biasanya pandangan yang kamu setujui ditulis di paragraf kedua. Jangan lupa memberi pendapat, karena itu bagian dari tugas.
+
+#### 🧩 Why it matters in the test
+- Forgetting your opinion limits Task Response to about Band 5.
+- An unclear position (changing sides) also lowers the score.
+
+#### 🪜 Step by step
+1. **Intro:** paraphrase both views + your opinion.
+2. **Body 1:** the view you **disagree** with: *Some people argue that…* + reasons.
+3. **Body 2:** the view you **agree** with: *On the other hand, …* + reasons + *I believe…*.
+4. **Conclusion:** summarise both and restate your opinion.
+
+#### 📋 Useful language and patterns
+| Purpose | Phrase |
+| --- | --- |
+| Presenting a view | *Supporters of X argue that … / It is claimed that …* |
+| Second view | *On the other hand, others believe that …* |
+| Your opinion | *Personally, I believe … / In my view, …* |
+| Concession | *Although X has some merit, …* |
+| Conclusion | *In conclusion, while …, I am convinced that …* |
+
+#### ⚡ Life hacks
+- **Hack:** Put your opinion in the intro, the end of body 2 and the conclusion -> it is impossible to miss.
+- **Hack:** Use distance phrases for the other view (*it is claimed*) and personal phrases for yours.
+- **Hack:** Balanced does not mean neutral: you still choose.
+- **Hack:** A 'partly agree' position is fine if you say exactly which part.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| No opinion | State it clearly |
+| Opinion only in conclusion | Also in the introduction |
+| Discussing only one view | Give each view a paragraph |
+| *I think* in every sentence | Use it once or twice |
+
+#### ✅ Quick checklist
+- Both views have their own paragraph.
+- My opinion appears in intro and conclusion.
+- I did not change sides.
+
+#### 🚀 Going further
+For any discussion question, write just three sentences: your opinion, the strongest reason for the other view, and the strongest reason for yours. That skeleton becomes a full essay.
+## model
+title: Discussion Essay: Online vs Classroom Learning
+text:
+Question: Some people believe online learning is as effective as classroom learning. Others disagree. Discuss both views and give your opinion.
+Introduction: Online education has grown rapidly in recent years, leading some to claim that it can replace traditional classrooms. Although it offers flexibility, I believe face-to-face teaching remains more effective for most learners.
+Body 1 opener: Supporters of online learning argue that it allows students to study at their own pace and from any location.
+Body 2 opener: On the other hand, classroom learning provides immediate feedback and social interaction, which in my view are essential for motivation.
+Conclusion: In conclusion, while online courses are convenient, I am convinced that classrooms are still the better option for most students.
+notes:
+- Opinion appears in intro, body 2 and conclusion.
+## task
+Write an introduction and the opening sentence of each body paragraph for: 'Some people think governments should spend money on public transport. Others think roads are more important. Discuss both views and give your opinion.'
+## practice
+Q: What must a 'discuss both views and give your opinion' essay include?
+O: only your opinion | both views, but no opinion | *both views and your opinion
+T: Discussion · task requirements
+H: Two tasks in one question
+EV: [K]Discuss both views [A]and give your opinion.
+K: K=both views ;; A=your opinion
+C: How many things does the question ask?
+TS: Answering all parts
+W: You must cover both views and give your opinion.
+M: Missing either part lowers Task Response.
+F: Both views **and** your opinion.
+TR: only both views || opinion is required
+WR: you must discuss both | your opinion is required |
+Q: Which phrase best introduces the view you disagree with?
+O: I strongly believe that … | *It is often claimed that … | My opinion is that …
+T: Discussion · distance language
+H: Report others' views with distance
+EV: [A]Supporters of online learning argue that …
+K: A=reporting others' view
+C: Which phrase reports someone else's idea?
+TS: Reporting views
+W: 'It is often claimed that' presents a view without owning it.
+M: The others show your own opinion.
+F: **It is often claimed that …**
+TR: I strongly believe || that is your own view
+WR: this is your own view | | this is your own view
+Q: Where should your opinion appear?
+O: only in the conclusion | *in the introduction and conclusion (and usually body 2) | only in body 1
+T: Discussion · position
+H: Clear position throughout
+EV: [A]I believe face-to-face teaching remains more effective … [A]I am convinced that classrooms are still the better option.
+K: A=opinion in intro and conclusion
+C: Where does the model state its opinion?
+TS: Clear position
+W: State it in the intro and conclusion so it is clear throughout.
+M: Only in the conclusion seems like a late decision.
+F: Intro **and** conclusion.
+TR: only conclusion || state it early too
+WR: the examiner needs it from the start | | body 1 is the other view
+Q: Choose the best concession sentence.
+O: *Although online learning is flexible, it lacks direct interaction. | Online learning is flexible and also it is good. | Online learning is bad.
+T: Discussion · concession
+H: Although + other side, + your side
+EV: [D]Although online learning is flexible, [A]it lacks direct interaction.
+K: D=concession ;; A=your point
+C: Which sentence admits a strength but keeps your position?
+TS: Conceding
+W: It accepts one strength then gives your counterpoint.
+M: The others are one-sided or too simple.
+F: **Although** …, …
+TR: Online learning is bad || too simple, no balance
+WR: | no contrast | too simple and unsupported
+Q: Which is a problem in this intro? 'Some say online learning is good. Others say classrooms are good. Both have advantages.'
+O: It paraphrases. | *It has no clear opinion. | It is too long.
+T: Discussion · intro problem
+H: Where is the writer's view?
+EV: [K]Both have advantages. [D](no position)
+K: K=neutral ending ;; D=missing opinion
+C: Which side does the writer choose?
+TS: Position missing
+W: The writer never states which view they support.
+M: Add: 'However, I believe classroom learning is more effective.'
+F: Add **a clear opinion**.
+TR: It is too long || it is short
+WR: paraphrasing is good | | it is actually short
+=== W15
+## learn
+#### 🎯 The big idea
+**Cohesion** means sentences connect naturally. Band 7 writers use a **range of devices**: reference (*this, these*), substitution (*one, do so*), synonyms and some linkers. Overusing *Moreover, Furthermore, In addition* at the start of every sentence actually **lowers** your score.
+
+#### 🇮🇩 Penjelasan singkat
+Koherensi tidak sama dengan banyak kata penghubung. Gunakan kata rujukan (this problem, these people), sinonim, dan kata ganti untuk menghubungkan kalimat. Kata penghubung tetap perlu, tetapi jangan di awal setiap kalimat.
+
+#### 🧩 Why it matters in the test
+- Band descriptor 6: 'cohesive devices … may be faulty or mechanical'.
+- Band 7: 'uses a range of cohesive devices appropriately, although there may be some under-/over-use'.
+
+#### 🪜 Step by step
+1. **Use 'this/these + noun'** to refer back: *This problem…, These measures…*.
+2. **Replace repeated nouns** with synonyms or pronouns.
+3. **Put linkers in the middle** sometimes: *…, however, …*.
+4. Limit sentence-initial linkers to about **one in three sentences**.
+5. **Read aloud**: does it flow without the linkers?
+
+#### 📋 Useful language and patterns
+| Device | Example |
+| --- | --- |
+| Reference | *Traffic is increasing. This trend …* |
+| Substitution | *Some students prefer online courses; others do not.* |
+| Synonym | *children … young people … the younger generation* |
+| Mid-sentence linker | *The cost, however, is high.* |
+| Summary noun | *This approach / This situation / Such measures* |
+
+#### ⚡ Life hacks
+- **Hack:** 'This + summary noun' is the single most useful Band 7 cohesion tool.
+- **Hack:** Delete 'Moreover' and read again: if the meaning is clear, you did not need it.
+- **Hack:** Keep a synonym chain for the topic before writing (e.g. *pollution, emissions, dirty air*).
+- **Hack:** 'Firstly, Secondly, Lastly' in every paragraph looks mechanical.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Moreover / Furthermore everywhere | Use reference words instead |
+| *On the other hand* for adding | Use only for contrast |
+| Unclear *this* | *this + noun* |
+| Repeating the same noun 5 times | Synonyms and pronouns |
+
+#### ✅ Quick checklist
+- At least two *this/these + noun* phrases.
+- Fewer than half my sentences start with a linker.
+- No noun repeated more than three times.
+
+#### 🚀 Going further
+Highlight every linker in an old essay. Replace half of them with reference words or remove them, then compare the flow.
+## model
+title: Cohesion: Before and After
+text:
+Before: Many people use cars. Moreover, cars cause pollution. Furthermore, cars cause traffic. In addition, cars are expensive. Moreover, the government should do something.
+After: Many people still rely on private cars for daily travel. This dependence, however, creates serious problems: vehicles are a major source of air pollution and the main cause of congestion in large cities. To reduce these effects, governments could invest in cheaper and more reliable public transport.
+notes:
+- After uses: This dependence (reference), however (mid-sentence), vehicles (synonym), these effects (summary noun).
+## task
+Rewrite this paragraph with better cohesion (60–80 words): 'Students use phones in class. Moreover, phones distract students. Furthermore, phones make students lazy. In addition, teachers do not like phones. Moreover, schools should ban phones.'
+## practice
+Q: Replace the repeated noun: 'Traffic is increasing. Traffic causes stress.'
+O: Traffic is increasing. Moreover traffic causes stress. | *Traffic is increasing, and this trend causes stress. | Traffic is increasing. It traffic causes stress.
+T: Cohesion · summary noun
+H: this + summary noun refers back
+EV: [K]Traffic is increasing, and [A]this trend [K]causes stress.
+K: K=idea ;; A=this trend refers back
+C: How can we refer to 'traffic is increasing'?
+TS: Reference
+W: 'This trend' refers to the whole previous idea.
+M: Adding Moreover does not fix repetition.
+F: **this trend** causes stress.
+TR: Moreover || linkers don't fix repetition
+WR: still repetitive | | grammar error
+Q: Which sentence uses a linker naturally in the middle?
+O: *The cost, however, remains high. | However, however, the cost is high. | The cost however high.
+T: Cohesion · linker position
+H: , however, inside the sentence
+EV: [K]The cost, [A]however, [K]remains high.
+K: K=sentence ;; A=mid-sentence linker
+C: Where else can 'however' go?
+TS: Linker placement
+W: 'However' can sit between commas in the middle.
+M: The others are ungrammatical.
+F: The cost, **however**, remains high.
+TR: However at the start always || middle is more natural sometimes
+WR: | repeated word | no verb
+Q: What is the problem here? 'Moreover, phones distract students. Furthermore, they waste time. Moreover, they are expensive.'
+O: Too few linkers | *Mechanical overuse of adding linkers | The sentences are too long
+T: Cohesion · overuse
+H: Band 6 = mechanical linkers
+EV: [D]Moreover, … [D]Furthermore, … [D]Moreover, …
+K: D=every sentence starts with a linker
+C: How many sentences start with a linker?
+TS: Mechanical cohesion
+W: Every sentence starts with an adding linker, which looks mechanical.
+M: Combine ideas: 'Phones distract students and waste their time; they are also expensive.'
+F: **Mechanical overuse** of linkers.
+TR: too few linkers || there are too many
+WR: there are too many | | sentences are short
+Q: Which pair is a correct synonym chain for 'children'?
+O: *young people / the younger generation | adults / parents | schools / teachers
+T: Cohesion · synonyms
+H: Same meaning group
+EV: [K]children … [A]young people … the younger generation
+K: K=original ;; A=synonyms
+C: Which words mean children?
+TS: Lexical cohesion
+W: Young people and the younger generation refer to children.
+M: The other pairs refer to different people or places.
+F: **young people / the younger generation**
+TR: parents || different people
+WR: | different people | places and staff
+Q: Choose the correct contrast use.
+O: Cars are fast. On the other hand, they are convenient. | *Cars are fast. On the other hand, they pollute the air. | Cars are fast. On the other hand, they are fast.
+T: Cohesion · on the other hand
+H: Only for a contrasting idea
+EV: [K]Cars are fast. [X]On the other hand, [D]they pollute the air.
+K: K=positive ;; X=contrast linker ;; D=negative
+C: Does the second sentence contrast with the first?
+TS: Correct linker meaning
+W: Fast (positive) vs pollution (negative) is a contrast.
+M: Convenient is another positive point: use 'also'.
+F: On the other hand, **they pollute the air**.
+TR: they are convenient || that adds, not contrasts
+WR: no contrast | | repetition
+=== W16
+## learn
+#### 🎯 The big idea
+Most Band 5–6 essays lose marks on the **same few errors**: **articles**, **countable/uncountable nouns**, **subject–verb agreement** and **word form**. Fixing these four raises Grammatical Range and Accuracy quickly.
+
+#### 🇮🇩 Penjelasan singkat
+Bahasa Indonesia tidak punya artikel (a/an/the), tidak mengubah kata kerja untuk subjek tunggal, dan tidak membedakan bentuk jamak secara wajib. Karena itu kesalahan ini sangat umum. Periksa empat hal ini di setiap esai.
+
+#### 🧩 Why it matters in the test
+- Band 7 needs 'frequent error-free sentences'.
+- These errors are easy to spot and fix in the final 3–5 minutes.
+
+#### 🪜 Step by step
+1. **Articles:** singular countable nouns need *a/an/the* (*a problem, the government*).
+2. **Uncountables:** *information, advice, research, equipment, knowledge* = no -s, singular verb.
+3. **Agreement:** *he/she/it/the number* + verb-s; *people/children* + plural verb.
+4. **Word form:** check noun/adjective/verb (*economy / economic / economically*).
+5. **Proofread** the last 3 minutes for these four only.
+
+#### 📋 Useful language and patterns
+| Error | Correct |
+| --- | --- |
+| *Government should …* | *The government should …* |
+| *many informations* | *a lot of information* |
+| *The number of cars are …* | *The number of cars is …* |
+| *People is …* | *People are …* |
+| *It is very economy.* | *It is very economical.* |
+| *a important issue* | *an important issue* |
+
+#### ⚡ Life hacks
+- **Hack:** 'The number of' -> singular verb; 'A number of' -> plural verb.
+- **Hack:** One of + plural noun + singular verb (*One of the problems is…*).
+- **Hack:** Make a personal list of your top 5 errors and check only those.
+- **Hack:** Every and each take a singular verb.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *Every students has* | *Every student has* |
+| *advices / researches* | *advice / research* |
+| *one of the reason* | *one of the reasons* |
+| *It make* | *It makes* |
+
+#### ✅ Quick checklist
+- Every singular countable noun has an article or determiner.
+- No uncountable noun has -s.
+- Every verb agrees with its subject.
+
+#### 🚀 Going further
+Paste one old essay into the Writing marker and focus only on these four error types. Track the count each week.
+## model
+title: Error Correction: A Short Paragraph
+text:
+Before: Nowadays technology have change our life. Many student use internet to find informations, and the number of online course are increasing. It is very benefit for people who lives in village.
+After: Nowadays, technology has changed our lives. Many students use the internet to find information, and the number of online courses is increasing. This is very beneficial for people who live in villages.
+notes:
+- Fixed: has changed, lives, students, the internet, information, the number … is, beneficial, live, villages.
+## task
+Correct all errors in this paragraph, then write two sentences of your own using 'the number of' and 'one of the': 'Government should gives more money for educations because a education is important for develop country. Every childrens need a teachers.'
+## practice
+Q: Choose the correct sentence.
+O: The number of students are rising. | *The number of students is rising. | The number of student is rising.
+T: Errors · agreement
+H: The number of -> singular verb
+EV: [K]The number [A]is [K]rising.
+K: K=subject 'the number' ;; A=singular verb
+C: What is the real subject: 'number' or 'students'?
+TS: Subject–verb agreement
+W: The subject is 'the number', which is singular.
+M: 'Students' must stay plural after 'of'.
+F: The number of students **is** rising.
+TR: are, because students is plural || the subject is 'number'
+WR: the subject is singular | | students must be plural
+Q: Choose the correct sentence.
+O: She gave me many advices. | *She gave me some useful advice. | She gave me an advice.
+T: Errors · uncountable
+H: advice is uncountable
+EV: [K]She gave me [A]some useful advice.
+K: K=verb ;; A=uncountable noun with 'some'
+C: Can advice be plural?
+TS: Uncountable nouns
+W: Advice has no plural and no 'an'.
+M: Use 'a piece of advice' for one.
+F: some useful **advice**.
+TR: an advice || uncountable, no a/an
+WR: no plural for advice | | no 'an' with uncountables
+Q: Fill the gap: 'This policy will help the ___ growth of the country.'
+O: economy | *economic | economically
+T: Errors · word form
+H: Before a noun -> adjective
+EV: [K]the [A]economic [K]growth
+K: K=article + noun ;; A=adjective
+C: What word type describes a noun?
+TS: Word form
+W: Economic (adjective) describes growth.
+M: Economy is a noun; economically is an adverb.
+F: **economic** growth.
+TR: economy || noun cannot describe here
+WR: noun, not adjective | | adverb, not adjective
+Q: Choose the correct sentence.
+O: *Government should invest in an efficient public transport system. | Government should invest in efficient public transport system. | The government should invest in a efficient public transport system.
+T: Errors · articles
+H: Singular countable needs an article; an before vowel sound
+EV: [D]Government [K]should invest in [A]an efficient public transport system.
+K: D=missing 'The' ;; K=verb ;; A=an before vowel sound
+C: Which option has the correct article before 'efficient'?
+TS: Articles
+W: Only option 1 has the correct 'an efficient … system'. It would be best with 'The government' too.
+M: Option 2 has no article before 'system'; option 3 uses 'a' before a vowel sound.
+F: **The government** should invest in **an efficient** system.
+TR: option 3 because it has 'The' || 'a efficient' is wrong
+WR: | system needs an article | 'a' before a vowel sound is wrong
+Q: Choose the correct sentence.
+O: One of the main problem are pollution. | One of the main problems are pollution. | *One of the main problems is pollution.
+T: Errors · one of the
+H: One of the + plural noun + singular verb
+EV: [A]One [K]of the main problems [A]is [K]pollution.
+K: A=One … is (singular) ;; K=plural noun after 'of the'
+C: What is the subject, and what follows 'of the'?
+TS: One of the
+W: One (singular) of the problems (plural) is.
+M: Both other options break one rule.
+F: One of the main **problems is** pollution.
+TR: problems are || the subject is 'one'
+WR: problem must be plural | the verb must be singular |

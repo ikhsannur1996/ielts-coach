@@ -1,0 +1,484 @@
+=== R17
+## learn
+#### 🎯 The big idea
+Academic texts pack information into **long sentences**: relative clauses, participle phrases and **nominalisations** (verbs turned into nouns). To understand them, find the **core sentence** (subject + main verb) first, then attach the extra parts.
+
+#### 🇮🇩 Penjelasan singkat
+Kalimat akademik panjang biasanya punya inti sederhana: subjek + kata kerja utama + objek. Bagian lain (which…, having…, the introduction of…) hanya menambah informasi. Cari intinya dulu, baru pahami tambahannya.
+
+#### 🧩 Why it matters in the test
+- Passages 2 and 3 are full of 30–40-word sentences.
+- Answers often hide inside a clause, not the main sentence.
+
+#### 🪜 Step by step
+1. **Find the main verb** (the one with tense: *showed, has increased*).
+2. **Find its subject**: often a long noun phrase.
+3. **Bracket extra parts**: *which/that/who* clauses, *-ing/-ed* phrases, commas.
+4. **Unpack nominalisations**: *the expansion of cities* = *cities expanded*.
+5. **Re-read** the sentence in simple form.
+
+#### 📋 Useful language and patterns
+| Structure | Example | Simple meaning |
+| --- | --- | --- |
+| Relative clause | *The drug, which was tested on 500 patients, …* | The drug was tested on 500 patients. |
+| Participle | *Having analysed the data, the team …* | After they analysed the data, … |
+| Nominalisation | *The rapid growth of tourism caused …* | Tourism grew fast; this caused … |
+| Reduced relative | *The species found in the area …* | The species that are found … |
+| Long subject | *The decision by the council to close the road …* | The council decided to close the road. |
+
+#### ⚡ Life hacks
+- **Hack:** Cover everything between commas and read what's left -> the core sentence.
+- **Hack:** A verb ending in -ing at the start of a sentence is not the main verb.
+- **Hack:** 'The + noun + of' often hides a verb: *the reduction of costs = costs were reduced*.
+- **Hack:** Find 'is/was/has' to locate the main verb quickly.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Treating a clause verb as the main verb | Find the verb with no 'which/who' before it |
+| Losing the subject in a long phrase | Ask 'what or who does the main verb?' |
+| Missing a nominalised verb | Turn it back into a verb |
+| Reading word by word | Read in chunks |
+
+#### ✅ Quick checklist
+- I found the main verb and subject.
+- I bracketed extra clauses.
+- I can say the sentence in simple words.
+
+#### 🚀 Going further
+Take three long sentences from a scientific article and rewrite each as two or three short sentences.
+## model
+title: Coral Reef Recovery
+text:
+The recovery of coral reefs damaged by rising sea temperatures, which has been studied extensively in the Pacific, appears to depend largely on the presence of herbivorous fish. Having monitored reefs in Fiji for over a decade, a team of marine biologists concluded that areas where fishing was restricted recovered almost twice as quickly as unprotected sites. The introduction of fishing limits, however, has met with resistance from local communities whose livelihoods rely on the sea.
+notes:
+- Core 1: The recovery … appears to depend on herbivorous fish. Core 2: a team … concluded that protected areas recovered faster. Core 3: The introduction of limits has met with resistance.
+## practice
+Q: What is the main verb in the first sentence?
+O: damaged | has been studied | *appears
+T: Complex sentences · main verb
+H: Bracket the clauses; the verb left is the main verb
+EV: [K]The recovery of coral reefs [D]damaged by rising sea temperatures, which has been studied extensively in the Pacific, [A]appears [K]to depend largely on the presence of herbivorous fish.
+K: K=core subject and complement ;; D=extra clauses ;; A=main verb
+C: Which verb is not inside a clause?
+TS: Finding the core
+W: 'Appears' is the main verb; the others are inside clauses.
+M: 'damaged' is a reduced relative; 'has been studied' is in a which-clause.
+F: Main verb: **appears**.
+TR: has been studied || it is inside 'which …'
+WR: part of a reduced relative clause | inside a which-clause |
+Q: According to the text, what does reef recovery mainly depend on?
+O: sea temperatures | *plant-eating fish | the Pacific location
+T: Complex sentences · core meaning
+H: depend on + noun
+EV: [K]appears to depend largely on [A]the presence of herbivorous fish.
+K: K=depend on ;; A=herbivorous = plant-eating fish
+C: What follows 'depend largely on'?
+TS: Core meaning
+W: Recovery depends on herbivorous (plant-eating) fish.
+M: Rising temperatures caused the damage, not the recovery.
+F: **Plant-eating fish**.
+TR: sea temperatures || they caused the damage
+WR: cause of damage | | where it was studied
+Q: Who did the monitoring in Fiji?
+O: local communities | *marine biologists | fishing companies
+T: Complex sentences · participle subject
+H: 'Having monitored …,' -> the subject after the comma did it
+EV: [A]Having monitored reefs in Fiji for over a decade, [K]a team of marine biologists [K]concluded that …
+K: A=participle phrase ;; K=subject who did it
+C: Who is the subject of the main clause?
+TS: Participle phrase
+W: The participle refers to the subject: marine biologists.
+M: Communities appear in the last sentence.
+F: **Marine biologists**.
+TR: local communities || last sentence, different topic
+WR: different sentence | | not mentioned
+Q: 'The introduction of fishing limits' means:
+O: fishing limits were removed | *fishing limits were introduced | fishing was introduced
+T: Complex sentences · nominalisation
+H: the introduction of X = X was introduced
+EV: [A]The introduction of fishing limits, [X]however, [K]has met with resistance
+K: A=nominalisation ;; X=contrast ;; K=main verb
+C: Turn 'introduction' back into a verb.
+TS: Nominalisation
+W: It means limits were introduced.
+M: It does not mean removing limits or starting fishing.
+F: Fishing limits **were introduced**.
+TR: fishing was introduced || the limits were introduced
+WR: the opposite | | wrong noun
+Q: Why do some local communities resist fishing limits?
+O: They doubt the science. | *They depend on the sea for income. | They want more tourists.
+T: Complex sentences · relative clause detail
+H: 'whose livelihoods rely on the sea'
+EV: [K]local communities [A]whose livelihoods rely on the sea.
+K: K=communities ;; A=reason in relative clause
+C: What does 'livelihood' mean?
+TS: Answers in clauses
+W: Their livelihoods (income) depend on the sea.
+M: Science and tourism are not mentioned.
+F: They **depend on the sea for income**.
+TR: doubt the science || not stated
+WR: not stated | | not stated
+=== R18
+## learn
+#### 🎯 The big idea
+Writers build an **argument** with **cohesive signals**: *however* (contrast), *therefore* (result), *by contrast* (comparison), *moreover* (addition), *admittedly* (concession). These words tell you **the writer's logic and opinion**, which many questions test.
+
+#### 🇮🇩 Penjelasan singkat
+Kata penghubung menunjukkan arah pemikiran penulis. However = berlawanan; therefore = akibat; admittedly = mengakui sesuatu sebelum membantah; by contrast = membandingkan. Kalimat setelah 'however' sering berisi pendapat penulis yang sebenarnya.
+
+#### 🧩 Why it matters in the test
+- Questions on the writer's view, main purpose and YNNG depend on these signals.
+- Headings questions need you to see a paragraph's logic, not just its words.
+
+#### 🪜 Step by step
+1. **Circle linkers** while skimming.
+2. **Label** each: contrast, result, addition, concession, example.
+3. **After a contrast**, expect the writer's real point.
+4. **After a concession** (*admittedly, granted*), expect a 'but' that rejects it.
+5. **Map the argument**: claim → reason → counter-argument → response.
+
+#### 📋 Useful language and patterns
+| Signal | Function |
+| --- | --- |
+| *however, yet, nevertheless* | contrast |
+| *therefore, consequently, thus* | result |
+| *by contrast, whereas* | comparison |
+| *moreover, furthermore* | addition |
+| *admittedly, granted, it is true that* | concession |
+| *in other words, that is* | restatement |
+
+#### ⚡ Life hacks
+- **Hack:** 'It is often claimed that…' -> the writer probably disagrees next.
+- **Hack:** 'Admittedly' = the writer accepts a weak point, then attacks.
+- **Hack:** 'Therefore' introduces the writer's conclusion -> great for main-idea questions.
+- **Hack:** 'In other words' gives an easier paraphrase of a hard sentence.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Taking a claimed view as the writer's | Look for 'however' after it |
+| Ignoring concession | The next 'but' is the real view |
+| Reading 'therefore' as addition | It means result |
+| Missing 'nevertheless' | It is a strong contrast |
+
+#### ✅ Quick checklist
+- I circled linkers.
+- I found the writer's own view.
+- I can describe the argument in one sentence.
+
+#### 🚀 Going further
+Read an opinion column and draw its argument map in four boxes: claim, reason, counter-argument, response.
+## model
+title: Should Homework Be Banned?
+text:
+It is often claimed that homework improves academic performance. However, recent studies suggest that, for primary school children, the benefits are minimal. Admittedly, older students may gain from independent study, particularly before exams. Nevertheless, excessive homework can reduce sleep and time for play, both of which are essential for development. By contrast, schools in Finland assign very little homework, yet their students perform well in international tests. Therefore, rather than banning homework altogether, schools should limit it, especially for younger pupils.
+notes:
+- Claimed view → However (writer's doubt) → Admittedly (concession) → Nevertheless (rejects) → By contrast (example) → Therefore (conclusion).
+## practice
+Q: What is the writer's main conclusion?
+O: Homework should be banned. | *Homework should be limited, especially for young children. | Homework always improves results.
+T: Argument · conclusion
+H: 'Therefore' = conclusion
+EV: [X]Therefore, [D]rather than banning homework altogether, [A]schools should limit it, especially for younger pupils.
+K: X=result signal ;; D=rejected option ;; A=writer's conclusion
+C: What follows 'Therefore'?
+TS: Writer's conclusion
+W: The writer says homework should be limited, not banned.
+M: Banning is explicitly rejected ('rather than banning').
+F: **Limit homework**, especially for young children.
+TR: banned, because of the title || 'rather than banning'
+WR: explicitly rejected | | this is the claimed view the writer doubts
+Q: Does the writer agree that homework improves performance for primary children?
+O: Yes | *No | Not Given
+T: Argument · claimed view
+H: 'It is often claimed … However …'
+EV: [D]It is often claimed that homework improves academic performance. [X]However, [A]recent studies suggest that, for primary school children, the benefits are minimal.
+K: D=claimed view ;; X=contrast ;; A=writer's view
+C: What comes after 'However'?
+TS: Claimed vs writer's view
+W: The writer cites studies showing minimal benefit for primary children.
+M: The claim is others' view, which the writer contrasts.
+F: **No**: the benefits are minimal.
+TR: Yes, from the first sentence || that is 'often claimed'
+WR: that is the claimed view | | the writer gives a view
+Q: What is the function of 'Admittedly' in the text?
+O: to add a new reason against homework | *to accept a point before arguing against it | to give the conclusion
+T: Argument · concession
+H: Admittedly = concession
+EV: [A]Admittedly, older students may gain from independent study … [X]Nevertheless, [K]excessive homework can reduce sleep
+K: A=concession ;; X=rejection ;; K=writer's point
+C: What follows the concession?
+TS: Concession and response
+W: The writer admits a benefit, then argues against with 'Nevertheless'.
+M: It is not the conclusion; 'Therefore' is.
+F: To **accept a point before arguing against it**.
+TR: to give the conclusion || that's 'Therefore'
+WR: it supports homework, not against | | that's 'Therefore'
+Q: Why does the writer mention Finland?
+O: to show that Finnish students are tired | *to show that little homework can still lead to good results | to argue that tests are unfair
+T: Argument · example purpose
+H: 'By contrast … yet … perform well'
+EV: [X]By contrast, [K]schools in Finland assign very little homework, [X]yet [A]their students perform well in international tests.
+K: X=signals ;; K=little homework ;; A=good results
+C: What does the example prove?
+TS: Purpose of examples
+W: Finland shows that little homework can still mean good results.
+M: Tiredness and test fairness are not discussed.
+F: Little homework **can still lead to good results**.
+TR: tests are unfair || not argued
+WR: not said | | not argued
+Q: According to the writer, why can too much homework be harmful?
+O: It is too difficult. | *It reduces sleep and play. | Teachers can't mark it.
+T: Argument · reason
+H: 'Nevertheless' -> the writer's main point
+EV: [X]Nevertheless, [A]excessive homework can reduce sleep and time for play, [K]both of which are essential for development.
+K: X=contrast ;; A=reason ;; K=why it matters
+C: What does excessive homework reduce?
+TS: Reasons
+W: It reduces sleep and play time.
+M: Difficulty and marking are not mentioned.
+F: It **reduces sleep and play**.
+TR: too difficult || not mentioned
+WR: not mentioned | | not mentioned
+=== R19
+## learn
+#### 🎯 The big idea
+**Matching features** asks you to match statements to people, places or dates (e.g. researchers to findings). **Matching sentence endings** asks you to complete sentences with the right ending. Both need **grammar fit + meaning fit**, and the options are **not in text order** for features.
+
+#### 🇮🇩 Penjelasan singkat
+Matching features: cocokkan pernyataan dengan nama (peneliti, negara). Nama mudah dipindai, tetapi pernyataannya diparafrasekan. Sentence endings: pilih akhiran yang cocok secara tata bahasa dan makna; urutan soal mengikuti teks.
+
+#### 🧩 Why it matters in the test
+- Very common in Passages 2 and 3.
+- Some names may be used more than once or not at all.
+
+#### 🪜 Step by step
+1. **Features:** scan for each **name** in the text and underline it (names are easy to find).
+2. **Read around each name** and summarise their idea in 3–4 words.
+3. **Match** statements to summaries by meaning.
+4. **Sentence endings:** first check **grammar** (does the ending continue the beginning correctly?).
+5. Then check **meaning** against the text.
+
+#### 📋 Useful language and patterns
+| Text | Statement paraphrase |
+| --- | --- |
+| *Smith argued that sleep improves memory.* | *Rest helps people remember.* |
+| *Lee's experiment failed to confirm …* | *found no evidence for …* |
+| *According to Patel, costs will fall.* | *predicted a reduction in price* |
+| *Jones questioned the method.* | *doubted how the study was done* |
+
+#### ⚡ Life hacks
+- **Hack:** Scan for names first and circle all mentions; a person can appear in several paragraphs.
+- **Hack:** For endings, eliminate those that break grammar (*a* + plural, wrong verb form).
+- **Hack:** Features may be used more than once -> read instructions.
+- **Hack:** Sentence endings follow text order; features usually don't.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Matching by a shared word | Match the meaning |
+| Checking only the first mention of a name | Find every mention |
+| Ignoring grammar in endings | Grammar removes half the options |
+| Assuming each option is used once | Check the instructions |
+
+#### ✅ Quick checklist
+- I circled every mention of each name.
+- I summarised each person's idea.
+- My endings fit grammar and meaning.
+
+#### 🚀 Going further
+In a news article quoting several experts, write one short summary per expert, then cover the names and test yourself.
+## model
+title: Why Do We Yawn?
+text:
+Scientists have proposed several explanations for yawning. Dr Andrew Gallup argued that yawning cools the brain, pointing out that people yawn more in moderate temperatures than in very hot ones. By contrast, Professor Robert Provine focused on social factors, showing that yawning is contagious: simply reading about yawning can trigger it. Dr Mei Lin questioned whether a single explanation is possible, suggesting that yawning may serve different functions in different species. Later, Gallup also found that people who yawn contagiously tend to score higher on tests of empathy.
+notes:
+- Gallup: brain cooling + empathy link. Provine: contagious, social. Lin: different functions, doubts one explanation.
+## practice
+Q: Who suggested that yawning helps to lower brain temperature?
+O: *Gallup | Provine | Lin
+T: Matching features · paraphrase
+H: cools the brain = lowers brain temperature
+EV: [K]Dr Andrew Gallup argued that [A]yawning cools the brain
+K: K=name ;; A=idea
+C: Who talks about cooling?
+TS: Matching people to ideas
+W: Gallup argued that yawning cools the brain.
+M: Provine focused on social factors.
+F: **Gallup**.
+TR: Provine || social, not temperature
+WR: | social factors | different functions
+Q: Who showed that reading about yawning can make people yawn?
+O: Gallup | *Provine | Lin
+T: Matching features · detail
+H: contagious = spreads from others
+EV: [K]Professor Robert Provine [A]showing that yawning is contagious: simply reading about yawning can trigger it.
+K: K=name ;; A=finding
+C: Who mentions reading about yawning?
+TS: Detail matching
+W: Provine showed it is contagious, even through reading.
+M: Gallup's later empathy finding is about contagious yawning too, but not about reading.
+F: **Provine**.
+TR: Gallup, because of 'contagiously' || reading is Provine's finding
+WR: his work is on cooling and empathy | | doubts one explanation
+Q: Who doubted that one theory could explain yawning?
+O: Gallup | Provine | *Lin
+T: Matching features · attitude
+H: questioned whether a single explanation is possible
+EV: [K]Dr Mei Lin [A]questioned whether a single explanation is possible
+K: K=name ;; A=doubt
+C: Who questions?
+TS: Matching attitudes
+W: Lin doubted a single explanation.
+M: The others proposed specific explanations.
+F: **Lin**.
+TR: Provine || he proposes a social explanation
+WR: proposes cooling | proposes social |
+Q: Who linked yawning to empathy? (A name can be used more than once.)
+O: *Gallup | Provine | Lin
+T: Matching features · later mention
+H: Find every mention of each name
+EV: [X]Later, [A]Gallup also found that people who yawn contagiously [K]tend to score higher on tests of empathy.
+K: X=later ;; A=second mention of Gallup ;; K=empathy
+C: Is Gallup mentioned more than once?
+TS: Multiple mentions
+W: Gallup, in his later research, found the empathy link.
+M: Provine's name is near 'contagious', but the empathy finding is Gallup's.
+F: **Gallup**.
+TR: Provine, because 'contagious' appears || read the whole text
+WR: | contagious ≠ empathy finding | not mentioned
+Q: Complete: 'People yawn more in moderate temperatures, which supports the idea that …'
+O: yawning is a social signal. | *yawning has a cooling function. | yawning differs between species.
+T: Sentence endings · logic
+H: temperature evidence -> cooling theory
+EV: [A]yawning cools the brain, [K]pointing out that people yawn more in moderate temperatures than in very hot ones.
+K: A=theory ;; K=evidence
+C: Which theory is supported by temperature evidence?
+TS: Logical fit
+W: Temperature evidence supports the cooling theory.
+M: The other endings match other scientists' ideas.
+F: … **yawning has a cooling function**.
+TR: social signal || Provine's idea, different evidence
+WR: Provine's idea | | Lin's idea
+=== R20
+## learn
+#### 🎯 The big idea
+Diagram, flow-chart and table completion asks you to fill labels using **words from the text**. The text describes **a process or a structure**; the diagram follows it. You need to **match the description to positions or steps** and copy exact words within the limit.
+
+#### 🇮🇩 Penjelasan singkat
+Tugas ini meminta melengkapi label pada diagram, alur, atau tabel dengan kata dari teks. Cari paragraf yang menjelaskan proses atau bagian benda, ikuti urutannya, dan salin kata persis sesuai batas jumlah kata.
+
+#### 🧩 Why it matters in the test
+- Common in technical or scientific passages.
+- Answers are usually in **one or two paragraphs** close together.
+
+#### 🪜 Step by step
+1. **Study the diagram**: what does it show? Where do labels go?
+2. **Find the paragraph** that describes it (look for the diagram's title words).
+3. **Follow the description** in order, matching each part.
+4. **Copy exact words**, keeping singular/plural as in the text.
+5. **Check the word limit**.
+
+#### 📋 Useful language and patterns
+| Text language | Diagram meaning |
+| --- | --- |
+| *located at the top / base of* | position |
+| *is connected to / is attached to* | link between parts |
+| *passes through / flows into* | direction of process |
+| *is then* + past participle | next step |
+| *consists of / is made up of* | parts of the whole |
+
+#### ⚡ Life hacks
+- **Hack:** Labels that already exist on the diagram are clues to find your place.
+- **Hack:** Process verbs are often passive: *the water is filtered*.
+- **Hack:** Tables: read the column headings, then scan rows for one missing piece.
+- **Hack:** Answers often cluster in one paragraph; once you find it, stay there.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Changing the word form | Copy exactly |
+| Exceeding the word limit | Count words |
+| Mixing up the order | Follow arrows and text order |
+| Ignoring existing labels | Use them to orient |
+
+#### ✅ Quick checklist
+- I found the descriptive paragraph.
+- My answers fit the diagram's positions.
+- Words are copied exactly.
+
+#### 🚀 Going further
+Read a short description of a machine on Wikipedia and draw a labelled diagram from the text only.
+## model
+title: How a Solar Water Heater Works
+text:
+A typical solar water heater consists of three main parts: a collector, a storage tank and connecting pipes. The collector, usually mounted on the roof, contains thin copper tubes painted black to absorb heat. Cold water enters the collector at the bottom and is warmed as it rises through the tubes. The heated water then flows into the storage tank, which is placed above the collector so that hot water rises naturally without a pump. An insulated jacket around the tank reduces heat loss. When hot water is used, cold water from the mains refills the system.
+notes:
+- Parts: collector (roof, black copper tubes), storage tank (above collector, insulated jacket), pipes.
+## practice
+Q: Label: the tubes inside the collector are made of ___.
+O: *copper | steel | plastic
+T: Diagram · material
+H: Find 'collector … tubes'
+EV: [K]The collector, usually mounted on the roof, contains [A]thin copper tubes [K]painted black to absorb heat.
+K: K=collector ;; A=material
+C: What are the tubes made of?
+TS: Detail for a label
+W: The tubes are copper.
+M: Steel and plastic are not mentioned.
+F: **copper**
+TR: black, the colour || the question asks material
+WR: | not mentioned | not mentioned
+Q: Why are the tubes painted black?
+O: to look modern | *to absorb heat | to prevent rust
+T: Diagram · purpose
+H: 'to + verb' after the description
+EV: [K]thin copper tubes painted black [A]to absorb heat.
+K: K=tubes ;; A=purpose
+C: What does 'to absorb' explain?
+TS: Purpose
+W: Black absorbs heat.
+M: Appearance and rust are not mentioned.
+F: To **absorb heat**.
+TR: to prevent rust || not mentioned
+WR: not mentioned | | not mentioned
+Q: Where does cold water enter the collector?
+O: at the top | *at the bottom | through the tank
+T: Diagram · position
+H: enters … at the bottom
+EV: [A]Cold water enters the collector at the bottom [K]and is warmed as it rises through the tubes.
+K: A=entry point ;; K=movement
+C: Where is the entry point?
+TS: Position language
+W: Cold water enters at the bottom.
+M: It rises to the top as it warms.
+F: At the **bottom**.
+TR: at the top || that's where warm water exits
+WR: warm water rises to the top | | the tank receives hot water
+Q: Why is the tank placed above the collector?
+O: to save roof space | *so that hot water rises without a pump | so that the tank is cooler
+T: Diagram · reason
+H: 'so that' = purpose
+EV: [K]the storage tank, which is placed above the collector [A]so that hot water rises naturally without a pump.
+K: K=tank position ;; A=purpose
+C: What follows 'so that'?
+TS: Purpose clause
+W: Hot water rises naturally, so no pump is needed.
+M: Space and cooling are not given.
+F: **So hot water rises without a pump**.
+TR: to save roof space || not mentioned
+WR: not mentioned | | the opposite purpose
+Q: Label: the tank has an insulated ___ to reduce heat loss. (ONE WORD)
+O: cover | *jacket | layer
+T: Diagram · exact word
+H: Copy exactly: 'insulated jacket'
+EV: [A]An insulated jacket around the tank [K]reduces heat loss.
+K: A=exact phrase ;; K=function
+C: Which exact word follows 'insulated'?
+TS: Exact copying
+W: The text says 'jacket'.
+M: Cover and layer are synonyms, but the answer must be the text's word.
+F: insulated **jacket**
+TR: cover || copy the exact word
+WR: synonym, not the text's word | | synonym, not the text's word

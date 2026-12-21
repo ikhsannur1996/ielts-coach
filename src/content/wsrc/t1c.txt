@@ -1,0 +1,40 @@
+## mixed
+Q: The bar chart shows the number of tourists visiting one island each month in 2024, and the pie chart shows the main purpose of their visit.
+D: bar|Tourists per month, 2024|thousands|Jan,Mar,May,Jul,Sep,Nov|Tourists=40,55,60,110,70,45
+D: pie|Main purpose of visit|%|Beach holiday,Diving,Culture,Business,Visiting family|Visitors=45,20,15,8,12
+M: The bar chart illustrates the number of tourists who visited an island in six months of 2024, and the pie chart shows the main reasons for their visits.
+Overall, July was by far the busiest month, and the island was mainly visited for beach holidays.
+Tourist numbers rose gradually from 40,000 in January to 55,000 in March and 60,000 in May. They then almost doubled to a peak of 110,000 in July, the middle of the holiday season. After that, numbers fell to 70,000 in September and 45,000 in November, only slightly above the January figure.
+Nearly half of all visitors (45%) came for a beach holiday, and diving was the second most common purpose, at a fifth. Culture attracted 15% of tourists, and 12% came to visit family. Business travellers made up the smallest group, at only 8%.
+## mixed
+Q: The line graph shows the average number of hours that teenagers in one country spent online per day from 2010 to 2025. The table shows what they did online in 2025.
+D: line|Hours online per day, aged 13–17|hours|2010,2015,2020,2025|Hours=1.5,3,5,5.5
+D: table|Main online activities, 2025|% of time|Share of time|Social media=40|Video=30|Gaming=15|Homework=10|Other=5
+M: The line graph shows how much time teenagers in one country spent online each day between 2010 and 2025, while the table breaks down how they spent this time in 2025.
+Overall, the time teenagers spent online increased dramatically over the period, and in 2025 most of it was spent on social media and videos.
+In 2010, teenagers spent an average of one and a half hours a day online. This figure doubled to three hours by 2015 and rose further to five hours in 2020. The growth then slowed, and the figure reached five and a half hours in 2025.
+In 2025, social media took up 40% of teenagers' online time, and watching videos accounted for another 30%. Together, these activities represented over two thirds of the total. Gaming made up 15%, while only 10% of online time was spent on homework, and 5% on other activities.
+## mixed
+Q: The bar chart shows the number of new houses built in one town between 2000 and 2020. The pie chart shows the types of houses built in 2020.
+D: bar|New houses built|number|2000,2005,2010,2015,2020|Houses=320,450,280,510,640
+D: pie|Types of new houses, 2020|%|Flats,Terraced houses,Semi-detached,Detached|2020=48,22,18,12
+M: The bar chart compares the number of new homes built in a town every five years from 2000 to 2020, and the pie chart shows the types of homes built in 2020.
+Overall, house building increased over the period despite a fall in 2010, and in 2020 flats were the most common type of new home.
+In 2000, 320 new houses were built. This rose to 450 in 2005 but then dropped to 280 in 2010, the lowest figure shown, perhaps because of an economic downturn. Construction recovered strongly after that, with 510 homes built in 2015 and a peak of 640 in 2020, twice the number built in 2000.
+Of the homes built in 2020, almost half (48%) were flats. Terraced houses made up just over a fifth, and semi-detached houses 18%. Detached houses, which are usually the most expensive, accounted for only 12% of the total.
+## mixed
+Q: The line graph shows the average temperature in one city each month, and the bar chart shows its average monthly rainfall.
+D: line|Average temperature|°C|Jan,Mar,May,Jul,Sep,Nov|Temperature=4,9,16,24,18,8
+D: bar|Average rainfall|mm|Jan,Mar,May,Jul,Sep,Nov|Rainfall=80,60,45,20,55,90
+M: The line graph shows the average temperature in one city in six months of the year, while the bar chart shows the average rainfall in the same months.
+Overall, the city has hot, dry summers and cold, wet winters. Temperature and rainfall follow opposite patterns: the warmest months are the driest.
+The average temperature is just 4°C in January. It rises steadily through the spring, to 9°C in March and 16°C in May, and peaks at 24°C in July. It then falls to 18°C in September and 8°C in November.
+Rainfall is highest in the colder months, at 90 mm in November and 80 mm in January. It decreases to 45 mm in May and reaches its lowest point of only 20 mm in July. After the summer, rainfall increases again, to 55 mm in September.
+## mixed
+Q: The table shows the number of employees in a company's three offices in 2015 and 2025. The pie chart shows how employees in all offices travelled to work in 2025.
+D: table|Employees by office||2015,2025|London=420,380|Singapore=150,310|Nairobi=30,160
+D: pie|How employees travelled to work, 2025|%|Public transport,Car,Bicycle or walking,Work from home|2025=38,22,15,25
+M: The table compares the number of staff in a company's offices in London, Singapore and Nairobi in 2015 and 2025, and the pie chart shows how all its employees travelled to work in 2025.
+Overall, the company grew considerably over the decade, mainly because of expansion in Singapore and Nairobi, and in 2025 public transport was the most common way of getting to work.
+The London office had the most staff in 2015, with 420 employees, but this number fell slightly to 380. In contrast, the Singapore office more than doubled from 150 to 310 staff, and the Nairobi office grew more than fivefold, from just 30 to 160. In total, the workforce rose from 600 to 850.
+In 2025, 38% of employees used public transport to get to work, and a quarter worked from home. Just over a fifth drove to work, while 15% cycled or walked.

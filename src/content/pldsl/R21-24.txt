@@ -1,0 +1,483 @@
+=== R21
+## learn
+#### 🎯 The big idea
+Advanced TFNG questions are tricky because statements are **almost** right. The difference is in **qualifiers** (*some/all, usually/always, may/will*), **comparisons** (*more than, the first*) and **partial matches** where only half the statement is supported.
+
+#### 🇮🇩 Penjelasan singkat
+Di level ini, pernyataan sering hampir sama dengan teks tetapi berbeda di satu kata kecil: sebagian vs semua, mungkin vs pasti, lebih banyak vs paling banyak. Jika satu bagian pernyataan tidak ada di teks, jawabannya Not Given; jika bertentangan, False.
+
+#### 🧩 Why it matters in the test
+- Passage 3 TFNG/YNNG separates Band 7 from Band 8.
+- Partial matches are the most common trap.
+
+#### 🪜 Step by step
+1. **Split the statement** into parts (who, what, how much, when).
+2. **Check every part** against the text.
+3. **Compare qualifiers**: frequency, certainty, quantity.
+4. **Compare comparisons**: *more/most, first/one of the first, increased/doubled*.
+5. One part contradicted → **False**; one part missing → **Not Given**.
+
+#### 📋 Useful language and patterns
+| Statement | Text | Answer |
+| --- | --- | --- |
+| *will reduce* | *may reduce* | False (certainty) |
+| *most experts* | *some experts* | False (quantity) |
+| *doubled* | *increased* | Not Given (amount missing) |
+| *because of X* | X and Y happened (no link) | Not Given |
+| *X is more popular than Y* | *X is popular* (no Y) | Not Given |
+
+#### ⚡ Life hacks
+- **Hack:** Every part must be true for True.
+- **Hack:** A cause in the statement needs a cause in the text.
+- **Hack:** Certainty change (*will* vs *might*) is a contradiction → False.
+- **Hack:** A comparison with something never mentioned → Not Given.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| True when only half matches | Check each part |
+| Ignoring 'may' vs 'will' | Certainty matters |
+| False when the comparison item is missing | That's Not Given |
+| Assuming cause from sequence | Look for *because/led to* |
+
+#### ✅ Quick checklist
+- I split the statement into parts.
+- I checked qualifiers and comparisons.
+- I distinguished missing from contradicted.
+
+#### 🚀 Going further
+Write a True statement for a paragraph, then make one False (change a qualifier) and one Not Given (add a cause).
+## model
+title: Plastic-Eating Bacteria
+text:
+In 2016, Japanese researchers discovered a bacterium capable of breaking down PET, a plastic commonly used in bottles. The organism, found near a recycling plant, digests the plastic slowly, taking several weeks to break down a thin film. Some scientists believe that, with genetic modification, the process could be made significantly faster. However, others warn that releasing modified bacteria into the environment may have unpredictable effects. At present, the bacterium is used only in laboratory conditions.
+notes:
+- Qualifiers: some scientists, could be made, may have, only in laboratory.
+## practice
+Q: The bacterium was discovered in a recycling plant.
+O: True | *False | Not Given
+T: Advanced TFNG · location
+H: near vs in
+EV: [K]The organism, [A]found near a recycling plant
+K: K=organism ;; A=near, not in
+C: Near or inside?
+TS: Small word contradiction
+W: The text says near, not in.
+M: A precise location word contradicts the statement.
+F: It was found **near** a recycling plant.
+TR: True, because 'recycling plant' matches || near ≠ in
+WR: near contradicts in | | the location is given
+Q: Most scientists believe genetic modification will speed up the process.
+O: True | *False | Not Given
+T: Advanced TFNG · quantity and certainty
+H: most vs some; will vs could
+EV: [A]Some scientists believe [K]that, with genetic modification, the process [A]could be made significantly faster.
+K: A=qualifiers ;; K=topic
+C: Does the text say 'most' and 'will'?
+TS: Qualifiers
+W: The text says 'some' and 'could', not 'most' and 'will'.
+M: Two qualifiers change the meaning, so False.
+F: **Some** scientists think it **could** be faster.
+TR: True, the idea matches || qualifiers differ
+WR: qualifiers contradict | | the text states this
+Q: The bacterium breaks down PET more quickly than other plastics.
+O: True | False | *Not Given
+T: Advanced TFNG · missing comparison
+H: Other plastics are never mentioned
+EV: [A]digests the plastic slowly, [K]taking several weeks to break down a thin film.
+K: A=speed with PET only ;; K=detail
+C: Does the text compare with other plastics?
+TS: Missing comparison
+W: There is no information about other plastics.
+M: Slowly suggests not fast, but nothing compares it to other plastics.
+F: **Not Given**: no comparison with other plastics.
+TR: False, because it is slow || no comparison exists
+WR: nothing supports the comparison | nothing contradicts it either |
+Q: Some experts are worried about releasing modified bacteria.
+O: *True | False | Not Given
+T: Advanced TFNG · paraphrase
+H: others warn = some experts worry
+EV: [X]However, [A]others warn that releasing modified bacteria into the environment may have unpredictable effects.
+K: X=contrast ;; A=warning
+C: Does 'warn' show worry?
+TS: Paraphrase
+W: Others warn about effects, which means some experts are worried.
+M: 'Others' = other scientists.
+F: **True**.
+TR: Not Given, because 'worried' isn't used || warn = express concern
+WR: | nothing contradicts it | the idea is there
+Q: The bacterium is already used in recycling plants.
+O: True | *False | Not Given
+T: Advanced TFNG · only
+H: only in laboratory conditions
+EV: [K]At present, the bacterium is used [A]only in laboratory conditions.
+K: K=current use ;; A=only labs
+C: Where is it used now?
+TS: 'Only' contradiction
+W: It is used only in labs, so not in recycling plants.
+M: 'Only' excludes other places.
+F: Used **only in laboratory conditions**.
+TR: Not Given || 'only' excludes plants
+WR: | 'only' excludes other places | the text says where
+=== R22
+## learn
+#### 🎯 The big idea
+Questions rarely repeat the text's sentence. They change **grammar**: active ↔ passive, verb ↔ noun, positive ↔ negative, and reorder ideas. If you can **recognise grammar-level paraphrase**, you locate and check answers much faster.
+
+#### 🇮🇩 Penjelasan singkat
+Parafrase bukan hanya sinonim. Soal sering mengubah struktur: aktif menjadi pasif, kata kerja menjadi kata benda, positif menjadi negatif ('not cheap' = 'expensive'). Latih mengenali kalimat yang berbeda bentuk tetapi sama makna.
+
+#### 🧩 Why it matters in the test
+- Every question type uses paraphrase.
+- At Band 7+, most correct answers share **no words** with the text.
+
+#### 🪜 Step by step
+1. **Identify the core meaning** of the question: who did what?
+2. **Expect a transformation**: passive, noun form, negative.
+3. **Find the matching idea** in the text, not the matching words.
+4. **Check direction**: who is the doer in both?
+5. **Check negatives** and opposites.
+
+#### 📋 Useful language and patterns
+| Text | Question | Change |
+| --- | --- | --- |
+| *The council approved the plan.* | *The plan was given approval.* | active → passive + noun |
+| *Costs fell.* | *There was a reduction in costs.* | verb → noun |
+| *It is not uncommon.* | *It happens fairly often.* | double negative |
+| *Few people disagreed.* | *Most people agreed.* | negative → positive |
+| *Despite the rain, they won.* | *The rain did not stop them winning.* | structure change |
+
+#### ⚡ Life hacks
+- **Hack:** Find the doer: 'X was done by Y' = 'Y did X'.
+- **Hack:** 'not un-' cancels out: *not unusual* = usual.
+- **Hack:** 'Despite / although' often paraphrase each other.
+- **Hack:** Learn noun forms of common verbs (*reduce → reduction*).
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Missing a passive paraphrase | Identify doer and action |
+| Misreading double negatives | Simplify them |
+| Ignoring direction (who did what) | Check both doers |
+| Looking only for synonyms | Expect grammar changes |
+
+#### ✅ Quick checklist
+- I identified doer and action.
+- I simplified negatives.
+- I matched meaning, not words.
+
+#### 🚀 Going further
+Rewrite five sentences from a news article in passive, noun form and negative form. Compare which sounds most natural.
+## model
+title: The Return of the Wolf
+text:
+Wolves were reintroduced to Yellowstone National Park in 1995 after an absence of seventy years. Their return was opposed by many local farmers, who feared losses of livestock. Despite these concerns, attacks on farm animals have remained relatively rare. Scientists have also observed that elk, no longer able to graze freely near rivers, have allowed riverside trees to recover. It is not unusual for visitors to the park to see wolves from the main roads.
+notes:
+- Paraphrase targets: were reintroduced, was opposed by, despite, no longer able, not unusual.
+## practice
+Q: Which sentence means the same as 'Their return was opposed by many local farmers'?
+O: The wolves opposed many local farmers. | *Many local farmers objected to the wolves coming back. | Few farmers cared about the wolves.
+T: Paraphrase · passive to active
+H: was opposed by X = X opposed
+EV: [K]Their return [A]was opposed by [K]many local farmers
+K: K=action and doer ;; A=passive
+C: Who opposed whom?
+TS: Doer identification
+W: The farmers opposed the return.
+M: The first reverses the doer.
+F: **Many local farmers objected to the wolves coming back.**
+TR: The wolves opposed farmers || doer reversed
+WR: doer reversed | | the opposite
+Q: 'Despite these concerns, attacks on farm animals have remained relatively rare.' This means:
+O: Farmers' fears came true. | *Farm animals were not often attacked, even though farmers were worried. | Farmers stopped worrying.
+T: Paraphrase · despite
+H: despite X, Y = X did not prevent Y
+EV: [X]Despite [D]these concerns, [A]attacks on farm animals have remained relatively rare.
+K: X=contrast ;; D=worries ;; A=result
+C: Did the fears come true?
+TS: Concession structure
+W: Attacks stayed rare even though farmers were worried.
+M: The fears did not come true; nothing says they stopped worrying.
+F: Attacks were **rare even though farmers were worried**.
+TR: Farmers stopped worrying || not stated
+WR: the opposite | | not stated
+Q: 'It is not unusual for visitors to see wolves.' This means visitors:
+O: *quite often see wolves | rarely see wolves | never see wolves
+T: Paraphrase · double negative
+H: not unusual = fairly common
+EV: [A]It is not unusual [K]for visitors to the park to see wolves from the main roads.
+K: A=double negative ;; K=action
+C: not + unusual = ?
+TS: Double negatives
+W: Not unusual means it happens fairly often.
+M: 'Rarely' misreads the negative.
+F: Visitors **quite often see wolves**.
+TR: rarely || 'not' cancels 'un-'
+WR: | misreads the negative | the opposite
+Q: Why have riverside trees recovered?
+O: Farmers planted new trees. | *Elk can no longer graze freely near rivers. | Visitors protected the trees.
+T: Paraphrase · cause
+H: 'no longer able to graze' = cause
+EV: [K]elk, [A]no longer able to graze freely near rivers, [K]have allowed riverside trees to recover.
+K: K=elk and result ;; A=reason
+C: What changed for the elk?
+TS: Cause in a clause
+W: Elk can't graze freely near rivers, so trees recover.
+M: Farmers and visitors are not linked to trees.
+F: Elk **no longer graze freely** near rivers.
+TR: Farmers planted trees || not stated
+WR: not stated | | not stated
+Q: Choose the best paraphrase of 'Wolves were reintroduced … after an absence of seventy years.'
+O: *Wolves had been missing for seventy years before being brought back. | Wolves lived in the park for seventy years. | Wolves were introduced for the first time.
+T: Paraphrase · noun to verb
+H: absence = had been missing; reintroduced = brought back
+EV: [A]Wolves were reintroduced [K]to Yellowstone National Park in 1995 [A]after an absence of seventy years.
+K: A=key ideas ;; K=place and time
+C: What does 're-' tell you?
+TS: Noun/verb change
+W: Re-introduced means brought back after being missing for seventy years.
+M: 'First time' ignores re-; 'lived for 70 years' reverses the meaning.
+F: **Missing for seventy years before being brought back.**
+TR: first time || 're-' means again
+WR: | the opposite | re- means again
+=== R23
+## learn
+#### 🎯 The big idea
+To finish 3 passages in 60 minutes, you need to read at about **200–250 words per minute** with good understanding. Speed comes from **reading in chunks** (groups of words), **not going back** unnecessarily, and **timed practice**.
+
+#### 🇮🇩 Penjelasan singkat
+Pembaca lambat membaca kata demi kata dan sering mengulang. Latih membaca per kelompok kata (3–4 kata sekaligus), jangan kembali ke kalimat sebelumnya kecuali perlu, dan ukur kecepatan secara rutin dengan timer di Reading Coach.
+
+#### 🧩 Why it matters in the test
+- Each passage is 700–900 words, and you also need time for questions.
+- At 120 wpm you spend most of the time just reading.
+
+#### 🪜 Step by step
+1. **Measure** your speed: words ÷ minutes (Reading Coach shows wpm).
+2. **Read in chunks**: *In recent years / many cities / have introduced / bike-sharing schemes*.
+3. **Stop back-skipping**: use a finger or cursor that moves forward only.
+4. **Don't sub-vocalise** every word; let your eyes lead.
+5. **Practise 10 minutes daily** with a timer, then answer 3 questions to check understanding.
+
+#### 📋 Useful language and patterns
+| Chunk type | Example |
+| --- | --- |
+| Noun phrase | *a significant increase in costs* |
+| Verb phrase | *has been widely adopted* |
+| Prepositional phrase | *in the early nineteenth century* |
+| Clause | *which led to protests* |
+
+#### ⚡ Life hacks
+- **Hack:** Read the first and last sentences of paragraphs faster; slow down only near answers.
+- **Hack:** Your goal is understanding at speed, not speed alone -> always check 3 questions.
+- **Hack:** Easy texts (Graded readers, news) build speed faster than hard texts.
+- **Hack:** Track wpm weekly; +10 wpm per week is great progress.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Reading every word aloud in your head | Read in chunks |
+| Constant re-reading | Move forward; re-read only answer zones |
+| Stopping at every unknown word | Guess from context |
+| Only practising hard texts | Mix in easier texts |
+
+#### ✅ Quick checklist
+- I know my current wpm.
+- I read in chunks.
+- I avoided back-skipping.
+
+#### 🚀 Going further
+Use Reading Coach daily reading with the timer for two weeks. Note wpm each day and aim to add 20–30 wpm.
+## model
+title: Chunked Reading Example
+text:
+Bike-sharing schemes / have become common / in many cities / over the past decade. / Supporters argue / that they reduce traffic / and improve public health, / while critics point out / that bicycles are often / left in inconvenient places. / Nevertheless, / usage figures / continue to rise, / especially among / young professionals.
+notes:
+- 52 words in about 13 seconds = 240 wpm. Each slash marks a chunk your eyes can take in at once.
+## practice
+Q: What is 'reading in chunks'?
+O: reading every word slowly | *reading groups of words together | reading only the first paragraph
+T: Reading speed · chunking
+H: Chunk = meaningful group
+EV: [A]Bike-sharing schemes / have become common / in many cities
+K: A=chunks
+C: How are the words grouped?
+TS: Chunking
+W: Reading in chunks means taking in groups of words.
+M: Word-by-word reading is slow.
+F: Reading **groups of words together**.
+TR: reading slowly for accuracy || chunks improve both
+WR: that is the slow method | | that is skimming
+Q: A passage of 800 words takes you 4 minutes. What is your speed?
+O: 150 wpm | *200 wpm | 320 wpm
+T: Reading speed · calculation
+H: words ÷ minutes
+EV: [A]800 ÷ 4 = 200
+K: A=calculation
+C: Divide words by minutes.
+TS: Measuring wpm
+W: 800 ÷ 4 = 200 wpm.
+M: That is the target speed.
+F: **200 wpm**.
+TR: 320 || check the division
+WR: wrong division | | wrong division
+Q: What should you do when you meet an unknown word while reading quickly?
+O: stop and look it up | *guess from context and keep going | re-read the whole paragraph
+T: Reading speed · unknown words
+H: Keep moving; use context
+EV: [A]guess from context [K]and keep going
+K: A=strategy ;; K=forward movement
+C: Which choice protects speed?
+TS: Handling unknown words
+W: Guess from context and continue.
+M: Stopping kills reading speed; you can check later.
+F: **Guess from context and keep going**.
+TR: stop and look it up || do it after reading
+WR: breaks speed | | back-skipping
+Q: Which is the best chunk division?
+O: in / the / early / nineteenth / century | *in the early nineteenth century | in the early / nineteenth / century
+T: Reading speed · meaningful chunks
+H: Keep a prepositional phrase together
+EV: [A]in the early nineteenth century
+K: A=one meaningful phrase
+C: Which group expresses one idea?
+TS: Meaningful chunks
+W: The whole prepositional phrase is one idea.
+M: Breaking it word by word slows you.
+F: **in the early nineteenth century**
+TR: word by word || slow
+WR: word by word | | splits one idea
+Q: According to the model, why do critics dislike bike-sharing?
+O: It increases traffic. | *Bikes are left in inconvenient places. | Only young people use it.
+T: Reading speed · comprehension check
+H: 'critics point out that …'
+EV: [K]while critics point out [A]that bicycles are often / left in inconvenient places.
+K: K=critics ;; A=problem
+C: What do critics say?
+TS: Speed with understanding
+W: Bikes are often left in inconvenient places.
+M: Speed is useful only with understanding.
+F: Bikes **left in inconvenient places**.
+TR: only young people || that's about usage
+WR: supporters say it reduces traffic | | usage detail
+=== R24
+## learn
+#### 🎯 The big idea
+Passage 3 is often an **argumentative text**: the writer presents **opinions**, considers **counter-arguments**, and reaches a **conclusion**. Questions test the **writer's views** (YNNG), **purpose** and **attitude**, not just facts.
+
+#### 🇮🇩 Penjelasan singkat
+Teks argumentatif berisi pendapat penulis, pandangan lain yang dibantah, dan kesimpulan. Bedakan pendapat penulis dengan pendapat orang lain yang dikutip. Perhatikan kata sikap seperti 'regrettably', 'clearly', 'it is misguided'.
+
+#### 🧩 Why it matters in the test
+- Yes/No/Not Given questions test the **writer's** claims.
+- Multiple-choice questions ask the writer's purpose or attitude.
+
+#### 🪜 Step by step
+1. **Skim the first and last paragraphs** for the writer's overall position.
+2. **Mark quoted views** (*critics say, it has been argued*) vs the writer's voice.
+3. **Note attitude words**: *unfortunately, rightly, misguided, undoubtedly*.
+4. **Track the counter-argument** and how the writer responds.
+5. **Answer purpose questions** with verbs: *to criticise, to explain, to propose*.
+
+#### 📋 Useful language and patterns
+| Attitude word | Meaning |
+| --- | --- |
+| *rightly / justifiably* | writer agrees |
+| *misguided / flawed* | writer disagrees |
+| *regrettably / unfortunately* | writer disapproves |
+| *undoubtedly / clearly* | writer is certain |
+| *arguably / perhaps* | writer is cautious |
+
+#### ⚡ Life hacks
+- **Hack:** Adverbs like 'rightly' carry the writer's view in one word.
+- **Hack:** 'Some argue … but this overlooks …' -> writer disagrees with 'some'.
+- **Hack:** The last paragraph usually confirms the writer's position.
+- **Hack:** Purpose answers start with a verb: describe, argue, warn, compare.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Treating a quoted view as the writer's | Check who is speaking |
+| Missing attitude adverbs | Underline them |
+| Choosing a factual purpose for an opinion text | Think 'argue', 'criticise' |
+| Ignoring the conclusion | Read the last paragraph closely |
+
+#### ✅ Quick checklist
+- I know the writer's overall position.
+- I separated others' views from the writer's.
+- I underlined attitude words.
+
+#### 🚀 Going further
+Read one opinion piece a week and write its position, main counter-argument and response in three lines.
+## model
+title: The Case for Slower Cities
+text:
+Many urban planners still assume that faster traffic means a more successful city. This view is, in my opinion, misguided. Cities that have reduced speed limits to 30 km/h, such as Paris and Bologna, have seen fewer serious accidents and, perhaps surprisingly, little change in average journey times. Critics argue that slower limits harm businesses that depend on deliveries. Yet this overlooks the evidence from Bologna, where shop revenues actually rose after the change. Regrettably, many governments remain reluctant to act. Slower cities are, undoubtedly, safer and more pleasant places to live.
+notes:
+- Writer's view: slower is better. Others' views: planners (faster = success), critics (bad for business). Attitude words: misguided, perhaps surprisingly, yet this overlooks, regrettably, undoubtedly.
+## practice
+Q: What is the writer's opinion of the idea that faster traffic means a more successful city?
+O: It is correct. | *It is wrong. | It is partly correct.
+T: Argumentative · writer's view
+H: 'misguided' = wrong
+EV: [D]Many urban planners still assume that faster traffic means a more successful city. [A]This view is, in my opinion, misguided.
+K: D=others' view ;; A=writer's judgement
+C: What does 'misguided' mean?
+TS: Attitude words
+W: The writer calls it misguided, meaning wrong.
+M: No partial agreement is given.
+F: It is **wrong**.
+TR: correct, from the first sentence || that is planners' view
+WR: planners' view | | no partial agreement
+Q: Does the writer agree with the critics about businesses?
+O: Yes | *No | Not Given
+T: Argumentative · counter-argument
+H: 'Yet this overlooks …'
+EV: [D]Critics argue that slower limits harm businesses … [X]Yet [A]this overlooks the evidence from Bologna, where shop revenues actually rose
+K: D=critics ;; X=contrast ;; A=writer's response
+C: How does the writer respond?
+TS: Rebuttal
+W: The writer rejects it with evidence from Bologna.
+M: 'overlooks' shows disagreement.
+F: **No**.
+TR: Yes, from 'Critics argue' || that's not the writer
+WR: the writer rejects it | | the writer gives a view
+Q: What does 'perhaps surprisingly' show?
+O: The writer is angry. | *The result may be unexpected to readers. | The writer doubts the data.
+T: Argumentative · attitude
+H: surprisingly = unexpected
+EV: [A]perhaps surprisingly, [K]little change in average journey times.
+K: A=attitude ;; K=finding
+C: Why might this be surprising?
+TS: Attitude phrases
+W: Readers might expect slower limits to make journeys much longer.
+M: No anger or doubt is expressed.
+F: The result **may be unexpected**.
+TR: doubts the data || not stated
+WR: no anger | | no doubt expressed
+Q: What is the writer's attitude to governments that do not act?
+O: approving | *disappointed | neutral
+T: Argumentative · regret
+H: Regrettably = disappointed
+EV: [A]Regrettably, [K]many governments remain reluctant to act.
+K: A=attitude word ;; K=situation
+C: What does 'regrettably' express?
+TS: Attitude adverbs
+W: Regrettably shows disappointment.
+M: It is not neutral or approving.
+F: **Disappointed**.
+TR: neutral || regrettably is emotional
+WR: the opposite | | shows emotion
+Q: What is the main purpose of the passage?
+O: to describe traffic in Paris | *to argue for lower speed limits in cities | to compare business revenues
+T: Argumentative · purpose
+H: Purpose = verb + main position
+EV: [A]Slower cities are, undoubtedly, safer and more pleasant places to live.
+K: A=conclusion
+C: What is the writer trying to persuade us of?
+TS: Writer's purpose
+W: The writer argues for slower speed limits.
+M: Paris and revenues are supporting examples.
+F: To **argue for lower speed limits**.
+TR: describe Paris || only an example
+WR: only an example | | only evidence

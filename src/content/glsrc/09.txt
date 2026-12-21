@@ -1,0 +1,268 @@
+=== T114
+## rules
+#### Rule 1: Hedging makes claims careful and academic
+- *This may suggest …*, *It is likely that …*, *There appears to be …*, *to some extent*
+
+#### Rule 2: Verbs of appearance
+- *would appear / seem to + verb*: *The policy would appear to have failed.* / *It seems that …*
+
+#### Rule 3: Modal and adverb hedges
+- may, might, could, tend to; possibly, probably, arguably, apparently, presumably, seemingly, largely
+
+#### Rule 4: Stance adverbs show your view
+- arguably, undoubtedly, admittedly, inevitably, crucially, notably, regrettably
+
+#### Rule 5: Impersonal stance
+- *It is conceivable that …*, *It could be argued that …*, *There is little doubt that …*, *It is debatable whether …*
+
+#### Rule 6: Balance: do not over-hedge
+- *It may possibly perhaps be …* is too much. One hedge per claim is usually enough.
+## tables
+| Strength | Language | Example |
+| --- | --- | --- |
+| Strong | undoubtedly, clearly, there is no doubt | *There is no doubt that smoking harms health.* |
+| Fairly strong | arguably, it is likely that, tends to | *Online learning is arguably more flexible.* |
+| Cautious | may, might, would appear, it is conceivable | *This would appear to explain the fall.* |
+| Limited | to some extent, in some cases, partly | *This is true to some extent.* |
+| Admitting | admittedly, granted | *Admittedly, the cost is high.* |
+## examples
+- **It would appear that** remote work improves productivity **in some cases**. (work)
+- Social media is **arguably** the biggest change in communication this century. (technology)
+- **It is conceivable that** robots will replace many drivers. (technology)
+- Older people **tend to** be less comfortable with online banking. (technology)
+- **Admittedly**, public transport is not always reliable. (cities)
+- The fall in sales was **largely** due to higher prices. (charts)
+- **There is little doubt that** climate change affects farming. (environment)
+- **It is debatable whether** homework improves results. (education)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| It may possibly perhaps be true. | It **may** be true. | Over-hedged. |
+| Everyone knows that … | **It is widely accepted that** … | Too absolute. |
+| All young people are addicted. | **Many** young people **appear to be** addicted. | Overgeneralisation. |
+| It seems to be appear … | It **would appear** … / It **seems** … | Double verb. |
+| Arguably, but it is true. | Arguably, it is true. | No but. |
+| Of course, the government must … | **Clearly / Undoubtedly**, the government must … | Of course sounds informal. |
+## ielts
+#### Writing Task 2
+- Band 7+ essays avoid absolute statements. Replace *all*, *always*, *everyone* with *most*, *often*, *many people*. Use *arguably* and *it could be argued* to present views.
+
+#### Writing Task 1
+- Do not explain causes you cannot see; if you must, hedge: *possibly due to …*
+
+#### Speaking Part 3
+- *I'd say that …*, *It's probably fair to say that …*, *To some extent, yes.*
+## questions
+sc | Remote work ___ to increase productivity, according to some studies. | is surely | *would appear | appears that | is appear | Hedging verb: would appear to.
+sc | ___, the city's public transport is the best in Asia. | Of course | *Arguably | Surely that | Possibly maybe | Stance adverb: arguably.
+sc | Young people ___ spend more time online than older adults. | always | *tend to | are tending | all | Hedge: tend to.
+sc | It is ___ that self-driving cars will be common by 2040. | conceive | *conceivable | conceivably | conceived | It is conceivable that.
+sc | The rise was ___ due to lower interest rates. | large | *largely | larger | largest | Adverb hedge: largely.
+sc | ___ whether exams are the best way to assess students. | It is debatable that | *It is debatable | Debatable is | It debates | It is debatable whether.
+sc | ___, the plan has some weaknesses. | Admitted | *Admittedly | Admit | Admittedly that | Stance adverb.
+we | {A:It} {B:may} {C:possibly perhaps} {D:be true}. | C | Over-hedged: It may be true.
+we | {A:Everyone} {B:knows} that {C:technology} {D:is harmful}. | A | It is widely believed that / Many people believe.
+we | {A:It} {B:would} {C:appear} {D:that is} true. | D | that this is true.
+we | {A:Young} {B:people} {C:tends to} {D:use apps}. | C | tend to.
+we | {A:The fall} was {B:large} {C:due to} {D:higher costs}. | B | largely.
+we | {A:It} is {B:conceive} {C:that} {D:prices will fall}. | B | conceivable.
+we | {A:Arguably}, {B:but} {C:it is} {D:the best option}. | B | Delete but.
+=== T115
+## rules
+#### Rule 1: needn't have + V3 = you did it, but it was not necessary
+- *You needn't have brought food; there was plenty.*
+- didn't need to = it was not necessary (we often don't know if you did it): *I didn't need to wait.*
+
+#### Rule 2: should have / ought to have = it was the right thing, but you didn't
+- *The government should have acted sooner.* / *You shouldn't have said that.*
+
+#### Rule 3: might well have / may well have / could well have = quite likely
+- *The fall may well have been caused by the weather.*
+
+#### Rule 4: could have = possible but did not happen / criticism
+- *It could have been worse.* / *You could have told me!*
+
+#### Rule 5: was to have + V3 = planned but did not happen
+- *The bridge was to have opened in 2020, but it was delayed.*
+
+#### Rule 6: would have = imagined past result; would + verb = past habit
+- *I would have gone, but I was ill.* / *As children, we would swim every day.*
+## tables
+| Form | Meaning | Example |
+| --- | --- | --- |
+| needn't have done | did it, unnecessary | *You needn't have worried.* |
+| didn't need to do | not necessary | *I didn't need to pay.* |
+| should have done | right thing not done | *They should have planned better.* |
+| may/might well have done | quite likely | *It might well have been a mistake.* |
+| could have done | possible, didn't happen | *We could have won.* |
+| was to have done | planned, didn't happen | *She was to have spoken, but …* |
+## examples
+- The city **should have invested** in flood defences years ago. (environment)
+- We **needn't have hurried**; the train was late. (travel)
+- The decline **may well have been** caused by rising costs. (charts)
+- The stadium **was to have been** finished in 2022. (cities)
+- The crisis **could have been** avoided. (economy)
+- I **would have applied**, but I missed the deadline. (speaking)
+- They **didn't need to** buy tickets because entry was free. (travel)
+- Earlier action **might well have saved** many lives. (health)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| You needn't have to come. | You needn't **have come**. | needn't have + V3. |
+| They should had acted. | They should **have** acted. | should have + V3. |
+| It might well has been … | It might well **have** been … | Base have. |
+| I should of called. | I should **have** called. | of is a sound error. |
+| It was to open in 2020 (but didn't). | It **was to have opened** in 2020. | Unfulfilled plan. |
+| You must have told me earlier! (criticism) | You **should have / could have** told me! | must have = deduction. |
+## ielts
+#### Writing Task 2
+- Criticise past policy precisely: *Authorities should have regulated the industry far earlier.* / *This might well have prevented the crisis.*
+
+#### Speaking Part 2 and 3
+- Regrets and reflection: *Looking back, I should have studied harder.* / *I needn't have worried so much.*
+## questions
+sc | You ___ brought an umbrella. It didn't rain. | didn't need | *needn't have | needn't | mustn't have | Done but unnecessary: needn't have.
+sc | The government ___ the problem much earlier. | should address | *should have addressed | should had addressed | must address | Right thing not done.
+sc | The fire ___ by a cigarette, but nobody knows. | must well have caused | *may well have been caused | may well caused | well may cause | Quite likely + passive.
+sc | The new airport ___ in 2021, but it was delayed. | was to open | *was to have opened | is to have opened | would open | Unfulfilled plan.
+sc | We ___ the match; we were winning until the last minute. | must have won | *could have won | should win | can have won | Possible but did not happen.
+sc | I ___ to pay; my friend had already paid. | needn't have | *didn't need | mustn't | shouldn't | Not necessary: didn't need to.
+sc | I ___ come to the party, but I was ill. | will have | *would have | should | must have | Imagined past result.
+we | {A:You} {B:needn't} {C:have} {D:to worry}. | D | worried.
+we | {A:They} {B:should} {C:had} {D:planned} better. | C | should have planned.
+we | {A:I} {B:should} {C:of} {D:called you}. | C | have.
+we | {A:The} decline {B:might well} {C:has} {D:been temporary}. | C | have.
+we | {A:The} museum {B:was to} {C:open} in 2019, {D:but it was delayed}. | C | was to have opened.
+we | {A:You} {B:must have} {C:told} me {D:earlier}! (criticism) | B | should have / could have.
+we | {A:We} {B:could} {C:avoided} {D:the problem}. | C | could have avoided.
+=== T116
+## rules
+#### Rule 1: Complex passive with a present infinitive
+- *The company is believed to employ 500 people.*
+
+#### Rule 2: Past events: to have been + V3 or to have + V3
+- *The temple is thought to have been built in the 8th century.* (passive event)
+- *The minister is said to have resigned.* (active event)
+
+#### Rule 3: Ongoing: to be being + V3 / to be + -ing
+- *The bridge is reported to be being repaired.* / *Prices are expected to be rising.*
+
+#### Rule 4: Reporting in the past
+- *It was claimed that …* / *The ship was thought to have sunk.*
+
+#### Rule 5: Causative passive
+- *have/get something done*: *The city had its roads resurfaced.*
+
+#### Rule 6: Use for distance from claims
+- Academic writing uses these structures to report evidence without personal commitment.
+## tables
+| Time of the event | Active meaning | Passive meaning |
+| --- | --- | --- |
+| Same as report | is said to run | is said to be run |
+| Before report | is said to have run | is said to have been run |
+| In progress | is said to be running | is said to be being run |
+## examples
+- The painting **is thought to have been stolen** in 1990. (history)
+- Millions of tonnes of plastic **are estimated to enter** the oceans each year. (environment)
+- The new vaccine **is reported to have been tested** on 20,000 people. (health)
+- The factory **is believed to be being** closed. (work)
+- The disease **was thought to have been eradicated**. (health)
+- The city **had** its old trams **replaced** with buses. (cities)
+- The CEO **is said to have resigned** last week. (work)
+- The economy **is expected to have grown** by 3% by the end of the year. (economy)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| is thought to have built in 800 (passive meaning) | is thought to have **been** built | Passive infinitive. |
+| is said to has resigned | is said to **have** resigned | Base have. |
+| is believed to being repaired | is believed to **be being** repaired | Continuous passive. |
+| It is reported the company to close. | The company is reported **to be closing**. / It is reported **that** … | Two patterns. |
+| They had repaired their roof. (by a builder) | They **had their roof repaired**. | Causative. |
+## ielts
+#### Reading
+- These forms show reported claims. In Yes/No/Not Given, *is said to have* does not mean the writer agrees.
+
+#### Writing Task 2 and 1 (maps/history)
+- *The area is believed to have been farmland for centuries.* / *The building is thought to have been designed by …*
+## questions
+sc | The palace is thought ___ in the 15th century. | to build | to have built | *to have been built | being built | Past + passive meaning.
+sc | The minister is said ___ last night. | to resign | *to have resigned | to have been resigned | resigning | Past event, active meaning.
+sc | The bridge is reported ___ at the moment. | to repair | *to be being repaired | to have repaired | being repair | In progress, passive.
+sc | The ship was believed ___ near the coast. | to sink | *to have sunk | to have been sink | sinking to | Earlier event, active.
+sc | The company is expected ___ 200 jobs next year. | to have cut | *to cut | to be cut | cutting to | Future: present infinitive.
+sc | We ___ our house painted last month. | painted | *had | were | did | Causative: had our house painted.
+sc | Over 100 species are known ___ extinct since 1900. | to become | *to have become | to be became | becoming | Before now: to have become.
+we | {A:The} {B:castle} is thought {C:to have built} {D:in 1100}. | C | to have been built.
+we | {A:He} is said {B:to} {C:has} {D:left the country}. | C | have.
+we | {A:The road} {B:is believed} {C:to being} {D:repaired}. | C | to be being.
+we | {A:It} is reported {B:the} {C:factory} {D:to close}. | A | The factory is reported to be closing / It is reported that the factory will close.
+we | {A:We} {B:had} repaired {C:our car} {D:by a mechanic}. | B | had our car repaired.
+we | {A:The} {B:fire} is thought {C:to have been} {D:start} by lightning. | D | started.
+we | {A:The} {B:species} {C:is believed} {D:to disappear} in 1950. | D | to have disappeared.
+=== T117
+## rules
+#### Rule 1: Much as = although (feelings or attitude)
+- *Much as I admire his work, I cannot agree with him.*
+
+#### Rule 2: For all + noun = despite
+- *For all its advantages, the plan is too expensive.*
+
+#### Rule 3: Albeit + adjective/adverb/phrase = although (formal, short)
+- *The economy grew, albeit slowly.* / *a useful, albeit costly, solution*
+
+#### Rule 4: Adjective/adverb + as/though + subject + verb
+- *Expensive as it is, the course is worth it.* / *Hard though they tried, they failed.*
+
+#### Rule 5: Be that as it may / That said / Even so / Nevertheless (sentence linkers)
+- *The plan is costly. Be that as it may, it is necessary.*
+
+#### Rule 6: Notwithstanding, regardless of, in spite of the fact that
+- *Notwithstanding the costs, the project continued.* / *Regardless of age, everyone can learn.*
+## tables
+| Structure | Pattern | Example |
+| --- | --- | --- |
+| much as | Much as + clause, | *Much as I like cities, I prefer villages.* |
+| for all | For all + noun, | *For all its benefits, AI has risks.* |
+| albeit | , albeit + adj/adv | *Sales rose, albeit modestly.* |
+| adj + as | Adj + as + S + V, | *Cheap as it is, few people use it.* |
+| be that as it may | sentence linker | *Be that as it may, we must act.* |
+| notwithstanding | + noun | *Notwithstanding the risks, …* |
+## examples
+- **Much as** governments would like to cut taxes, they need revenue. (economy)
+- **For all** its convenience, online shopping has environmental costs. (technology)
+- Unemployment fell, **albeit** only slightly. (charts)
+- **Popular as** the policy is, it has not reduced traffic. (cities)
+- **Be that as it may**, the benefits outweigh the costs. (opinion)
+- **Notwithstanding** the criticism, the project went ahead. (cities)
+- **Regardless of** income, all children should have access to education. (education)
+- **Difficult though** it may be, change is necessary. (opinion)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| Much as I like it, but … | Much as I like it, … | No but. |
+| For all it is useful, … | For all **its usefulness**, … | for all + noun. |
+| albeit it was slow | albeit slow / albeit **slowly** | No subject + verb after albeit. |
+| As expensive it is, … | **Expensive as** it is, … | Adjective first. |
+| Be it as it may, … | **Be that as it may**, … | Fixed phrase. |
+| Regardless the cost, … | Regardless **of** the cost, … | regardless of. |
+## ielts
+#### Writing Task 2
+- Concession is central to band 8–9 arguments: acknowledge the other side, then reject it. *For all its advantages, …* and *, albeit …* are compact and precise.
+
+#### Writing Task 1
+- *Sales recovered in 2015, albeit to a lower level than before.*
+## questions
+sc | ___ I respect her opinion, I cannot agree. | Much | *Much as | As much | Much that | Concession: Much as.
+sc | ___ its benefits, the scheme is too costly. | For all of | *For all | Albeit | Much as | for all + noun.
+sc | Prices rose in May, ___ slightly. | although | *albeit | despite | though it | albeit + adverb.
+sc | ___ it is, the hotel is always full. | As expensive | *Expensive as | Expensive although | So expensive | Adjective + as + subject + verb.
+sc | The plan is risky. ___, we should try it. | Be it as may | *Be that as it may | Being that | As it may be | Fixed phrase.
+sc | ___ the cost, the bridge was completed. | Notwithstanding of | *Notwithstanding | Regardless | Albeit | Notwithstanding + noun.
+sc | Everyone can apply, regardless ___ age. | for | *of | to | about | regardless of.
+we | {A:Much as} I {B:enjoy} the city, {C:but} {D:I prefer} the coast. | C | Delete but.
+we | {A:For all} {B:it is} {C:popular}, {D:the app is unsafe}. | B | For all its popularity.
+we | {A:The} economy {B:grew}, {C:albeit} {D:it was slow}. | D | albeit slowly.
+we | {A:As} {B:difficult} {C:it is}, {D:we must continue}. | A | Difficult as it is.
+we | {A:Be it as it may}, {B:the plan} {C:has} {D:merit}. | A | Be that as it may.
+we | {A:Regardless} {B:the risks}, {C:they} {D:continued}. | A | Regardless of.
+we | {A:Notwithstanding} {B:of} {C:the delays}, {D:it opened}. | B | Delete of.

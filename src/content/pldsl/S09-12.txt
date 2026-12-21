@@ -1,0 +1,500 @@
+=== S9
+## learn
+#### 🎯 The big idea
+In Part 2 you speak for **up to two minutes** without help. The easiest way to fill the time naturally is a **story structure**: **setting → events → feelings → reflection**. Each part takes about 25–30 seconds.
+
+#### 🇮🇩 Penjelasan singkat
+Banyak peserta berhenti setelah 40–60 detik. Gunakan urutan cerita: kapan dan di mana (setting), apa yang terjadi (events), bagaimana perasaanmu (feelings), dan apa artinya sekarang (reflection). Dengan empat bagian ini, dua menit terasa mudah.
+
+#### 🧩 Why it matters in the test
+- Stopping early reduces **Fluency and Coherence**.
+- The examiner stops you at two minutes, so you never 'run over'.
+
+#### 🪜 Step by step
+1. **Prepare (1 minute):** write 2–3 keywords for each bullet, plus one feeling word.
+2. **Setting (25 s):** *It was about two years ago, when I was …*
+3. **Events (40 s):** *What happened was … Then … After that …*
+4. **Feelings (25 s):** *I felt … because …*
+5. **Reflection (25 s):** *Looking back, … / It taught me …*
+
+#### 📋 Useful language and patterns
+| Stage | Phrases |
+| --- | --- |
+| Opening | *I'd like to talk about … / I'm going to describe …* |
+| Setting | *This happened back in … when I was …* |
+| Events | *At first … Then … Eventually …* |
+| Feelings | *I was absolutely thrilled / a bit nervous because …* |
+| Reflection | *Looking back, I realise … / It's something I'll never forget because …* |
+
+#### ⚡ Life hacks
+- **Hack:** Run out of ideas? Add a sense: *what I could see / hear*.
+- **Hack:** End with reflection -> it fills time and sounds mature.
+- **Hack:** The bullets are a guide, not rules; the story order is more natural.
+- **Hack:** Practise with a 2-minute timer until you naturally reach the end.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Stopping after 1 minute | Use the four stages |
+| Memorised speech | Examiners notice; use notes, not scripts |
+| Answering bullets like a list | Tell it as a story |
+| Writing full sentences in prep | Keywords only |
+
+#### ✅ Quick checklist
+- I used all four stages.
+- I spoke for at least 1:45.
+- I included one feeling and one reflection.
+
+#### 🚀 Going further
+Record yourself on three different cue cards this week. Listen and mark where each stage starts.
+## model
+title: Describe a time you helped someone
+text:
+I'd like to talk about a time I helped an elderly neighbour. This happened about two years ago, during the rainy season, when I was still at university.
+What happened was that her roof started leaking badly, and her children lived in another city. At first, I just helped her move furniture away from the water. Then I called a friend of mine who works in construction, and together we covered the roof with plastic sheets until a builder could come.
+To be honest, I felt a little nervous at the start because I'd never done anything like that before, but afterwards I felt really proud.
+Looking back, I realise that small acts of kindness can make a big difference, and we've been close friends ever since.
+notes:
+- Setting → events (At first, Then) → feelings → reflection (Looking back).
+## task
+Make 1-minute notes using the four stages for: 'Describe a journey you remember well. You should say: where you went; who you went with; what happened; and explain why you remember it.' Then speak for two minutes using the mic.
+## practice
+Q: Which order gives the most natural Part 2 talk?
+O: feelings → setting → reflection → events | *setting → events → feelings → reflection | reflection → events → setting → feelings
+T: Part 2 · structure
+H: Story order = time order
+EV: [A]This happened about two years ago … [A]What happened was … [A]I felt … [A]Looking back …
+K: A=the four stages in order
+C: How do we usually tell a story?
+TS: Narrative structure
+W: Setting, events, feelings and reflection follow natural time order.
+M: Starting with reflection gives away the ending and confuses the listener.
+F: **setting → events → feelings → reflection**
+TR: any order is fine || logical order helps coherence
+WR: unnatural order | | backwards
+Q: Which phrase is best for the Reflection stage?
+O: What happened was … | *Looking back, I realise … | It was about two years ago …
+T: Part 2 · reflection phrase
+H: Reflection = what it means now
+EV: [A]Looking back, I realise [K]that small acts of kindness can make a big difference.
+K: A=reflection signal ;; K=lesson learned
+C: Which phrase looks from the present to the past?
+TS: Reflection language
+W: 'Looking back' shows you are thinking about the experience now.
+M: The others introduce events and setting.
+F: **Looking back, I realise …**
+TR: What happened was || that starts the events
+WR: this starts the events | | this sets the scene
+Q: You have finished at 1 minute 10 seconds. What is the best way to continue?
+O: say 'That's all' | *add how you felt and what you learned | repeat the first sentence
+T: Part 2 · extending
+H: Feelings + reflection extend naturally
+EV: [A]I felt a little nervous at the start … [A]Looking back …
+K: A=add feelings and reflection
+C: Which stages might you have skipped?
+TS: Extending a talk
+W: Adding feelings and reflection fills time with relevant content.
+M: Stopping early lowers fluency; repeating sounds unnatural.
+F: Add **feelings and reflection**.
+TR: That's all || stopping early loses marks
+WR: stopping early lowers fluency | | repetition sounds unnatural
+Q: Which preparation notes are best?
+O: I went to Bali with my family in 2022 and we had a great time. | *Bali – family – 2022 / flight delayed / nervous → relieved / learned patience | (nothing)
+T: Part 2 · notes
+H: Keywords for each stage
+EV: [A]Bali – family – 2022 / flight delayed / nervous → relieved / learned patience
+K: A=keywords covering all stages
+C: Which notes are quick to read while speaking?
+TS: Note-taking
+W: Keywords for each stage are fast to write and glance at.
+M: Full sentences take too long; no notes means you may forget points.
+F: **Keywords for each stage.**
+TR: a full sentence || too slow to write
+WR: too slow to write | | you may forget points
+Q: Which sentence best describes feelings?
+O: It was okay. | I felt good. | *I was a bit nervous at first, but I felt really proud afterwards.
+T: Part 2 · feelings
+H: Change of feeling + reason = rich detail
+EV: [A]I was a bit nervous at first, [X]but [A]I felt really proud afterwards.
+K: A=two feelings ;; X=contrast
+C: Which shows more range of vocabulary?
+TS: Describing feelings
+W: It shows a change of feeling with precise words.
+M: 'Okay' and 'good' are too simple for Band 6+.
+F: **I was a bit nervous at first, but … really proud …**
+TR: I felt good || too simple
+WR: too vague | too simple |
+=== S10
+## learn
+#### 🎯 The big idea
+Experiences are in the past, so you need **narrative tenses**: past simple for main events, past continuous for background, past perfect for earlier events, plus **sequencing words** to guide the listener.
+
+#### 🇮🇩 Penjelasan singkat
+Untuk cerita masa lalu: past simple (I went) untuk kejadian utama, past continuous (I was walking) untuk latar yang sedang berlangsung, past perfect (I had forgotten) untuk kejadian yang lebih dulu terjadi. Tambahkan kata urutan: first, then, after that, eventually.
+
+#### 🧩 Why it matters in the test
+- Mixing present and past tenses is a common Band 5 error.
+- Using past continuous and past perfect correctly shows **grammatical range**.
+
+#### 🪜 Step by step
+1. **Set the scene** with past continuous: *It was raining and I was waiting for a bus.*
+2. **Main events** with past simple: *Suddenly, a car stopped.*
+3. **Earlier events** with past perfect: *I had left my umbrella at home.*
+4. **Order** with sequencing words.
+5. **Check** you never slip into present tense by accident.
+
+#### 📋 Useful language and patterns
+| Tense | Use | Example |
+| --- | --- | --- |
+| Past simple | main events | *We arrived at 6.* |
+| Past continuous | background | *Everyone was dancing.* |
+| Past perfect | earlier event | *I had never been there before.* |
+| *used to* | old habit | *I used to go there every summer.* |
+| Sequencing | order | *First, … Then, … Just as …, … Eventually, …* |
+
+#### ⚡ Life hacks
+- **Hack:** 'I had never … before' is an easy Band 7 past perfect.
+- **Hack:** 'While I was …ing, …' adds background in one sentence.
+- **Hack:** Use 'Just as' for a sudden event: *Just as we left, it started to rain.*
+- **Hack:** Speak about real events; it is easier to keep tenses consistent.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *Yesterday I go* | *Yesterday I went* |
+| *When I arrived, the film started* (meaning earlier) | *the film had started* |
+| *I was go* | *I was going / I went* |
+| Present tense in the middle of the story | Stay in the past |
+
+#### ✅ Quick checklist
+- Main events in past simple.
+- At least one past continuous and one past perfect.
+- Sequencing words guide the listener.
+
+#### 🚀 Going further
+Retell yesterday in 1 minute using the three tenses. Record and count your tense slips.
+## model
+title: Describe a time you were late
+text:
+I'd like to talk about the day I was late for an important job interview. It was a Monday morning and it was pouring with rain. I had planned to leave home at seven, but my alarm hadn't gone off, so I woke up at half past.
+While I was rushing to the station, I realised I had left my CV on the kitchen table. I ran back, grabbed it, and eventually caught a later train. Just as I arrived at the office, the receptionist was calling my name.
+Luckily, the interviewer was very understanding, and in the end I got the job. Since then, I've always set two alarms.
+notes:
+- Past simple: woke, realised, ran, caught. Past continuous: was pouring, was rushing. Past perfect: had planned, hadn't gone off, had left.
+## task
+Speak for two minutes using all three narrative tenses: 'Describe a time something went wrong but ended well. You should say: when it happened; what went wrong; what you did; and explain how it ended.'
+## practice
+Q: Choose the correct form: 'When I got to the station, the train ___.'
+O: already leaves | *had already left | was already leave
+T: Narrative tenses · past perfect
+H: Earlier past event -> had + past participle
+EV: [K]When I got to the station, [A]the train had already left.
+K: K=later event ;; A=earlier event
+C: Which happened first?
+TS: Past perfect
+W: The train left before I arrived, so past perfect.
+M: Present tense is wrong; 'was leave' is not a form.
+F: The train **had already left**.
+TR: already leaves || this is the past
+WR: present tense in a past story | | not a correct form
+Q: Choose the best background sentence.
+O: *It was raining and people were hurrying home. | It rains and people hurry home. | It rained and people hurried home every day.
+T: Narrative tenses · past continuous
+H: Background = was/were + -ing
+EV: [A]It was raining [K]and people [A]were hurrying home.
+K: A=past continuous ;; K=scene
+C: Which describes an ongoing scene?
+TS: Background
+W: Past continuous sets the scene.
+M: Present tense is wrong for a past story; the third suggests a habit.
+F: **It was raining and people were hurrying home.**
+TR: It rained … every day || that is a habit
+WR: | present tense | sounds like a habit
+Q: Choose the correct sentence.
+O: While I walk home, I saw an accident. | *While I was walking home, I saw an accident. | While I walked home, I was seeing an accident.
+T: Narrative tenses · while
+H: While + past continuous, + past simple
+EV: [X]While [A]I was walking home, [K]I saw an accident.
+K: X=while ;; A=longer action ;; K=short event
+C: Which action was longer?
+TS: Interrupted action
+W: Walking was in progress; seeing happened suddenly.
+M: 'Was seeing' is wrong for a short event.
+F: While **I was walking** home, I **saw** …
+TR: While I walk || stay in the past
+WR: present tense | | tenses reversed
+Q: Which word shows a sudden event?
+O: Eventually | *Suddenly | Afterwards
+T: Narrative · sequencing
+H: Sudden = suddenly / all of a sudden / just as
+EV: [A]Suddenly, [K]a car stopped.
+K: A=sudden signal ;; K=event
+C: Which word shows surprise?
+TS: Sequencing
+W: Suddenly signals an unexpected event.
+M: Eventually = after a long time; afterwards = later.
+F: **Suddenly**, …
+TR: Eventually || that means after a long time
+WR: means 'finally after a long time' | | means 'later'
+Q: Correct the error: 'I had never seen snow before, so I am very excited.'
+O: I have never seen snow before, so I was very excited. | *I had never seen snow before, so I was very excited. | I never see snow before, so I am very excited.
+T: Narrative tenses · consistency
+H: Stay in the past
+EV: [K]I had never seen snow before, so [A]I was very excited.
+K: K=past perfect ;; A=past simple
+C: Which verb slipped into the present?
+TS: Tense consistency
+W: 'Am' should be 'was'; the story is in the past.
+M: Mixing tenses confuses the listener.
+F: so I **was** very excited.
+TR: have never seen || had never seen (before the past moment)
+WR: present perfect is wrong for a past story | | present tense
+=== S11
+## learn
+#### 🎯 The big idea
+Many cue cards ask you to describe an **object** (a gift, a photo, a piece of technology) or an **event** (a wedding, a festival). The key is **specific detail**: what it looks like, sounds like, how it is used and **what it means to you personally**.
+
+#### 🇮🇩 Penjelasan singkat
+Deskripsikan dengan detail indra (warna, bentuk, suara, bau), cara menggunakannya, dan arti pribadi benda atau acara itu bagimu. Hindari kata umum seperti nice, good, beautiful; gunakan kata yang lebih tepat.
+
+#### 🧩 Why it matters in the test
+- Precise adjectives raise **Lexical Resource**.
+- Personal meaning gives you more to say and makes the talk natural.
+
+#### 🪜 Step by step
+1. **Name it** clearly: *a small wooden music box*.
+2. **Describe** it with 2–3 senses (size, colour, material, sound).
+3. **Explain** how you got it or what happened at the event.
+4. **Say how it is used** or what people did.
+5. **Personal meaning:** *It means a lot to me because …*
+
+#### 📋 Useful language and patterns
+| Area | Useful words |
+| --- | --- |
+| Size/shape | *tiny, bulky, slim, round, rectangular* |
+| Material | *made of wood / leather / silver* |
+| Look | *faded, shiny, colourful, hand-painted* |
+| Event | *crowded, lively, packed, festive atmosphere* |
+| Meaning | *It has sentimental value. / It reminds me of …* |
+
+#### ⚡ Life hacks
+- **Hack:** Adjective order: opinion-size-age-colour-material + noun (*a lovely small old red leather bag*). Use 2–3 only.
+- **Hack:** 'It reminds me of …' leads into a mini story -> more time.
+- **Hack:** For events, describe the atmosphere: sounds, smells, people.
+- **Hack:** Replace 'very nice' with one precise adjective.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *It is very beautiful and nice.* | *It's elegant and hand-painted.* |
+| No personal meaning | Add *It means a lot to me because…* |
+| Listing facts only | Add a short story |
+| Wrong adjective order | opinion → size → age → colour → material |
+
+#### ✅ Quick checklist
+- I used at least three precise adjectives.
+- I mentioned two senses.
+- I explained what it means to me.
+
+#### 🚀 Going further
+Pick five objects in your room and describe each in 30 seconds without using *nice, good* or *beautiful*.
+## model
+title: Describe something you own that is important to you
+text:
+I'd like to describe an old leather notebook that belonged to my grandfather. It's quite small, about the size of my hand, and the dark brown cover has faded and gone soft over the years. Inside, the pages are slightly yellow and full of his neat handwriting.
+He used it to write down recipes, phone numbers and little poems. When he passed away, my grandmother gave it to me because I was the one who loved writing.
+I don't use it every day, but I sometimes read it when I feel homesick. It has huge sentimental value for me because it reminds me of the afternoons we spent together, and the smell of the old pages takes me right back to his house.
+notes:
+- Precise detail: small, dark brown, faded, soft, yellow pages, neat handwriting. Senses: sight, touch, smell. Meaning: sentimental value, reminds me of.
+## task
+Speak for two minutes: 'Describe a celebration you attended. You should say: what it was; where it took place; what people did; and explain how you felt about it.' Use at least three precise adjectives and two senses.
+## practice
+Q: Which description is the most precise?
+O: It's a very nice bag. | *It's a slim black leather bag with a silver zip. | It's a good bag that I like.
+T: Describing objects · detail
+H: Size + colour + material + feature
+EV: [A]a slim black leather bag [K]with a silver zip
+K: A=adjectives ;; K=specific feature
+C: Which one can you picture?
+TS: Precise description
+W: It gives size, colour, material and a feature.
+M: 'Nice' and 'good' give no picture.
+F: **a slim black leather bag with a silver zip**
+TR: very nice || too general
+WR: too vague | | too vague
+Q: Choose the correct adjective order.
+O: a leather old brown wallet | *an old brown leather wallet | a brown leather old wallet
+T: Describing objects · adjective order
+H: age → colour → material
+EV: [A]an old brown leather [K]wallet
+K: A=age-colour-material ;; K=noun
+C: Which order sounds natural?
+TS: Adjective order
+W: Age, then colour, then material.
+M: Material always comes just before the noun.
+F: **an old brown leather** wallet
+TR: leather old brown || material last
+WR: material must be last | | age comes before colour
+Q: Which phrase adds personal meaning?
+O: It costs about 200,000 rupiah. | *It has sentimental value because it reminds me of my grandfather. | It's made in China.
+T: Describing objects · meaning
+H: Why it matters to you
+EV: [A]It has sentimental value [K]because it reminds me of my grandfather.
+K: A=meaning ;; K=reason and memory
+C: Which shows why it is important to you?
+TS: Personal meaning
+W: Sentimental value + a memory shows meaning.
+M: Price and origin are facts, not meaning.
+F: **It has sentimental value because …**
+TR: the price || price is a fact
+WR: a fact, not meaning | | a fact, not meaning
+Q: Which sentence describes an event's atmosphere best?
+O: It was fun. | There were people. | *The street was packed, music was blasting and you could smell grilled satay everywhere.
+T: Describing events · atmosphere
+H: Use senses: sight, sound, smell
+EV: [A]The street was packed, [A]music was blasting [X]and [A]you could smell grilled satay everywhere.
+K: A=three senses ;; X=joining ideas
+C: Which uses senses?
+TS: Sensory detail
+W: It uses sight, sound and smell.
+M: The others are too general.
+F: **packed … blasting … smell grilled satay**
+TR: It was fun || too general
+WR: too vague | too little detail |
+Q: Replace 'very big': 'It was a very big festival.'
+O: *It was a huge festival. | It was a very much big festival. | It was a bigly festival.
+T: Describing · stronger adjective
+H: very + basic adjective -> one strong adjective
+EV: [A]It was a huge festival.
+K: A=strong adjective
+C: Which single word means 'very big'?
+TS: Lexical precision
+W: Huge means very big.
+M: Very much big and bigly are incorrect.
+F: a **huge** festival
+TR: very much big || not correct English
+WR: | incorrect | not a word
+=== S12
+## learn
+#### 🎯 The big idea
+Part 3 asks **abstract opinion questions**. A strong answer follows **O-R-E-C**: **O**pinion, **R**eason, **E**xample, **C**ontrast (or a consequence). This gives 4–6 sentences, the ideal length for Part 3.
+
+#### 🇮🇩 Penjelasan singkat
+Bagian 3 menanyakan pendapat tentang masyarakat, bukan pengalaman pribadi saja. Jawab dengan pendapat, alasan, contoh, lalu sisi lain atau akibat. Jawaban satu kalimat terlalu pendek untuk Band 6+.
+
+#### 🧩 Why it matters in the test
+- Part 3 is where examiners decide between Band 6 and Band 7.
+- Short answers lower Fluency; unsupported answers lower Coherence.
+
+#### 🪜 Step by step
+1. **Opinion:** *I'd say that …*
+2. **Reason:** *mainly because …*
+3. **Example:** *For example, in my country …*
+4. **Contrast:** *Having said that, …* or **Consequence:** *So …*
+5. Stop naturally; don't wait for a perfect ending.
+
+#### 📋 Useful language and patterns
+| Step | Phrases |
+| --- | --- |
+| Opinion | *I'd say … / I tend to think … / It seems to me that …* |
+| Reason | *mainly because … / the main reason is …* |
+| Example | *For instance … / Take … for example.* |
+| Contrast | *Having said that, … / On the other hand, …* |
+| Hedging | *It depends on … / In general, …* |
+
+#### ⚡ Life hacks
+- **Hack:** Talk about **people in general**, not only yourself: *Young people nowadays …*.
+- **Hack:** Buy time naturally: *That's an interesting question. I've never really thought about it, but …*
+- **Hack:** 'It depends' must be followed by *on what* + two cases.
+- **Hack:** Examples from your country are perfect and easy.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| One-sentence answers | Use O-R-E-C |
+| Only personal stories | Generalise to society |
+| *I don't know* | *I'm not sure, but I'd guess …* |
+| Strong claims with no reason | Add *because* |
+
+#### ✅ Quick checklist
+- My answer has an opinion and a reason.
+- I gave an example.
+- I added a contrast or consequence.
+
+#### 🚀 Going further
+Write down five Part 3 questions and answer each aloud in O-R-E-C, timing 30–40 seconds per answer.
+## model
+title: Part 3: Is it better to work for a big company?
+text:
+Question: Do you think it's better to work for a large company or a small one?
+Answer: I'd say that large companies are generally better for young people, mainly because they offer structured training and clearer career paths. For instance, many graduates in Indonesia join big banks because they get a full year of training. Having said that, small companies can be more exciting, since employees often get more responsibility early on. So, it really depends on what stage of your career you're at.
+notes:
+- O: I'd say … R: mainly because … E: For instance … C: Having said that … + consequence: So, it depends …
+## task
+Answer these Part 3 questions aloud, 30–45 seconds each, using O-R-E-C: (1) Should children learn to cook at school? (2) Do people read less than they used to? (3) Is it important to have a hobby?
+## practice
+Q: Which answer is best for 'Should students wear uniforms?'
+O: Yes. | Yes, I think so. | *I'd say yes, mainly because uniforms reduce pressure about fashion. For example, … Having said that, …
+T: Part 3 · length and structure
+H: O-R-E-C
+EV: [A]I'd say yes, [K]mainly because uniforms reduce pressure about fashion. [K]For example, … [D]Having said that, …
+K: A=opinion ;; K=reason and example ;; D=contrast
+C: Which answer is developed?
+TS: Extended answer
+W: It gives opinion, reason, example and contrast.
+M: The others are too short for Part 3.
+F: **I'd say … because … For example … Having said that …**
+TR: Yes, I think so || too short
+WR: too short | too short |
+Q: Which phrase best buys thinking time naturally?
+O: Ummm … ummm … | *That's an interesting question. I've never really thought about it, but … | I don't know.
+T: Part 3 · fluency
+H: Use a natural filler phrase
+EV: [A]That's an interesting question. I've never really thought about it, but …
+K: A=natural time-buyer
+C: Which sounds fluent?
+TS: Buying time
+W: It sounds natural and leads into an answer.
+M: Long 'umm' and 'I don't know' lower fluency.
+F: **That's an interesting question …**
+TR: I don't know || never end there
+WR: hesitation lowers fluency | | ends the answer
+Q: Which sentence generalises (Part 3 style)?
+O: I play badminton every Sunday. | *Many young people nowadays prefer online games to outdoor sports. | My brother likes football.
+T: Part 3 · generalising
+H: Part 3 = society, groups, trends
+EV: [A]Many young people nowadays [K]prefer online games to outdoor sports.
+K: A=general group ;; K=trend
+C: Which talks about people in general?
+TS: Generalisation
+W: It talks about a group and a trend.
+M: The others are personal facts (Part 1 style).
+F: **Many young people nowadays …**
+TR: I play badminton || personal (Part 1)
+WR: personal, not general | | personal, not general
+Q: Complete naturally: 'It depends ___.'
+O: . (stop) | *on the person; for example, extroverts might …, whereas introverts … | because yes.
+T: Part 3 · 'it depends'
+H: It depends on + X, then two cases
+EV: [A]It depends on the person; [K]extroverts might …, [X]whereas [K]introverts …
+K: A=depends on ;; K=two cases ;; X=contrast
+C: What must follow 'It depends'?
+TS: Conditional opinions
+W: Say what it depends on and give two cases.
+M: Stopping at 'it depends' avoids the question.
+F: **It depends on …; … whereas …**
+TR: stop after 'it depends' || it sounds like avoiding
+WR: avoids the question | | not logical
+Q: Which phrase introduces a contrast?
+O: For instance, | Mainly because | *Having said that,
+T: Part 3 · contrast phrase
+H: Contrast = the other side
+EV: [X]Having said that, [D]small companies can be more exciting.
+K: X=contrast signal ;; D=other side
+C: Which phrase shows another view?
+TS: Contrast
+W: 'Having said that' introduces a contrasting point.
+M: The others give examples and reasons.
+F: **Having said that,** …
+TR: For instance || example
+WR: gives an example | gives a reason |

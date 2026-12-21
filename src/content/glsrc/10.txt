@@ -1,0 +1,210 @@
+=== T118
+## rules
+#### Rule 1: C2 linkers signal exact relationships
+- Contrast/concession: *that said*, *even so*, *by contrast*, *conversely*, *notwithstanding*
+- Similarity: *by the same token*, *likewise*, *in the same vein*, *equally*
+- Addition: *moreover*, *what is more*, *not to mention*, *coupled with*
+- Result: *consequently*, *hence*, *thus*, *as a corollary*
+- Clarifying: *in other words*, *that is to say*, *to put it another way*
+
+#### Rule 2: Punctuation
+- Sentence linkers start a sentence (+ comma) or follow a semicolon: *Costs rose; hence, prices increased.*
+
+#### Rule 3: Grammar after the linker
+- *notwithstanding* + noun; *not to mention* + noun/-ing; *coupled with* + noun; *hence* + noun phrase is possible (*hence the delay*)
+
+#### Rule 4: Reference words for cohesion
+- *this trend*, *such measures*, *the former / the latter*, *these factors*
+
+#### Rule 5: Do not overuse
+- Natural cohesion uses varied, accurate linkers, not one in every sentence.
+## tables
+| Function | C2 linker | Example |
+| --- | --- | --- |
+| Concession | That said, | *That said, the risks are small.* |
+| Similarity | By the same token, | *By the same token, cities should …* |
+| Contrast | Conversely, | *Conversely, rural areas declined.* |
+| Result | Hence / Thus | *hence the need for reform* |
+| Addition | not to mention | *not to mention the cost* |
+| Reference | the former / the latter | *The latter is cheaper.* |
+## examples
+- Public transport is cheap. **That said**, it is often crowded. (cities)
+- Urban areas grew; rural areas, **conversely**, shrank. (charts)
+- Governments must fund research; **by the same token**, companies should invest too. (opinion)
+- Prices rose by 30%, **hence** the drop in demand. (economy)
+- Cars cause pollution, **not to mention** congestion. (environment)
+- Both rail and road were considered; **the former** was chosen. (cities)
+- Low wages, **coupled with** high rents, push people out of cities. (cities)
+- **Notwithstanding** these concerns, the plan is sound. (opinion)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| That said the risks are small. | That said**,** the risks are small. | Comma after the linker. |
+| Notwithstanding that it is expensive the risks, … | Notwithstanding the cost, … | + noun. |
+| hence prices rose (as a clause after a comma) | hence the rise in prices / ; hence, prices rose | Use a noun phrase or a semicolon. |
+| not to mention to cost | not to mention **the cost** | + noun. |
+| By the same way, … | **By the same token**, / **In the same way**, … | Fixed phrase. |
+| On contrary, … | **On the contrary**, / **By contrast**, … | Different meanings; check use. |
+## ielts
+#### Writing Task 2 (Coherence and cohesion)
+- Band 8–9 essays use cohesive devices "with full flexibility". That means varied, precise and accurate, not decorative.
+- *By contrast* compares two different things; *on the contrary* rejects the previous statement.
+
+#### Writing Task 1
+- *Conversely*, *by contrast*, *whereas*, *the former/the latter* make comparisons clear.
+## questions
+sc | The plan is expensive. ___, it may save money in the long run. | That said | *That said, | Said that, | That saying, | Linker + comma.
+sc | Exports rose; imports, ___, fell. | therefore | *conversely | by the same token | not to mention | Opposite direction: conversely.
+sc | Rents have doubled, ___ the shortage of housing for students. | thus to | *hence | consequently, | as a result of | hence + noun phrase.
+sc | Cars pollute the air, ___ the noise they create. | moreover | *not to mention | in addition, | furthermore | not to mention + noun.
+sc | Teachers need support; ___, parents need guidance. | on the contrary | *by the same token | conversely | notwithstanding | Similar point.
+sc | Rail and bus were compared. ___ proved faster. | Latter | *The former | Former | The formers | the former / the latter.
+sc | Low pay, ___ long hours, causes stress. | coupled | *coupled with | couple with | coupling | coupled with + noun.
+we | {A:That said} {B:the} {C:benefits} {D:are clear}. | A | That said, (comma).
+we | {A:Prices} rose, {B:not} to mention {C:to} {D:the taxes}. | C | Delete to.
+we | {A:By the same way}, {B:schools} {C:should} {D:act}. | A | By the same token.
+we | {A:Imports} fell; {B:exports}, {C:by the same token}, {D:rose}. | C | Opposite: conversely.
+we | {A:Notwithstanding} {B:that} {C:the costs}, {D:it continued}. | B | Notwithstanding the costs.
+we | {A:Rail} and road were compared, and {B:the latter} {C:were} {D:cheaper}. | C | was.
+we | {A:On contrary}, {B:the data} {C:show} {D:a fall}. | A | On the contrary.
+=== T119
+## rules
+#### Rule 1: whereby = by which, through which (a method or system)
+- *a system whereby workers share profits*
+
+#### Rule 2: the extent to which / the degree to which / the way in which
+- *It is unclear the extent to which technology helps.* → better: *It is unclear to what extent …* / *The extent to which this helps is unclear.*
+
+#### Rule 3: Quantifier + of whom / of which
+- *500 people were surveyed, most of whom were students.* / *three options, none of which is ideal*
+
+#### Rule 4: Preposition + which / whom (formal)
+- *the city in which I grew up*, *the person to whom I spoke*
+
+#### Rule 5: Sentential which (refers to a whole clause)
+- *Prices rose sharply, which led to protests.*
+
+#### Rule 6: whose for things in formal writing
+- *a country whose economy depends on oil*
+## tables
+| Structure | Example |
+| --- | --- |
+| whereby | *a scheme whereby students work part-time* |
+| the extent to which | *the extent to which AI will replace jobs* |
+| most / none / all + of whom | *students, many of whom work* |
+| some / both / neither + of which | *two options, neither of which is cheap* |
+| preposition + which | *the period during which sales rose* |
+| , which (whole clause) | *Sales fell, which worried investors.* |
+| whose (things) | *a city whose population doubled* |
+## examples
+- Many countries use a system **whereby** students repay loans after graduation. (education)
+- Researchers measured **the extent to which** exercise improves memory. (health)
+- 2,000 people were surveyed, **most of whom** supported the plan. (charts)
+- The report outlines three solutions, **none of which** is cheap. (opinion)
+- 2008 was the year **in which** the crisis began. (economy)
+- Fuel prices doubled, **which** caused a fall in car use. (charts)
+- Japan is a country **whose** population is shrinking. (charts)
+- The person **to whom** the letter was addressed never replied. (speaking)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| most of them who | **most of whom** | Relative form. |
+| none of which are cheap (formal) | none of which **is** cheap | none = not one (formal). |
+| the city which I live in it | the city **in which** I live | No extra pronoun. |
+| the extent which | the extent **to which** | Fixed pattern. |
+| whereby to | **whereby** (no to) | whereby = by which. |
+| Prices rose, that led to protests. | … , **which** led to protests. | No comma + that. |
+| a country who's economy | a country **whose** economy | whose = possessive. |
+## ielts
+#### Writing Task 2
+- *It is debatable the extent to which …* is a common error. Write *The extent to which … is debatable* or *It is debatable to what extent …*
+
+#### Writing Task 1
+- *Over 1,000 people were surveyed, half of whom were under 30.*
+
+#### Tip
+- These structures add precision. Use one or two accurately rather than many with errors.
+## questions
+sc | Some companies use a system ___ staff can work flexible hours. | where by | *whereby | which by | whereas | Method: whereby.
+sc | 300 students took part, most of ___ were women. | them | who | *whom | which | Quantifier + of whom.
+sc | There are two options, neither of ___ is ideal. | them | whom | *which | that | Things: of which.
+sc | It is hard to say ___ the policy has worked. | the extent which | *to what extent | the extent in which | what extent to | to what extent.
+sc | Prices doubled, ___ led to protests. | that | *which | what | it | Sentential which.
+sc | This is the village ___ my mother grew up. | which | *in which | in that | which in | Preposition + which.
+sc | Indonesia is a country ___ economy is growing fast. | who's | that's | *whose | which | Possessive: whose.
+we | {A:Many} applied, {B:most of them} {C:who} {D:were young}. | B | most of whom were young.
+we | {A:The} {B:extent} {C:which} {D:this helps} is unclear. | C | to which.
+we | {A:This} is the city {B:which} I live {C:in it} {D:now}. | C | Delete it.
+we | {A:Sales} fell, {B:that} {C:worried} {D:investors}. | B | which.
+we | {A:A} {B:system} {C:whereby to} {D:workers share profits}. | C | whereby.
+we | {A:A} {B:nation} {C:who's} {D:population is ageing}. | C | whose.
+we | {A:There} were three plans, {B:none} {C:of whom} {D:was cheap}. | C | of which.
+=== T120
+## rules
+#### Rule 1: Register: avoid informal words in academic writing
+- *a lot of → a great deal of / numerous*, *get → obtain / become*, *kids → children*, *stuff → material*, *big → substantial*
+
+#### Rule 2: Precision: choose the exact word
+- *rise / surge / climb*, *affect / effect*, *economic / economical*, *imply / infer*, *fewer (countable) / less (uncountable)*
+
+#### Rule 3: Collocation accuracy
+- *pose a threat*, *conduct research*, *exert influence*, *bridge the gap*, *a heavy reliance on*, *strongly oppose*
+
+#### Rule 4: Subtle grammar errors at C1–C2
+- dangling participles, faulty parallelism, wrong article with abstract nouns, misplaced only, ambiguous this
+
+#### Rule 5: Concision
+- *due to the fact that → because*, *in order to → to*, *at this point in time → now*
+
+#### Rule 6: Avoid absolute claims and emotive words
+- *always, never, everyone, very terrible* → hedge and be measured.
+## tables
+| Problem | Weak | C2 version |
+| --- | --- | --- |
+| Register | *Kids get a lot of stuff online.* | *Children obtain a great deal of material online.* |
+| Precision | *a big increase* | *a substantial / threefold increase* |
+| Collocation | *make research* | *conduct research* |
+| Parallelism | *to reduce costs and improving quality* | *to reduce costs and improve quality* |
+| only position | *They only spend 5% on health.* | *They spend only 5% on health.* |
+| Ambiguous this | *This is a problem.* | *This shortage of teachers is a problem.* |
+| Concision | *due to the fact that* | *because* |
+## examples
+- Climate change **poses a serious threat** to coastal cities. (environment)
+- Researchers **conducted** a large-scale study. (research)
+- **Fewer** people now buy newspapers. (technology)
+- The aim is **to reduce** costs **and improve** quality. (parallelism)
+- The country spends **only** 2% of GDP on research. (charts)
+- **This reliance on imports** makes the economy vulnerable. (economy)
+- Governments should **bridge the gap** between rich and poor. (opinion)
+- Car ownership rose **because** incomes increased. (concision)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| less people | **fewer** people | Countable: fewer. |
+| make a research | **conduct** research | Collocation; research is uncountable. |
+| an economical crisis | an **economic** crisis | economic = of the economy. |
+| The chart implies that the reader infers … | The data **imply / suggest** | imply (data) vs infer (reader). |
+| to save money and protecting nature | to save money and **protect** nature | Parallelism. |
+| a lot of kids | **many children** | Register. |
+| This is bad. (unclear this) | **This trend** is harmful. | Precise reference. |
+## ielts
+#### Writing (band 8–9)
+- At this level, the difference is precision. Read your essay once only for register (no *a lot of*, *kids*, *get*), once for collocation, and once for parallel structure.
+
+#### Speaking
+- Register is more relaxed, but precision still matters: *a substantial difference*, *a heavy reliance on*.
+## questions
+sc | ___ people use cash than ten years ago. | Less | *Fewer | Lesser | Least | Countable: fewer.
+sc | The team ___ research into sleep patterns. | made | did a | *conducted | produced a | Collocation: conduct research.
+sc | The country faced a severe ___ crisis. | economical | *economic | economy | economist | economic = of the economy.
+sc | The aim is to cut costs and ___ efficiency. | improving | *improve | improved | to improving | Parallelism.
+sc | The government spends ___ 3% of its budget on culture. | only spends | *only | merely spends | just only | only before the number.
+sc | Rising sea levels ___ a threat to millions. | make | do | *pose | give | Collocation: pose a threat.
+sc | Prices rose ___ demand increased. | due to the fact | *because | because of | owing that | Concise: because.
+we | {A:Less} {B:students} {C:applied} {D:this year}. | A | Fewer.
+we | {A:Scientists} {B:made} {C:a research} {D:on sleep}. | B | conducted research.
+we | {A:The aim} is {B:to reduce} waste and {C:protecting} {D:wildlife}. | C | protect.
+we | {A:The} {B:data} {C:infer} {D:a clear upward trend}. | C | Data imply or suggest; readers infer.
+we | {A:The} country {B:only} {C:spends} {D:2% on health}. | B | spends only 2%.
+we | {A:Pollution} {B:makes} {C:a threat} {D:to health}. | B | poses.
+we | {A:The} {B:economical} {C:situation} {D:worsened}. | B | economic.

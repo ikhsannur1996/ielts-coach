@@ -1,0 +1,416 @@
+=== T61
+## rules
+#### Rule 1: It + passive reporting verb + that-clause
+- *It is said that the city was founded in 1500.* / *It is believed that exercise reduces stress.*
+- Verbs: say, believe, think, report, claim, expect, estimate, know, consider, argue
+
+#### Rule 2: Subject + passive reporting verb + to-infinitive
+- *The city is said to be the oldest in Asia.* / *Exercise is believed to reduce stress.*
+
+#### Rule 3: Past events: to have + past participle
+- *The temple is thought to have been built in the 9th century.* / *He is said to have left the country.*
+
+#### Rule 4: Continuous: to be + -ing
+- *Prices are expected to be rising next year.* / *The company is reported to be planning job cuts.*
+
+#### Rule 5: Why use it
+- It is formal and impersonal. It shows the claim is not yours, which is useful in academic writing.
+
+#### Rule 6: There is said to be / There are thought to be
+- *There are estimated to be 8 billion people on Earth.*
+## tables
+| Pattern | Example |
+| --- | --- |
+| It is + V3 + that … | *It is estimated that 40% of food is wasted.* |
+| Subject + is + V3 + to + verb | *Food waste is estimated to cost billions.* |
+| … to have + V3 (past) | *The fire is believed to have started in the kitchen.* |
+| … to be + -ing (now) | *The government is reported to be considering a tax.* |
+| There is/are + V3 + to be | *There are thought to be 500 species.* |
+## examples
+- **It is widely believed that** technology makes life easier. (technology)
+- Air pollution **is thought to cause** millions of deaths each year. (health)
+- **It is estimated that** half of all jobs could be automated. (work)
+- The bridge **is said to have been designed** by a famous architect. (cities)
+- The number of tourists **is expected to rise** by 15%. (charts)
+- **There are believed to be** fewer than 100 tigers left in the area. (environment)
+- The company **is reported to be planning** a new factory. (work)
+- **It has been argued that** homework has little value. (education)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| It is said the city is old. (formal) | It is said **that** the city is old. | Keep that in formal writing. |
+| He is said that he is rich. | He is said **to be** rich. / It is said that he is rich. | Do not mix the patterns. |
+| The temple is believed to built in 800. | … believed **to have been built** … | Past + passive. |
+| It is believe that … | It is **believed** that … | Past participle. |
+| People are say to be friendly. | People are **said** to be friendly. | Passive: are said. |
+| There is thought to be many reasons. | There **are** thought to be many reasons. | Agreement with reasons. |
+## ielts
+#### Writing Task 2
+- Present views impersonally: *It is often argued that … However, …*. This shows a range of structures for Grammatical Range and Accuracy.
+
+#### Writing Task 1
+- Predictions: *The population is projected to reach 10 million by 2050.*
+
+#### Reading
+- Writers use these forms for claims they do not fully support. In Yes/No/Not Given, *is said to* is not the writer's own view.
+## questions
+sc | ___ that the Earth's temperature will rise by 2°C. | It believes | *It is believed | It believed | Is believed | Passive reporting: It is believed that.
+sc | The castle is thought ___ in the 12th century. | to build | to be built | *to have been built | having built | Past and passive: to have been built.
+sc | Sugar is known ___ tooth decay. | that causes | *to cause | causing | to have causing | Subject + is known + to-infinitive.
+sc | The minister is reported ___ a new law right now. | to prepare | *to be preparing | preparing | to have prepared | Happening now: to be + -ing.
+sc | ___ about 7,000 languages in the world. | It is estimated to be | *There are estimated to be | There estimated | It estimates | There are + estimated + to be.
+sc | It ___ that the new policy failed. | is argue | *has been argued | argues | was arguing | Passive reporting: has been argued.
+sc | The fire is believed ___ by an electrical fault. | to cause | *to have been caused | to be causing | that caused | Past and passive.
+we | {A:It} {B:is} {C:believe} {D:that sleep improves memory}. | C | It is believed.
+we | {A:The} {B:painting} {C:is said} {D:that it is fake}. | D | is said to be fake.
+we | {A:The} temple is thought {B:to} {C:have built} {D:in 800}. | C | to have been built.
+we | {A:There} {B:is} thought to be {C:many} {D:reasons}. | B | There are thought to be many reasons.
+we | {A:Coffee} {B:is know} {C:to} {D:contain caffeine}. | B | is known.
+we | {A:The} company {B:is reported} {C:to planning} {D:job cuts}. | C | to be planning.
+we | {A:It} {B:is estimated} {C:what} {D:30% of food is wasted}. | C | It is estimated that.
+=== T66
+## rules
+#### Rule 1: unless = if … not
+- *You will fail unless you study.* = *You will fail if you don't study.*
+- Do not use a negative after unless: *unless you don't study* is wrong.
+
+#### Rule 2: provided (that) / providing (that) / as long as / on condition that = only if
+- *You can borrow the car as long as you return it by 6.* / *Funding will continue provided that results improve.*
+
+#### Rule 3: in case = because something might happen (a precaution)
+- *Take an umbrella in case it rains.* ≠ *Take an umbrella if it rains.*
+- in case + present for future: *in case it rains*, not *in case it will rain*
+
+#### Rule 4: even if = the result is the same in any case
+- *Even if it rains, the match will continue.*
+
+#### Rule 5: No will after these words in the condition clause
+- *as long as you finish*, not *as long as you will finish*
+
+#### Rule 6: otherwise = if not (between sentences)
+- *Hurry up; otherwise, we'll miss the bus.*
+## tables
+| Word | Meaning | Example |
+| --- | --- | --- |
+| unless | if … not | *Unless taxes rise, services will be cut.* |
+| provided that / as long as | only if | *Prices will stay low provided that supply is stable.* |
+| in case | as a precaution | *Save a copy in case the computer crashes.* |
+| even if | whatever happens | *Even if he apologises, I won't forgive him.* |
+| otherwise | or else | *Book early; otherwise, it'll be full.* |
+## examples
+- **Unless** governments act now, sea levels will continue to rise. (environment)
+- Remote work can be productive **as long as** employees have clear goals. (work)
+- Students can use calculators **provided that** they are not programmable. (education)
+- Carry water **in case** you get thirsty on the hike. (travel)
+- **Even if** fuel becomes cheaper, cars will still cause pollution. (environment)
+- Cities need more housing; **otherwise**, rents will keep rising. (cities)
+- Exercise is safe **as long as** you warm up first. (health)
+- **Unless** sales improve, the shop will close. (work)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| Unless you don't study, you'll fail. | **Unless you study**, you'll fail. | unless already means if not. |
+| as long as you will finish | as long as you **finish** | No will in the condition. |
+| Take a coat if it gets cold. (precaution) | Take a coat **in case** it gets cold. | Precaution: in case. |
+| in case it will rain | in case it **rains** | Present after in case. |
+| Provide that you pay, … | **Provided that** you pay, … | provided / providing. |
+| Even it rains, we'll go. | **Even if** it rains, … | even if. |
+## ielts
+#### Writing Task 2
+- Conditions make arguments precise: *Tourism benefits local people only as long as profits stay in the community.* / *Unless public transport improves, people will keep driving.*
+
+#### Speaking Part 3
+- *I think it's a good idea, provided that it's affordable.*
+
+#### Tip
+- *unless* and *in case* are common Indonesian learner errors. Check: unless = if not; in case = just in case something happens.
+## questions
+sc | ___ we reduce emissions, temperatures will keep rising. | If | *Unless | Provided | In case | unless = if … not.
+sc | You can stay out late ___ you call me. | unless | *as long as | in case | even | only if: as long as.
+sc | Save your work often ___ the computer crashes. | if | unless | *in case | as long as | Precaution: in case.
+sc | ___ it rains, the festival will go ahead. | Unless | *Even if | In case | Provided | Same result in any case: even if.
+sc | The scheme will work provided that everyone ___. | will cooperate | *cooperates | cooperated | cooperating | No will in the condition.
+sc | Book early; ___, the hotel will be full. | unless | in case | *otherwise | provided | otherwise = if not.
+sc | You won't improve unless you ___. | don't practise | *practise | will practise | practising | No negative after unless.
+we | {A:Unless} you {B:don't} {C:hurry}, {D:you'll miss the train}. | B | Unless you hurry.
+we | {A:As long as} {B:you} {C:will finish} {D:on time}, it's fine. | C | as long as you finish.
+we | {A:Take} {B:some cash} {C:in case} {D:the card will not work}. | D | in case the card does not work.
+we | {A:Provide} {B:that} {C:it is cheap}, {D:people will buy it}. | A | Provided.
+we | {A:Even} {B:it} {C:is expensive}, {D:people will buy it}. | A | Even if it is expensive.
+we | {A:Hurry up}, {B:unless} {C:we'll be} {D:late}. | B | otherwise.
+we | {A:Unless} {B:prices fall}, {C:fewer people} {D:will not buy houses}. | D | will buy houses.
+=== T72
+## rules
+#### Rule 1: must = I am almost sure it is true
+- *She must be tired; she worked all night.*
+
+#### Rule 2: can't = I am almost sure it is not true
+- *He can't be at home; his car isn't there.* (not *mustn't* for deduction)
+
+#### Rule 3: might / may / could = it is possible
+- *The figures might be wrong.* / *It could be a mistake.*
+
+#### Rule 4: Past deduction: modal + have + past participle
+- *She must have left early.* / *He can't have seen us.* / *They might have missed the bus.*
+
+#### Rule 5: Continuous: modal + be + -ing
+- *They must be studying now.* / *She might have been sleeping.*
+
+#### Rule 6: couldn't = can't for deduction
+- *It couldn't have been him.*
+## tables
+| Certainty | Present | Past |
+| --- | --- | --- |
+| Almost sure: yes | must be | must have been |
+| Possible | might / may / could be | might / may / could have been |
+| Almost sure: no | can't / couldn't be | can't / couldn't have been |
+## examples
+- The rise in sales **must be** due to the new advertising. (charts)
+- The data **might have been** collected incorrectly. (research)
+- Ancient people **must have used** these tools for farming. (history)
+- The decline **can't be** caused by price alone. (charts)
+- Climate change **could be** one reason for the floods. (environment)
+- She **can't have finished** already; she only started an hour ago. (speaking)
+- The building **may have been** a temple. (Speaking Part 2: a photo)
+- Prices **must have risen** because of higher demand. (economy)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| He mustn't be at home. (deduction) | He **can't** be at home. | Negative deduction: can't. |
+| She must left early. | She must **have left** early. | Past: must have + V3. |
+| They can have forgotten. | They **might / may / could** have forgotten. | Positive possibility in the past. |
+| It might rains. | It might **rain**. | Base verb after modals. |
+| He must have go. | He must have **gone**. | Past participle. |
+| She must to be tired. | She must **be** tired. | No to. |
+## ielts
+#### Writing Task 1
+- Careful explanations: *The fall may have been caused by the recession.* Do not give reasons you cannot see, but cautious ones are fine in moderation.
+
+#### Speaking Part 3
+- Speculation questions: *Why do you think people did this in the past?* → *They must have needed …, or they might have …*
+
+#### Tip
+- Vary certainty: *must* (strong), *might* (weak), *can't* (strong negative).
+## questions
+sc | The lights are off. They ___ out. | can't be | *must be | must to be | might are | Almost sure: must be.
+sc | He ___ the email; he replied an hour ago. | might not see | *must have seen | can't have seen | must see | Past, almost sure: must have seen.
+sc | That ___ be true. It's impossible. | mustn't | *can't | might | must | Negative deduction: can't.
+sc | The fall in sales ___ by the bad weather. | might cause | *might have been caused | might have caused been | might be causing by | Past passive possibility.
+sc | She looks tired. She ___ all night. | must work | *must have been working | must be work | can have worked | Past continuous deduction.
+sc | We're not sure why, but the figures ___ wrong. | must to be | *could be | can be not | must being | Possibility: could be.
+sc | Ancient farmers ___ these tools. | must use | *must have used | must have use | must used | Past deduction: must have + V3.
+we | {A:He} {B:mustn't} {C:be} {D:the owner}; he's too young. | B | Negative deduction: can't.
+we | {A:She} {B:must} {C:left} {D:early}. | C | must have left.
+we | {A:It} {B:might} {C:rains} {D:later}. | C | might rain.
+we | {A:They} {B:can't} {C:have} {D:went} home yet. | D | can't have gone.
+we | {A:The} results {B:must} {C:to be} {D:wrong}. | C | must be.
+we | {A:The} {B:temple} {C:may have} {D:build} in the 9th century. | D | may have been built.
+we | {A:He} {B:must} {C:be} {D:study} now. | D | must be studying.
+=== T83
+## rules
+#### Rule 1: The semicolon joins two closely related complete sentences
+- *Some people prefer cities; others prefer the countryside.*
+
+#### Rule 2: Semicolon before linking adverbs between clauses
+- *Prices rose; however, demand stayed high.* (comma after however)
+
+#### Rule 3: Semicolons in complex lists
+- *The study covered Jakarta, Indonesia; Manila, the Philippines; and Hanoi, Vietnam.*
+
+#### Rule 4: The colon introduces a list, an explanation or an example
+- *Three factors matter: price, quality and location.* / *The reason was simple: costs were too high.*
+- What comes before a colon is usually a complete sentence.
+
+#### Rule 5: Dashes add emphasis or an aside (informal or journalistic)
+- *The result – a 40% fall – surprised everyone.*
+- In IELTS essays, prefer commas or brackets.
+
+#### Rule 6: Do not overuse
+- One or two semicolons in an essay is enough; accuracy matters more than variety.
+## tables
+| Mark | Job | Example |
+| --- | --- | --- |
+| ; | joins two sentences | *Cars pollute; bicycles do not.* |
+| ; however, | contrast between sentences | *It is cheap; however, it is slow.* |
+| : | list or explanation | *two options: rail or road* |
+| – – | emphatic aside | *the cost – almost $1 million – …* |
+## examples
+- Some countries invest heavily in solar power**;** others still rely on coal. (environment)
+- The plan has one main weakness**:** it is too expensive. (opinion)
+- Car use fell**;** **however,** bus use rose. (charts)
+- The survey asked about three areas**:** housing, transport and jobs. (charts)
+- The new law **–** introduced in 2019 **–** reduced plastic waste. (environment)
+- Online learning is flexible**;** it also saves travel time. (education)
+- There is a simple solution**:** tax sugary drinks. (health)
+- The report covers Tokyo, Japan**;** Seoul, Korea**;** and Taipei, Taiwan. (charts)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| Prices rose, however, demand stayed high. | Prices rose**;** however, demand stayed high. | Comma splice. |
+| The reasons are: cost and time. | The reasons are cost and time. / There are two reasons: cost and time. | Use a colon after a complete sentence. |
+| Some people agree; because it is cheap. | … agree because it is cheap. | A semicolon needs a full sentence after it. |
+| I like: tea, coffee and juice. | I like tea, coffee and juice. | No colon between verb and object. |
+| Prices rose; and sales fell. | Prices rose, and sales fell. | Do not use ; with and. |
+## ielts
+#### Writing Task 2
+- A semicolon with *however* or *therefore* shows control of complex sentences: *Public transport is cheaper; therefore, governments should invest in it.*
+- A colon introduces examples neatly: *Cities face many challenges: pollution, congestion and housing costs.*
+
+#### Writing Task 1
+- *Two trends stand out: a sharp rise in solar energy and a decline in coal.*
+
+#### Tip
+- If unsure, use a full stop. Errors with semicolons lower accuracy.
+## questions
+sc | Car use fell ___ bus use rose sharply. | , however, | *; however, | : however | , however | Join two sentences with ; however,
+sc | There are three main causes ___ cost, distance and time. | ; | *: | , | – and | A list after a complete sentence: colon.
+sc | Some people work from home ___ others go to the office. | , | *; | : | and; | Two related sentences: semicolon.
+sc | The answer is clear ___ we need more teachers. | ; and | *: | , | and: | An explanation: colon.
+sc | We visited Paris, France ___ Rome, Italy; and Madrid, Spain. | , | *; | : | – | Complex list: semicolons.
+sc | The study found ___ costs had doubled. | : that | *that | ; that | that: | No mark between found and its object.
+sc | Prices rose ___ therefore, sales fell. | , | *; | : | and; | Semicolon before therefore between sentences.
+we | {A:Prices} {B:rose}, {C:however}, {D:sales stayed high}. | B | A semicolon is needed after rose: Prices rose; however, …
+we | {A:My} favourite {B:subjects} {C:are:} {D:history and art}. | C | No colon after are; or write: I have two favourite subjects: …
+we | {A:Some} people agree{B:;} {C:because} {D:it is cheaper}. | B | No semicolon before because.
+we | {A:The} report covers {B:three} {C:areas;} {D:health, education and housing}. | C | A colon before a list: areas:
+we | {A:Sales} {B:fell;} {C:and} {D:profits rose}. | B | Use a comma with and, or drop and.
+we | {A:There} is {B:one} {C:solution;} {D:higher taxes}. | C | Explanation or single item: colon.
+we | {A:I} {B:like:} {C:reading} {D:and swimming}. | B | No colon between verb and object.
+=== T84
+## rules
+#### Rule 1: a number of + plural noun + plural verb
+- *A number of students have complained.* (= several students)
+
+#### Rule 2: the number of + plural noun + singular verb
+- *The number of students has risen.* (the number is one figure)
+
+#### Rule 3: the amount of + uncountable noun + singular verb
+- *The amount of waste has fallen.* (not *the amount of people*)
+
+#### Rule 4: the proportion / percentage / rate / level
+- *The proportion of women in parliament rose to 30%.* / *The unemployment rate fell.* / *The level of pollution was high.*
+
+#### Rule 5: a lot of, plenty of, the majority of: the verb agrees with the noun
+- *A lot of money was spent.* / *A lot of people were there.* / *The majority of voters are young.*
+
+#### Rule 6: Choose the right word for the data
+- countable → number; uncountable → amount / quantity; part of a whole → proportion / percentage / share
+## tables
+| Phrase | Noun | Verb | Example |
+| --- | --- | --- | --- |
+| a number of | plural | plural | *A number of shops have closed.* |
+| the number of | plural | singular | *The number of shops has fallen.* |
+| the amount of | uncountable | singular | *The amount of rice exported rose.* |
+| the proportion of | either | singular | *The proportion of graduates was 40%.* |
+| the majority of | plural / uncountable | agrees with noun | *The majority of people agree.* |
+## examples
+- **The number of** international students **has doubled** since 2010. (charts)
+- **A number of** factors **explain** the decline. (opinion)
+- **The amount of** electricity used at night **is** small. (charts)
+- **The proportion of** elderly people **is** expected to rise. (charts)
+- **The majority of** respondents **were** satisfied. (charts)
+- **The amount of** plastic in the ocean **is** growing. (environment)
+- **The percentage of** households with internet **reached** 90%. (charts)
+- **A lot of** research **has** been done on sleep. (health)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| The number of cars have increased. | The number of cars **has** increased. | the number = singular. |
+| A number of people was injured. | A number of people **were** injured. | a number of = plural. |
+| the amount of people | the **number** of people | people is countable. |
+| the number of water | the **amount** of water | water is uncountable. |
+| The percentage of students were 40%. | The percentage of students **was** 40%. | percentage = singular. |
+| The majority of the money were spent. | The majority of the money **was** spent. | money is uncountable. |
+## ielts
+#### Writing Task 1
+- This is one of the most common errors in Task 1. Check every *number of / amount of / proportion of* in your report.
+- Model: *The number of visitors rose from 2 to 5 million, while the amount of money they spent doubled.*
+
+#### Tip
+- Vary your words: *the figure for*, *the share of*, *the quantity of*, *the rate of*.
+## questions
+sc | The number of tourists ___ steadily since 2015. | have risen | *has risen | are rising | rise | the number of + singular verb.
+sc | A number of students ___ about the new rules. | has complained | *have complained | complains | was complaining | a number of + plural verb.
+sc | The ___ of water used by farms has fallen. | number | *amount | many | numbers | Uncountable: amount.
+sc | The ___ of people living alone has increased. | amount | *number | quantity much | amounts | Countable: number.
+sc | The percentage of homes with solar panels ___ 15% in 2020. | were | *was | have been | are | percentage = singular.
+sc | The majority of the respondents ___ the plan. | supports | *support | is supporting | has supported | Agrees with respondents (plural).
+sc | The amount of rubbish ___ by 20%. | have dropped | *dropped | were dropped | are dropping | Past, singular subject.
+we | {A:The number} {B:of cars} {C:have} {D:doubled}. | C | the number of … has.
+we | {A:The amount} {B:of} {C:students} {D:rose sharply}. | A | Countable: The number.
+we | {A:A number of} {B:schools} {C:has} {D:closed}. | C | a number of … have.
+we | {A:The number} {B:of} {C:electricity} {D:used fell}. | A | Uncountable: The amount.
+we | {A:The proportion} {B:of women} {C:were} {D:about 30%}. | C | was.
+we | {A:A lot of} {B:money} {C:were} {D:spent on roads}. | C | money is uncountable: was.
+we | {A:The majority} {B:of voters} {C:supports} {D:the change}. | C | voters is plural: support.
+=== T91
+## rules
+#### Rule 1: Fronting moves a part of the sentence to the start for focus or linking
+- *This problem we will discuss later.* / *Of particular concern is the rise in obesity.*
+
+#### Rule 2: Fronted adverbials of place with inversion
+- *At the centre of the town stands a large mosque.* / *Next to the station is a car park.*
+- Inversion (verb before subject) happens with be and verbs of position or movement.
+
+#### Rule 3: Fronting with So / Such for emphasis
+- *So serious was the problem that the school closed.* / *Such was the demand that tickets sold out.*
+
+#### Rule 4: Fronted participle and adjective phrases
+- *Located in the north, the factory employs 500 people.* / *Also important is the cost.*
+
+#### Rule 5: Emphatic do
+- *Technology does make life easier.* / *The figures did improve slightly.*
+
+#### Rule 6: Use with care
+- Fronting is strong; one or two examples in an essay show range, more sounds unnatural.
+## tables
+| Pattern | Example |
+| --- | --- |
+| Place + verb + subject | *Opposite the park is the library.* |
+| Adjective + be + subject | *Equally important is the cost of training.* |
+| So + adj + be + subject + that | *So high were the rents that shops closed.* |
+| Such + be + noun + that | *Such was the noise that we left.* |
+| Participle phrase, main clause | *Built in 1920, the bridge needs repair.* |
+| Emphatic do | *Exercise does help.* |
+## examples
+- **Of greatest concern is** the rise in youth unemployment. (opinion)
+- **To the east of the river lies** a large industrial area. (maps)
+- **So rapid was the growth that** the city ran out of water. (cities)
+- **Equally significant is** the role of parents. (education)
+- **Situated near the coast**, the town relies on fishing. (maps)
+- Social media **does** have some benefits. (technology)
+- **Such was the demand that** extra flights were added. (travel)
+- **Particularly striking is** the fall in coal use. (charts)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| Next to the bank a café is. | Next to the bank **is a café**. | Inversion: is before a café. |
+| So high the prices were that … | So high **were the prices** that … | Inversion after so + adjective. |
+| Such the demand was that … | **Such was the demand** that … | Such + be + noun. |
+| Located near the sea, many tourists visit the town. | Located near the sea, **the town** attracts many tourists. | The participle must describe the subject. |
+| Technology does makes life easier. | Technology does **make** … | Base verb after does. |
+| Also important the cost is. | Also important **is the cost**. | Inversion after the fronted adjective. |
+## ielts
+#### Writing Task 1: maps
+- *To the north of the school is a new car park.* / *Where the factory once stood now stands a shopping centre.*
+
+#### Writing Task 2
+- *Of even greater importance is …*, *Equally important is …* help you link paragraphs and show advanced grammar.
+
+#### Tip
+- The examiner rewards structures used accurately and naturally, not rare ones forced in.
+## questions
+sc | At the centre of the village ___. | a mosque stands | *stands a mosque | standing a mosque | a mosque standing | Fronted place + inversion.
+sc | So severe ___ that many farms closed. | the drought was | *was the drought | the drought | drought was | So + adjective + be + subject.
+sc | ___ the demand that the factory hired 200 workers. | So was | *Such was | Such | So | Such + be + noun.
+sc | ___ in 1890, the library is the oldest in the region. | Building | *Built | To build | It built | Past participle phrase describing the subject.
+sc | Equally important ___. | the cost is | *is the cost | the cost | cost is it | Inversion after a fronted adjective.
+sc | Despite the criticism, the policy ___ reduce crime. | does reduced | *did | do | doing | Emphatic did + base verb.
+sc | Of particular concern ___ the number of homeless people. | are | *is | being | it is | Inversion: is + the number.
+we | {A:Opposite} the station {B:a} {C:large hotel} {D:is}. | B | Inversion: Opposite the station is a large hotel.
+we | {A:So} {B:loud} {C:the music was} that {D:nobody slept}. | C | So loud was the music.
+we | {A:Such} {B:the cost} {C:was} that {D:the plan stopped}. | B | Such was the cost.
+we | {A:Situated} {B:on a hill}, {C:tourists} {D:love the hotel}. | C | The subject must be the hotel: the hotel is loved by tourists.
+we | {A:Exercise} {B:does} {C:improves} {D:mood}. | C | does improve.
+we | {A:Equally} {B:important} {C:the location is} {D:for buyers}. | C | is the location.
+we | {A:Of} {B:greatest} {C:concern} {D:are the cost}. | D | is the cost.

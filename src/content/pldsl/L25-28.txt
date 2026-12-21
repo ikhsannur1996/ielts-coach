@@ -1,0 +1,496 @@
+=== L25
+## learn
+#### 🎯 The big idea
+At Band 8+, some answers are **implied, not stated**. Speakers **hedge** (*I suppose it was OK*), use **understatement** (*not exactly cheap* = expensive) or show feelings through **tone**. You must **infer** what they really mean.
+
+#### 🇮🇩 Penjelasan singkat
+Penutur sering tidak mengatakan pendapatnya secara langsung. 'It wasn't the best' berarti cukup buruk; 'I suppose it was fine' berarti tidak terlalu puas. Dengarkan nada suara dan kata pelunak (I suppose, sort of, not exactly) untuk menyimpulkan maksud sebenarnya.
+
+#### 🧩 Why it matters in the test
+- Parts 3 and 4 include attitude and opinion questions with no direct statement.
+- Options often include the literal meaning as a trap.
+
+#### 🪜 Step by step
+1. **Notice softeners**: *I suppose, sort of, not exactly, a bit*.
+2. **Interpret understatement**: *not ideal* = bad; *not bad at all* = good.
+3. **Listen to tone**: flat or hesitant vs enthusiastic.
+4. **Look for 'but'** after a polite comment: the real view follows.
+5. **Choose the option that matches the implied meaning**, not the literal words.
+
+#### 📋 Useful language and patterns
+| Said | Implied meaning |
+| --- | --- |
+| *It wasn't exactly cheap.* | It was expensive. |
+| *I suppose it was OK.* | Not very satisfied. |
+| *Not bad at all!* | Quite good. |
+| *I wouldn't say no.* | Yes, I'd like that. |
+| *Let's just say it could have gone better.* | It went badly. |
+| *It's an interesting choice.* | Possibly disapproving. |
+
+#### ⚡ Life hacks
+- **Hack:** 'not exactly' + positive word = negative meaning.
+- **Hack:** A long pause before 'yes' often means doubt.
+- **Hack:** 'I suppose' signals reluctant agreement.
+- **Hack:** Polite praise + 'but' = criticism.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Taking words literally | Infer from softeners and tone |
+| Missing understatement | Learn common patterns |
+| Choosing the option with same words | It's often the trap |
+| Ignoring tone | Listen to how, not only what |
+
+#### ✅ Quick checklist
+- I noticed softeners and understatement.
+- I listened to tone.
+- I chose the implied meaning.
+
+#### 🚀 Going further
+Watch a British comedy or interview and write down every understatement you hear with its real meaning.
+## model
+title: Two students discuss a placement
+text:
+Jake: So how was your work placement at the marketing firm?
+Priya: Well, let's just say it wasn't quite what I expected. The team was friendly enough, I suppose, but I spent most of my time making photocopies.
+Jake: Oh dear. And the manager?
+Priya: She was… an interesting person. Very particular about things.
+Jake: Would you go back?
+Priya: I wouldn't rule it out, if they offered me a proper role. The salary wasn't exactly generous, though.
+notes:
+- Implied: disappointed with tasks; manager difficult; pay low; might return only with a better role.
+## practice
+Q: How does Priya feel about her placement overall?
+O: very satisfied | *disappointed | angry
+T: Inference · overall attitude
+H: 'let's just say it wasn't quite what I expected'
+EV: [A]let's just say it wasn't quite what I expected. [K]… I spent most of my time making photocopies.
+K: A=understated disappointment ;; K=evidence
+C: Does she sound happy?
+TS: Implied attitude
+W: Her understatement and the photocopying show disappointment.
+M: She is not angry; she is polite and mild.
+F: **Disappointed**.
+TR: very satisfied || polite words, negative meaning
+WR: the opposite | | too strong
+Q: What does Priya imply about her manager?
+O: She was very kind. | *She was difficult to work with. | She was rarely there.
+T: Inference · polite criticism
+H: 'an interesting person' + pause + 'very particular'
+EV: [D]She was… [A]an interesting person. Very particular about things.
+K: D=hesitation ;; A=polite criticism
+C: Is 'interesting' praise here?
+TS: Polite criticism
+W: The pause and 'very particular' suggest she was difficult.
+M: 'Interesting' here is a polite way to avoid criticism.
+F: She was **difficult to work with**.
+TR: very kind || 'interesting' is polite criticism
+WR: not implied | | not mentioned
+Q: What does Priya say about the salary?
+O: It was high. | *It was low. | It was average.
+T: Inference · understatement
+H: not exactly generous = low
+EV: [A]The salary wasn't exactly generous, [K]though.
+K: A=understatement ;; K=contrast
+C: not exactly + positive = ?
+TS: Understatement
+W: 'Not exactly generous' means low.
+M: The literal word 'generous' is a trap.
+F: It was **low**.
+TR: high, from 'generous' || 'not exactly' reverses it
+WR: reversed meaning | | implies lower than average
+Q: Would Priya go back?
+O: definitely yes | definitely no | *possibly, if given a better role
+T: Inference · conditional willingness
+H: I wouldn't rule it out, if …
+EV: [A]I wouldn't rule it out, [K]if they offered me a proper role.
+K: A=possible ;; K=condition
+C: Is it a firm yes or a conditional maybe?
+TS: Hedged answers
+W: She might return only with a proper role.
+M: 'Wouldn't rule it out' = possible, not definite.
+F: **Possibly, if given a better role**.
+TR: definitely no || she leaves it open
+WR: too strong | too strong |
+Q: How does Priya describe the team?
+O: *acceptable but not outstanding | exceptional | unfriendly
+T: Inference · softener
+H: friendly enough, I suppose
+EV: [A]The team was friendly enough, I suppose, [X]but [K]I spent most of my time making photocopies.
+K: A=mild praise ;; X=but ;; K=real issue
+C: Is 'friendly enough, I suppose' enthusiastic?
+TS: Softeners
+W: 'enough' and 'I suppose' show mild, unenthusiastic approval.
+M: It is not strong praise or criticism.
+F: **Acceptable but not outstanding**.
+TR: exceptional || 'enough, I suppose' is mild
+WR: | too strong | she says friendly
+=== L26
+## learn
+#### 🎯 The big idea
+Native speakers at normal speed **drop sounds** (elision), **reduce** small words and **contract** forms. *Next day* → *nex day*; *going to* → *gonna*; *should have* → *shoulda*. Recognising these lets you catch answers you would otherwise miss.
+
+#### 🇮🇩 Penjelasan singkat
+Dalam bicara cepat, bunyi /t/ dan /d/ sering hilang di antara konsonan, kata kecil menjadi lemah, dan bentuk singkatan dipakai. 'Must be' terdengar 'mus be', 'I would have' terdengar 'I'd've'. Latih telinga dengan rekaman kecepatan normal.
+
+#### 🧩 Why it matters in the test
+- Parts 3 and 4 use natural speed.
+- Spelling answers correctly requires recognising the full word behind the reduction.
+
+#### 🪜 Step by step
+1. **Learn common elisions**: *t/d dropped between consonants* (*las_ night, han_bag*).
+2. **Learn contractions**: *would've, could've, shouldn't've*.
+3. **Learn reduced forms**: *gonna, wanna, kinda, lemme* (informal speakers).
+4. **Shadow** fast speech at 1.25× in the Listening hub.
+5. **Write the full form** in your answers.
+
+#### 📋 Useful language and patterns
+| Spoken | Full form |
+| --- | --- |
+| *nex week* | next week |
+| *I'd've gone* | I would have gone |
+| *wanna* | want to |
+| *gimme* | give me |
+| *mus be* | must be |
+| *firs time* | first time |
+
+#### ⚡ Life hacks
+- **Hack:** If an answer sounds like 'nex', check if 'next' fits the grammar.
+- **Hack:** 'should've' sounds like 'should of'; always write 'have'.
+- **Hack:** Listen at 1.25× for a week; 1× will feel slow.
+- **Hack:** Context completes missing sounds: trust grammar.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Writing what you hear literally (*should of*) | Write the full form |
+| Missing words in reductions | Learn the patterns |
+| Spelling with missing letters (*nex*) | Use full spelling |
+| Panic at fast speech | Focus on content words |
+
+#### ✅ Quick checklist
+- I know common elisions.
+- I write full forms.
+- I practise at 1.25× speed.
+
+#### 🚀 Going further
+Take 10 sentences from a TV show transcript and say them both slowly and in natural fast speech.
+## model
+title: Natural-speed conversation
+text:
+(Natural speech with reductions in brackets)
+Sam: I shoulda [should have] booked the tickets las [last] week. Now they're all gone.
+Lena: Yeah, you mus [must] be gutted. D'you [Do you] wanna [want to] try the nex [next] show?
+Sam: I'd've [I would have] gone, but it's on a Tuesday, an' [and] I've gotta [got to] work.
+Lena: Lemme [Let me] check if there's a matinee on the firs [first] Saturday.
+notes:
+- Elision: last, must, next, first. Contractions: should have, I would have. Reductions: wanna, gotta, lemme, d'you.
+## practice
+Q: Sam says 'I shoulda booked'. What is the full form?
+O: I should of booked | *I should have booked | I shall booked
+T: Fast speech · contraction
+H: shoulda / should've = should have
+EV: [A]I shoulda [K]booked the tickets
+K: A=reduced form ;; K=verb
+C: What grammar follows 'should' for the past?
+TS: Reduced modal perfect
+W: 'Shoulda' = should have.
+M: 'Should of' is a common spelling error.
+F: I **should have** booked.
+TR: should of || always 'have'
+WR: spelling error | | wrong grammar
+Q: 'las week' means:
+O: lass week | *last week | late week
+T: Fast speech · elision
+H: t dropped between consonants
+EV: [A]las [K]week
+K: A=elided t ;; K=next word starts with consonant
+C: What sound is dropped?
+TS: Elision
+W: The /t/ in 'last' is dropped before 'week'.
+M: Write the full word 'last'.
+F: **last** week
+TR: lass week || write the full form
+WR: wrong word | | wrong word
+Q: What does 'I'd've gone' mean?
+O: I had gone | *I would have gone | I did go
+T: Fast speech · double contraction
+H: I'd've = I would have
+EV: [A]I'd've gone, [X]but [K]it's on a Tuesday
+K: A=double contraction ;; X=but ;; K=reason
+C: Is it a real event or hypothetical?
+TS: Contractions
+W: I'd've = I would have (hypothetical).
+M: The 'but' shows it didn't happen.
+F: **I would have gone**.
+TR: I had gone || I'd can be had or would; 've after shows would
+WR: wrong meaning | | it didn't happen
+Q: Lena wants to check the ___ Saturday.
+O: firs | *first | fast
+T: Fast speech · spelling the full word
+H: firs + consonant = first
+EV: [K]a matinee on the [A]firs [K]Saturday
+K: K=context ;; A=elided t
+C: Which word fits grammatically?
+TS: Writing full forms
+W: The word is 'first'.
+M: Write the full spelling.
+F: the **first** Saturday
+TR: firs || incomplete spelling
+WR: incomplete spelling | | wrong word
+Q: Why can't Sam go on Tuesday?
+O: He's ill. | *He has to work. | The show is sold out.
+T: Fast speech · meaning
+H: I've gotta work = I have to work
+EV: [K]it's on a Tuesday, an' [A]I've gotta work.
+K: K=day ;; A=reason
+C: What does 'gotta' mean?
+TS: Reduced forms
+W: 'I've gotta work' = I have to work.
+M: The earlier show was sold out, not this one.
+F: He **has to work**.
+TR: sold out || that was the first show
+WR: not said | | that was the earlier show
+=== L27
+## learn
+#### 🎯 The big idea
+Band 8+ Part 4 lectures are **dense and technical**: specialist **definitions**, **examples**, and **digressions** (side comments). You must catch **definitions** quickly and **ignore digressions** that don't answer questions.
+
+#### 🇮🇩 Penjelasan singkat
+Kuliah tingkat tinggi memuat istilah teknis yang langsung didefinisikan (X, which refers to …), contoh, dan kadang penyimpangan topik (by the way, incidentally). Fokus pada definisi dan poin utama; abaikan cerita sampingan kecuali ada di soal.
+
+#### 🧩 Why it matters in the test
+- Part 4 topics may be science, history or psychology with specialist terms.
+- Definitions are often directly tested.
+
+#### 🪜 Step by step
+1. **Listen for definition signals**: *refers to, is known as, in other words, that is*.
+2. **Note term + short definition**.
+3. **Recognise digressions**: *incidentally, as an aside, by the way*.
+4. **Return** at *anyway, getting back to*.
+5. **Use headings** to stay oriented.
+
+#### 📋 Useful language and patterns
+| Signal | Function |
+| --- | --- |
+| *X refers to / is defined as* | definition |
+| *known as / termed* | naming |
+| *in other words / that is to say* | restatement |
+| *incidentally / as an aside* | digression starts |
+| *anyway / getting back to* | digression ends |
+
+#### ⚡ Life hacks
+- **Hack:** A technical word is almost always defined right after it.
+- **Hack:** 'In other words' gives the easier version -> the answer is often there.
+- **Hack:** Digressions rarely contain answers unless a question mentions them.
+- **Hack:** Spell technical words carefully; they're often given in the question.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Panic at unknown terms | Wait for the definition |
+| Writing digression details | Stick to the questions |
+| Missing 'in other words' | It's a paraphrase hint |
+| Losing place after a digression | Listen for 'anyway' |
+
+#### ✅ Quick checklist
+- I noted definitions.
+- I ignored irrelevant digressions.
+- I returned after 'anyway'.
+
+#### 🚀 Going further
+Listen to a university lecture (e.g. open courseware) for 10 minutes and list every term and definition you hear.
+## model
+title: A lecture on biomimicry
+text:
+Lecturer: Today's topic is biomimicry, which refers to designing products by copying solutions found in nature. A classic example is Velcro, invented after an engineer noticed how burrs stuck to his dog's fur. Another is the Shinkansen bullet train in Japan, whose nose was redesigned to resemble a kingfisher's beak. This reduced the loud boom when the train exited tunnels. Incidentally, the engineer who led that project was a keen birdwatcher, which I find rather charming. Anyway, getting back to the main point: biomimicry often leads to designs that are both more efficient and more sustainable. In other words, nature has already solved many of our engineering problems.
+notes:
+- Definition: biomimicry = designing by copying nature. Examples: Velcro (burrs), Shinkansen (kingfisher beak, less noise). Digression: birdwatcher. Main point: efficient + sustainable.
+## practice
+Q: How does the lecturer define biomimicry?
+O: studying animal behaviour | *designing products by copying nature | protecting endangered species
+T: Dense lectures · definition
+H: refers to = definition
+EV: [K]biomimicry, [X]which refers to [A]designing products by copying solutions found in nature.
+K: K=term ;; X=definition signal ;; A=definition
+C: What follows 'refers to'?
+TS: Definitions
+W: Biomimicry = designing products by copying nature.
+M: The other options are related but not the definition.
+F: **Designing products by copying nature**.
+TR: studying animal behaviour || related, but not the definition
+WR: not the definition | | not the definition
+Q: What inspired the Shinkansen redesign?
+O: a burr | *a kingfisher's beak | a dog's fur
+T: Dense lectures · example
+H: Match example to inspiration
+EV: [K]the Shinkansen bullet train in Japan, whose nose was redesigned to resemble [A]a kingfisher's beak.
+K: K=example ;; A=inspiration
+C: Which animal is linked to the train?
+TS: Examples
+W: A kingfisher's beak inspired the nose.
+M: Burrs and fur are from the Velcro example.
+F: A **kingfisher's beak**.
+TR: a burr || Velcro example
+WR: Velcro | | Velcro
+Q: What problem did the redesign solve?
+O: high fuel use | *a loud noise when leaving tunnels | slow speed
+T: Dense lectures · effect
+H: This reduced …
+EV: [A]This reduced the loud boom [K]when the train exited tunnels.
+K: A=effect ;; K=situation
+C: What did 'this' reduce?
+TS: Cause–effect
+W: It reduced the loud boom from tunnels.
+M: Fuel and speed are not mentioned.
+F: A **loud noise when exiting tunnels**.
+TR: slow speed || not mentioned
+WR: not mentioned | | not mentioned
+Q: Why does the lecturer mention that the engineer was a birdwatcher?
+O: to explain the main theory | *as a personal side comment | to criticise the design
+T: Dense lectures · digression
+H: Incidentally = aside
+EV: [X]Incidentally, [D]the engineer who led that project was a keen birdwatcher, which I find rather charming. [X]Anyway, getting back to the main point
+K: X=digression markers ;; D=side comment
+C: What does 'incidentally' signal?
+TS: Digressions
+W: It's a personal side comment, not the main point.
+M: 'Anyway, getting back to' confirms it was a digression.
+F: **As a personal side comment**.
+TR: explain the theory || it's an aside
+WR: it's an aside | | no criticism
+Q: What is the lecturer's main point?
+O: Velcro is the best invention. | *Copying nature can lead to efficient, sustainable design. | Engineers should study birds.
+T: Dense lectures · main idea
+H: main point + in other words
+EV: [X]getting back to the main point: [A]biomimicry often leads to designs that are both more efficient and more sustainable. [K]In other words, nature has already solved many of our engineering problems.
+K: X=return ;; A=main point ;; K=restatement
+C: What follows 'the main point'?
+TS: Main idea
+W: Biomimicry leads to efficient, sustainable designs.
+M: Velcro is an example; birds were a digression.
+F: **Copying nature → efficient, sustainable design**.
+TR: study birds || digression
+WR: just an example | | digression
+=== L28
+## learn
+#### 🎯 The big idea
+Band 8 questions ask **why** a speaker says something: **to illustrate, to contrast, to concede, to criticise, to emphasise, to clarify**. You must identify the **function** of a statement, not just its content.
+
+#### 🇮🇩 Penjelasan singkat
+Soal seperti 'Why does the speaker mention X?' menanyakan fungsi: untuk memberi contoh, membandingkan, mengakui kelemahan, mengkritik, atau menegaskan. Perhatikan kata sinyal di sekitar kalimat tersebut.
+
+#### 🧩 Why it matters in the test
+- 'Why does the lecturer mention …?' is common in Parts 3 and 4.
+- Options often all mention true facts; only one gives the right function.
+
+#### 🪜 Step by step
+1. **Locate the mention** in the recording.
+2. **Listen to the signal before it**: *for instance* (illustrate), *however* (contrast), *admittedly* (concede).
+3. **Ask: what does it do for the argument?**
+4. **Match function verbs** in options: illustrate, challenge, support, warn.
+5. **Eliminate** options that describe content but not purpose.
+
+#### 📋 Useful language and patterns
+| Function | Signals |
+| --- | --- |
+| Illustrate | *for instance, take … as an example* |
+| Contrast | *whereas, by contrast, unlike* |
+| Concede | *admittedly, granted, it's true that* |
+| Criticise | *the problem with … is, fails to* |
+| Emphasise | *what's crucial is, above all* |
+| Clarify | *what I mean is, to put it another way* |
+
+#### ⚡ Life hacks
+- **Hack:** Options starting with verbs (to show, to question) are function answers.
+- **Hack:** Examples usually support the previous claim.
+- **Hack:** 'Admittedly' → concession; expect 'but' after.
+- **Hack:** Criticism often uses 'fails to, overlooks, flawed'.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Choosing a true fact, not a purpose | Ask 'why mention it?' |
+| Missing a concession | Listen for 'admittedly' |
+| Confusing illustrate and emphasise | Example vs importance |
+| Ignoring signals | Use them to label function |
+
+#### ✅ Quick checklist
+- I located the statement.
+- I identified the signal.
+- I chose the function, not the content.
+
+#### 🚀 Going further
+In a TED talk, note each time the speaker gives an example, a concession or a criticism, and label it.
+## model
+title: A lecture on remote work productivity
+text:
+Lecturer: Many companies claim remote work boosts productivity. Take Company X, for instance, which reported a 13% rise in output after staff began working from home. Admittedly, that study only lasted nine months, so long-term effects are unclear. The problem with many similar studies, however, is that they rely on employees' own reports, which tend to be optimistic. What's crucial, then, is to measure actual output rather than feelings. By contrast, a 2023 study that tracked completed tasks found no significant difference.
+notes:
+- Company X = illustrate claim. Admittedly = concede limitation. The problem with = criticise. What's crucial = emphasise. By contrast = contrast with another study.
+## practice
+Q: Why does the lecturer mention Company X?
+O: to criticise remote work | *to give an example of the claim | to show results are long-term
+T: Speaker purpose · illustrate
+H: Take … for instance = example
+EV: [K]Many companies claim remote work boosts productivity. [X]Take Company X, for instance, [A]which reported a 13% rise in output
+K: K=claim ;; X=example signal ;; A=example
+C: What does the example support?
+TS: Purpose: illustrate
+W: Company X illustrates the claim that remote work boosts productivity.
+M: Its long-term effects are actually unclear.
+F: **To give an example of the claim**.
+TR: show long-term results || the study was short
+WR: it supports, not criticises | | the study was only nine months
+Q: Why does the lecturer say 'Admittedly, that study only lasted nine months'?
+O: to praise the study | *to acknowledge a limitation | to introduce a new example
+T: Speaker purpose · concede
+H: Admittedly = concession
+EV: [X]Admittedly, [A]that study only lasted nine months, [K]so long-term effects are unclear.
+K: X=concession ;; A=limitation ;; K=consequence
+C: Is this positive or a limitation?
+TS: Purpose: concede
+W: The lecturer acknowledges a weakness of the study.
+M: It is not praise or a new example.
+F: **To acknowledge a limitation**.
+TR: praise || a limitation
+WR: it's a weakness | | no new example
+Q: What is the lecturer's criticism of many similar studies?
+O: They are too long. | *They depend on employees' own opinions. | They measure only output.
+T: Speaker purpose · criticise
+H: The problem with … is
+EV: [X]The problem with many similar studies, however, is that [A]they rely on employees' own reports, which tend to be optimistic.
+K: X=criticism signal ;; A=criticism
+C: What follows 'the problem with'?
+TS: Purpose: criticise
+W: They rely on self-reports, which are optimistic.
+M: Measuring output is what the lecturer recommends.
+F: They **depend on employees' own opinions**.
+TR: measure only output || that's the recommendation
+WR: not said | | that's the recommendation
+Q: Why does the lecturer say 'What's crucial, then, is to measure actual output'?
+O: *to emphasise the most important method | to give an example | to describe Company X
+T: Speaker purpose · emphasise
+H: What's crucial = emphasis
+EV: [X]What's crucial, then, [A]is to measure actual output rather than feelings.
+K: X=emphasis signal ;; A=key point
+C: What does 'crucial' signal?
+TS: Purpose: emphasise
+W: It emphasises the most important point.
+M: It's not an example or a description of Company X.
+F: **To emphasise the most important method**.
+TR: to give an example || it's a recommendation
+WR: | not an example | not about Company X
+Q: Why does the lecturer mention the 2023 study?
+O: to support Company X's results | *to contrast with the claim of higher productivity | to show remote work is harmful
+T: Speaker purpose · contrast
+H: By contrast
+EV: [X]By contrast, [A]a 2023 study that tracked completed tasks found no significant difference.
+K: X=contrast signal ;; A=contrasting evidence
+C: Does it agree or disagree with the claim?
+TS: Purpose: contrast
+W: It contrasts with the claim of increased productivity.
+M: 'No difference' doesn't mean harmful.
+F: **To contrast with the productivity claim**.
+TR: harmful || no difference ≠ harmful
+WR: it disagrees | | 'no difference', not harmful

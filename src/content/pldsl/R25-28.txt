@@ -1,0 +1,484 @@
+=== R25
+## learn
+#### 🎯 The big idea
+Band 8 reading questions ask what the writer **implies** and **why** a paragraph or example is included. The answer is **not stated directly**; you must **infer** it from evidence, tone and structure, without adding your own assumptions.
+
+#### 🇮🇩 Penjelasan singkat
+Inferensi berarti menyimpulkan sesuatu yang tidak tertulis langsung tetapi didukung teks. Pertanyaan tentang tujuan ('Why does the writer mention X?') menanyakan fungsi: memberi contoh, menentang pendapat, atau menjelaskan penyebab. Jangan menambahkan pengetahuanmu sendiri.
+
+#### 🧩 Why it matters in the test
+- Multiple-choice and YNNG questions in Passage 3 often test inference.
+- Wrong options often go beyond the evidence.
+
+#### 🪜 Step by step
+1. **Locate** the relevant sentence(s).
+2. **Read the sentences before and after** for context.
+3. **Ask: what must be true** based on this text?
+4. **For purpose**: what does the example/paragraph do for the argument?
+5. **Reject options** that require extra assumptions.
+
+#### 📋 Useful language and patterns
+| Question stem | What it asks |
+| --- | --- |
+| *The writer suggests that …* | inference |
+| *What can be inferred …* | logical conclusion |
+| *Why does the writer mention X?* | function / purpose |
+| *The example of X is used to …* | illustrate, challenge, support |
+| *The writer's attitude is …* | tone |
+
+#### ⚡ Life hacks
+- **Hack:** A valid inference must be supported; if you need 'maybe', it's too far.
+- **Hack:** Purpose answers start with verbs: illustrate, question, support, contrast.
+- **Hack:** Look at the paragraph's first sentence to know what an example supports.
+- **Hack:** Extreme options rarely match inference questions.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Using general knowledge | Only the text counts |
+| Going beyond the evidence | Choose the minimal inference |
+| Choosing a true detail, not the purpose | Ask 'why is it here?' |
+| Ignoring tone words | Note evaluative adjectives |
+
+#### ✅ Quick checklist
+- My inference is supported by the text.
+- I identified the function of examples.
+- I avoided extreme options.
+
+#### 🚀 Going further
+For three opinion articles, write one sentence for each paragraph: 'This paragraph is here to …'.
+## model
+title: The Decline of Handwriting
+text:
+Schools in several countries have stopped teaching joined-up handwriting, arguing that typing is more useful. Yet research from Norway found that students who took notes by hand remembered more than those who typed. The researchers believe that the slower process forces the brain to summarise rather than copy. Curiously, many technology executives send their own children to schools where screens are limited. Perhaps the decision to abandon handwriting has been made too hastily.
+notes:
+- Norway research = evidence against stopping handwriting. Executives' children = ironic example suggesting experts value non-digital learning. Last sentence = writer's cautious view.
+## practice
+Q: What can be inferred about typing notes?
+O: It is always worse than handwriting. | *It may lead to more copying and less summarising. | It is banned in Norway.
+T: Inference · supported conclusion
+H: slower process forces summarising → typing (faster) allows copying
+EV: [A]the slower process forces the brain to summarise [D]rather than copy.
+K: A=handwriting effect ;; D=contrast implied for typing
+C: If handwriting forces summarising, what does faster typing allow?
+TS: Logical inference
+W: Faster typing may allow copying instead of summarising.
+M: 'Always worse' is too extreme; nothing is banned.
+F: Typing **may lead to more copying**.
+TR: always worse || too extreme
+WR: too extreme | | not stated
+Q: Why does the writer mention technology executives?
+O: to praise technology companies | *to suggest that even tech experts value limited screen use | to show executives prefer typing
+T: Purpose · ironic example
+H: Curiously = surprising contrast
+EV: [X]Curiously, [A]many technology executives send their own children to schools where screens are limited.
+K: X=surprise signal ;; A=example
+C: Why is this surprising?
+TS: Purpose of examples
+W: It suggests that even tech experts value limited screen use.
+M: It doesn't praise companies or say executives prefer typing.
+F: To suggest **tech experts value limited screen use**.
+TR: praise technology || it's ironic
+WR: no praise | | the opposite
+Q: What is the function of the Norway research?
+O: to describe Norwegian schools | *to provide evidence against abandoning handwriting | to show typing is faster
+T: Purpose · evidence
+H: Yet = contrast with the schools' decision
+EV: [D]Schools … have stopped teaching joined-up handwriting … [X]Yet [A]research from Norway found that students who took notes by hand remembered more
+K: D=decision ;; X=contrast ;; A=evidence
+C: What does the research challenge?
+TS: Evidence function
+W: It provides evidence against stopping handwriting.
+M: It's not about describing Norwegian schools.
+F: To provide **evidence against abandoning handwriting**.
+TR: describe Norway || it's evidence, not description
+WR: not the purpose | | not stated
+Q: What is the writer's view in the final sentence?
+O: Handwriting should be banned. | *The decision may have been made too quickly. | Typing is clearly better.
+T: Inference · cautious opinion
+H: Perhaps … too hastily
+EV: [A]Perhaps [K]the decision to abandon handwriting has been made too hastily.
+K: A=hedge ;; K=view
+C: Is the writer certain or cautious?
+TS: Writer's view
+W: The writer cautiously suggests the decision was hasty.
+M: The others contradict the writer's view.
+F: The decision **may have been made too quickly**.
+TR: typing is better || the opposite
+WR: the opposite | | the opposite
+Q: Which statement goes BEYOND the evidence?
+O: Handwriting may help memory. | Some schools have stopped teaching handwriting. | *All schools should return to handwriting immediately.
+T: Inference · over-inference
+H: 'All … immediately' is too strong
+EV: [K]Perhaps the decision … has been made too hastily.
+K: K=cautious view only
+C: Does the writer recommend action for all schools?
+TS: Avoiding over-inference
+W: The writer only suggests a hasty decision; no recommendation for all schools.
+M: The first two are supported.
+F: **All schools should return immediately** goes beyond the evidence.
+TR: 'Handwriting may help memory' || that is supported
+WR: supported | supported |
+=== R26
+## learn
+#### 🎯 The big idea
+Academic writers **hedge** to show their **degree of certainty**: *may, appear to, arguably, it is unlikely that, tends to*. In T/F/NG and YNNG, a change in certainty (**may** vs **will**) can make a statement **False/No**.
+
+#### 🇮🇩 Penjelasan singkat
+Penulis akademik jarang berkata pasti. Mereka memakai 'may' (mungkin), 'appear to' (tampaknya), 'arguably' (bisa dikatakan), 'it is unlikely that' (kecil kemungkinan). Jika pernyataan soal lebih pasti daripada teks, biasanya jawabannya False/No.
+
+#### 🧩 Why it matters in the test
+- Many Band 8 errors come from ignoring certainty.
+- Hedging also signals the writer's caution, which is tested in attitude questions.
+
+#### 🪜 Step by step
+1. **Underline certainty words** in the statement (*proves, will, always*).
+2. **Find the text's certainty words** (*suggests, may, sometimes*).
+3. **Compare**: stronger in statement → False/No.
+4. **Same level** → True/Yes.
+5. **No certainty info** → check if the claim itself is there.
+
+#### 📋 Useful language and patterns
+| Certainty level | Text words |
+| --- | --- |
+| Certain | *proves, demonstrates, clearly, will* |
+| Probable | *is likely to, probably, suggests* |
+| Possible | *may, might, could, appears to* |
+| Unlikely | *it is unlikely that, doubtful* |
+| Arguable | *arguably, it could be argued* |
+
+#### ⚡ Life hacks
+- **Hack:** 'suggests' ≠ 'proves'.
+- **Hack:** 'appear to' = the writer isn't certain.
+- **Hack:** 'tends to' = usually, not always.
+- **Hack:** 'arguably' = the writer's cautious opinion.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| 'suggests' = 'proves' | Different certainty |
+| Ignoring 'may' | Possibility only |
+| 'tends to' = 'always' | Usually |
+| Treating 'arguably' as fact | It's opinion |
+
+#### ✅ Quick checklist
+- I compared certainty levels.
+- I noticed hedges.
+- I chose False/No when the statement is stronger.
+
+#### 🚀 Going further
+Rewrite five scientific claims at three certainty levels (proves / suggests / may).
+## model
+title: Coffee and Longevity
+text:
+A large study of 400,000 adults suggests that moderate coffee drinkers may live slightly longer than non-drinkers. The effect appears to be strongest among people who drink three to four cups a day. However, the study was observational, so it cannot prove that coffee itself causes longer life. It is unlikely that coffee alone explains the difference; coffee drinkers tend to have higher incomes, which is also linked to better health. Arguably, the most useful conclusion is simply that moderate coffee drinking does not appear to be harmful.
+notes:
+- Hedges: suggests, may, appears to, cannot prove, it is unlikely, tend to, arguably, does not appear.
+## practice
+Q: The study proves that coffee causes longer life.
+O: True | *False | Not Given
+T: Hedging · prove vs suggest
+H: cannot prove
+EV: [A]the study was observational, so it cannot prove [K]that coffee itself causes longer life.
+K: A=explicit denial ;; K=claim
+C: Does the text say it proves?
+TS: Certainty contradiction
+W: The text says it cannot prove causation.
+M: 'Suggests' and 'cannot prove' contradict 'proves'.
+F: **False**: it cannot prove this.
+TR: True, from 'live longer' || suggests ≠ proves
+WR: contradicted | | the text addresses it
+Q: The effect seems strongest at three to four cups a day.
+O: *True | False | Not Given
+T: Hedging · same level
+H: appears to = seems
+EV: [A]The effect appears to be strongest [K]among people who drink three to four cups a day.
+K: A=hedge ;; K=detail
+C: Do 'seems' and 'appears' match?
+TS: Matching certainty
+W: Same certainty level and detail: True.
+M: Both are hedged.
+F: **True**.
+TR: False, because not certain || both hedged
+WR: | same certainty | it's stated
+Q: Coffee drinkers always earn more than non-drinkers.
+O: True | *False | Not Given
+T: Hedging · tend to vs always
+H: tend to ≠ always
+EV: [A]coffee drinkers tend to have higher incomes
+K: A=tendency
+C: 'tend to' or 'always'?
+TS: Frequency hedges
+W: 'tend to' means usually, which contradicts 'always'.
+M: A strength change makes it False.
+F: **False**: they **tend to**.
+TR: True || always ≠ tend to
+WR: contradicts 'always' | | stated
+Q: According to the writer, coffee is likely the only reason for the difference.
+O: True | *False | Not Given
+T: Hedging · unlikely
+H: it is unlikely that coffee alone explains
+EV: [A]It is unlikely that coffee alone explains the difference
+K: A=negative hedge
+C: Likely or unlikely?
+TS: Reversed certainty
+W: The writer says it is unlikely coffee alone explains it.
+M: The statement reverses the writer's view.
+F: **False**.
+TR: Not Given || the writer comments directly
+WR: reverses the view | | directly addressed
+Q: What does 'Arguably' show in the last sentence?
+O: certainty | *the writer's cautious opinion | a quotation from the study
+T: Hedging · arguably
+H: arguably = it could be argued
+EV: [A]Arguably, [K]the most useful conclusion is simply that moderate coffee drinking does not appear to be harmful.
+K: A=hedge ;; K=writer's view
+C: Is the writer certain?
+TS: Opinion hedges
+W: Arguably shows a cautious opinion.
+M: It is not a quotation or a certain fact.
+F: **The writer's cautious opinion**.
+TR: certainty || arguably = cautious
+WR: it's cautious | | not a quote
+=== R27
+## learn
+#### 🎯 The big idea
+C1–C2 texts use **dense academic prose**: **abstract nouns**, **long subjects** and **embedded clauses**. Sentences of 40+ words are common. You need to **unpack** them quickly: identify the core and the abstract nouns' underlying actions.
+
+#### 🇮🇩 Penjelasan singkat
+Teks tingkat lanjut memakai kata benda abstrak (implementation, reliance, emergence), subjek panjang, dan klausa bertingkat. Ubah kata benda abstrak menjadi kata kerja untuk memahaminya: 'the reliance on imports' = 'the country relies on imports'.
+
+#### 🧩 Why it matters in the test
+- Passage 3 is dense; reading slowly sentence by sentence wastes time.
+- Answers often hide in nominalised phrases.
+
+#### 🪜 Step by step
+1. **Find the main verb**; ignore embedded clauses first.
+2. **Convert abstract nouns to verbs**: *the emergence of X* = *X emerged*.
+3. **Identify agents**: who does the action in the nominalisation?
+4. **Re-read with embedded clauses** added back.
+5. **Paraphrase in simple English**.
+
+#### 📋 Useful language and patterns
+| Abstract noun | Underlying meaning |
+| --- | --- |
+| *the implementation of the policy* | the policy was implemented |
+| *a reliance on fossil fuels* | (they) rely on fossil fuels |
+| *the emergence of new markets* | new markets emerged |
+| *the persistence of inequality* | inequality continued |
+| *a reluctance to invest* | (they) were reluctant to invest |
+
+#### ⚡ Life hacks
+- **Hack:** '-tion, -ance, -ence, -ment' nouns usually hide a verb.
+- **Hack:** Long subject? Ask 'what is this sentence about?' before 'what happened?'.
+- **Hack:** Embedded clauses between commas can be skipped on first read.
+- **Hack:** Make a quick 3-word paraphrase in the margin.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Getting lost in long subjects | Find the main verb |
+| Missing the agent | Ask 'who does it?' |
+| Reading every clause equally | Core first |
+| Translating word by word | Paraphrase the idea |
+
+#### ✅ Quick checklist
+- I found the main verb.
+- I converted abstract nouns.
+- I can paraphrase the sentence simply.
+
+#### 🚀 Going further
+Take 5 sentences from an academic journal abstract and rewrite each using verbs instead of abstract nouns.
+## model
+title: Globalisation and Local Industries
+text:
+The rapid expansion of international trade during the late twentieth century, coupled with the deregulation of financial markets in many developed economies, led to an unprecedented reliance on imported goods. This dependence, which was initially welcomed as a source of cheaper consumer products, has since been blamed for the gradual erosion of local manufacturing. The persistence of regional unemployment in former industrial towns is frequently cited as evidence of this decline.
+notes:
+- Core: The rapid expansion … led to reliance. This dependence has been blamed for erosion. The persistence of unemployment is cited as evidence.
+## practice
+Q: What is the main verb of the first sentence?
+O: coupled | *led | imported
+T: Dense prose · main verb
+H: Skip the 'coupled with …' phrase
+EV: [K]The rapid expansion of international trade …, [D]coupled with the deregulation of financial markets in many developed economies, [A]led to [K]an unprecedented reliance on imported goods.
+K: K=core ;; D=added phrase ;; A=main verb
+C: Which verb has a tense and the main subject?
+TS: Main verb in long sentences
+W: 'Led' is the main verb.
+M: 'Coupled' is a participle; 'imported' is an adjective.
+F: Main verb: **led**.
+TR: coupled || participle phrase
+WR: participle | | adjective
+Q: 'an unprecedented reliance on imported goods' means:
+O: imports were banned | *countries depended on imports more than ever before | imports became cheaper
+T: Dense prose · nominalisation
+H: reliance = rely; unprecedented = never before
+EV: [A]an unprecedented reliance on [K]imported goods
+K: A=abstract noun ;; K=object
+C: Turn 'reliance' into a verb.
+TS: Unpacking nouns
+W: Countries relied on imports more than ever before.
+M: Cheaper goods is mentioned later as a welcomed effect.
+F: Countries **depended on imports more than ever**.
+TR: imports became cheaper || different idea
+WR: the opposite | | different point
+Q: What has the dependence on imports been blamed for?
+O: cheaper products | *the slow decline of local manufacturing | financial deregulation
+T: Dense prose · embedded clause
+H: Skip 'which was initially welcomed …'
+EV: [K]This dependence, [D]which was initially welcomed as a source of cheaper consumer products, [A]has since been blamed for the gradual erosion of local manufacturing.
+K: K=subject ;; D=embedded clause ;; A=main clause
+C: What is the main clause saying?
+TS: Embedded clauses
+W: It has been blamed for the gradual erosion (decline) of local manufacturing.
+M: Cheaper products were welcomed, not blamed.
+F: The **slow decline of local manufacturing**.
+TR: cheaper products || that was welcomed
+WR: that was welcomed | | that was a cause, not a result
+Q: 'The persistence of regional unemployment' means:
+O: unemployment ended | *unemployment continued in some regions | unemployment moved to cities
+T: Dense prose · abstract noun
+H: persistence = continued
+EV: [A]The persistence of [K]regional unemployment [K]in former industrial towns
+K: A=abstract noun ;; K=topic and place
+C: What does 'persist' mean?
+TS: Abstract nouns
+W: Unemployment continued in those regions.
+M: It did not end or move.
+F: Unemployment **continued in some regions**.
+TR: unemployment ended || the opposite
+WR: the opposite | | not stated
+Q: What is the persistence of unemployment used as?
+O: a cause of globalisation | *evidence of manufacturing decline | a solution
+T: Dense prose · function
+H: is cited as evidence
+EV: [K]The persistence of regional unemployment … [A]is frequently cited as evidence of this decline.
+K: K=subject ;; A=function
+C: What role does it play in the argument?
+TS: Function in argument
+W: It is cited as evidence of the decline.
+M: It's not a cause or solution.
+F: **Evidence of manufacturing decline**.
+TR: a cause || it's evidence
+WR: not a cause | | not a solution
+=== R28
+## learn
+#### 🎯 The big idea
+Academic passages mix **claims** (what someone argues), **evidence** (data, studies) and **opinion** (the writer's evaluation). Band 8 questions test whether you know **who claims what** and whether a view is **reported** or **the writer's own**.
+
+#### 🇮🇩 Penjelasan singkat
+Bedakan klaim (pendapat yang diajukan), bukti (data atau penelitian), dan opini penulis. Kata seperti 'X argues', 'according to Y' menunjukkan pendapat orang lain. Kata evaluatif seperti 'convincingly', 'flawed', 'I would argue' menunjukkan pendapat penulis.
+
+#### 🧩 Why it matters in the test
+- YNNG asks about the **writer's** views only.
+- Matching features asks which person made which claim.
+
+#### 🪜 Step by step
+1. **Mark reporting verbs**: *argues, claims, suggests, found, maintains*.
+2. **Mark evidence**: *a study found, data show, in 2020 …*.
+3. **Mark the writer's voice**: evaluative adjectives/adverbs, *I*, *we*, modal judgements.
+4. **For YNNG**: only the writer's voice counts.
+5. **For features**: match the claim to the right name.
+
+#### 📋 Useful language and patterns
+| Type | Signals |
+| --- | --- |
+| Reported claim | *X argues / claims / maintains that* |
+| Evidence | *a study found / data indicate / figures show* |
+| Writer's evaluation | *convincingly, unfortunately, this is flawed, rightly* |
+| Writer's position | *I would argue / it seems clear that* |
+| Distance | *allegedly, so-called, supposedly* |
+
+#### ⚡ Life hacks
+- **Hack:** 'so-called' and 'supposedly' show the writer doubts it.
+- **Hack:** 'found' = evidence; 'argues' = claim.
+- **Hack:** 'rightly argues' = writer agrees; 'claims' alone = neutral or doubtful.
+- **Hack:** YNNG = writer only; ignore reported views unless the writer evaluates them.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Reported claim treated as writer's view | Check the voice |
+| Missing evaluative adverbs | Underline them |
+| Confusing evidence and claim | found vs argues |
+| Ignoring distancing words | so-called = doubt |
+
+#### ✅ Quick checklist
+- I separated claims, evidence and opinion.
+- I identified the writer's evaluation.
+- I matched names correctly.
+
+#### 🚀 Going further
+In a science news article, colour-code claims (blue), evidence (green) and the journalist's opinion (red).
+## model
+title: The Benefits of Bilingualism
+text:
+Psychologist Ellen Bialystok has long argued that bilingual people have better executive control, the ability to switch attention between tasks. A 2004 study by her team found that bilingual adults performed faster on certain attention tests. However, later researchers, including Kenneth Paap, claim that these advantages disappear in larger samples. Paap rightly points out that many early studies were small. Nevertheless, the so-called 'bilingual advantage' in protecting against dementia remains, in my view, worth further investigation.
+notes:
+- Claims: Bialystok (better control), Paap (advantages disappear). Evidence: 2004 study (faster). Writer: 'rightly' (agrees with Paap's point), 'so-called' (doubtful), 'in my view … worth investigation'.
+## practice
+Q: Who claims that bilingual advantages disappear in larger studies?
+O: Bialystok | *Paap | the writer
+T: Claims · matching people
+H: claim + name
+EV: [K]later researchers, including Kenneth Paap, [A]claim that these advantages disappear in larger samples.
+K: K=name ;; A=claim
+C: Whose claim is this?
+TS: Matching claims
+W: Paap claims the advantages disappear.
+M: Bialystok argues the opposite.
+F: **Paap**.
+TR: the writer || reported claim
+WR: argues the opposite | | reported, not the writer's
+Q: What is the 2004 study an example of?
+O: a claim | *evidence | the writer's opinion
+T: Claims · evidence
+H: found = evidence
+EV: [A]A 2004 study by her team found [K]that bilingual adults performed faster
+K: A=evidence signal ;; K=finding
+C: Is 'found' a claim or evidence?
+TS: Evidence vs claim
+W: 'Found' reports a research result: evidence.
+M: 'Argued' would signal a claim.
+F: **Evidence**.
+TR: a claim || 'found' = evidence
+WR: 'found' signals evidence | | not the writer's voice
+Q: Does the writer agree that many early studies were small?
+O: *Yes | No | Not Given
+T: Claims · writer's evaluation
+H: rightly = writer agrees
+EV: [K]Paap [A]rightly [K]points out that many early studies were small.
+K: K=reported point ;; A=writer's evaluation
+C: What does 'rightly' show?
+TS: Evaluative adverbs
+W: 'Rightly' shows the writer agrees.
+M: Without 'rightly', it would be Not Given.
+F: **Yes**.
+TR: Not Given || 'rightly' gives the view
+WR: | 'rightly' = agreement | the writer evaluates it
+Q: What does 'so-called' suggest about the writer's attitude?
+O: complete belief | *some doubt about the term | anger
+T: Claims · distancing
+H: so-called = doubt
+EV: [A]the so-called 'bilingual advantage'
+K: A=distancing word
+C: Does 'so-called' show full acceptance?
+TS: Distancing language
+W: 'So-called' shows some doubt.
+M: It is not anger or full belief.
+F: **Some doubt about the term**.
+TR: complete belief || so-called = doubt
+WR: the opposite | | too strong
+Q: What is the writer's own view in the final sentence?
+O: The dementia link is proven. | *The dementia link deserves more research. | Bilingualism has no benefits.
+T: Claims · writer's position
+H: in my view … worth further investigation
+EV: [A]in my view, worth further investigation.
+K: A=writer's position
+C: Is the writer certain?
+TS: Writer's position
+W: The writer thinks it deserves more research.
+M: 'Proven' and 'no benefits' are too extreme.
+F: It **deserves more research**.
+TR: proven || too certain
+WR: too certain | | too extreme

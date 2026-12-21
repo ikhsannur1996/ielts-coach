@@ -1,0 +1,505 @@
+=== W9
+## learn
+#### 🎯 The big idea
+The **overview** is the most important sentence in Writing Task 1. It describes the **main features or biggest trends** without any numbers. Examiners say: no clear overview, no Band 6+ in Task Achievement.
+
+#### 🇮🇩 Penjelasan singkat
+Overview adalah ringkasan gambaran besar: apa yang paling naik, paling turun, paling besar, atau pola umum. Jangan menulis angka di overview. Letakkan setelah kalimat pembuka (introduction) atau di akhir, tetapi harus jelas terlihat.
+
+#### 🧩 Why it matters in the test
+- Task Achievement is 25% of your Task 1 score.
+- Band descriptors for 6 and 7 mention a **clear overview** directly.
+
+#### 🪜 Step by step
+1. **Look at the whole chart for 30 seconds** before writing anything.
+2. Ask: what is **highest/lowest**? What **rose/fell most**? Is there a **general pattern**?
+3. Choose **two main features**.
+4. Write them in **one or two sentences** with *Overall,* or *In general,*.
+5. **Remove all numbers** from the overview.
+
+#### 📋 Useful language and patterns
+| Purpose | Pattern |
+| --- | --- |
+| Start | *Overall, … / In general, … / It is clear that …* |
+| Biggest | *X was by far the most popular …* |
+| Trend | *… rose steadily, while … declined.* |
+| Contrast | *Whereas A increased, B remained stable.* |
+| Process | *The process consists of six stages, beginning with … and ending with …* |
+| Map | *The area became more urban, with …* |
+
+#### ⚡ Life hacks
+- **Hack:** Cover the numbers with your hand and describe what you see -> that is your overview.
+- **Hack:** Two features is enough; one sentence each.
+- **Hack:** Start the second paragraph with 'Overall,' so the examiner finds it instantly.
+- **Hack:** A process has a start and end; a map has 'more developed / fewer trees'.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Numbers in the overview | Keep only general words |
+| No overview at all | Always write *Overall, …* |
+| Overview describes one small detail | Choose the biggest features |
+| Putting opinions or reasons | Describe only what the chart shows |
+
+#### ✅ Quick checklist
+- My overview begins with *Overall*.
+- It has two main features.
+- It contains no numbers.
+
+#### 🚀 Going further
+Look at any chart in a news article and write a one-sentence overview in 60 seconds. Daily practice makes it quick in the exam.
+## model
+title: Overview: Transport Use in a City, 2000–2020
+text:
+The line graph shows the percentage of commuters in a European city who travelled to work by car, bus, bicycle and train between 2000 and 2020.
+Overall, car use fell considerably over the period, while cycling became much more popular. Train travel remained the most stable of the four methods.
+In 2000, around 60% of commuters drove to work, but this figure dropped steadily to about 35% by 2020. In contrast, the proportion who cycled rose from just 5% to 25%.
+notes:
+- Overview = 'Overall, …' with two features and no numbers.
+- Numbers appear only in the body paragraph.
+## task
+Look at this data and write an introduction and an overview (40–60 words): The bar chart shows the number of visitors (in millions) to three museums in a city in 2010 and 2020. Science Museum: 2.1 → 3.4. History Museum: 3.0 → 2.6. Art Gallery: 1.2 → 1.3.
+## practice
+Q: Which is the best overview sentence?
+O: In 2010, the History Museum had 3 million visitors. | *Overall, the Science Museum grew strongly, while the History Museum lost visitors. | The Art Gallery is a nice place to visit.
+T: Overview · choose features
+H: Overview = general trend, no numbers
+EV: [A]Overall, [K]the Science Museum grew strongly, [X]while [K]the History Museum lost visitors.
+K: A=Overall ;; K=two main trends ;; X=while contrasts them
+C: Which sentence describes the big picture?
+TS: Main trends, no data
+W: It names the two biggest changes without numbers.
+M: The first is a detail with a number; the third is opinion.
+F: **Overall, the Science Museum grew strongly, while the History Museum lost visitors.**
+TR: In 2010 … 3 million || that is a body detail
+WR: a detail with a number is not an overview | | opinions are not allowed
+Q: What is wrong with this overview? 'Overall, car use fell from 60% to 35%.'
+O: It uses 'Overall'. | *It contains numbers. | It is too general.
+T: Overview · no numbers
+H: Numbers belong in the body paragraphs
+EV: [A]Overall, car use fell [D]from 60% to 35%.
+K: A=good start ;; D=numbers should be removed
+C: What should an overview never contain?
+TS: Overview rule
+W: An overview should not contain specific figures.
+M: Fix: 'Overall, car use fell considerably.'
+F: Overall, car use **fell considerably**.
+TR: It is too general || general is good in an overview
+WR: Overall is the right start | | general is exactly what an overview should be
+Q: Choose the best word: 'Train travel remained the most ___ of the four methods.'
+O: *stable | stably | stability
+T: Overview language · word form
+H: 'the most + adjective'
+EV: [K]Train travel remained [A]the most stable [K]of the four methods.
+K: K=remained ;; A=most + adjective
+C: What word type follows 'the most' before 'of'?
+TS: Superlative adjective
+W: After 'remained the most', an adjective is needed: stable.
+M: Stably is an adverb; stability is a noun.
+F: The most **stable**.
+TR: stably || remain + adjective
+WR: | adverb cannot follow 'the most' here | noun does not fit
+Q: For a process diagram, which overview is best?
+O: First, the beans are picked. | *Overall, there are eight stages, from picking the beans to packing the coffee. | Coffee is very popular around the world.
+T: Overview · process
+H: Process overview = number of stages + start + end
+EV: [A]Overall, there are eight stages, [K]from picking the beans to packing the coffee.
+K: A=number of stages ;; K=first and last stage
+C: What summarises a whole process?
+TS: Process overview
+W: It gives the number of stages and the start and end points.
+M: The first option is step one; the third is general knowledge.
+F: **Overall, there are eight stages, from picking to packing.**
+TR: First, the beans are picked || that is stage 1, a detail
+WR: this is only the first step | | general knowledge is not from the diagram
+Q: Where should the overview usually go?
+O: at the very end after a conclusion with an opinion | *straight after the introduction, or as a short final paragraph | in the middle of a body paragraph
+T: Overview · position
+H: Easy to find = clear overview
+EV: [A]The line graph shows … [K]Overall, car use fell considerably …
+K: A=introduction ;; K=overview straight after
+C: Where can the examiner find it quickly?
+TS: Organisation
+W: Put it after the introduction or as a separate short paragraph at the end.
+M: Hiding it inside a body paragraph makes it unclear. Task 1 has no opinion.
+F: Put the overview **after the introduction** (or at the end, without opinion).
+TR: at the end with an opinion || Task 1 has no opinion
+WR: Task 1 never needs an opinion | | the examiner may miss it there
+=== W10
+## learn
+#### 🎯 The big idea
+Task 1 asks you to **make comparisons where relevant**. Good comparisons join two data points in one sentence with **comparatives, superlatives, whereas, while, compared with** and **twice as … as**.
+
+#### 🇮🇩 Penjelasan singkat
+Jangan hanya menyebut angka satu per satu. Bandingkan: A lebih tinggi dari B, A dua kali lipat B, A naik sementara B turun. Gunakan whereas/while untuk kontras, dan compared with untuk membandingkan.
+
+#### 🧩 Why it matters in the test
+- Listing numbers without comparison keeps you around Band 5.
+- Comparison structures also raise your **Grammatical Range** score.
+
+#### 🪜 Step by step
+1. **Group** similar data (the highest two, the lowest two).
+2. Pick a **comparison structure** for each group.
+3. **Support** with figures in brackets or after a comma.
+4. **Vary** the structures across the paragraph.
+
+#### 📋 Useful language and patterns
+| Structure | Example |
+| --- | --- |
+| *-er than / more … than* | *Spending on food was higher than on rent.* |
+| *the most / the -est* | *Japan had the highest rate.* |
+| *whereas / while* | *Men preferred football, whereas women chose tennis.* |
+| *compared with* | *Compared with 2010, sales doubled.* |
+| *twice / three times as … as* | *Rice exports were twice as high as wheat exports.* |
+| *slightly / considerably / far* | *considerably more expensive* |
+
+#### ⚡ Life hacks
+- **Hack:** Every body sentence should compare two things -> no 'lonely numbers'.
+- **Hack:** Modify comparatives with *slightly, considerably, far* for precision.
+- **Hack:** Use 'the figure for X' to avoid repeating nouns.
+- **Hack:** 'Twice as many' for countable, 'twice as much' for uncountable.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *more higher* | *higher* |
+| *than* after *compared with* | *Compared with X, Y …* |
+| *whereas* with no contrast | Use only for opposite trends |
+| *two times higher than* (unclear) | *twice as high as* |
+
+#### ✅ Quick checklist
+- Each body sentence compares at least two items.
+- I used whereas/while and a comparative.
+- Numbers support each comparison.
+
+#### 🚀 Going further
+Take a simple table and write five sentences using five different comparison structures. Check every comparative for 'more + -er' errors.
+## model
+title: Comparing Household Spending, 2020
+text:
+Families in Country A spent considerably more on housing than those in Country B (35% compared with 22%). Whereas food accounted for almost a third of spending in Country B, it made up only 15% in Country A.
+Spending on transport was similar in both countries, at around 12%. However, Country B families spent twice as much on education as families in Country A (10% and 5% respectively).
+notes:
+- Each sentence compares two countries.
+- Variety: considerably more than, whereas, similar, twice as much as, respectively.
+## task
+Write a body paragraph (60–80 words) comparing this data. Coffee sales per week: Café X 400 cups, Café Y 200 cups, Café Z 380 cups. Tea sales per week: Café X 100, Café Y 250, Café Z 120.
+## practice
+Q: Choose the correct sentence.
+O: Sales in Café X were more higher than in Café Y. | *Sales in Café X were much higher than in Café Y. | Sales in Café X were most high than Café Y.
+T: Comparison · comparative form
+H: 'much + -er than', never 'more + -er'
+EV: [K]Sales in Café X were [A]much higher [K]than in Café Y.
+K: K=two items ;; A=much + comparative
+C: How do we strengthen 'higher'?
+TS: Modifying comparatives
+W: 'Much higher than' is correct.
+M: 'more higher' uses two comparatives; 'most high than' mixes structures.
+F: Sales were **much higher than** in Café Y.
+TR: more higher || higher already means 'more high'
+WR: double comparative | | wrong form
+Q: Café X sold 400 cups and Café Y sold 200. Which is correct?
+O: *Café X sold twice as many cups as Café Y. | Café X sold twice as much cups as Café Y. | Café X sold two times more higher than Café Y.
+T: Comparison · twice as many as
+H: cups = countable -> many
+EV: [K]Café X sold [A]twice as many cups [K]as Café Y.
+K: K=Café X / Café Y ;; A=twice as many (countable)
+C: Are cups countable?
+TS: Multiples
+W: Cups are countable, so 'twice as many … as'.
+M: Much is for uncountable nouns.
+F: Café X sold **twice as many cups as** Café Y.
+TR: twice as much || much = uncountable
+WR: | cups are countable | grammar is broken
+Q: Join with a contrast: 'Coffee was popular in Café X. Tea was popular in Café Y.'
+O: *Coffee was popular in Café X, whereas tea was popular in Café Y. | Coffee was popular in Café X, because tea was popular in Café Y. | Coffee was popular in Café X, so tea was popular in Café Y.
+T: Comparison · whereas
+H: Two opposite facts -> whereas / while
+EV: [K]Coffee was popular in Café X, [X]whereas [K]tea was popular in Café Y.
+K: K=two facts ;; X=whereas = contrast
+C: Is the relationship cause or contrast?
+TS: Contrast linker
+W: These are contrasting facts, so whereas fits.
+M: Because and so show cause, which is not true here.
+F: Coffee …, **whereas** tea …
+TR: because || there is no cause here
+WR: | there is no cause | there is no result
+Q: Choose the correct pattern.
+O: Compared with 2010, than sales rose. | *Compared with 2010, sales rose sharply in 2020. | Compared than 2010, sales rose.
+T: Comparison · compared with
+H: Compared with X, + clause (no 'than')
+EV: [A]Compared with 2010, [K]sales rose sharply in 2020.
+K: A=Compared with + noun ;; K=main clause
+C: Does 'compared with' need 'than'?
+TS: Compared with
+W: 'Compared with 2010,' is followed by a normal clause.
+M: Never use 'than' with 'compared with'.
+F: **Compared with 2010,** sales rose sharply.
+TR: Compared than || with, not than
+WR: than is not needed | | wrong preposition
+Q: Café X: 400 coffees; Café Z: 380. Which is the most accurate?
+O: Café X sold far more coffee than Café Z. | *Café X sold slightly more coffee than Café Z. | Café X sold twice as much coffee as Café Z.
+T: Comparison · precision
+H: 400 vs 380 = small difference -> slightly
+EV: [K]Café X 400, Café Z 380 -> [A]slightly more
+K: K=data ;; A=small difference = slightly
+C: Is the gap large or small?
+TS: Accurate modifiers
+W: 20 cups is a small difference, so slightly.
+M: Far more and twice exaggerate the data.
+F: Café X sold **slightly more** coffee than Café Z.
+TR: far more || 20 cups is small
+WR: the difference is small | | 400 is not twice 380
+=== W11
+## learn
+#### 🎯 The big idea
+Line graphs and changes over time need **trend language**. There are two key patterns: **verb + adverb** (*rose sharply*) and **adjective + noun** (*a sharp rise*). Using both gives variety and raises your Lexical Resource score.
+
+#### 🇮🇩 Penjelasan singkat
+Untuk menggambarkan perubahan, gunakan dua pola: kata kerja + kata keterangan (increased gradually) atau kata sifat + kata benda (a gradual increase). Perhatikan bentuk lampau karena data biasanya dari masa lalu.
+
+#### 🧩 Why it matters in the test
+- Almost every line graph and many bar charts show change over time.
+- Repeating 'increased' ten times keeps Lexical Resource low.
+
+#### 🪜 Step by step
+1. Identify the **direction**: up, down, stable, fluctuating, peak, lowest point.
+2. Identify the **speed or size**: sharp, steady, slight, dramatic.
+3. Choose a pattern: verb + adverb **or** *there was* + adjective + noun.
+4. Add **time and figures**: *from 20% in 2000 to 45% in 2010*.
+5. Use the **right tense**: past for past dates; *is expected to* for predictions.
+
+#### 📋 Useful language and patterns
+| Verb + adverb | Adjective + noun |
+| --- | --- |
+| *rose sharply* | *a sharp rise* |
+| *increased steadily* | *a steady increase* |
+| *fell slightly* | *a slight fall* |
+| *declined dramatically* | *a dramatic decline* |
+| *fluctuated* | *a fluctuation* |
+| *peaked at 50%* | *a peak of 50%* |
+| *remained stable / levelled off* | *a period of stability* |
+
+#### ⚡ Life hacks
+- **Hack:** One sentence verb + adverb, the next adjective + noun -> instant variety.
+- **Hack:** 'rise' (no object) vs 'raise' (needs an object): prices rose, the government raised taxes.
+- **Hack:** Prepositions: rose **to** 50% (the end point), rose **by** 10% (the amount), **from** … **to**.
+- **Hack:** Future data -> *is predicted / projected to rise*.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *raised sharply* (no object) | *rose sharply* |
+| *a sharply rise* | *a sharp rise* |
+| *increased of 10%* | *increased by 10%* |
+| *risen* in past simple | *rose* |
+
+#### ✅ Quick checklist
+- I used both patterns at least twice.
+- Prepositions *to / by / from* are correct.
+- Tenses match the dates.
+
+#### 🚀 Going further
+Draw three simple lines (up, down, wave) and write two sentences for each, one with each pattern.
+## model
+title: Online Shopping, 2005–2025
+text:
+The percentage of adults who shopped online rose steadily from 20% in 2005 to 45% in 2015. There was then a sharp increase over the next five years, and the figure peaked at 80% in 2020. Since then, it has levelled off, and it is predicted to remain stable at around 78% in 2025.
+In contrast, shopping in high-street stores declined gradually throughout the period, with a dramatic fall of 15 percentage points between 2019 and 2020.
+notes:
+- Verb + adverb: rose steadily, declined gradually.
+- Adjective + noun: a sharp increase, a dramatic fall.
+## task
+Write a short paragraph (60–80 words) describing this trend. Cinema tickets sold (millions): 2000 – 50, 2005 – 55, 2010 – 70, 2015 – 72, 2020 – 20, 2024 – 45.
+## practice
+Q: Choose the correct sentence.
+O: Prices raised sharply in 2010. | *Prices rose sharply in 2010. | Prices risen sharply in 2010.
+T: Trends · rise vs raise
+H: rise = no object; past = rose
+EV: [K]Prices [A]rose [K]sharply in 2010.
+K: K=subject + time ;; A=rose (past of rise)
+C: Do prices raise something, or simply go up?
+TS: Intransitive verb
+W: Prices go up by themselves: rose.
+M: Raise needs an object; risen is the past participle.
+F: Prices **rose** sharply.
+TR: raised || raise needs an object
+WR: raise needs an object | | risen needs has/had
+Q: Change to adjective + noun: 'Sales fell slightly.'
+O: There was a slightly fall in sales. | *There was a slight fall in sales. | There was a slight fell in sales.
+T: Trends · adjective + noun
+H: adjective (slight) + noun (fall)
+EV: [K]There was [A]a slight fall [K]in sales.
+K: K=There was ;; A=adjective + noun
+C: What word type goes before a noun?
+TS: Pattern switch
+W: Before the noun 'fall', use the adjective 'slight'.
+M: Slightly is an adverb; fell is a verb.
+F: There was **a slight fall** in sales.
+TR: a slightly fall || adjective before noun
+WR: adverb cannot describe a noun | | fell is a verb
+Q: The figure went from 40% to 50%. Which is correct?
+O: *The figure increased by 10 percentage points to 50%. | The figure increased of 10 to 50%. | The figure increased at 10% by 50%.
+T: Trends · prepositions
+H: by = amount of change; to = end point
+EV: [K]The figure increased [A]by 10 percentage points [P]to 50%.
+K: K=increased ;; A=by = amount ;; P=to = end point
+C: Which preposition shows the amount? The end?
+TS: by / to / from
+W: By shows the amount; to shows the final level.
+M: 'increased of' is incorrect.
+F: increased **by** 10 points **to** 50%.
+TR: increased of || by for the amount
+WR: | 'of' is wrong after increased | prepositions are reversed
+Q: Which word describes the highest point on a graph?
+O: levelled off | *peaked | fluctuated
+T: Trends · vocabulary
+H: Peak = top point
+EV: [A]the figure peaked at 80% [K]in 2020.
+K: A=peaked at = highest point ;; K=time
+C: What do we call the top of a mountain?
+TS: Trend vocabulary
+W: Peaked means reached the highest point.
+M: Levelled off = stopped changing; fluctuated = went up and down.
+F: It **peaked at** 80%.
+TR: levelled off || that means stayed level
+WR: levelled off means stopped changing | | fluctuated means up and down
+Q: The graph shows predictions for 2030. Which is best?
+O: Sales rose to 90% in 2030. | *Sales are projected to rise to 90% by 2030. | Sales have risen to 90% in 2030.
+T: Trends · future data
+H: Future -> is projected / predicted / expected to
+EV: [K]Sales [A]are projected to rise [K]to 90% by 2030.
+K: K=future year ;; A=projected to rise
+C: Has 2030 happened yet?
+TS: Future forms
+W: 2030 is in the future, so use 'is projected to'.
+M: Past and present perfect describe completed events.
+F: Sales **are projected to rise** by 2030.
+TR: Sales rose || 2030 is future
+WR: past tense for a future date | | present perfect is for finished change
+=== W12
+## learn
+#### 🎯 The big idea
+A Band 7 Task 2 essay has a **simple, clear structure**: introduction, two body paragraphs, conclusion. Spending **5 minutes planning** makes the essay coherent and saves time overall.
+
+#### 🇮🇩 Penjelasan singkat
+Struktur standar: pendahuluan (parafrase soal + posisi), dua paragraf isi (masing-masing satu ide utama), kesimpulan (ringkas posisi). Rencanakan 5 menit dulu: tentukan jenis soal, posisi, dua ide, dan contoh.
+
+#### 🧩 Why it matters in the test
+- Coherence and Cohesion is 25% of your score; structure is its foundation.
+- Planning reduces off-topic writing, which damages Task Response.
+
+#### 🪜 Step by step
+1. **Read the question twice**; underline the topic and the task (*agree?*, *discuss both*, *causes and solutions*).
+2. **Decide your position** in one sentence.
+3. **Write two main ideas**, one per body paragraph.
+4. **Add an example or explanation** for each.
+5. Write: **Intro (40–50 words) · Body 1 (90–110) · Body 2 (90–110) · Conclusion (30–40)**.
+
+#### 📋 Useful language and patterns
+| Part | Pattern |
+| --- | --- |
+| Paraphrase | *It is often argued that …* |
+| Position | *I strongly believe that … because …* |
+| Body opener | *The main reason why … is that …* |
+| Second body | *Another important factor is …* |
+| Conclusion | *In conclusion, although …, I believe …* |
+
+#### ⚡ Life hacks
+- **Hack:** Intro = paraphrase + position + (optional) outline -> two sentences only.
+- **Hack:** First sentence of each body paragraph = its main idea.
+- **Hack:** Conclusion: no new ideas, just restate your position.
+- **Hack:** Aim for 270–290 words; more words do not mean more marks.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Copying the question | Paraphrase it |
+| No clear position | State it in the intro and conclusion |
+| Many ideas, none developed | Two ideas, well explained |
+| New idea in the conclusion | Only summarise |
+
+#### ✅ Quick checklist
+- I planned for 5 minutes.
+- My position is clear in the intro.
+- Each body paragraph has one main idea.
+
+#### 🚀 Going further
+Practise only plans: take five past questions and plan each in five minutes. Planning speed is a skill on its own.
+## model
+title: Essay Plan and Introduction
+text:
+Question: Some people think that children should start school at the age of four. Others say seven is better. Discuss both views and give your opinion.
+Plan: Position = seven is better for most children. Body 1 = advantages of starting at four (early literacy, working parents). Body 2 = why seven is better (play-based learning, emotional readiness, Finland example).
+Introduction: There is ongoing debate about the ideal age for children to begin formal education. While some argue that starting at four gives children an early advantage, I believe that most children benefit more from beginning school at seven.
+notes:
+- Intro = paraphrase + position (two sentences).
+- Plan = position + two body ideas + examples.
+## task
+Plan an essay (position + two body ideas + one example each), then write the introduction for: 'Many people believe that university education should be free for everyone. To what extent do you agree or disagree?'
+## practice
+Q: Which is the best paraphrase of 'Some people think that cities should ban cars from the centre'?
+O: Some people think that cities should ban cars from the centre. | *It is sometimes argued that vehicles should not be allowed in city centres. | Cars are very bad and cities are polluted.
+T: Essay structure · paraphrase
+H: Same meaning, different words
+EV: [A]It is sometimes argued that [K]vehicles should not be allowed in city centres.
+K: A=Some people think -> It is sometimes argued ;; K=ban cars -> not allowed
+C: Which keeps the meaning but changes the words?
+TS: Paraphrasing
+W: It keeps the meaning with new words and structure.
+M: The first copies; the third changes the meaning into an opinion.
+F: **It is sometimes argued that vehicles should not be allowed in city centres.**
+TR: copying is safer || copied words are not counted
+WR: this is copied | | this changes the meaning
+Q: What should the introduction include?
+O: three examples and statistics | *a paraphrase of the question and your position | a summary of both body paragraphs in detail
+T: Essay structure · introduction
+H: Intro = paraphrase + position
+EV: [K]There is ongoing debate … [A]I believe that most children benefit more from beginning school at seven.
+K: K=paraphrase ;; A=position
+C: What two things does the model intro do?
+TS: Introduction content
+W: Paraphrase plus a clear position.
+M: Examples belong in body paragraphs.
+F: Intro = **paraphrase + position**.
+TR: a detailed summary || keep the intro short
+WR: examples go in body paragraphs | | too long for an introduction
+Q: How many main ideas should each body paragraph have?
+O: *one, well developed | three short ones | as many as possible
+T: Essay structure · body paragraphs
+H: One main idea, explained and supported
+EV: [A]Body 1 = advantages of starting at four. [A]Body 2 = why seven is better.
+K: A=one idea per paragraph
+C: What gets better marks: depth or a list?
+TS: Development
+W: One developed idea per paragraph scores higher.
+M: Lists of ideas without explanation lower Task Response.
+F: **One** main idea per body paragraph.
+TR: as many as possible || depth beats quantity
+WR: | ideas will be underdeveloped | quantity lowers coherence
+Q: Which conclusion is best?
+O: In conclusion, another reason is that teachers need training. | *In conclusion, although early schooling has benefits, I believe seven is a better age for most children. | In conclusion, this is a very interesting topic.
+T: Essay structure · conclusion
+H: Conclusion = restate position, no new ideas
+EV: [A]In conclusion, [D]although early schooling has benefits, [K]I believe seven is a better age.
+K: A=signal ;; D=other view ;; K=restated position
+C: What should a conclusion repeat?
+TS: Conclusion content
+W: It summarises both views and restates the opinion.
+M: The first adds a new idea; the third has no position.
+F: **In conclusion, although …, I believe …**
+TR: another reason || no new ideas
+WR: new ideas do not belong in the conclusion | | no position is stated
+Q: About how long should you spend planning?
+O: no time; start writing at once | *about 5 minutes | about 15 minutes
+T: Essay structure · time
+H: 40 minutes total: 5 plan, 30 write, 5 check
+EV: [A]Plan: Position = … Body 1 = … Body 2 = …
+K: A=a quick plan
+C: How is 40 minutes best divided?
+TS: Time management
+W: About 5 minutes of planning leaves time to write and check.
+M: No plan leads to poor organisation; 15 minutes leaves too little writing time.
+F: Plan for about **5 minutes**.
+TR: start at once || planning saves time
+WR: no plan hurts coherence | | too little time to write

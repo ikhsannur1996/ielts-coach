@@ -1,0 +1,571 @@
+=== R33
+## learn
+#### 🎯 The big idea
+**List selection** asks you to choose **TWO or THREE** correct options from a list of five to seven (*Which TWO of the following…?*). Each correct letter scores one mark. The options are usually all **mentioned** in the passage, but only some **answer the question**.
+
+#### 🇮🇩 Penjelasan singkat
+Soal ini meminta kamu memilih dua atau tiga jawaban dari lima sampai tujuh pilihan. Hampir semua pilihan muncul di teks, jadi jangan memilih hanya karena kata itu ada. Pastikan pilihan itu benar-benar menjawab pertanyaan, misalnya "alasan", "keuntungan", atau "masalah".
+
+#### 🧩 Why it matters in the test
+- Usually 2–3 marks in one block; letters can be written **in any order**.
+- Answers are often in **one or two paragraphs** close together.
+- The question word (*reasons, benefits, criticisms*) is the key filter.
+
+#### 🪜 Step by step
+1. Underline the **question focus**: e.g. *TWO disadvantages*.
+2. Read the options and mark their **key words**.
+3. Scan for the section that discusses the focus.
+4. For each option ask: **stated? and does it match the focus?**
+5. Choose exactly the number asked: never more.
+
+#### 📋 Useful language and patterns
+| Question focus | Signals in the passage |
+| --- | --- |
+| reasons | *because, due to, led to, as a result of* |
+| advantages | *benefit, helps, makes it easier, improves* |
+| problems | *however, drawback, difficulty, a concern is* |
+| what the writer recommends | *should, it would be better, the best approach* |
+
+#### ⚡ Life hacks
+- **Hack:** An option that is **true but answers a different question** is the classic trap.
+- **Hack:** Options with **absolute words** (*always, all, never*) are often wrong unless the text is equally strong.
+- **Hack:** If you're sure of one answer, the second is often **nearby** in the text.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Choosing options that are only mentioned | Check they match the focus |
+| Choosing three when asked for two | Count before you write |
+| Reading the whole passage again | Locate the relevant section first |
+
+#### ✅ Quick checklist
+- I underlined the focus word.
+- Each answer is stated and fits the focus.
+- I chose exactly the number required.
+
+#### 🚀 Going further
+For each wrong option in practice, write one line: 'mentioned but about ___, not ___'. This trains you to see the trap.
+## model
+title: Why cities are planting rooftop gardens
+text:
+Rooftop gardens have spread rapidly in many cities. The most commonly cited benefit is temperature: plants absorb sunlight and cool the building beneath, which reduces the need for air conditioning. A second advantage is water management, since green roofs hold rainwater and slow the flow into drains during storms.
+Some supporters also claim that rooftop gardens can feed city residents. However, studies show that the amount of food produced is very small compared with what a city consumes. The gardens are also expensive to install, because many older roofs must first be strengthened to carry the weight of soil and water.
+notes:
+- Benefits stated: cooling (less air conditioning), water management. Food production is mentioned but shown to be small. Cost and roof strengthening are drawbacks.
+## practice
+Q: Which TWO benefits of rooftop gardens does the writer accept? (choose the pair)
+O: *cooling and water management | cooling and feeding residents | water management and low cost
+T: List selection · benefits
+H: Mentioned ≠ accepted
+EV: [A]plants absorb sunlight and cool the building … [A]A second advantage is water management … [D]Some supporters also claim that rooftop gardens can feed city residents. However, studies show that the amount of food produced is very small
+W: Cooling and water management are presented as real benefits.
+F: cooling and water management
+WR: | the food claim is rejected by studies | cost is a drawback, not a benefit
+Q: Which problem makes the gardens expensive?
+O: plants need special care | *roofs must be strengthened | water is costly
+T: List selection · problems
+H: 'because' gives the reason
+EV: The gardens are also expensive to install, [A]because many older roofs must first be strengthened
+W: Strengthening roofs makes installation expensive.
+F: Older roofs must be strengthened.
+WR: not mentioned | | not mentioned
+Q: What does the writer say about food production?
+O: it is a main benefit | *it is very limited | it is growing quickly
+T: List selection · writer's view
+H: 'However' + studies
+EV: However, studies show that [A]the amount of food produced is very small
+W: The writer shows food production is small.
+F: It is very limited.
+WR: this is the supporters' claim | | not stated
+Q: How do green roofs help during storms?
+O: they block wind | *they slow water flow into drains | they protect windows
+T: List selection · detail
+H: 'during storms'
+EV: green roofs hold rainwater and [A]slow the flow into drains during storms
+W: They slow the flow into drains.
+F: They slow water flowing into drains.
+WR: not mentioned | | not mentioned
+Q: Why does cooling matter, according to the passage?
+O: plants grow faster | *less air conditioning is needed | residents feel happier
+T: List selection · reason
+H: 'which reduces'
+EV: cool the building beneath, [A]which reduces the need for air conditioning
+W: Cooling reduces the need for air conditioning.
+F: Less air conditioning is needed.
+WR: not mentioned | | not mentioned
+
+=== R34
+## learn
+#### 🎯 The big idea
+**Note, table and flow-chart completion** turn part of the passage into a **visual summary**. You copy words from the text into gaps, within a word limit. The structure (headings, rows, arrows) tells you **where in the text** to look and **what type of word** is missing.
+
+#### 🇮🇩 Penjelasan singkat
+Ketiga tipe soal ini sama-sama meminta kata persis dari teks. Bedanya hanya bentuk: catatan dengan judul, tabel dengan baris dan kolom, atau diagram alur dengan panah. Gunakan judul, baris, dan panah untuk menebak isi celah dan lokasinya di teks.
+
+#### 🧩 Why it matters in the test
+- Very common in Passage 1 and 2.
+- Answers usually come **in order** (for flow-charts always; for tables, row by row).
+- Most answers are **nouns**, sometimes numbers or adjectives.
+
+#### 🪜 Step by step
+1. Read the **title** and headings: which paragraph(s) do they cover?
+2. For a table, read **across** rows and **down** columns to see the pattern.
+3. For a flow-chart, note the **stage words**: first, then, finally.
+4. Predict the word type for each gap.
+5. Scan, find the paraphrase, copy the exact word(s).
+
+#### 📋 Useful language and patterns
+| Format | What to use |
+| --- | --- |
+| Notes | headings and bullet points as checkpoints |
+| Table | the column heading tells you the type (date, cause, effect) |
+| Flow-chart | sequence words: *initially, subsequently, once, finally* |
+
+#### ⚡ Life hacks
+- **Hack:** In a table, the **filled cells** in the same column show the grammar and length you need.
+- **Hack:** A flow-chart often changes **active to passive** (*workers cut the stone* → *stone is cut*).
+- **Hack:** Never change the word form when copying.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Looking in the whole passage | Use the title to find the section |
+| Adding articles | Copy only what fits the limit |
+| Choosing a word that fits the meaning but not the grammar | Read the gap aloud with your answer |
+
+#### ✅ Quick checklist
+- I found the section from the title.
+- I used the pattern of the filled cells.
+- Answers are exact copies within the limit.
+
+#### 🚀 Going further
+After reading any article, turn one paragraph into a 5-step flow-chart. Then hide the text and see what you remember.
+## model
+title: Making paper by hand
+text:
+Traditional papermaking begins with plant fibres, usually from cotton or mulberry bark. The fibres are first soaked in water for several days until they become soft. They are then beaten with wooden hammers to separate them into a thick pulp. Next, a rectangular screen is dipped into a vat of the pulp and lifted out, leaving a thin layer of fibres on its surface. This wet sheet is pressed between pieces of felt to remove most of the water. Finally, the sheets are hung on lines to dry in the open air, a process that can take up to two days in humid weather.
+notes:
+- Flow-chart: fibres soaked (days) → beaten with hammers → pulp → screen dipped in vat → sheet pressed between felt → hung to dry (up to two days).
+## practice
+Q: Flow-chart: Fibres are soaked until they are ___ (ONE WORD)
+O: wet | *soft | thick
+T: Flow-chart · adjective
+H: 'until they become …'
+EV: The fibres are first soaked in water for several days [A]until they become soft.
+W: They are soaked until soft.
+F: soft
+WR: wet is obvious but not the word used | | thick describes the pulp
+Q: Flow-chart: Fibres are beaten with ___ (TWO WORDS)
+O: *wooden hammers | thick pulp | a screen
+T: Flow-chart · passive paraphrase
+H: 'beaten with' + tool
+EV: They are then [A]beaten with wooden hammers
+W: The tool is wooden hammers.
+F: wooden hammers
+WR: | pulp is the result | the screen is the next stage
+Q: Table: Tool used to lift the pulp — a rectangular ___ (ONE WORD)
+O: vat | *screen | felt
+T: Table · noun
+H: 'dipped … and lifted out'
+EV: a rectangular [A]screen is dipped into a vat of the pulp and lifted out
+W: The screen lifts the pulp.
+F: screen
+WR: the vat holds the pulp | | felt is for pressing
+Q: Notes: Water is removed by pressing the sheet between pieces of ___ (ONE WORD)
+O: paper | wood | *felt
+T: Notes · noun
+H: 'pressed between pieces of'
+EV: This wet sheet is pressed [A]between pieces of felt to remove most of the water.
+W: Felt is used.
+F: felt
+WR: not mentioned | wood is the hammer material |
+Q: Flow-chart: Drying can take up to ___ in humid weather (TWO WORDS)
+O: several days | *two days | one day
+T: Flow-chart · number
+H: 'up to'
+EV: a process that can take [A]up to two days in humid weather
+W: Up to two days.
+F: two days
+WR: this is the soaking time | | not mentioned
+
+=== R35
+## learn
+#### 🎯 The big idea
+**Diagram label completion** shows a drawing of a machine, a building, a plant or a process from the passage. You label parts with words from the text. The passage usually describes the object in **one paragraph**, part by part.
+
+#### 🇮🇩 Penjelasan singkat
+Diagram dalam Reading biasanya menggambarkan alat atau struktur yang dijelaskan di satu paragraf. Cari paragraf yang berisi banyak kata posisi dan fungsi (di atas, di bawah, terhubung ke, berfungsi untuk). Label ditulis dengan kata persis dari teks.
+
+#### 🧩 Why it matters in the test
+- 3–5 questions, often in **Passage 1**.
+- Labels may **not** follow text order, so use the drawing's logic.
+- Technical nouns are copied exactly, even if you don't know them.
+
+#### 🪜 Step by step
+1. Look at the drawing and its title. Find the matching paragraph.
+2. Note the **labels already given**: they are anchors.
+3. For each gap, ask: what is its **position** and its **function**?
+4. Find the sentence that gives that position or function.
+5. Copy the noun within the word limit.
+
+#### 📋 Useful language and patterns
+| Text says | Means on the diagram |
+| --- | --- |
+| *at the base*, *underneath* | bottom of the drawing |
+| *mounted on*, *attached to* | joined to another part |
+| *channel*, *duct*, *pipe* | a line or tube shape |
+| *chamber*, *compartment* | an enclosed space |
+
+#### ⚡ Life hacks
+- **Hack:** The given labels help you find the right sentence: scan for them first.
+- **Hack:** If two nouns are possible, the diagram's **shape** decides (a pipe vs a tank).
+- **Hack:** Function sentences (*used to…*, *which allows…*) often name the part just before.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Assuming text order | Use positions, not order |
+| Writing a description instead of a name | Copy the noun |
+| Ignoring given labels | Use them as anchors |
+
+#### ✅ Quick checklist
+- I found the descriptive paragraph.
+- I used given labels as anchors.
+- My labels are nouns copied exactly.
+
+#### 🚀 Going further
+Sketch a quick diagram from any technical paragraph you read. Labelling your own sketch builds the same skill.
+## model
+title: The ancient Persian wind tower
+text:
+The wind tower, or badgir, was used to cool houses long before electricity. The tall tower rises above the roof and has openings at the top facing the prevailing wind. Air enters these openings and is pushed down a vertical shaft into the house. At the base of the shaft, many towers had a small pool of water; as the air passed over it, evaporation cooled it further. Warm air inside the house rose and escaped through vents near the ceiling, creating a constant flow.
+notes:
+- Diagram parts: openings (top, facing wind) → vertical shaft → pool of water (base) → vents near ceiling (warm air out).
+## practice
+Q: Label: The ___ at the top face the wind (ONE WORD)
+O: vents | *openings | shafts
+T: Diagram · position
+H: 'at the top facing the prevailing wind'
+EV: has [A]openings at the top facing the prevailing wind
+W: The openings are at the top.
+F: openings
+WR: vents are near the ceiling | | the shaft is vertical, inside
+Q: Label: Air moves down a vertical ___ (ONE WORD)
+O: pipe | *shaft | tower
+T: Diagram · noun
+H: 'pushed down a vertical …'
+EV: is pushed down [A]a vertical shaft into the house
+W: The text uses 'shaft'.
+F: shaft
+WR: not the word in the text | | the tower is the whole structure
+Q: Label: At the base, a ___ of water cools the air (ONE WORD)
+O: tank | *pool | channel
+T: Diagram · noun
+H: 'At the base of the shaft'
+EV: At the base of the shaft, many towers had [A]a small pool of water
+W: A pool of water.
+F: pool
+WR: not mentioned | | not mentioned
+Q: What cools the air further?
+O: wind | shade | *evaporation
+T: Diagram · process
+H: 'cooled it further'
+EV: as the air passed over it, [A]evaporation cooled it further
+W: Evaporation cools the air.
+F: evaporation
+WR: wind brings the air in | not mentioned |
+Q: Label: Warm air leaves through ___ near the ceiling (ONE WORD)
+O: openings | *vents | windows
+T: Diagram · position
+H: 'near the ceiling'
+EV: Warm air inside the house rose and escaped through [A]vents near the ceiling
+W: Vents near the ceiling.
+F: vents
+WR: openings are at the top of the tower | | not mentioned
+
+=== R36
+## learn
+#### 🎯 The big idea
+**Matching sentence endings** gives you the first half of several sentences and a list of endings. You choose the ending that completes each sentence so it **agrees with the passage**. The ending must fit **both the grammar and the meaning**.
+
+#### 🇮🇩 Penjelasan singkat
+Setiap awal kalimat harus dipasangkan dengan akhir kalimat yang benar menurut teks. Banyak akhir kalimat yang secara tata bahasa cocok, tetapi isinya salah. Cari bagian teks dari awal kalimat dulu, baca kalimat sesudahnya, lalu cocokkan maknanya.
+
+#### 🧩 Why it matters in the test
+- 3–6 questions; **more endings than starts**.
+- Sentence starts follow **text order**.
+- Distractor endings use words from the passage but join ideas **wrongly**.
+
+#### 🪜 Step by step
+1. Underline key words in each **sentence start** (names, dates, terms).
+2. Scan the passage for the start and read **2–3 sentences** around it.
+3. Say the idea in your own words.
+4. Find the ending that says the same thing.
+5. Check the full sentence is grammatical.
+
+#### 📋 Useful language and patterns
+| Start ends with… | Ending usually begins with… |
+| --- | --- |
+| *…was caused by* | a noun phrase |
+| *…in order to* | a base verb |
+| *…because* | a clause (subject + verb) |
+| *…has led to* | a noun or -ing form |
+
+#### ⚡ Life hacks
+- **Hack:** Use grammar first to remove impossible endings, then meaning.
+- **Hack:** A distractor ending often belongs to **another** sentence start: watch for swapped causes and effects.
+- **Hack:** Do this task in text order; it is fast once the first one is found.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Matching by shared words | Match meaning, not words |
+| Reversing cause and effect | Check what caused what |
+| Using grammar only | Always check the passage |
+
+#### ✅ Quick checklist
+- I found each start in the passage.
+- My ending has the same meaning as the text.
+- The complete sentence is grammatical.
+
+#### 🚀 Going further
+Cut sentences from an article in half and mix them up. Re-matching them trains you to read for meaning.
+## model
+title: The decline of the sea otter
+text:
+In the nineteenth century, sea otters were hunted almost to extinction for their thick fur. When the species disappeared from parts of the Pacific coast, sea urchins, their main prey, multiplied rapidly. The urchins then ate large areas of kelp forest, which provides shelter for many fish. Since hunting was banned in 1911, otters have returned to some regions, and in these places the kelp forests have recovered. Scientists now use the otter as an example of a 'keystone species', one whose effect on its environment is far greater than its numbers suggest.
+notes:
+- Chain: hunting → fewer otters → more urchins → less kelp → fewer fish shelters. Ban (1911) → otters return → kelp recovers.
+## practice
+Q: Sea otters were hunted mainly…
+O: because they ate fish | *for their thick fur | to protect kelp forests
+T: Sentence endings · cause
+H: 'hunted … for'
+EV: sea otters were hunted almost to extinction [A]for their thick fur
+W: They were hunted for their fur.
+F: Sea otters were hunted mainly for their thick fur.
+WR: not stated | | the opposite of the effect
+Q: When otters disappeared, sea urchins…
+O: also disappeared | *increased rapidly | protected the kelp
+T: Sentence endings · effect
+H: 'multiplied rapidly' = increased rapidly
+EV: sea urchins, their main prey, [A]multiplied rapidly
+W: Multiplied = increased.
+F: …sea urchins increased rapidly.
+WR: opposite | | urchins ate the kelp
+Q: Kelp forests are important because they…
+O: feed sea otters | *give shelter to many fish | stop urchins growing
+T: Sentence endings · function
+H: 'which provides'
+EV: kelp forest, [A]which provides shelter for many fish
+W: Kelp gives shelter to fish.
+F: …they give shelter to many fish.
+WR: not stated | | not stated
+Q: Since the 1911 ban, in some regions…
+O: urchins have disappeared | *kelp forests have recovered | fur prices have risen
+T: Sentence endings · result
+H: 'Since hunting was banned in 1911'
+EV: otters have returned to some regions, and in these places [A]the kelp forests have recovered
+W: Kelp has recovered.
+F: …kelp forests have recovered.
+WR: too strong: not stated | | not mentioned
+Q: A keystone species is one that…
+O: is very common | *has a large effect for its numbers | eats only one prey
+T: Sentence endings · definition
+H: Definition after the term
+EV: one whose effect on its environment [A]is far greater than its numbers suggest
+W: Large effect relative to numbers.
+F: …has a large effect compared with its numbers.
+WR: opposite idea | | not stated
+
+=== R37
+## learn
+#### 🎯 The big idea
+**Matching features** asks you to match statements to a list of **people, places, dates, theories or organisations** (A–E). The statements are **paraphrases** of what each one said, found or did. One option can be used **more than once**, and some may not be used.
+
+#### 🇮🇩 Penjelasan singkat
+Soal ini biasanya mencocokkan pendapat atau temuan dengan nama peneliti. Nama mudah ditemukan di teks, jadi tandai semua nama dulu. Lalu baca apa yang dikatakan setiap orang dan cocokkan maknanya dengan pernyataan. Hati-hati: satu nama bisa dipakai lebih dari sekali.
+
+#### 🧩 Why it matters in the test
+- Very common in **Passage 2 and 3**.
+- Statements are **not** in text order.
+- Names may appear several times; the matching idea can be in any of them.
+
+#### 🪜 Step by step
+1. **Circle every name** (or date) in the passage first.
+2. Next to each name, write a 3–4 word summary of their idea.
+3. Read each statement and find the summary with the same meaning.
+4. Check the exact sentence before you decide.
+5. Remember: the same letter can be the answer twice.
+
+#### 📋 Useful language and patterns
+| Statement verb | Look for in the text |
+| --- | --- |
+| *argued / claimed* | *believed, maintained, insisted* |
+| *discovered / found* | *showed, revealed, established* |
+| *questioned / doubted* | *was sceptical, challenged* |
+| *suggested a method* | *proposed, recommended* |
+
+#### ⚡ Life hacks
+- **Hack:** Watch for **reported views**: 'Smith rejected Lee's idea that…' means the idea is Lee's, the rejection is Smith's.
+- **Hack:** Pronouns (*he, she, the team*) can carry the idea far from the name.
+- **Hack:** Start with the person mentioned **least**; their statement is quick to confirm.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Matching the nearest name | Check who actually holds the view |
+| Assuming each letter is used once | Letters can repeat |
+| Reading statements in text order | They are mixed |
+
+#### ✅ Quick checklist
+- I circled every name.
+- I checked who holds each view.
+- I allowed letters to repeat.
+
+#### 🚀 Going further
+When you read a news article with several experts, write one sentence for each expert's position. This is exactly the task.
+## model
+title: Why do we sleep?
+text:
+Scientists have long disagreed about the purpose of sleep. In the 1970s, Dr Ellen Ward argued that sleep mainly saves energy, since body temperature and metabolism fall at night. Professor Kenji Sato questioned this, pointing out that the energy saved is only about ten percent. Instead, Sato proposed that sleep allows the brain to strengthen memories. More recently, a team led by Maria Costa discovered that during sleep, fluid flows through the brain and removes waste products. Costa believes that this cleaning function could explain why lack of sleep is linked to memory problems, which partly supports Sato's view.
+notes:
+- Ward: energy saving. Sato: doubts energy theory; memory strengthening. Costa: discovered brain cleaning; links it to memory (supports Sato).
+## practice
+Q: Which researcher found that the brain is cleaned during sleep?
+O: Ward | Sato | *Costa
+T: Matching features · discovery
+H: 'discovered' ↔ found
+EV: a team led by Maria Costa [A]discovered that during sleep, fluid flows through the brain and removes waste products
+W: Costa's team discovered the cleaning.
+F: C (Costa)
+WR: Ward's idea is energy | Sato's idea is memory |
+Q: Which researcher doubted that sleep's main purpose is saving energy?
+O: Ward | *Sato | Costa
+T: Matching features · reported disagreement
+H: 'questioned this'
+EV: Professor Kenji Sato [A]questioned this, pointing out that the energy saved is only about ten percent.
+W: Sato questioned the energy theory.
+F: B (Sato)
+WR: Ward proposed the energy idea | | not stated
+Q: Which researcher linked sleep to strengthening memories?
+O: Ward | *Sato | Costa
+T: Matching features · proposal
+H: 'proposed'
+EV: Sato [A]proposed that sleep allows the brain to strengthen memories
+W: Sato proposed the memory theory.
+F: B (Sato)
+WR: not stated | | Costa supports it but did not propose it
+Q: Which researcher pointed to lower body temperature at night?
+O: *Ward | Sato | Costa
+T: Matching features · evidence
+H: 'since body temperature … fall'
+EV: Dr Ellen Ward argued that sleep mainly saves energy, [A]since body temperature and metabolism fall at night
+W: Ward used falling temperature as evidence.
+F: A (Ward)
+WR: | not stated | not stated
+Q: Whose work partly supports another researcher's theory?
+O: Ward | Sato | *Costa
+T: Matching features · relationship
+H: 'which partly supports Sato's view'
+EV: Costa believes … [A]which partly supports Sato's view
+W: Costa's idea supports Sato.
+F: C (Costa)
+WR: not stated | Sato is the one being supported |
+
+=== R38
+## learn
+#### 🎯 The big idea
+IELTS Academic passages come from books, journals and magazines for a general educated reader. Most topics belong to a few fields: **natural science, environment, history and archaeology, psychology and education, business and economics, technology and engineering, health and medicine**. Knowing each field's typical structure and vocabulary makes passages faster to read.
+
+#### 🇮🇩 Penjelasan singkat
+Topik bacaan IELTS sering berulang: sains alam, lingkungan, sejarah, psikologi, bisnis, teknologi, dan kesehatan. Setiap bidang punya pola tulisan sendiri, misalnya sejarah disusun berdasarkan waktu, sains berdasarkan penelitian dan hasil, dan bisnis berdasarkan masalah dan solusi. Kenali polanya agar lebih cepat menemukan jawaban.
+
+#### 🧩 Why it matters in the test
+- You don't need background knowledge, but **familiar vocabulary saves time**.
+- Each field has a typical **organisation** that tells you where answers are.
+- Passage 3 is often **argumentative**: theories, debates, criticisms.
+
+#### 🪜 Step by step
+1. Read the title and first paragraph: **which field?**
+2. Predict the structure (time order? experiment? debate?).
+3. Mark names, dates and numbers as anchors.
+4. Use field vocabulary to recognise paraphrases quickly.
+
+#### 📋 Useful language and patterns
+| Field | Typical structure | Key words |
+| --- | --- | --- |
+| Natural science | question → study → findings → implications | *species, hypothesis, data, evolve* |
+| Environment | problem → causes → effects → solutions | *ecosystem, emissions, conservation* |
+| History | time order, causes of change | *era, settlers, artefact, decline* |
+| Psychology / education | theory → experiment → results → criticism | *participants, cognitive, behaviour* |
+| Business | trend → reasons → strategies → risks | *consumer, market share, investment* |
+| Technology | invention → development → uses → limits | *prototype, efficiency, application* |
+| Health | condition → research → treatment → debate | *symptom, diagnosis, clinical trial* |
+
+#### ⚡ Life hacks
+- **Hack:** In science passages, **findings** answer most questions; methods answer few.
+- **Hack:** History passages: put dates in a quick timeline in the margin.
+- **Hack:** Debate passages: label each paragraph *for*, *against* or *writer's view*.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Panicking at technical words | Use context; most are not tested |
+| Using outside knowledge for T/F/NG | Only the passage counts |
+| Reading every word | Use the field structure to skim |
+
+#### ✅ Quick checklist
+- I identified the field and its structure.
+- I used anchors (names, dates, numbers).
+- I relied only on the passage.
+
+#### 🚀 Going further
+Read one popular-science article per field each week (e.g. New Scientist, The Conversation). Keep a list of 15 words per field.
+## model
+title: The spread of the potato
+text:
+The potato was first cultivated in the Andes of South America around 8,000 years ago. Spanish explorers brought it to Europe in the late sixteenth century, but at first many Europeans were suspicious of it, and in some regions it was used only to feed animals. Attitudes changed during the eighteenth century, when governments promoted the crop after a series of poor grain harvests. Because potatoes produced more food per hectare than wheat, they helped support rapid population growth. However, dependence on a single crop also carried risks, as the Irish famine of the 1840s, caused by a plant disease, tragically demonstrated.
+notes:
+- History structure: origin → arrival → early resistance → change (cause: poor grain harvests) → benefit (population) → risk (famine).
+## practice
+Q: What is the structure of this passage?
+O: problem and solution | *a history in time order with causes and effects | an experiment and its results
+T: Field structure · history
+H: Dates in sequence
+EV: [A]around 8,000 years ago … late sixteenth century … eighteenth century … 1840s
+W: The dates move forward in time.
+F: a history in time order
+WR: not the main organisation | | no experiment
+Q: Why did governments promote the potato in the eighteenth century?
+O: it tasted better | *grain harvests had failed | explorers recommended it
+T: History · cause
+H: 'after a series of'
+EV: governments promoted the crop [A]after a series of poor grain harvests
+W: Poor grain harvests led to promotion.
+F: because of poor grain harvests
+WR: not stated | | not stated
+Q: TRUE, FALSE or NOT GIVEN: Europeans welcomed the potato as soon as it arrived.
+O: TRUE | *FALSE | NOT GIVEN
+T: T/F/NG · opposite
+H: 'suspicious' = not welcoming
+EV: at first [A]many Europeans were suspicious of it
+W: They were suspicious, so the statement is false.
+F: FALSE
+WR: the text says the opposite | | it is stated
+Q: Why did potatoes support population growth?
+O: they were cheaper to buy | *they produced more food per hectare | they grew in winter
+T: Detail · reason
+H: 'Because'
+EV: [A]Because potatoes produced more food per hectare than wheat, they helped support rapid population growth.
+W: Higher yield per hectare.
+F: They produced more food per hectare than wheat.
+WR: not stated | | not stated
+Q: What does the Irish famine show, according to the writer?
+O: potatoes are unhealthy | *relying on one crop is risky | Spain controlled the trade
+T: Writer's purpose · example
+H: 'demonstrated' + the risk
+EV: However, [A]dependence on a single crop also carried risks, as the Irish famine … tragically demonstrated.
+W: The famine is an example of the risk of one crop.
+F: Relying on a single crop is risky.
+WR: not stated | | not stated

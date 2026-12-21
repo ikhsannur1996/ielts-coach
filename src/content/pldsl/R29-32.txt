@@ -1,0 +1,493 @@
+=== R29
+## learn
+#### 🎯 The big idea
+At Band 8, headings and summary questions use **near-synonyms** and **traps**: headings that are **too narrow** (one detail) or **too broad** (the whole passage), and summary words that are **close but not exact** in meaning or grammar.
+
+#### 🇮🇩 Penjelasan singkat
+Judul yang salah sering hanya mencakup satu detail (terlalu sempit) atau seluruh teks (terlalu luas). Di ringkasan, pilihan kata bisa sangat mirip (increase/growth/rise) tetapi berbeda dalam tata bahasa atau nuansa. Periksa makna dan bentuk kata.
+
+#### 🧩 Why it matters in the test
+- Matching headings is one of the hardest question types.
+- Summary word boxes include deliberate near-synonyms.
+
+#### 🪜 Step by step
+1. **Headings**: summarise each paragraph in 5 words yourself.
+2. **Reject too narrow**: does the heading cover only one sentence?
+3. **Reject too broad**: could it describe the whole passage?
+4. **Summaries**: check word class, countability and collocation.
+5. **Check connotation**: *claimed* vs *proved*, *decline* vs *collapse*.
+
+#### 📋 Useful language and patterns
+| Trap | Example |
+| --- | --- |
+| Too narrow | Heading = one example in the paragraph |
+| Too broad | Heading = title of the whole text |
+| Word match | Heading repeats a word but not the idea |
+| Near-synonym (grammar) | *rise* (noun/verb) vs *raise* (needs object) |
+| Near-synonym (degree) | *decline* vs *collapse* |
+
+#### ⚡ Life hacks
+- **Hack:** The correct heading covers the paragraph's **main idea and most sentences**.
+- **Hack:** Headings with the same words as the paragraph are often traps.
+- **Hack:** In summaries, check articles: 'a ___' needs a singular countable noun.
+- **Hack:** Degree matters: *slight* vs *dramatic*.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Choosing a heading for one example | Cover the whole paragraph |
+| Choosing the passage title | Too broad |
+| Ignoring word form in summaries | Check grammar |
+| Close synonym with wrong degree | Check strength |
+
+#### ✅ Quick checklist
+- My heading covers the whole paragraph.
+- It's not the passage title.
+- Summary words fit grammar and degree.
+
+#### 🚀 Going further
+For an article, write one too-narrow, one too-broad and one correct heading for each paragraph.
+## model
+title: Paragraph B: Urban Farming
+text:
+B. Urban farming projects have spread rapidly in recent years, but their economic impact remains limited. In Detroit, for example, community gardens supply only a small fraction of the city's vegetables. Most projects rely on volunteers and grants rather than sales, and few have become financially self-sufficient. Their main value, supporters argue, lies in education and community-building rather than food production.
+Headings offered: i. Detroit's community gardens  ii. The modest economic role of urban farms  iii. The history of agriculture  iv. Urban farming: a complete solution to food shortages
+notes:
+- i = too narrow (example). iii = too broad/off. iv = wrong degree. ii = correct.
+## practice
+Q: Which is the best heading for paragraph B?
+O: Detroit's community gardens | *The modest economic role of urban farms | Urban farming: a complete solution to food shortages
+T: Headings · main idea
+H: Covers most sentences
+EV: [A]their economic impact remains limited. [K]… only a small fraction … rely on volunteers and grants … few have become financially self-sufficient.
+K: A=main idea ;; K=support
+C: What do most sentences discuss?
+TS: Main idea
+W: The paragraph is about the limited economic role.
+M: Detroit is one example; 'complete solution' contradicts 'limited'.
+F: **The modest economic role of urban farms**.
+TR: Detroit || only an example
+WR: too narrow | | contradicts 'limited'
+Q: Why is 'Detroit's community gardens' a trap?
+O: It is too broad. | *It is too narrow. | It is not in the paragraph.
+T: Headings · too narrow
+H: One example ≠ main idea
+EV: [A]In Detroit, for example, [K]community gardens supply only a small fraction
+K: A=example ;; K=detail
+C: Is Detroit the main topic or an example?
+TS: Narrow headings
+W: Detroit is just an example, so it is too narrow.
+M: It is in the paragraph, but it's not the main idea.
+F: It is **too narrow**.
+TR: not in the paragraph || it is mentioned
+WR: the opposite | | it is mentioned
+Q: Complete the summary: Urban farms have had a ___ economic impact. (box: slight / dramatic / negative)
+O: *slight | dramatic | negative
+T: Summary · degree
+H: limited = slight
+EV: [A]their economic impact remains limited
+K: A=degree
+C: Which matches 'limited'?
+TS: Degree near-synonyms
+W: Limited = slight.
+M: Dramatic is too strong; negative changes the meaning.
+F: a **slight** economic impact
+TR: negative || limited ≠ harmful
+WR: | too strong | different meaning
+Q: Complete the summary: Most projects depend on volunteers and ___ rather than sales. (box: grants / grant / granting)
+O: *grants | grant | granting
+T: Summary · grammar fit
+H: and + plural noun (parallel with volunteers)
+EV: [A]rely on volunteers and grants [K]rather than sales
+K: A=parallel nouns ;; K=contrast
+C: Which form matches 'volunteers'?
+TS: Grammar in summaries
+W: 'grants' (plural) matches the text and parallel structure.
+M: 'grant' needs an article; 'granting' is a verb form.
+F: volunteers and **grants**
+TR: grant || needs plural
+WR: | needs plural or article | wrong word form
+Q: According to supporters, the main value of urban farms is:
+O: food production | *education and community-building | profit
+T: Summary · reported view
+H: supporters argue … rather than food production
+EV: [A]Their main value, supporters argue, lies in education and community-building [D]rather than food production.
+K: A=main value ;; D=contrast
+C: What does 'rather than' exclude?
+TS: Rather than
+W: Supporters say the value lies in education and community.
+M: Food production is excluded by 'rather than'.
+F: **Education and community-building**.
+TR: food production || excluded
+WR: excluded by 'rather than' | | not mentioned
+=== R30
+## learn
+#### 🎯 The big idea
+C1–C2 passages include **low-frequency academic words**, **idiomatic phrases** and words with **connotation** (positive/negative feeling). You can't know every word, but you can **infer meaning from context** and **recognise connotation** to answer attitude questions.
+
+#### 🇮🇩 Penjelasan singkat
+Teks level tinggi memakai kata jarang (ubiquitous, mitigate), ungkapan idiomatik (a double-edged sword) dan kata dengan konotasi (frugal = positif, stingy = negatif). Tebak arti dari konteks dan perhatikan apakah kata itu terasa positif atau negatif.
+
+#### 🧩 Why it matters in the test
+- Unknown words appear in nearly every Passage 3.
+- Attitude questions depend on connotation.
+
+#### 🪜 Step by step
+1. **Identify word class** (noun, verb, adjective).
+2. **Use nearby clues**: examples, contrast, definitions.
+3. **Check prefixes/suffixes**: *un-, mis-, -ous, -ity*.
+4. **Decide connotation**: positive, negative, neutral.
+5. **Test your guess** by replacing the word.
+
+#### 📋 Useful language and patterns
+| Word / phrase | Meaning | Connotation |
+| --- | --- | --- |
+| *ubiquitous* | found everywhere | neutral |
+| *mitigate* | reduce harm | positive |
+| *a double-edged sword* | has good and bad effects | mixed |
+| *frugal / stingy* | careful with money / unwilling to spend | + / − |
+| *notorious / renowned* | famous for bad / good | − / + |
+| *exacerbate* | make worse | negative |
+
+#### ⚡ Life hacks
+- **Hack:** A contrast word (but, whereas) often gives the opposite meaning.
+- **Hack:** Examples after 'such as' reveal the category.
+- **Hack:** Connotation pairs: *notorious/renowned, stubborn/determined*.
+- **Hack:** Don't stop on one unknown word if the question doesn't need it.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Ignoring connotation | Ask: positive or negative? |
+| Stopping at every unknown word | Only if needed |
+| Literal reading of idioms | Look at context |
+| Guessing without context | Use clues |
+
+#### ✅ Quick checklist
+- I used context clues.
+- I checked connotation.
+- I tested my guess by substitution.
+
+#### 🚀 Going further
+Collect 10 connotation pairs (e.g. *thrifty/miserly*) and add them to Words → My words.
+## model
+title: Smartphones in Schools
+text:
+Smartphones have become ubiquitous among teenagers, and for schools they are something of a double-edged sword. On one hand, they give students instant access to information; on the other, they can exacerbate problems with concentration. Some schools have introduced bans, a measure that critics call draconian. Others prefer to mitigate the risks by teaching responsible use. One headteacher, renowned for her innovative approach, lets pupils use phones only for set research tasks.
+notes:
+- ubiquitous = everywhere; double-edged sword = good and bad; exacerbate = make worse; draconian = extremely harsh (negative); mitigate = reduce; renowned = famous (positive).
+## practice
+Q: 'ubiquitous' most likely means:
+O: expensive | *found everywhere | dangerous
+T: C1–C2 vocabulary · context
+H: 'among teenagers' + general statement
+EV: [K]Smartphones have become [A]ubiquitous [K]among teenagers
+K: K=context ;; A=target word
+C: What has happened to smartphones among teenagers?
+TS: Context clues
+W: Ubiquitous means found everywhere.
+M: Price and danger aren't suggested here.
+F: **found everywhere**
+TR: dangerous || discussed later, not here
+WR: not suggested | | different meaning
+Q: What does 'a double-edged sword' mean here?
+O: a weapon | *something with both benefits and drawbacks | a dangerous object
+T: C1–C2 vocabulary · idiom
+H: On one hand … on the other
+EV: [A]a double-edged sword. [K]On one hand, they give students instant access to information; on the other, they can exacerbate problems
+K: A=idiom ;; K=explanation
+C: What follows the idiom?
+TS: Idioms in context
+W: It has good and bad effects, as explained next.
+M: It's not literal.
+F: **Something with both benefits and drawbacks**.
+TR: a weapon || not literal
+WR: literal | | only negative
+Q: What does 'exacerbate' mean?
+O: reduce | *make worse | explain
+T: C1–C2 vocabulary · contrast clue
+H: Contrast with a benefit → negative
+EV: [D]they give students instant access to information; [X]on the other, [A]they can exacerbate [K]problems with concentration.
+K: D=benefit ;; X=contrast ;; A=target ;; K=problems
+C: What happens to problems in the negative side?
+TS: Contrast clues
+W: Exacerbate = make worse.
+M: 'Reduce' is the meaning of 'mitigate'.
+F: **make worse**
+TR: reduce || that's mitigate
+WR: that's 'mitigate' | | not related
+Q: What attitude do critics show by calling bans 'draconian'?
+O: approval | *strong disapproval | neutrality
+T: C1–C2 vocabulary · connotation
+H: draconian = excessively harsh
+EV: [K]a measure that critics call [A]draconian
+K: K=critics ;; A=negative word
+C: Is 'draconian' positive or negative?
+TS: Connotation
+W: Draconian means excessively harsh: strong disapproval.
+M: It's not neutral.
+F: **Strong disapproval**.
+TR: neutral || strongly negative
+WR: the opposite | | it's emotional
+Q: What does 'renowned' suggest about the headteacher?
+O: She is criticised. | *She is well known for positive reasons. | She is new.
+T: C1–C2 vocabulary · positive connotation
+H: renowned (+) vs notorious (−)
+EV: [A]renowned for [K]her innovative approach
+K: A=positive fame ;; K=reason
+C: Positive or negative fame?
+TS: Connotation pairs
+W: Renowned = famous for good reasons.
+M: Notorious would be negative.
+F: **Well known for positive reasons**.
+TR: criticised || that's notorious
+WR: that's 'notorious' | | not stated
+=== R31
+## learn
+#### 🎯 The big idea
+For Band 8+, you must **finish all 40 questions with time to check**. Strategy: **20/20/20 minutes**, start with the passage that suits you, **skip and return** for hard questions, and use the **last 2–3 minutes** to check transfers.
+
+#### 🇮🇩 Penjelasan singkat
+Bagi waktu 20 menit per bacaan. Jika satu soal lebih dari 90 detik, tebak, tandai, dan lanjutkan. Soal mudah dan sulit bernilai sama. Sisakan 2–3 menit di akhir untuk memeriksa ejaan dan jawaban kosong.
+
+#### 🧩 Why it matters in the test
+- Many high-level candidates run out of time on Passage 3.
+- Each mark is worth the same; don't spend 5 minutes on one question.
+
+#### 🪜 Step by step
+1. **Passage 1: aim for 17 minutes** (it's easiest) to bank time.
+2. **Passage 2: 20 minutes**.
+3. **Passage 3: 23 minutes**.
+4. **Skip rule**: >90 seconds → guess, mark, move on.
+5. **Final 2–3 minutes**: return to marked questions, check blanks and spelling.
+
+#### 📋 Useful language and patterns
+| Situation | Action |
+| --- | --- |
+| Easy question type for you | Do it first within a passage |
+| Headings (time-consuming) | Do after other questions in that passage |
+| Stuck > 90 s | Guess, mark, move on |
+| 5 min left, questions unanswered | Guess everything; no penalty |
+| Computer test | Use the flag/review feature |
+
+#### ⚡ Life hacks
+- **Hack:** Do headings last within a passage; other questions help you understand paragraphs.
+- **Hack:** Note the time at the start of each passage.
+- **Hack:** Never leave blanks.
+- **Hack:** On computer, use the 'review' flag for marked questions.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Perfectionism on one question | 90-second rule |
+| No time for Passage 3 | Bank time on Passage 1 |
+| Blanks | Always guess |
+| No checking | Keep 2–3 minutes |
+
+#### ✅ Quick checklist
+- I followed my time plan.
+- I used the 90-second rule.
+- No blanks.
+
+#### 🚀 Going further
+Do three full timed tests this month and record the minute each passage ended. Adjust your plan.
+## model
+title: A Band 8+ Reading Time Plan
+text:
+00:00 Passage 1 begins (target: 17 min).
+00:17 Passage 2 begins (target: 20 min). Do headings last.
+00:37 Passage 3 begins (target: 20 min). Use the 90-second rule.
+00:57 Final check: marked questions, blanks, spelling.
+01:00 End.
+notes:
+- Time is banked on Passage 1 and used on the hardest passage.
+## practice
+Q: You have spent 2 minutes on one question. What should you do?
+O: keep going until you find it | *guess, mark it and move on | leave it blank
+T: Time management · 90-second rule
+H: >90 s = move on
+EV: [A]Stuck > 90 s: guess, mark, move on
+K: A=rule
+C: Is one question worth more than others?
+TS: Skip strategy
+W: Guess, mark and return later if time allows.
+M: Every question has the same value.
+F: **Guess, mark and move on**.
+TR: keep going || costs other questions
+WR: wastes time | | blanks score zero
+Q: Why aim to finish Passage 1 quickly?
+O: It has more marks. | *It is usually easiest, so you bank time for Passage 3. | It is the last passage.
+T: Time management · banking time
+H: Easiest first, bank time
+EV: [A]Passage 1: aim for 17 minutes (it's easiest) to bank time.
+K: A=strategy
+C: Which passage is hardest?
+TS: Pacing
+W: Saving time on Passage 1 gives more for Passage 3.
+M: All passages have similar marks.
+F: To **bank time for Passage 3**.
+TR: more marks || similar marks
+WR: not true | | it's the first
+Q: When should you do matching headings within a passage?
+O: first | *after the other questions for that passage | never
+T: Time management · question order
+H: Other questions help you understand paragraphs
+EV: [A]Do headings last within a passage
+K: A=order
+C: What helps you understand paragraphs?
+TS: Question order
+W: Other questions give you paragraph understanding, making headings easier.
+M: Never skipping is risky; never doing is losing marks.
+F: **After the other questions**.
+TR: first || slower without context
+WR: slower | | loses marks
+Q: There are 3 minutes left and 4 questions unanswered. What should you do?
+O: leave them blank | *guess all four, then check spelling | start reading Passage 3 again
+T: Time management · end of test
+H: No penalty for guessing
+EV: [A]Guess everything; no penalty
+K: A=rule
+C: Is there a penalty for wrong answers?
+TS: Final minutes
+W: Guess all, then use remaining time to check.
+M: Blanks guarantee zero.
+F: **Guess all four, then check**.
+TR: leave blank || zero marks
+WR: zero marks | | not enough time
+Q: What is the main purpose of the final 2–3 minutes?
+O: reading a new passage | *checking marked questions, blanks and spelling | relaxing
+T: Time management · checking
+H: Final check
+EV: [A]Final check: marked questions, blanks, spelling.
+K: A=purpose
+C: What earns easy marks at the end?
+TS: Checking routine
+W: Check marked questions, blanks and spelling.
+M: These are easy marks to secure.
+F: **Checking marked questions, blanks and spelling**.
+TR: relaxing || lose easy marks
+WR: no time | | lose easy marks
+=== R32
+## learn
+#### 🎯 The big idea
+Band 9 reading = **0–1 mistakes**. At this level, errors come from **copying, spelling, plurals, word limits and transfer**, not from understanding. Build **zero-mistake habits** so that knowledge turns into marks.
+
+#### 🇮🇩 Penjelasan singkat
+Untuk Band 9, hampir tidak boleh salah. Kesalahan biasanya karena salah salin kata, ejaan, lupa -s jamak, melebihi batas kata, atau salah memindahkan jawaban ke lembar jawaban. Biasakan memeriksa dengan rutinitas tetap.
+
+#### 🧩 Why it matters in the test
+- 39–40 correct = Band 9; 37–38 = 8.5.
+- One copying error can cost half a band.
+
+#### 🪜 Step by step
+1. **Copy letter by letter** from the passage.
+2. **Check plural** against the passage and sentence.
+3. **Count words** against the instruction.
+4. **TRUE/FALSE vs YES/NO**: use the correct set; write in full or as instructed.
+5. **Transfer** (paper): check numbering every 5 answers.
+
+#### 📋 Useful language and patterns
+| Habit | Check |
+| --- | --- |
+| Exact copy | Same spelling and form as passage |
+| Plural | Passage form + sentence grammar |
+| Word limit | Count, including numbers |
+| Answer set | TRUE/FALSE/NOT GIVEN vs YES/NO/NOT GIVEN |
+| Transfer | Numbers align every 5 answers |
+
+#### ⚡ Life hacks
+- **Hack:** Copy answers in CAPITALS on paper to avoid unclear letters.
+- **Hack:** Don't write T/F if the task says YES/NO.
+- **Hack:** Check question 1, 10, 20, 30, 40 alignment on the answer sheet.
+- **Hack:** Your final 2 minutes = spelling + plurals only.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *enviroment* | *environment* (copy exactly) |
+| TRUE instead of YES | Use the task's set |
+| Answer in wrong row | Check every 5 |
+| Changing word form | Copy exact form |
+
+#### ✅ Quick checklist
+- Every answer copied exactly.
+- Correct answer set used.
+- Numbers aligned.
+
+#### 🚀 Going further
+After every practice test, classify each lost mark: understanding or accuracy. Aim for zero accuracy errors.
+## model
+title: Zero-Mistake Checking Routine
+text:
+Answer 14 (passage: 'irrigation channels'; limit ONE WORD): Before: irrigation channels → After: channels
+Answer 22 (YES/NO/NOT GIVEN task): Before: TRUE → After: YES
+Answer 31 (passage: 'phenomenon'): Before: phenomenom → After: phenomenon
+Answer 35 (sentence: 'several ___ were found'; passage: 'fossils'): Before: fossil → After: fossils
+notes:
+- Errors fixed: word limit, answer set, spelling, plural.
+## practice
+Q: Limit: ONE WORD ONLY. The passage says 'irrigation channels'. The sentence is 'Water was carried through irrigation ___.' What do you write?
+O: irrigation channels | *channels | channel
+T: Accuracy · word limit and context
+H: 'irrigation' already in the sentence; one word
+EV: [K]Water was carried through irrigation [A]channels
+K: K=existing words ;; A=one word
+C: Which word is missing?
+TS: Word limits
+W: 'channels' completes the sentence in one word.
+M: Two words break the limit; singular doesn't match the text.
+F: **channels**
+TR: irrigation channels || two words and repeated
+WR: two words | | wrong number
+Q: The task is YES/NO/NOT GIVEN. You think the writer agrees. What do you write?
+O: TRUE | *YES | T
+T: Accuracy · answer set
+H: Use the task's words
+EV: [A]YES/NO/NOT GIVEN task
+K: A=answer set
+C: Which set does the task use?
+TS: Correct answer set
+W: Write YES for YNNG tasks.
+M: TRUE belongs to TFNG tasks.
+F: **YES**
+TR: TRUE || wrong set
+WR: wrong set | | abbreviation of the wrong set
+Q: Which spelling matches the passage word 'phenomenon'?
+O: phenomenom | phenomenun | *phenomenon
+T: Accuracy · copying
+H: Copy letter by letter
+EV: [A]phenomenon
+K: A=exact spelling
+C: Check each letter.
+TS: Exact copying
+W: The correct spelling is phenomenon.
+M: Small spelling changes make the answer wrong.
+F: **phenomenon**
+TR: phenomenom || copy exactly
+WR: wrong ending | wrong vowel |
+Q: 'Several ___ were found.' The passage says 'fossils'. What do you write?
+O: fossil | *fossils | fossiles
+T: Accuracy · plural
+H: several + plural
+EV: [K]Several [A]fossils [K]were found
+K: K=plural clues ;; A=plural noun
+C: What do 'several' and 'were' require?
+TS: Plural agreement
+W: 'Several' and 'were' need the plural 'fossils'.
+M: Singular or misspelt plural is wrong.
+F: **fossils**
+TR: fossil || needs -s
+WR: singular | | wrong spelling
+Q: On a paper test, how often should you check answer-sheet alignment?
+O: only at the end | *every 5 answers | never
+T: Accuracy · transfer
+H: Check every 5
+EV: [A]Numbers align every 5 answers
+K: A=habit
+C: What happens if one answer shifts?
+TS: Transfer accuracy
+W: Checking every 5 catches shifts early.
+M: Checking only at the end may be too late.
+F: **Every 5 answers**.
+TR: only at the end || may be too late
+WR: too late | | risky

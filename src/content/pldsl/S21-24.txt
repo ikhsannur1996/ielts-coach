@@ -1,0 +1,495 @@
+=== S21
+## learn
+#### 🎯 The big idea
+Even strong speakers **forget words**. Band 7 fluency is not about never pausing; it is about **keeping going**: **paraphrasing** the word you forgot, using **natural fillers**, and **self-correcting** smoothly.
+
+#### 🇮🇩 Penjelasan singkat
+Kalau lupa kata, jangan diam atau beralih ke bahasa Indonesia. Jelaskan dengan kata lain: 'It's a kind of…', 'the thing you use to…', 'I can't think of the word, but it's…'. Gunakan pengisi alami (well, let me think) dan koreksi diri dengan cepat.
+
+#### 🧩 Why it matters in the test
+- Long silences and many 'umm's lower Fluency and Coherence.
+- Paraphrasing shows Lexical Resource: Band 7 'uses paraphrase effectively'.
+
+#### 🪜 Step by step
+1. **Don't stop**: start a paraphrase phrase immediately.
+2. **Describe function**: *the thing you use to …*
+3. **Describe category**: *it's a kind of …*
+4. **Use an opposite or similar word**: *it's not exactly …, more like …*
+5. **Self-correct fast**: *…, sorry, I mean …*
+
+#### 📋 Useful language and patterns
+| Function | Phrase |
+| --- | --- |
+| Forgot a word | *What's the word… / I can't think of the word, but …* |
+| Function | *It's the thing you use to …* |
+| Category | *It's a kind of … / a type of …* |
+| Similar | *It's similar to … / It's like a … but …* |
+| Fillers | *Well, … / Let me think … / How can I put it …* |
+| Self-correct | *Sorry, I mean … / or rather …* |
+
+#### ⚡ Life hacks
+- **Hack:** 'How can I put it…' buys 2 seconds naturally.
+- **Hack:** Describing the function is the fastest paraphrase.
+- **Hack:** Never translate aloud or ask the examiner for the word.
+- **Hack:** One quick self-correction shows control; many show nervousness.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Long silence | Start a paraphrase phrase |
+| Switching to Indonesian | Describe in English |
+| *Umm … umm … umm* | Use real fillers |
+| Asking 'What is it in English?' | Paraphrase |
+
+#### ✅ Quick checklist
+- I kept speaking when I forgot a word.
+- I used 'the thing you use to…' or 'a kind of…'.
+- I used natural fillers.
+
+#### 🚀 Going further
+Play a game: describe 10 objects without saying their names (30 seconds each). Record and check for silences.
+## model
+title: Paraphrasing a Forgotten Word
+text:
+Examiner: Do you cook at home?
+Candidate: Yes, quite often. Last night I made fried rice, and I used this… what's the word… it's the kind of big round pan, a bit deep, that you use for stir-frying. You know, very common in Asian kitchens. Oh, a wok! Sorry, yes, a wok. Anyway, I find cooking really relaxing after work.
+notes:
+- Paraphrase: kind of big round pan, deep, used for stir-frying. Fillers: what's the word. Self-correction: Oh, a wok! Sorry, yes.
+## task
+Describe five objects aloud without naming them (20–30 seconds each), using 'the thing you use to…', 'a kind of…' and 'similar to…'. Then answer: 'Describe a useful object you own.'
+## practice
+Q: You forget the word 'umbrella'. What is the best strategy?
+O: stop and say nothing | say 'payung' | *say 'the thing you use to stay dry when it rains'
+T: Fluency · paraphrasing
+H: Describe the function
+EV: [A]the thing you use to stay dry when it rains
+K: A=function paraphrase
+C: How can you explain it in English?
+TS: Paraphrase strategy
+W: Describing its function keeps you speaking in English.
+M: Silence and switching language hurt fluency.
+F: **'the thing you use to stay dry when it rains'**
+TR: say the Indonesian word || stay in English
+WR: silence | switches language |
+Q: Which filler sounds most natural?
+O: Umm… umm… umm… | *How can I put it… | Wait, wait, wait.
+T: Fluency · fillers
+H: Natural phrase fillers
+EV: [A]How can I put it…
+K: A=natural filler
+C: Which sounds like natural speech?
+TS: Fillers
+W: 'How can I put it' is a natural way to buy time.
+M: Repeated 'umm' and 'wait' sound hesitant.
+F: **How can I put it…**
+TR: Umm || hesitant
+WR: hesitant | | sounds nervous
+Q: Which is a smooth self-correction?
+O: *I went there in 2019, sorry, I mean 2018. | I went there in 2019, no, no, no, wrong, 2018. | I went there in… I don't know.
+T: Fluency · self-correction
+H: Quick correction phrase
+EV: [K]I went there in 2019, [A]sorry, I mean [K]2018.
+K: K=content ;; A=correction phrase
+C: Which is quick and calm?
+TS: Self-correction
+W: 'Sorry, I mean' corrects quickly and calmly.
+M: Multiple 'no' sounds nervous; giving up stops fluency.
+F: **…, sorry, I mean 2018.**
+TR: no, no, no || sounds nervous
+WR: | nervous | gives up
+Q: Which phrase describes category?
+O: It's the thing you use to… | *It's a kind of… | Sorry, I mean…
+T: Fluency · category paraphrase
+H: a kind of = category
+EV: [A]it's the kind of [K]big round pan
+K: A=category phrase ;; K=description
+C: Which phrase names a type?
+TS: Category description
+W: 'It's a kind of' gives the category.
+M: The first describes function; the third corrects.
+F: **It's a kind of…**
+TR: the thing you use to || function
+WR: describes function | | self-correction
+Q: What should you NOT do when you forget a word?
+O: paraphrase | use a filler | *ask the examiner to tell you the word
+T: Fluency · test behaviour
+H: Keep the conversation in your control
+EV: [D]What is it in English?
+K: D=avoid
+C: Which action interrupts the test?
+TS: Strategy
+W: Asking the examiner breaks fluency; they won't help with vocabulary.
+M: Paraphrasing and fillers keep you speaking.
+F: **Don't ask the examiner for the word.**
+TR: paraphrase || that's good practice
+WR: good strategy | good strategy |
+=== S22
+## learn
+#### 🎯 The big idea
+Natural English joins words together: **linking** (consonant to vowel), **weak forms** (*to, of, and, for*) and **chunking** (pausing between meaning groups, not between every word). This **connected speech** makes you sound fluent and easier to understand.
+
+#### 🇮🇩 Penjelasan singkat
+Penutur asli menyambung kata: 'turn it off' terdengar 'tur-ni-toff'. Kata kecil diucapkan lemah: 'to' → /tə/. Berhentilah di antara kelompok makna, bukan di setiap kata. Ini membuat bicara lebih lancar dan jelas.
+
+#### 🧩 Why it matters in the test
+- Band 7 Pronunciation: 'uses a range of pronunciation features … sustained flexible use'.
+- Choppy word-by-word speech reduces fluency and clarity.
+
+#### 🪜 Step by step
+1. **Consonant + vowel linking**: *an apple* → *a-napple*.
+2. **Weak forms**: *to /tə/, for /fə/, and /ən/, of /əv/*.
+3. **Chunk by meaning**: *I usually go / to the gym / after work.*
+4. **Pause at chunk boundaries**, not mid-phrase.
+5. **Shadow** a native speaker to copy rhythm.
+
+#### 📋 Useful language and patterns
+| Feature | Example |
+| --- | --- |
+| Linking | *pick it up → pi-ki-tup* |
+| Weak *to* | *I want to go → I wanna go (informal) / I want tə go* |
+| Weak *and* | *fish and chips → fish ən chips* |
+| Weak *of* | *a cup of tea → a cuppə tea* |
+| Chunking | *In my free time / I like to read / historical novels.* |
+
+#### ⚡ Life hacks
+- **Hack:** Practise linking with phrasal verbs: *get up, look after, turn it off*.
+- **Hack:** Mark chunks with / in your notes before speaking.
+- **Hack:** Shadow at 0.8× speed in the Listening hub, then 1×.
+- **Hack:** Don't over-reduce in formal answers; clarity first.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Pausing after every word | Chunk by meaning |
+| Full 'TO', 'AND' every time | Use weak forms |
+| No linking (*an. apple*) | Link consonant to vowel |
+| Pausing mid-phrase (*the / book*) | Keep phrases together |
+
+#### ✅ Quick checklist
+- I linked consonant-vowel pairs.
+- I used weak forms.
+- My pauses fall between chunks.
+
+#### 🚀 Going further
+Choose a 30-second clip from a podcast. Shadow it five times a day for a week and record day 1 vs day 7.
+## model
+title: Connected Speech Practice
+text:
+(/ = chunk boundary; _ = linking)
+In my free time / I like to read_a lot, / especially historical novels. / I usually get_up_early / and read for_an hour / before work. / It's a great way / to relax_and clear my mind.
+notes:
+- Linking: read_a, get_up_early, for_an, relax_and. Weak forms: to /tə/, for /fər/, and /ən/. Chunks by meaning.
+## task
+Record a 45-second Part 1 answer about your daily routine. First mark chunks (/) and links (_) in a written version. Then speak with the mic and compare.
+## practice
+Q: How does 'turn it off' usually sound in connected speech?
+O: turn. it. off. | *tur-ni-toff | turn-it-of
+T: Connected speech · linking
+H: consonant + vowel = link
+EV: [A]turn_it_off
+K: A=linking
+C: Which consonants link to the next vowel?
+TS: Linking
+W: n links to i, t links to o: tur-ni-toff.
+M: Separating each word sounds robotic.
+F: **tur-ni-toff**
+TR: turn. it. off. || robotic
+WR: robotic | | wrong sound
+Q: How is 'to' usually pronounced in 'I want to go'?
+O: /tuː/ (strong) | *weak /tə/ | silent
+T: Connected speech · weak form
+H: Function words are weak
+EV: [K]I want [A]tə [K]go
+K: K=content words ;; A=weak form
+C: Is 'to' a content word?
+TS: Weak forms
+W: 'To' is a function word, so it's weak: /tə/.
+M: Strong /tuː/ is used only for emphasis.
+F: weak **/tə/**
+TR: strong /tuː/ || only for emphasis
+WR: only for emphasis | | not silent
+Q: Where should you pause? 'In my free time I like to read historical novels.'
+O: In / my / free / time / I / like … | *In my free time / I like to read / historical novels. | In my / free time I / like to / read historical / novels.
+T: Connected speech · chunking
+H: Pause between meaning groups
+EV: [A]In my free time / I like to read / historical novels.
+K: A=meaning chunks
+C: Which pauses keep phrases together?
+TS: Chunking
+W: Pauses come between meaning groups.
+M: The others break phrases.
+F: **In my free time / I like to read / historical novels.**
+TR: every word || robotic
+WR: robotic | | breaks phrases
+Q: How does 'fish and chips' usually sound?
+O: fish AND chips | *fish ən chips | fish-a-chips-and
+T: Connected speech · weak 'and'
+H: and → /ən/
+EV: [K]fish [A]ən [K]chips
+K: K=content ;; A=weak and
+C: Is 'and' stressed here?
+TS: Weak forms
+W: 'And' is reduced to /ən/.
+M: Stressing AND sounds like emphasis or correction.
+F: fish **ən** chips
+TR: fish AND chips || unnatural emphasis
+WR: unnatural emphasis | | wrong order
+Q: Which practice method best improves connected speech?
+O: reading word lists aloud | *shadowing native speakers | writing essays
+T: Connected speech · practice
+H: Copy rhythm, not just words
+EV: [A]Shadow at 0.8× speed, then 1×
+K: A=method
+C: Which copies real rhythm?
+TS: Shadowing
+W: Shadowing copies real rhythm, linking and stress.
+M: Word lists and essays don't train connected speech.
+F: **Shadowing**.
+TR: word lists || no connected speech
+WR: no connected speech | | not speaking practice
+=== S23
+## learn
+#### 🎯 The big idea
+Part 3 rewards **balanced answers** that look at **both sides** before reaching a view. Phrases like *on the one hand, that said, it depends on* show **mature thinking** and **coherence**, and they naturally make answers longer.
+
+#### 🇮🇩 Penjelasan singkat
+Jawaban seimbang melihat dua sisi lalu memberi kesimpulan. Gunakan 'on the one hand … on the other hand', 'that said', 'it depends on'. Jangan hanya berkata 'it depends' tanpa menjelaskan; sebutkan faktor dan dua contoh.
+
+#### 🧩 Why it matters in the test
+- Band 7 F&C: 'uses a range of connectives and discourse markers with some flexibility'.
+- Balanced views show depth for abstract topics.
+
+#### 🪜 Step by step
+1. **First side**: *On the one hand, …*
+2. **Reason/example** for it.
+3. **Second side**: *On the other hand, … / That said, …*
+4. **Reason/example** for it.
+5. **Your view**: *Overall, I'd lean towards … because …*
+
+#### 📋 Useful language and patterns
+| Function | Phrase |
+| --- | --- |
+| First side | *On the one hand, … / There's an argument that …* |
+| Second side | *On the other hand, … / That said, … / Then again, …* |
+| Depends | *It depends on … If …, then … But if …, …* |
+| Your view | *Overall, I'd lean towards … / On balance, …* |
+| Partial | *To some extent, … but …* |
+
+#### ⚡ Life hacks
+- **Hack:** 'That said' is shorter and more natural than 'on the other hand'.
+- **Hack:** 'I'd lean towards…' gives a view without sounding extreme.
+- **Hack:** 'It depends on' + one factor + two cases = a complete answer.
+- **Hack:** Balance doesn't mean no opinion: end with your view.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *On the one hand* without *on the other* | Complete the pair |
+| 'It depends' alone | Add the factor and cases |
+| No final view | Add *On balance, …* |
+| *In the other hand* | *On the other hand* |
+
+#### ✅ Quick checklist
+- I gave both sides.
+- I gave reasons for each.
+- I ended with my view.
+
+#### 🚀 Going further
+For five debate questions (e.g. homework, social media, tourism), say both sides and your view in 45 seconds each.
+## model
+title: Part 3: Is it better for children to grow up in the city or the countryside?
+text:
+That's an interesting one. On the one hand, children in cities have access to better schools, museums and a wider range of activities, which can broaden their horizons. On the other hand, the countryside offers fresh air, more space to play and a slower pace of life, which is probably healthier. I think it depends on the child's age: younger children might benefit more from nature, whereas teenagers often need the opportunities a city provides. So on balance, I'd lean towards the countryside for early childhood.
+notes:
+- On the one hand / On the other hand / It depends on … whereas … / On balance, I'd lean towards.
+## task
+Answer aloud (45–60 seconds each) with both sides and your view: (1) Should university education be free? (2) Is it better to work for yourself or for a company?
+## practice
+Q: Choose the correct phrase.
+O: In the other hand | *On the other hand | At the other hand
+T: Balance · fixed phrase
+H: On the one hand / On the other hand
+EV: [A]On the other hand, [K]the countryside offers fresh air
+K: A=fixed phrase ;; K=second side
+C: Which preposition?
+TS: Discourse markers
+W: The fixed phrase is 'on the other hand'.
+M: 'In' and 'at' are common errors.
+F: **On** the other hand
+TR: In the other hand || wrong preposition
+WR: wrong preposition | | wrong preposition
+Q: Which is the best 'it depends' answer?
+O: It depends. | *It depends on age: young children benefit from nature, whereas teenagers need city opportunities. | It depends on many things.
+T: Balance · it depends
+H: Factor + two cases
+EV: [A]It depends on age: [K]young children benefit from nature, [X]whereas [K]teenagers need city opportunities.
+K: A=factor ;; K=two cases ;; X=contrast
+C: Which answer explains what it depends on?
+TS: Conditional opinions
+W: It names a factor and gives two cases.
+M: The others are vague.
+F: **It depends on … : …, whereas …**
+TR: It depends || too short
+WR: too short | | too vague
+Q: Which phrase gives your final view without sounding extreme?
+O: *On balance, I'd lean towards … | I am 100% sure that … | Everyone knows that …
+T: Balance · final view
+H: on balance / lean towards
+EV: [A]So on balance, I'd lean towards [K]the countryside for early childhood.
+K: A=moderate view ;; K=position
+C: Which sounds balanced and thoughtful?
+TS: Expressing a view
+W: 'On balance, I'd lean towards' gives a moderate view.
+M: The others are absolute.
+F: **On balance, I'd lean towards …**
+TR: 100% sure || too extreme
+WR: | too extreme | overgeneralised
+Q: A shorter, natural alternative to 'on the other hand' is:
+O: *That said, | For example, | Firstly,
+T: Balance · spoken contrast
+H: That said = contrast
+EV: [A]That said, [K]there are some drawbacks.
+K: A=spoken contrast ;; K=other side
+C: Which phrase introduces the other side?
+TS: Spoken discourse markers
+W: 'That said' introduces a contrasting point naturally.
+M: The others introduce examples or lists.
+F: **That said,** …
+TR: For example || example, not contrast
+WR: | introduces an example | starts a list
+Q: What is missing? 'On the one hand, cities have good schools. They also have museums.'
+O: an example | *the other side | a reason
+T: Balance · completing the pair
+H: On the one hand needs on the other hand
+EV: [K]On the one hand, cities have good schools. [D](other side missing)
+K: K=first side ;; D=missing
+C: Is the second side given?
+TS: Balanced structure
+W: The second side (countryside advantages) is missing.
+M: 'On the one hand' promises a contrast.
+F: **The other side** is missing.
+TR: an example || examples are there
+WR: there are examples | | reasons are implied
+=== S24
+## learn
+#### 🎯 The big idea
+Part 3 moves from personal topics to **abstract, general issues**: technology, society, education, environment. You need to **talk about people in general**, use **topic vocabulary**, and **explain ideas** rather than tell personal stories.
+
+#### 🇮🇩 Penjelasan singkat
+Di Part 3, pertanyaan bersifat umum dan abstrak. Bicaralah tentang masyarakat, generasi, pemerintah, bukan hanya pengalaman pribadi. Siapkan kosakata untuk topik umum (teknologi, pendidikan, lingkungan, budaya) dan gunakan struktur pendapat yang sudah kamu pelajari.
+
+#### 🧩 Why it matters in the test
+- Part 3 decides the top bands; abstract discussion shows range.
+- Personal-only answers sound like Part 1 and limit your score.
+
+#### 🪜 Step by step
+1. **Generalise**: *people, society, the younger generation, governments*.
+2. **Use topic vocabulary**: e.g. technology → *automation, digital divide, screen time*.
+3. **Structure**: opinion → reason → example → contrast.
+4. **Use a personal or local example briefly** to support a general point.
+5. **Conclude** with a balanced view.
+
+#### 📋 Useful language and patterns
+| Topic | Useful vocabulary |
+| --- | --- |
+| Technology | *automation, the digital divide, screen time, privacy concerns* |
+| Society | *the generation gap, urbanisation, social cohesion* |
+| Education | *rote learning, critical thinking, lifelong learning* |
+| Environment | *carbon emissions, renewable energy, sustainable lifestyle* |
+| Generalising | *Generally speaking, … / By and large, … / Society as a whole …* |
+
+#### ⚡ Life hacks
+- **Hack:** Start with 'Generally speaking,' to move to a general level.
+- **Hack:** Prepare 5 words per topic; reuse them across questions.
+- **Hack:** A short local example (*in Indonesia …*) supports a general point well.
+- **Hack:** Avoid 'I' in the first sentence of a Part 3 answer.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Only personal stories | Generalise first |
+| Basic vocabulary (*good, bad*) | Topic-specific words |
+| Very short answers | Opinion + reason + example |
+| Off-topic personal detail | Keep examples short |
+
+#### ✅ Quick checklist
+- I spoke about people in general.
+- I used topic vocabulary.
+- My answer had a reason and an example.
+
+#### 🚀 Going further
+For each of 6 Part 3 topics, record a 1-minute answer using 5 topic words. Review in Words.
+## model
+title: Part 3: Has technology made people less sociable?
+text:
+Generally speaking, I'd say technology has changed how people socialise rather than made them less sociable. On the one hand, excessive screen time can reduce face-to-face interaction, and you often see families at restaurants all looking at their phones. On the other hand, social media allows people to maintain relationships across long distances; for instance, many Indonesians working abroad stay in daily contact with their families. So by and large, I think the impact depends on how responsibly people use technology.
+notes:
+- Generalising: Generally speaking, by and large, people. Topic words: screen time, face-to-face interaction, maintain relationships. Short local example.
+## task
+Answer aloud (60 seconds each) using topic vocabulary and generalising phrases: (1) Should governments do more to protect the environment? (2) Is rote learning still useful in schools?
+## practice
+Q: Which opening suits a Part 3 answer best?
+O: I have a phone and I use it a lot. | *Generally speaking, technology has changed the way people communicate. | Technology is good.
+T: Abstract topics · generalising
+H: General opening
+EV: [A]Generally speaking, [K]technology has changed the way people communicate.
+K: A=generalising phrase ;; K=general claim
+C: Which talks about people in general?
+TS: Generalising
+W: It starts at a general level with a clear claim.
+M: The first is personal; the third is too basic.
+F: **Generally speaking, …**
+TR: personal opening || Part 1 style
+WR: personal (Part 1 style) | | too basic
+Q: Which term best fits 'the gap between people who have internet access and those who don't'?
+O: screen time | *the digital divide | automation
+T: Abstract topics · technology vocabulary
+H: digital divide
+EV: [A]the digital divide
+K: A=topic term
+C: Which term means unequal access?
+TS: Topic vocabulary
+W: The digital divide is unequal access to technology.
+M: Screen time is time spent on screens; automation is machines doing jobs.
+F: **the digital divide**
+TR: screen time || different meaning
+WR: different meaning | | different meaning
+Q: How should you use a personal example in Part 3?
+O: Tell a long personal story. | *Use it briefly to support a general point. | Never use examples.
+T: Abstract topics · examples
+H: General point first, example briefly
+EV: [K]social media allows people to maintain relationships; [A]for instance, many Indonesians working abroad stay in daily contact
+K: K=general point ;; A=brief example
+C: Is the example the main point?
+TS: Supporting examples
+W: Use short examples to support general points.
+M: Long stories sound like Part 2.
+F: **Briefly, to support a general point**.
+TR: long story || that's Part 2
+WR: Part 2 style | | examples help
+Q: Choose the best education vocabulary: 'Memorising facts without understanding is called ___.'
+O: critical thinking | *rote learning | lifelong learning
+T: Abstract topics · education vocabulary
+H: rote learning
+EV: [A]rote learning
+K: A=topic term
+C: Which term means memorising without understanding?
+TS: Topic vocabulary
+W: Rote learning = learning by repetition and memorisation.
+M: Critical thinking is the opposite; lifelong learning is continuous learning.
+F: **rote learning**
+TR: critical thinking || the opposite
+WR: the opposite | | different meaning
+Q: Which phrase means 'in general'?
+O: *By and large | By the way | All of a sudden
+T: Abstract topics · generalising phrase
+H: By and large = generally
+EV: [A]So by and large, [K]I think the impact depends on how responsibly people use technology.
+K: A=generalising ;; K=conclusion
+C: Which phrase summarises generally?
+TS: Discourse markers
+W: 'By and large' means generally.
+M: 'By the way' changes topic; 'All of a sudden' means suddenly.
+F: **By and large**
+TR: By the way || changes topic
+WR: | changes topic | means suddenly

@@ -1,0 +1,506 @@
+=== R9
+## learn
+#### 🎯 The big idea
+True / False / Not Given asks whether a statement **agrees with the facts** in the passage. **True** = the passage says the same thing. **False** = the passage says the **opposite**. **Not Given** = the passage **does not say** either way.
+
+#### 🇮🇩 Penjelasan singkat
+TRUE: teks menyatakan hal yang sama (sering dengan kata lain). FALSE: teks menyatakan kebalikannya. NOT GIVEN: teks tidak memberi informasi itu sama sekali. Jangan memakai pengetahuanmu sendiri; hanya isi teks yang dihitung.
+
+#### 🧩 Why it matters in the test
+- Appears in almost every Reading test, often 5–7 questions.
+- Most errors come from confusing **False** and **Not Given**.
+
+#### 🪜 Step by step
+1. **Underline keywords** in the statement, especially names, numbers and strong words (*all, only, never, first*).
+2. **Scan** for the name or number to find the right part of the text.
+3. **Read the sentence and the one after it** carefully.
+4. **Compare meaning**: same → True; opposite → False; missing → Not Given.
+5. **Check qualifiers**: *some* vs *all*, *may* vs *will*, *one of the* vs *the*.
+
+#### 📋 Useful language and patterns
+| Statement says | Text says | Answer |
+| --- | --- | --- |
+| *All students passed.* | *Most students passed.* | False |
+| *The bridge was built in 1900.* | *The bridge opened in 1900.* (no build date) | Not Given |
+| *Costs rose.* | *Expenses increased.* | True |
+| *It was the first museum.* | *It was one of the first museums.* | False |
+| *Visitors enjoyed it.* | (text says nothing about feelings) | Not Given |
+
+#### ⚡ Life hacks
+- **Hack:** Statement has 'only / all / never / first' -> check the text has the same strength.
+- **Hack:** You can't find the detail after reading the right paragraph twice -> Not Given.
+- **Hack:** Answers follow the order of the text -> use the previous answer's position.
+- **Hack:** False needs a clear contradiction; if you are just 'not sure', think Not Given.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Using general knowledge | Only the text counts |
+| False when the text is silent | Silent = Not Given |
+| Ignoring qualifiers | Compare *some/all, may/will* |
+| Matching words, not meaning | Paraphrase both |
+
+#### ✅ Quick checklist
+- I found the exact sentence.
+- I compared qualifiers.
+- I chose False only for a real contradiction.
+
+#### 🚀 Going further
+Write your own False and Not Given versions of true statements from any article: it trains your eye for the difference.
+## model
+title: The Lighthouse at Port Ellen
+text:
+The lighthouse at Port Ellen was completed in 1832, making it one of the oldest working lighthouses in Scotland. It was designed by the engineer Robert Stevenson, whose family built many lighthouses along the coast.
+For over a century, the light was operated by keepers who lived in small cottages beside the tower. In 1998, however, the lighthouse became fully automatic, and the last keepers left.
+Today the cottages have been converted into a small museum, which is open from April to October. The tower itself is closed to the public for safety reasons, although special tours are occasionally arranged for school groups.
+notes:
+- Practise: same meaning (True), opposite (False), no information (Not Given).
+## practice
+Q: The lighthouse was the oldest working lighthouse in Scotland.
+O: True | *False | Not Given
+T: TFNG · qualifier
+H: 'the oldest' vs 'one of the oldest' -> different strength
+EV: [K]completed in 1832, making it [A]one of the oldest working lighthouses [K]in Scotland.
+K: K=lighthouse in Scotland ;; A=one of the oldest ≠ the oldest
+C: Does the text say the oldest or one of the oldest?
+TS: Superlative qualifier
+W: The text says one of the oldest, which contradicts the oldest.
+M: A single superlative claim versus a group: the meaning is different, so False.
+F: It is **one of the oldest** working lighthouses.
+TR: True, because the words look the same || one of the oldest ≠ the oldest
+WR: the strength is different | | the text does give information
+Q: Robert Stevenson's family built other lighthouses.
+O: *True | False | Not Given
+T: TFNG · paraphrase
+H: 'many lighthouses' -> other lighthouses
+EV: [K]Robert Stevenson, [A]whose family built many lighthouses along the coast.
+K: K=Stevenson ;; A=family built many lighthouses
+C: Did his family build more lighthouses?
+TS: Paraphrase
+W: His family built many lighthouses, so the statement is True.
+M: many lighthouses along the coast includes others.
+F: True: his family **built many lighthouses**.
+TR: Not Given, if you look for the word 'other' || many = others
+WR: | nothing contradicts it | the information is there
+Q: The keepers lived inside the tower.
+O: True | *False | Not Given
+T: TFNG · contradiction
+H: 'beside the tower' vs 'inside the tower' -> opposite
+EV: [K]operated by keepers [A]who lived in small cottages beside the tower.
+K: K=keepers ;; A=cottages beside the tower ≠ inside
+C: Where did the keepers live?
+TS: Place contradiction
+W: They lived in cottages beside the tower, not inside it.
+M: A clear different location = False.
+F: The keepers lived **in cottages beside the tower**.
+TR: Not Given || beside contradicts inside
+WR: | | the text says where
+Q: The last keepers left because they retired.
+O: True | False | *Not Given
+T: TFNG · reason not given
+H: Text gives the event but not the reason -> Not Given
+EV: [K]In 1998, however, the lighthouse became fully automatic, [A]and the last keepers left.
+K: K=1998 automatic ;; A=keepers left: no reason given about retiring
+C: Does the text say why they left personally?
+TS: Missing reason
+W: The text says they left when it became automatic, but nothing about retiring.
+M: You may guess automation was the reason, but retirement is never mentioned.
+F: Not Given: the text **does not say they retired**.
+TR: False, because automation is a different reason || the text is silent on retirement
+WR: it is not mentioned at all | nothing contradicts it |
+Q: The museum is open all year.
+O: True | *False | Not Given
+T: TFNG · time
+H: 'April to October' vs 'all year' -> opposite
+EV: [K]a small museum, [A]which is open from April to October.
+K: K=museum ;; A=April to October ≠ all year
+C: Which months is it open?
+TS: Time contradiction
+W: Open April to October means it is closed for part of the year.
+M: All year contradicts this.
+F: The museum is open **from April to October**.
+TR: Not Given || April to October contradicts all year
+WR: | | the opening months are given
+Q: School groups can sometimes visit the tower.
+O: *True | False | Not Given
+T: TFNG · paraphrase of frequency
+H: 'occasionally' = sometimes
+EV: [D]The tower itself is closed to the public for safety reasons, [X]although [A]special tours are occasionally arranged for school groups.
+K: D=closed to the public ;; X=although ;; A=occasionally for school groups
+C: Is there an exception for schools?
+TS: Exception after although
+W: Tours are occasionally arranged for school groups, so they can sometimes visit.
+M: Closed to the public is the general rule; schools are the exception.
+F: True: school groups **occasionally** visit the tower.
+TR: False, from 'closed to the public' || although … school groups
+WR: | the exception allows it | the text says it
+=== R10
+## learn
+#### 🎯 The big idea
+Yes / No / Not Given is like True / False / Not Given, but about the **writer's views or claims**, not facts. You decide whether the statement **agrees with what the writer believes**.
+
+#### 🇮🇩 Penjelasan singkat
+YES: penulis setuju dengan pernyataan itu. NO: penulis berpendapat sebaliknya. NOT GIVEN: penulis tidak menyampaikan pendapat tentang hal itu. Bedakan pendapat penulis dengan pendapat orang lain yang dikutip penulis.
+
+#### 🧩 Why it matters in the test
+- Usually in argumentative passages (Passage 2 or 3).
+- Traps: views of *some people* or *critics* that the writer does not share.
+
+#### 🪜 Step by step
+1. **Identify the claim** in the statement (*should*, *is the best*, *is overrated*).
+2. **Find the topic** in the passage.
+3. **Separate voices**: *Some argue …* (others) vs *I would argue / It seems clear that …* (the writer).
+4. **Check the writer's evaluation words**: *rightly, mistakenly, unfortunately, surprisingly*.
+5. **Decide**: agrees → Yes; contradicts → No; no view → Not Given.
+
+#### 📋 Useful language and patterns
+| Writer language | What it shows |
+| --- | --- |
+| *rightly / correctly* | writer agrees with the view |
+| *mistakenly / wrongly* | writer disagrees |
+| *It is often claimed that … However, …* | writer probably disagrees |
+| *There is little doubt that …* | writer's strong view |
+| *Critics say … but this ignores …* | writer disagrees with critics |
+
+#### ⚡ Life hacks
+- **Hack:** 'Some people believe' -> not the writer; look for the writer's reaction next.
+- **Hack:** Evaluation adverbs (*rightly, wrongly*) -> they reveal the writer's view in one word.
+- **Hack:** The passage states a fact but no opinion -> Not Given for an opinion statement.
+- **Hack:** Paragraph ends with 'however' -> the writer's view is usually after it.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Treating quoted views as the writer's | Find the writer's own voice |
+| Missing evaluation adverbs | Circle *rightly, mistakenly* |
+| Choosing No when the writer is silent | Silent = Not Given |
+
+#### ✅ Quick checklist
+- I separated the writer from other voices.
+- I looked for evaluation words.
+- I chose No only for a real contradiction of the writer's view.
+
+#### 🚀 Going further
+Read opinion columns and write the writer's main view in one sentence; then list the views the writer rejects.
+## model
+title: Should cities ban cars from their centres?
+text:
+Many city councils are now considering banning private cars from their centres. Shop owners often argue that such bans will drive customers away. The evidence, however, points the other way: in several European cities, footfall in pedestrianised streets rose after cars were removed.
+Critics also claim that bans hurt people with disabilities. This concern is rightly raised, and any scheme must include accessible transport. But it is not an argument against bans as such; it is an argument for designing them well.
+It is sometimes suggested that electric cars make bans unnecessary. This, I believe, misses the point. Electric cars still take up space and still cause congestion. Whether cities should also ban delivery vans is a question I will leave for another article.
+notes:
+- Writer's voice: "The evidence, however, points the other way", "rightly raised", "I believe, misses the point".
+## practice
+Q: Car bans are likely to reduce the number of shoppers.
+O: Yes | *No | Not Given
+T: YNNG · rejected view
+H: 'X argue … The evidence, however, points the other way' -> writer disagrees
+EV: [D]Shop owners often argue that such bans will drive customers away. [X]The evidence, however, [A]points the other way:
+K: D=shop owners' view ;; X=however: writer's turn ;; A=evidence points the other way
+C: Does the writer agree with the shop owners?
+TS: Writer rejects a quoted view
+W: The writer says the evidence points the other way: footfall rose.
+M: The claim belongs to shop owners, and the writer contradicts it.
+F: No: the writer thinks bans **do not reduce** shoppers.
+TR: Yes, if you take the shop owners' view || the writer says the evidence shows the opposite
+WR: that is the shop owners' view | | the writer clearly gives a view
+Q: Concerns about disabled people are reasonable.
+O: *Yes | No | Not Given
+T: YNNG · evaluation adverb
+H: 'rightly raised' -> writer agrees the concern is valid
+EV: [K]Critics also claim that bans hurt people with disabilities. [A]This concern is rightly raised,
+K: K=critics' concern ;; A=rightly raised = writer agrees it is valid
+C: What does 'rightly' show?
+TS: Evaluation adverb
+W: Rightly raised means the writer thinks the concern is reasonable.
+M: The writer agrees with the concern but not that it argues against bans.
+F: Yes: the concern is **rightly raised**.
+TR: No, because the writer still supports bans || 'rightly' = reasonable
+WR: | the writer agrees the concern is valid | the writer gives a view
+Q: Concerns about disability are a good reason not to ban cars.
+O: Yes | *No | Not Given
+T: YNNG · fine distinction
+H: 'not an argument against bans as such' -> No
+EV: [X]But [A]it is not an argument against bans as such; it is an argument for designing them well.
+K: X=But ;; A=not an argument against bans
+C: Does the concern mean cities should not ban cars?
+TS: Fine distinction
+W: The writer says the concern is not an argument against bans.
+M: The writer agrees with the concern but not with this conclusion.
+F: No: it is an argument for **designing bans well**.
+TR: Yes, from 'rightly raised' || not an argument against bans
+WR: the writer rejects this conclusion | | the writer gives a view
+Q: Electric cars solve the problems caused by private cars in cities.
+O: Yes | *No | Not Given
+T: YNNG · writer's opinion
+H: 'I believe, misses the point' -> writer disagrees
+EV: [D]It is sometimes suggested that electric cars make bans unnecessary. [A]This, I believe, misses the point. Electric cars still take up space and still cause congestion.
+K: D=suggested by others ;; A=I believe misses the point
+C: What does the writer think of electric cars as a solution?
+TS: Writer's opinion
+W: The writer says the idea misses the point because electric cars still cause congestion.
+M: The writer gives reasons against it.
+F: No: electric cars **still cause congestion**.
+TR: Yes, from the suggestion || 'misses the point'
+WR: the writer rejects this | | the writer gives a view
+Q: Delivery vans should also be banned from city centres.
+O: Yes | No | *Not Given
+T: YNNG · no view
+H: 'a question I will leave for another article' -> no view given
+EV: [A]Whether cities should also ban delivery vans is a question I will leave for another article.
+K: A=leave for another article: no opinion
+C: Does the writer give a view on vans?
+TS: Writer withholds a view
+W: The writer explicitly does not give a view on vans.
+M: Not Given is correct even though the topic is mentioned.
+F: Not Given: the writer **gives no view** on vans.
+TR: Yes, from the general support for bans || the writer leaves it for later
+WR: no view is given | no view is given |
+=== R11
+## learn
+#### 🎯 The big idea
+Matching headings asks for the **main idea of each paragraph**, not a detail. Wrong headings often repeat a **word** from the paragraph but describe only one sentence.
+
+#### 🇮🇩 Penjelasan singkat
+Pilih judul yang merangkum isi seluruh paragraf. Judul yang salah sering memakai kata yang sama dengan teks tetapi hanya cocok untuk satu detail. Baca kalimat pertama dan terakhir, lalu tanya: paragraf ini tentang apa secara keseluruhan?
+
+#### 🧩 Why it matters in the test
+- Often 5–7 questions at the start of a passage.
+- It is time-consuming; a method saves minutes.
+
+#### 🪜 Step by step
+1. **Read the headings** and mark key differences (*causes* vs *effects*, *past* vs *future*).
+2. **Read one paragraph**: first sentence, last sentence, then skim the middle.
+3. **Say the main idea** in 3–5 words in your own words.
+4. **Match** to the closest heading; check it covers the whole paragraph.
+5. **Do the easiest paragraphs first** and cross out used headings.
+
+#### 📋 Useful language and patterns
+| Heading word | Paragraph clue |
+| --- | --- |
+| *causes / reasons* | because, due to, led to |
+| *effects / consequences* | as a result, this meant |
+| *a comparison* | whereas, unlike, similarly |
+| *a solution* | could be solved by, one answer is |
+| *a history / origin* | in the 18th century, originally |
+| *future prospects* | will, is expected to, in the coming years |
+
+#### ⚡ Life hacks
+- **Hack:** Heading repeats a rare word from the paragraph -> suspect a trap; check the whole paragraph.
+- **Hack:** Paragraph has 'however' in the middle -> the main idea is often after it.
+- **Hack:** Two headings fit -> choose the one about the whole paragraph, not one example.
+- **Hack:** Example paragraph given -> cross out its heading immediately.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Matching a single word | Match the overall idea |
+| Reading every word | First + last sentence, then skim |
+| Not crossing out used headings | Shorten the list |
+
+#### ✅ Quick checklist
+- I summarised each paragraph in my own words.
+- I checked the heading covers the whole paragraph.
+- I crossed out used headings.
+
+#### 🚀 Going further
+For any article, write a 5-word heading for each paragraph before reading the real subheadings.
+## model
+title: The rise of urban beekeeping
+text:
+A. In the past ten years, beehives have appeared on the roofs of offices, hotels and schools in cities across the world. London alone is thought to have over 7,000 hives. Beekeeping, once seen as a rural hobby, has become an urban trend.
+B. Several factors explain this growth. Many people want to help bees after reports of falling populations. Companies see hives as a cheap way to show they care about the environment. And city honey sells well because it is local and unusual.
+C. However, scientists warn that more hives are not always good. Honeybees compete with wild bees for flowers, and in some cities there may not be enough flowers to feed them all. Too many hives could actually harm wild bee species.
+D. Experts suggest that the solution is not fewer beekeepers but more flowers. Planting wildflowers on roofs, in parks and along roads would support both honeybees and wild bees.
+notes:
+- Headings: i. A worrying side effect / ii. Why the trend has grown / iii. A popular new city activity / iv. Planting as an answer / v. The taste of city honey / vi. A history of rural beekeeping
+## practice
+Q: Paragraph A
+O: vi. A history of rural beekeeping | *iii. A popular new city activity | v. The taste of city honey
+T: Matching headings · main idea
+H: 'once seen as rural … become an urban trend' -> new city activity
+EV: [K]beehives have appeared on the roofs … in cities across the world. [D]Beekeeping, once seen as a rural hobby, [A]has become an urban trend.
+K: K=hives in cities ;; D=rural: only past background ;; A=urban trend: main idea
+C: What is the whole paragraph about?
+TS: Main idea vs background word
+W: The paragraph describes the spread of hives in cities: a popular new city activity.
+M: Rural is mentioned once as background, not as a history.
+F: Paragraph A: **iii. A popular new city activity**.
+TR: vi, because 'rural hobby' appears || the paragraph is about cities now
+WR: rural is only background | | honey is in paragraph B
+Q: Paragraph B
+O: v. The taste of city honey | *ii. Why the trend has grown | i. A worrying side effect
+T: Matching headings · reasons
+H: 'Several factors explain' -> reasons
+EV: [A]Several factors explain this growth. [K]Many people want to help bees … Companies see hives … [D]And city honey sells well
+K: A=factors explain this growth ;; K=list of reasons ;; D=honey: only one reason
+C: Is honey the whole paragraph or one reason?
+TS: Single detail trap
+W: The paragraph lists several reasons for the growth.
+M: Honey is only the third reason, so v covers one sentence.
+F: Paragraph B: **ii. Why the trend has grown**.
+TR: v, from 'city honey' || the paragraph lists several factors
+WR: one detail only | | the side effect is paragraph C
+Q: Paragraph C
+O: *i. A worrying side effect | iv. Planting as an answer | ii. Why the trend has grown
+T: Matching headings · contrast
+H: 'However, scientists warn' -> a problem
+EV: [X]However, [A]scientists warn that more hives are not always good. … [K]Too many hives could actually harm wild bee species.
+K: X=However: turn ;; A=warn = worrying ;; K=harm wild bees: side effect
+C: Positive or negative idea?
+TS: Contrast paragraph
+W: The paragraph warns that hives can harm wild bees: a worrying side effect.
+M: Planting comes in D; reasons came in B.
+F: Paragraph C: **i. A worrying side effect**.
+TR: iv, because 'flowers' appears || the paragraph is a warning
+WR: | that is paragraph D | that is paragraph B
+Q: Paragraph D
+O: vi. A history of rural beekeeping | i. A worrying side effect | *iv. Planting as an answer
+T: Matching headings · solution
+H: 'the solution is … more flowers' -> planting as an answer
+EV: [A]Experts suggest that the solution is not fewer beekeepers but more flowers. [P]Planting wildflowers on roofs, in parks and along roads
+K: A=solution = more flowers ;; P=planting wildflowers
+C: What does the paragraph propose?
+TS: Solution
+W: The paragraph proposes planting flowers as the answer.
+M: The side effect was described in C.
+F: Paragraph D: **iv. Planting as an answer**.
+TR: i, from the problem it refers to || the solution is more flowers
+WR: not in this passage | that is paragraph C |
+Q: Which heading is NOT used?
+O: iii. A popular new city activity | *v. The taste of city honey | ii. Why the trend has grown
+T: Matching headings · extra heading
+H: Extra headings often repeat a detail word
+EV: [D]And city honey sells well because it is local and unusual.
+K: D=honey: only a detail in B
+C: Is any paragraph mainly about taste?
+TS: Distractor heading
+W: No paragraph is about the taste of honey; it is only a detail in B.
+M: vi is also unused, but it is not an option here.
+F: **v. The taste of city honey** is not used.
+TR: ii, which matches B || v, which matches only one detail
+WR: used for A | | used for B
+=== R12
+## learn
+#### 🎯 The big idea
+"Which paragraph contains …?" asks you to find a **type of information** (an example, a reason, a comparison, a prediction) in a paragraph. The questions are **not in order**, and a paragraph can be used more than once.
+
+#### 🇮🇩 Penjelasan singkat
+Soal ini meminta kamu mencari paragraf yang berisi jenis informasi tertentu, misalnya contoh, alasan, perbandingan, atau prediksi. Urutan soal tidak mengikuti teks. Fokus pada jenis informasinya, bukan hanya topiknya.
+
+#### 🧩 Why it matters in the test
+- One of the slowest question types, because you search the whole passage.
+- Doing it **after** other question types on the same passage saves time; by then you know the text.
+
+#### 🪜 Step by step
+1. **Underline the information type**: *an example of*, *a reason for*, *a comparison between*, *a description of a method*.
+2. **Underline the topic**: *of a failed project*, *between two cities*.
+3. **Skim each paragraph** for that kind of language (*for instance*, *because*, *compared with*).
+4. **Confirm** that the paragraph has both the type and the topic.
+5. **Leave it until last** if the passage has other question types.
+
+#### 📋 Useful language and patterns
+| Question says | Look for |
+| --- | --- |
+| *an example of* | for instance, such as, a case in point |
+| *a reason for* | because, due to, the cause |
+| *a comparison* | whereas, more than, similar to |
+| *a prediction* | will, is likely to, by 2050 |
+| *a criticism* | however, a problem with, fails to |
+| *a definition* | is known as, refers to, means |
+
+#### ⚡ Life hacks
+- **Hack:** Do other question types first -> you will already know where most information is.
+- **Hack:** Focus on the information TYPE -> a paragraph about the right topic may not have an example.
+- **Hack:** NB you may use any letter more than once -> don't cross letters out.
+- **Hack:** Numbers and names in the question -> scan for them first.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Matching the topic only | Check the information type |
+| Assuming the order of the text | Questions are not in order |
+| Spending too long early | Do this task last |
+
+#### ✅ Quick checklist
+- I underlined the information type and topic.
+- I checked signal language.
+- I did this task last.
+
+#### 🚀 Going further
+Label each paragraph of a practice passage with its information types (*example, reason, prediction*) in the margin.
+## model
+title: Vertical farming
+text:
+A. Vertical farms grow crops indoors in stacked layers, using LED lights instead of sunlight. The idea is often credited to Professor Dickson Despommier, who popularised it in the 1990s.
+B. Supporters point out that vertical farms use up to 95% less water than traditional fields, because water is recycled. A farm in Singapore, for instance, produces vegetables on just a fraction of the land a normal farm needs.
+C. Unlike outdoor farms, vertical farms are not affected by droughts or floods. However, their electricity costs are far higher, and several companies have closed because they could not make a profit.
+D. Analysts expect the industry to grow, but mainly for high-value crops such as herbs and salad leaves. Staple foods like wheat and rice are likely to remain in fields for decades.
+notes:
+- Information types: origin (A), example + reason (B), comparison + criticism (C), prediction (D).
+## practice
+Q: Which paragraph contains an example of a working farm?
+O: A | *B | D
+T: Matching information · example
+H: 'for instance' -> an example
+EV: [A]A farm in Singapore, for instance, [P]produces vegetables on just a fraction of the land
+K: A=for instance: example signal ;; P=working farm producing vegetables
+C: Where is a real farm described?
+TS: Example signal
+W: Paragraph B gives a farm in Singapore as an example.
+M: A gives an origin; D gives a prediction.
+F: The example is in **paragraph B**.
+TR: A, which mentions a person || B, which gives 'for instance'
+WR: a person, not a farm | | a prediction
+Q: Which paragraph contains a reason why vertical farms save water?
+O: A | *B | C
+T: Matching information · reason
+H: 'because' -> reason
+EV: [K]use up to 95% less water than traditional fields, [A]because water is recycled.
+K: K=less water ;; A=because water is recycled
+C: Which paragraph explains why?
+TS: Reason signal
+W: Paragraph B gives the reason: water is recycled.
+M: C discusses weather and electricity, not water saving.
+F: The reason is in **paragraph B**.
+TR: C, about weather || B, with 'because'
+WR: no reason here | | different topic
+Q: Which paragraph contains a comparison with outdoor farming?
+O: B | *C | D
+T: Matching information · comparison
+H: 'Unlike' -> comparison
+EV: [A]Unlike outdoor farms, vertical farms are not affected by droughts or floods.
+K: A=Unlike outdoor farms: comparison
+C: Which word signals a comparison?
+TS: Comparison signal
+W: Paragraph C compares vertical farms with outdoor farms.
+M: B compares water use too, but the question says outdoor farming directly in C; B uses "traditional fields" for water. Both compare, but C is about outdoor farming conditions.
+F: The comparison is in **paragraph C**.
+TR: B, which also compares || C, 'Unlike outdoor farms'
+WR: B compares water use, but C is the direct comparison with outdoor farms | | prediction
+Q: Which paragraph contains a prediction about which crops will be grown?
+O: A | C | *D
+T: Matching information · prediction
+H: 'expect … likely to remain' -> prediction
+EV: [A]Analysts expect the industry to grow, but mainly for high-value crops such as herbs [P]Staple foods … are likely to remain in fields for decades.
+K: A=expect: prediction ;; P=likely to remain: prediction
+C: Where are future crops discussed?
+TS: Prediction signal
+W: Paragraph D predicts which crops will be grown.
+M: A and C are about the past and present.
+F: The prediction is in **paragraph D**.
+TR: B, which names vegetables || D, with 'expect' and 'likely'
+WR: origin | present problems |
+Q: Which paragraph contains a reference to business failures?
+O: B | *C | D
+T: Matching information · criticism
+H: 'closed … could not make a profit' -> business failure
+EV: [X]However, their electricity costs are far higher, [A]and several companies have closed because they could not make a profit.
+K: X=However: problem ;; A=companies have closed: failures
+C: Where do companies close?
+TS: Paraphrase of failure
+W: Paragraph C says several companies closed.
+M: D talks about growth, not failure.
+F: Business failures are in **paragraph C**.
+TR: D, about the industry || C, 'companies have closed'
+WR: about success | | about growth

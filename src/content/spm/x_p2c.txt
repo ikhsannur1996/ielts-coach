@@ -1,0 +1,117 @@
+## Describe a wedding you attended.
+S: whose wedding it was | where it took place | what happened
+E: and explain how you felt about the wedding.
+Q: Why do some people spend a lot of money on weddings? | Are traditional weddings still popular? | What is the right age to get married? | How have weddings changed in your country?
+T: I'd like to describe my cousin Laras's wedding, which took place in Solo last December. It was a traditional Javanese wedding, so it lasted two days and included several ceremonies. On the first evening there was a ceremony called midodareni, when the bride stays in her room and the family prays for her. The next morning, the groom arrived with his family, and the couple performed a ritual where the bride washes the groom's feet, which shows respect. Then they sat on a decorated stage while about eight hundred guests came to shake their hands and take photos. The food was amazing, with dozens of dishes served buffet-style. I felt really happy for Laras, but I also found it a bit exhausting, because I helped welcome guests for hours in a heavy batik outfit. Still, it reminded me how important family and tradition are in Indonesia, and I was proud to be part of it.
+P: Weddings are seen as a once-in-a-lifetime event, and there's social pressure to impress family and guests. In Indonesia, inviting hundreds of people is normal, so costs rise quickly.
+P: Yes, though many couples now combine traditional ceremonies with a modern reception. Families often insist on keeping the rituals.
+P: I don't think there's a right age. It depends on when people feel ready emotionally and financially, which is usually later now than in our parents' time.
+P: They've become more expensive and more focused on photos and decoration. Some young couples, however, now choose small, simple weddings to save money.
+## Describe a time you received a compliment.
+S: when it was | who gave you the compliment | what it was about
+E: and explain how you felt about it.
+Q: Why do people find it hard to accept compliments? | Should managers praise their employees more? | Is it good to praise children a lot? | Are compliments in your culture different from those in other cultures?
+T: I received a compliment I still remember about six months ago, from my manager, Bu Wulan. I'd been working on a long financial report for a new client, and I'd also created a simple dashboard that showed the main figures in colourful charts, which wasn't required. After the meeting with the client, Bu Wulan stopped me in the corridor and said that the client had been very impressed and that the dashboard had made the meeting much easier. She also said I explained numbers in a way that non-accountants could understand. She's quite a serious person who rarely praises anyone, so it meant a lot. I felt proud, but also a little embarrassed, and I think I just said thank you and looked at the floor. Afterwards it gave me a lot of confidence. Since then I've volunteered to present more often, which I used to avoid because I thought I wasn't good at it.
+P: Some people feel modest or think the compliment isn't sincere. In many cultures, including mine, accepting praise too openly can seem arrogant.
+P: Yes. Recognition costs nothing and increases motivation, although praise should be specific and honest, otherwise it loses its value.
+P: Praise is important, but it should focus on effort rather than talent. Too much general praise can make children afraid of failing.
+P: In Indonesia people often compliment indirectly and respond modestly, while in some Western cultures direct compliments and replies are more common.
+## Describe a time when you had no internet or electricity.
+S: when it happened | how long it lasted | what you did
+E: and explain how you felt about it.
+Q: Could people live without the internet now? | Are people too dependent on technology? | What would happen if electricity failed for a week? | Should people have regular breaks from technology?
+T: About two years ago, there was a big power cut across much of Java, and my area of Jakarta had no electricity for about nine hours. It started at around eleven in the morning on a Sunday. At first I thought it would only last a few minutes, but soon the mobile network also became very weak, so I had no internet either. It was extremely hot without the fan, and the water pump stopped, so I couldn't even take a shower. Because I had nothing else to do, I went down to the street and found my neighbours sitting outside, chatting and sharing food from a nearby stall. I ended up spending the afternoon talking to people I'd only ever said hello to before. In the evening we sat together with candles. I felt frustrated at first, but in the end it was quite a nice day, and it made me realise how rarely I talk to people around me.
+P: Not easily. Work, banking, education and even ordering food now depend on the internet, so living without it would be very difficult in cities.
+P: Probably, yes. Technology is useful, but many people feel anxious without their phones and have forgotten basic skills like reading maps or remembering numbers.
+P: There would be serious problems: hospitals, water supply, transport and communication would all be affected, so emergency planning is essential.
+P: I think so. Even a few hours without screens each week can improve sleep and relationships, and help people focus.
+## Describe a time you shared something with others.
+S: what you shared | who you shared it with | why you shared it
+E: and explain how you felt about sharing it.
+Q: Should children be taught to share? | Is sharing more common in villages than in cities? | What are the advantages of the sharing economy? | Do people share too much on social media?
+T: I'd like to talk about the time I shared my study notes with my classmates at university. It was during our final year, and we had a very difficult auditing exam. I'd spent weeks making detailed notes with diagrams and examples, because the textbook was confusing. A few days before the exam, a friend asked if she could borrow them, and then she suggested that I share them with the whole class. At first I hesitated, because I'd put so much work into them, and some people never shared anything themselves. But in the end I scanned them and posted them in our class group. Lots of people thanked me, and a couple of classmates found mistakes in my notes, which actually helped me. Almost everyone passed the exam. I felt good about it, and I realised that sharing knowledge doesn't make you lose anything. In fact, explaining things to others helped me understand them better.
+P: Yes, from an early age. Sharing teaches empathy and cooperation, which are important for friendships and working with others later.
+P: In general, yes. In villages people know each other and depend on each other more, while in cities people are busier and more private.
+P: It saves money and resources, because people use things like cars or rooms more efficiently. It also creates income for ordinary people.
+P: Many people do. Sharing personal details or photos of children can be risky, and constantly comparing our lives with others' can make people unhappy.
+## Describe a magazine or podcast you enjoy.
+S: what it is | how you found it | what it is about
+E: and explain why you enjoy it.
+Q: Are podcasts replacing radio? | Why do fewer people read printed magazines? | Should children read magazines? | How do people choose what news to follow?
+T: The podcast I enjoy most is a weekly English-language show about money and economics, which explains complicated topics through stories. I found it about two years ago, when my IELTS teacher recommended listening to podcasts to improve my listening skills. Each episode is about twenty minutes long and focuses on one question, like why prices in supermarkets end in ninety-nine, or how a small country became rich. The presenters are funny and they interview real people, like shop owners or scientists. I usually listen on the train to work, and sometimes I listen to the same episode twice and write down useful phrases. I enjoy it because it's interesting and educational at the same time. It's related to my job in accounting, but it's never boring. It has also improved my English a lot, especially my vocabulary for talking about economics, which often comes up in IELTS Speaking Part 3.
+P: Partly. Podcasts let people listen whenever they want and choose very specific topics, but radio is still popular for live news, music and in cars.
+P: Most content is free online and updated constantly, so printed magazines seem slow and expensive. They are also less convenient to carry.
+P: Good magazines for children can encourage reading and curiosity. Parents just need to choose ones that are suitable for their age.
+P: Often based on habit or friends' recommendations, and increasingly through algorithms on social media, which can limit the variety of views they see.
+## Describe a documentary you watched.
+S: what it was about | where you watched it | what you learned
+E: and explain why you found it interesting.
+Q: Why do people watch documentaries? | Can documentaries change people's behaviour? | Should documentaries be shown in schools? | Are documentaries always objective?
+T: I'd like to talk about a documentary called 'Sexy Killers', which was made by Indonesian journalists and released on YouTube in 2019. I watched it on my laptop at home after several friends recommended it. It's about the coal mining industry in Indonesia, especially in Kalimantan, and how mines and power stations affect local people. It shows villages where children drowned in abandoned mining pits, and farmers whose land and water were damaged. It also explains how coal companies are connected to powerful politicians. I learned that much of the electricity I use every day comes from coal, and that the environmental costs are often paid by poor communities far away from Jakarta. I found it interesting because it changed the way I think about something as ordinary as switching on a light. It was released just before the election, so it caused a lot of discussion, and it was watched more than thirty million times.
+P: To learn about real issues in an engaging way. Documentaries combine information with stories and images, which makes complex topics easier to understand.
+P: Sometimes. Some documentaries about plastic or animals have changed what people buy, although the effect often fades unless people keep thinking about the issue.
+P: Yes, carefully chosen ones. They can bring subjects to life and lead to good discussions, especially in history and science.
+P: Not always. Every documentary is made from a particular point of view, so viewers should think critically and check other sources.
+## Describe a social media account you follow.
+S: what the account is | how you found it | what kind of content it posts
+E: and explain why you follow it.
+Q: Can social media be a good source of information? | Should children use social media? | Why do influencers have so much power? | Should governments regulate social media?
+T: An account I follow on Instagram belongs to a young Indonesian chef who posts short videos of cheap, healthy recipes. I found it during the pandemic, when I was cooking at home much more and wanted ideas. Most of the videos are less than a minute long, and she shows how to cook a meal for under twenty thousand rupiah, using ingredients from a traditional market. She also explains small tricks, like how to keep vegetables fresh for longer. I follow her for practical reasons, because I live alone and I don't want to spend all my money on food delivery. But I also like her personality; she's honest and funny, and she never pretends her kitchen is perfect. Thanks to her, I can now cook about ten simple dishes, and I eat much more healthily than before. It's one of the few accounts on my phone that actually makes my life better.
+P: It can be, if you follow reliable experts and official sources. But false information spreads very quickly, so people need to check what they read.
+P: Not young children. Teenagers can use it with guidance, because it can affect their self-esteem and expose them to harmful content.
+P: They seem like ordinary people, so followers trust them more than traditional adverts. They also have huge audiences that companies want to reach.
+P: To some extent, especially to protect children and stop dangerous false information. But regulation shouldn't limit free speech too much.
+## Describe a story you heard as a child.
+S: what the story was | who told it to you | what happened in it
+E: and explain why you remember it.
+Q: Why are stories important for children? | Do parents read to children less than before? | Are traditional stories still relevant today? | How do children's books differ from those in the past?
+T: When I was little, my grandmother often told me the story of Malin Kundang, a famous folk tale from West Sumatra. In the story, Malin is a poor boy who leaves his mother to work on a ship. Years later he becomes rich and marries a beautiful woman. When his ship stops at his home village, his old mother runs to meet him, but Malin is ashamed of her poor clothes and says she is not his mother. Heartbroken, she prays, and a storm destroys his ship and turns Malin into stone. My grandmother told it in a dramatic voice, and at the end she always said that we must never forget our parents. I remember it because it frightened me a little, and because there's a rock on a beach in Padang that people say is Malin. I visited it a few years ago and felt strangely emotional. The message about respecting parents has stayed with me.
+P: They develop imagination and language, and they teach values in a way children remember. Listening to stories with parents also builds a close relationship.
+P: In many families, yes, because parents are busy and children use screens instead. But many parents still read at bedtime, especially to young children.
+P: Yes, because their messages about honesty, family and greed are universal. They also connect children to their culture.
+P: Modern books often have more diverse characters and deal with real problems like divorce or bullying. Older stories were usually more moral and less realistic.
+## Describe a habit you want to change.
+S: what the habit is | how long you have had it | why you want to change it
+E: and explain how you plan to change it.
+Q: Why is it difficult to change habits? | Are good habits learned at home or at school? | What bad habits are common among young people? | Can technology help people build good habits?
+T: A habit I really want to change is checking my phone as soon as I wake up. I've done it for about five years, ever since I got my first smartphone. Every morning, before I even get out of bed, I check messages, then social media, and suddenly twenty minutes have passed. I want to change it because it makes me start the day feeling rushed and stressed, especially when there are work emails. It also means I often skip breakfast. My plan is quite simple. I've bought a cheap alarm clock, so I can charge my phone in the living room instead of next to my bed. I also want to replace the habit with something positive, like drinking a glass of water and doing ten minutes of stretching. I tried it for a week last month and felt much better, but then I went back to my old routine, so this time I'm asking my sister to check on me.
+P: Habits are automatic, so we do them without thinking. Changing them requires effort over a long time, and stress often pushes us back to old patterns.
+P: Mostly at home, because children copy their parents every day. Schools can reinforce them, but family routines usually have the strongest influence.
+P: Staying up late on phones, eating fast food and not exercising enough are probably the most common ones.
+P: Yes, apps that track progress or send reminders can help. But technology is also the cause of some bad habits, so it's a double-edged sword.
+## Describe a challenge you would like to take on.
+S: what the challenge is | when you would like to do it | what you need to prepare
+E: and explain why you would like to take on this challenge.
+Q: Why do people take on difficult challenges? | Is it good for children to face challenges? | What challenges do young people face today? | Do people give up too easily nowadays?
+T: A challenge I'd like to take on is climbing Mount Rinjani in Lombok, which is the second-highest volcano in Indonesia at more than three thousand seven hundred metres. I'd like to do it next year, during the dry season, probably in July, when the paths are safer. The climb usually takes three days and two nights, and you camp beside a beautiful crater lake. To prepare, I need to improve my fitness a lot, because at the moment I work at a desk all day. I've started jogging three times a week and climbing the stairs in my apartment building instead of using the lift. I'll also need proper hiking boots and warm clothes, because it gets very cold at the top. I want to do it because I've never done anything physically difficult, and I think it would prove to myself that I can achieve something hard through preparation and determination. And the view from the summit is supposed to be incredible.
+P: To test themselves, feel a sense of achievement and grow as people. Some also want to raise money for charity or simply escape their routine.
+P: Yes, age-appropriate challenges build resilience and confidence. Children who never face difficulties may struggle more as adults.
+P: High housing costs, competition for jobs and pressure from social media are major ones. Many also face uncertainty about the future.
+P: Maybe, because we're used to quick results. But I also see many young people who work very hard, so it's difficult to generalise.
+## Describe a new sport you would like to try.
+S: what the sport is | where you could do it | what equipment you would need
+E: and explain why you would like to try it.
+Q: Why do people do extreme sports? | Should schools offer more types of sport? | Is it better to do individual or team sports? | How can governments encourage people to exercise?
+T: A sport I'd really like to try is surfing. Indonesia is one of the best countries in the world for surfing, but I grew up in Yogyakarta, where the sea is quite dangerous, so I never learned. I'd love to take a course in Bali or on the island of Sumbawa, where there are surf schools for beginners with gentle waves. I wouldn't need to buy much at first, because schools rent out surfboards and wetsuits. The main thing I'd need is to become a stronger swimmer, since I can only swim a few lengths of a pool at the moment. I'd like to try it because it looks both exciting and peaceful, and it would get me out of the office and into nature. I also like the idea of a sport where you're not competing against other people but against the waves and yourself. Several of my friends surf, and they all say it completely changed how they relax.
+P: For excitement and the feeling of pushing their limits. The adrenaline and the sense of achievement can be very addictive.
+P: Yes, because not every child enjoys football or running. Offering more choice increases the chance that children find something they'll enjoy for life.
+P: Both have benefits. Team sports teach cooperation, while individual sports teach self-discipline. It depends on personality.
+P: By building safe parks and cycle paths, offering cheap sports facilities and running public campaigns. Car-free days, like in Jakarta, are also a good idea.
+## Describe a way you keep healthy.
+S: what you do | how often you do it | when you started
+E: and explain how it helps you stay healthy.
+Q: Is it the government's responsibility to keep people healthy? | Are people healthier now than in the past? | Should junk food be taxed? | What can workplaces do to improve their employees' health?
+T: The main way I keep healthy is by walking for about forty-five minutes every evening after work. I started about a year ago, when a health check at my company showed that my blood pressure was a little high for my age. The doctor told me I needed to be more active, but I didn't want to pay for a gym. So now, after I get home, I change my clothes and walk around a park near my apartment, which has a path of about one and a half kilometres. I usually do three laps while listening to a podcast. It helps me in several ways. Physically, my blood pressure is now normal, and I've lost about four kilos. Mentally, it helps me switch off from work, and I sleep much better. It's also free and doesn't need any equipment, so it's easy to keep doing even when I'm tired or busy.
+P: Partly. Governments should provide healthcare, education and safe places to exercise, but individuals are also responsible for their own choices.
+P: In some ways, yes: we live longer and have better medicine. But we're also less active and eat more processed food, which causes new health problems.
+P: I think a tax on sugary drinks, for example, can work, especially if the money is used for health programmes. But it shouldn't be the only solution.
+P: They can encourage regular breaks, offer healthy food in canteens, provide flexible hours for exercise and take mental health seriously.
+## Describe a volunteer activity you would like to do.
+S: what the activity is | where you would do it | who you would help
+E: and explain why you would like to do it.
+Q: Why do people volunteer? | Should students be required to do volunteer work? | Do companies have a responsibility to help communities? | Is volunteering more common among young or old people?
+T: A volunteer activity I'd like to do is teaching English to children in a small village. There's an organisation in Central Java that sends volunteers to villages near my hometown for one or two weeks during the school holidays. The children there often have English lessons only once a week, and their teachers sometimes don't speak much English themselves. As a volunteer, I'd help run simple lessons with songs and games, and help older students practise speaking. I'd like to do it because English has given me so many opportunities, and I know that children from villages often don't get the same chances as city children. It would also be a way of giving something back to the area where I grew up. And honestly, I think I'd learn a lot myself, because teaching would make me think about my own English. I'm planning to apply for the programme next July, when I can take a longer holiday.
+P: To help others, but also to meet people, learn new skills and feel useful. For students, it can also improve a CV.
+P: Encouraged, yes, but I'm not sure about required. Forced volunteering may reduce the real spirit of helping others.
+P: Yes, I believe so. Companies benefit from communities, so supporting local education or the environment is a fair way to give back.
+P: Both. Young people often volunteer for experience and adventure, while retired people have more time and want to stay active and connected.

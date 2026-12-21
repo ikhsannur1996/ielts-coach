@@ -1,0 +1,492 @@
+=== S25
+## learn
+#### 🎯 The big idea
+Band 8–9 fluency means speaking **at length, effortlessly**, with **well-organised ideas** and **natural, varied linking**. Hesitation is only for **thinking about ideas**, never for searching for words or grammar.
+
+#### 🇮🇩 Penjelasan singkat
+Untuk Band 8–9, kamu berbicara panjang tanpa usaha yang terlihat. Ide tersusun rapi dan penghubungnya bervariasi serta alami. Jeda hanya untuk memikirkan isi, bukan mencari kata. Ini butuh latihan rutin dengan topik yang beragam.
+
+#### 🧩 Why it matters in the test
+- Band 8 FC: 'speaks fluently with only occasional repetition or self-correction; develops topics coherently and appropriately'.
+- Band 9: 'speaks fluently with only rare repetition … fully coherent'.
+
+#### 🪜 Step by step
+1. **Signal structure** naturally: *There are a couple of things here…*.
+2. **Develop each idea** with reason, example, implication.
+3. **Vary discourse markers**: *what's more, mind you, that said, as a result*.
+4. **Use natural pauses** at idea boundaries.
+5. **Close** smoothly: *So, all in all, …*.
+
+#### 📋 Useful language and patterns
+| Function | Natural markers |
+| --- | --- |
+| Structuring | *There are a couple of angles to this. / For one thing, …* |
+| Adding | *What's more, … / Not to mention …* |
+| Contrasting | *That said, … / Mind you, …* |
+| Exemplifying | *Take … for example. / A case in point would be …* |
+| Concluding | *So, all in all, … / At the end of the day, …* |
+
+#### ⚡ Life hacks
+- **Hack:** 'For one thing … for another …' structures a two-point answer naturally.
+- **Hack:** Pause at commas and full stops, not mid-phrase.
+- **Hack:** Develop depth (why → example → so what) instead of listing.
+- **Hack:** Record and count fillers; aim for under one per 20 seconds.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Lists of short ideas | Develop two in depth |
+| Same linker repeated | Vary markers |
+| Pausing to find words | Paraphrase |
+| Abrupt endings | Close smoothly |
+
+#### ✅ Quick checklist
+- I structured my answer.
+- I varied discourse markers.
+- I developed ideas in depth.
+
+#### 🚀 Going further
+Answer 3 Part 3 questions daily for a week, recording each. Track pauses and markers used.
+## model
+title: Band 9 Part 3 Answer: Is it important for people to have hobbies?
+text:
+I'd say it's genuinely important, and there are a couple of angles to this. For one thing, hobbies give people a break from the pressures of work, which is increasingly necessary now that so many of us are always online. Take my father, for example: he's been gardening for years, and he says it's the only time his mind is completely quiet. For another, hobbies can open up social connections; joining a running club or a choir is one of the easiest ways to meet people as an adult. Mind you, I don't think hobbies should become another source of pressure, which happens when people turn everything into a competition. So, all in all, I think they're valuable, as long as they stay enjoyable.
+notes:
+- Structure: For one thing / For another. Example: Take my father. Contrast: Mind you. Close: So, all in all.
+## task
+Record 60–90-second answers to: (1) Why do some people prefer to live alone? (2) How important is it to keep up with the news? Use 'For one thing / For another', one example and a smooth close.
+## practice
+Q: Which opening best structures a two-point answer?
+O: Yes. | *There are a couple of angles to this. For one thing, … | I don't know, maybe.
+T: Fluency · structuring
+H: Signal structure naturally
+EV: [A]there are a couple of angles to this. [K]For one thing, …
+K: A=structure signal ;; K=first point
+C: Which opening organises the answer?
+TS: Coherence
+W: It signals a structured, two-part answer.
+M: The others are too short or hesitant.
+F: **There are a couple of angles … For one thing, …**
+TR: Yes. || too short
+WR: too short | | hesitant
+Q: Which marker best introduces a small contrast in speech?
+O: Furthermore, | *Mind you, | Firstly,
+T: Fluency · spoken contrast
+H: Mind you = small contrast
+EV: [A]Mind you, [K]I don't think hobbies should become another source of pressure
+K: A=contrast ;; K=caveat
+C: Which marker adds a caveat?
+TS: Discourse markers
+W: 'Mind you' introduces a small contrast or caveat.
+M: Furthermore adds; Firstly lists.
+F: **Mind you,** …
+TR: Furthermore || adds, not contrasts
+WR: adds | | lists
+Q: What makes an answer 'developed' rather than 'listed'?
+O: more ideas | *reason, example and implication for each idea | faster speech
+T: Fluency · depth
+H: why → example → so what
+EV: [A]hobbies give people a break … [K]Take my father, for example … [A]he says it's the only time his mind is completely quiet.
+K: A=reason/implication ;; K=example
+C: What follows each idea?
+TS: Development
+W: Each idea has a reason, example and implication.
+M: More ideas without depth is listing.
+F: **Reason, example and implication**.
+TR: more ideas || listing
+WR: listing | | speed isn't depth
+Q: Where should natural pauses fall?
+O: in the middle of phrases | *between ideas or clauses | after every word
+T: Fluency · pausing
+H: Pause at idea boundaries
+EV: [A]… pressures of work, / which is increasingly necessary …
+K: A=natural pause
+C: Where do native speakers pause?
+TS: Natural pausing
+W: Pausing between ideas sounds natural.
+M: Mid-phrase pauses sound like word-searching.
+F: **Between ideas or clauses**.
+TR: after every word || robotic
+WR: sounds like searching | | robotic
+Q: Which is the smoothest way to close an answer?
+O: That's all. | *So, all in all, I think they're valuable, as long as they stay enjoyable. | Finish.
+T: Fluency · closing
+H: Summarise with a qualification
+EV: [A]So, all in all, [K]I think they're valuable, as long as they stay enjoyable.
+K: A=closing marker ;; K=summary
+C: Which close sounds natural?
+TS: Concluding
+W: 'So, all in all' summarises smoothly.
+M: 'That's all' is abrupt.
+F: **So, all in all, …**
+TR: That's all || abrupt
+WR: abrupt | | abrupt
+=== S26
+## learn
+#### 🎯 The big idea
+Band 8–9 Lexical Resource uses **precise, less common vocabulary** with **accurate collocation** and **nuance**, plus **topic-specific words**. The examiner hears words chosen to express **exact meaning**, not memorised 'big words'.
+
+#### 🇮🇩 Penjelasan singkat
+Kosakata Band 8–9 tepat dan bernuansa: 'a gradual shift' lebih tepat dari 'a change', 'I'm somewhat sceptical' lebih bernuansa dari 'I don't believe'. Gunakan kolokasi alami dan kata khusus topik, bukan kata hafalan yang tidak pas.
+
+#### 🧩 Why it matters in the test
+- Band 8 LR: 'uses a wide vocabulary resource readily and flexibly to convey precise meaning … skilfully uses less common and idiomatic vocabulary'.
+
+#### 🪜 Step by step
+1. **Replace general words** with precise ones: *change → shift / transformation*.
+2. **Add nuance**: *somewhat, deeply, mildly*.
+3. **Use collocations**: *a heated debate, a growing concern, deeply rooted*.
+4. **Topic words**: environment → *carbon footprint, biodiversity*.
+5. **Avoid misuse**: only use words you know well.
+
+#### 📋 Useful language and patterns
+| General | Precise / nuanced |
+| --- | --- |
+| *a big change* | *a dramatic shift / a sea change* |
+| *very important* | *crucial / pivotal* |
+| *I don't believe it* | *I'm somewhat sceptical* |
+| *old traditions* | *deeply rooted traditions* |
+| *people argue a lot* | *it's a heated debate* |
+
+#### ⚡ Life hacks
+- **Hack:** Adverb + adjective collocations show nuance: *deeply concerned, mildly surprised*.
+- **Hack:** Prepare 10 precise words for each common Part 3 topic.
+- **Hack:** Paraphrase the examiner's question with different words.
+- **Hack:** A wrong 'advanced' word costs more than a right simple one.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *very very important* | *crucial* |
+| *strong debate* | *heated debate* |
+| Memorised words out of context | Use only what fits |
+| Repeating the examiner's words | Paraphrase |
+
+#### ✅ Quick checklist
+- I used 3+ precise words.
+- I added nuance with adverbs.
+- My collocations are natural.
+
+#### 🚀 Going further
+For your next 5 Part 3 answers, underline every general word in the transcript and find a precise alternative.
+## model
+title: Part 3: How has tourism affected your country?
+text:
+It's had a mixed impact, I'd say. On the plus side, it's been a major driver of economic growth, particularly in places like Bali, where it supports countless livelihoods. But there's been a noticeable shift in local culture as well; some deeply rooted traditions have been somewhat commercialised to cater to visitors. And environmentally, the sheer volume of tourists puts considerable strain on fragile ecosystems such as coral reefs. So, it's a heated debate here, and I'm mildly sceptical that the government has struck the right balance.
+notes:
+- Precise/nuanced: major driver, countless livelihoods, noticeable shift, deeply rooted, somewhat commercialised, cater to, sheer volume, considerable strain, fragile ecosystems, heated debate, mildly sceptical, struck the right balance.
+## task
+Answer aloud (60–90 seconds each) with at least 5 precise or nuanced words: (1) How has technology changed family life? (2) Should governments invest more in the arts?
+## practice
+Q: Which is the most precise replacement for 'a big change in culture'?
+O: a very big change | *a noticeable shift in culture | a change thing
+T: Vocabulary · precision
+H: shift = change of direction
+EV: [A]a noticeable shift [K]in local culture
+K: A=precise phrase ;; K=topic
+C: Which is precise and natural?
+TS: Precise vocabulary
+W: 'A noticeable shift' is precise and natural.
+M: The others are vague or informal.
+F: **a noticeable shift**
+TR: very big change || still general
+WR: still general | | informal
+Q: Choose the natural collocation.
+O: a strong debate | *a heated debate | a hot debate
+T: Vocabulary · collocation
+H: heated debate
+EV: [A]a heated debate
+K: A=collocation
+C: Which adjective goes with debate?
+TS: Collocation
+W: We say 'a heated debate'.
+M: 'Strong' and 'hot' are unnatural here.
+F: a **heated** debate
+TR: hot debate || unnatural
+WR: unnatural | | unnatural
+Q: Which phrase shows nuanced doubt?
+O: I totally don't believe. | *I'm mildly sceptical. | I no believe.
+T: Vocabulary · nuance
+H: adverb + adjective
+EV: [A]I'm mildly sceptical
+K: A=nuanced doubt
+C: Which shows degree?
+TS: Nuance
+W: 'Mildly sceptical' shows a degree of doubt.
+M: The others are extreme or ungrammatical.
+F: **I'm mildly sceptical.**
+TR: totally don't believe || unnatural and extreme
+WR: unnatural | | ungrammatical
+Q: Which collocation fits 'traditions'?
+O: *deeply rooted | strongly old | heavily ancient
+T: Vocabulary · adverb–adjective collocation
+H: deeply rooted traditions
+EV: [A]deeply rooted [K]traditions
+K: A=collocation ;; K=noun
+C: Which phrase means long-established?
+TS: Collocations
+W: 'Deeply rooted' traditions = long-established.
+M: The others are unnatural.
+F: **deeply rooted** traditions
+TR: strongly old || unnatural
+WR: | unnatural | unnatural
+Q: What should you do if you're not sure how to use an advanced word?
+O: use it anyway | *use a simpler word you're sure about | stop talking
+T: Vocabulary · accuracy
+H: Accuracy > showing off
+EV: [A]A wrong 'advanced' word costs more than a right simple one.
+K: A=rule
+C: Which protects your score?
+TS: Risk management
+W: Use words you control.
+M: Misuse lowers LR.
+F: **Use a simpler word you're sure about**.
+TR: use it anyway || risky
+WR: risky | | hurts fluency
+=== S27
+## learn
+#### 🎯 The big idea
+Band 8–9 GRA uses **complex structures naturally**: **mixed conditionals**, **passives**, **relative clauses** and **modals of deduction** (*must have, can't have, might have*). They come out **as part of meaning**, not as display.
+
+#### 🇮🇩 Penjelasan singkat
+Untuk Band 8–9, struktur kompleks muncul secara alami: kondisional campuran, pasif, klausa relatif, dan modal deduksi (must have = pasti sudah; can't have = tidak mungkin sudah; might have = mungkin sudah). Gunakan saat memang cocok dengan maknanya.
+
+#### 🧩 Why it matters in the test
+- Band 8 GRA: 'wide range of structures flexibly … majority of sentences error-free'.
+- Modals of deduction are ideal for speculating about past events.
+
+#### 🪜 Step by step
+1. **Deduction about the past**: *must have / can't have / might have + p.p.*
+2. **Mixed conditional**: *If I'd taken that job, I'd be living abroad now.*
+3. **Passive for general statements**: *It's often said that…*
+4. **Relative clauses** to add detail fluently.
+5. **Keep accuracy high**: choose structures you control.
+
+#### 📋 Useful language and patterns
+| Structure | Example |
+| --- | --- |
+| *must have + p.p.* | *It must have been difficult for them.* |
+| *can't have + p.p.* | *He can't have known about it.* |
+| *might have + p.p.* | *They might have moved away.* |
+| Mixed conditional | *If I hadn't learned English, I wouldn't be here now.* |
+| Passive | *It's generally believed that …* |
+| Relative clause | *My grandmother, who grew up on a farm, …* |
+
+#### ⚡ Life hacks
+- **Hack:** Part 3 'Why do you think people in the past…?' invites modals of deduction.
+- **Hack:** Mixed conditionals fit 'how would your life be different' questions.
+- **Hack:** Use contractions: *must've, might've, I'd be*.
+- **Hack:** One natural complex sentence per answer is plenty.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *must had been* | *must have been* |
+| *can't have knew* | *can't have known* |
+| *If I would have* | *If I had* |
+| Forcing structures | Use when meaning needs them |
+
+#### ✅ Quick checklist
+- I used a modal of deduction.
+- I used a mixed conditional or passive.
+- Most sentences were error-free.
+
+#### 🚀 Going further
+Look at old family photos and speculate aloud using must have / might have / can't have.
+## model
+title: Part 3: Why do you think people in the past had larger families?
+text:
+Well, there must have been a number of reasons. For one thing, many families worked on farms, so children were needed to help with the work. Infant mortality was also much higher, so parents might have had more children to make sure some survived. It's generally believed that contraception wasn't widely available either. Personally, if my grandparents hadn't had eight children, my family wouldn't be anywhere near as close as it is now, because we have cousins everywhere.
+notes:
+- must have been, might have had, It's generally believed, mixed conditional (hadn't had … wouldn't be now).
+## task
+Answer aloud (60–90 seconds each) using at least one modal of deduction and one mixed conditional: (1) Why do you think some old buildings have survived for centuries? (2) How would your life be different if you had grown up in another country?
+## practice
+Q: Choose the correct deduction: 'The streets are wet. It ___ rained.'
+O: must had | *must have | must
+T: Complex grammar · modal of deduction
+H: must have + past participle
+EV: [K]It [A]must have [K]rained.
+K: K=subject and verb ;; A=modal perfect
+C: Which form expresses a confident guess about the past?
+TS: Modals of deduction
+W: 'must have + p.p.' = confident deduction about the past.
+M: 'must had' is wrong; 'must rained' is wrong.
+F: It **must have** rained.
+TR: must had || always 'have'
+WR: wrong form | | missing 'have'
+Q: Choose the correct form: 'He ___ known about it; nobody told him.'
+O: can't have knew | *can't have known | can't knew
+T: Complex grammar · can't have
+H: can't have + p.p.
+EV: [A]He can't have known [K]about it; nobody told him.
+K: A=negative deduction ;; K=reason
+C: Which form is a confident negative guess about the past?
+TS: Negative deduction
+W: 'can't have known' = impossible that he knew.
+M: Past participle 'known' is needed.
+F: He **can't have known**.
+TR: can't have knew || past participle
+WR: wrong verb form | | missing 'have'
+Q: Choose the correct mixed conditional.
+O: If I didn't learn English, I wouldn't have been here now. | *If I hadn't learned English, I wouldn't be here now. | If I wouldn't learn English, I'm not here.
+T: Complex grammar · mixed conditional
+H: Past condition → present result
+EV: [A]If I hadn't learned English, [K]I wouldn't be here now.
+K: A=past condition ;; K=present result
+C: The result is now; the condition is past.
+TS: Mixed conditional
+W: had + p.p. in the if-clause, would + base for now.
+M: The others mix forms incorrectly.
+F: If I **hadn't learned** …, I **wouldn't be** here now.
+TR: option 1 || forms reversed
+WR: forms reversed | | wrong forms
+Q: Which is a natural passive for a general belief?
+O: People they believe that … | *It's generally believed that … | Is believed generally …
+T: Complex grammar · impersonal passive
+H: It is + believed + that
+EV: [A]It's generally believed that [K]contraception wasn't widely available
+K: A=passive ;; K=content
+C: Which form is grammatical and natural?
+TS: Passive
+W: 'It's generally believed that' is correct and natural.
+M: The others are ungrammatical.
+F: **It's generally believed that …**
+TR: People they believe || double subject
+WR: double subject | | missing subject
+Q: Which sentence uses a non-defining relative clause correctly?
+O: *My grandmother, who grew up on a farm, taught me to cook. | My grandmother who she grew up on a farm taught me. | My grandmother, that grew up on a farm, taught me.
+T: Complex grammar · relative clause
+H: who + verb; no extra subject; no 'that' after a comma
+EV: [K]My grandmother, [A]who grew up on a farm, [K]taught me to cook.
+K: K=main clause ;; A=relative clause
+C: Which form is correct after a comma?
+TS: Relative clauses
+W: 'who grew up' after commas is correct.
+M: No extra 'she'; no 'that' in non-defining clauses.
+F: My grandmother, **who grew up on a farm**, …
+TR: that || not after a comma
+WR: | double subject | 'that' after a comma
+=== S28
+## learn
+#### 🎯 The big idea
+Band 8–9 speakers express **nuanced opinions**: **tentative language** (*I'd tend to think*), **qualifying statements** (*at least in some cases*), and **degrees of agreement** (*I'm inclined to agree, up to a point*). This sounds thoughtful and mature.
+
+#### 🇮🇩 Penjelasan singkat
+Pendapat bernuansa tidak terlalu pasti dan tidak ekstrem. Gunakan 'I'd tend to think', 'I'm inclined to agree', 'up to a point', 'at least in some cases'. Ini membuat jawaban terdengar matang, terutama untuk topik abstrak di Part 3.
+
+#### 🧩 Why it matters in the test
+- Band 8 LR/GRA: 'flexible use … to convey precise meaning'.
+- Extreme opinions ('always', 'everyone') sound simplistic.
+
+#### 🪜 Step by step
+1. **Start tentatively**: *I'd tend to think … / I'm inclined to believe …*.
+2. **Qualify**: *at least in the case of … / for the most part*.
+3. **Show degree of agreement**: *I agree up to a point / wholeheartedly*.
+4. **Acknowledge complexity**: *It's not quite that simple, though*.
+5. **Conclude** with a moderate view.
+
+#### 📋 Useful language and patterns
+| Function | Phrases |
+| --- | --- |
+| Tentative | *I'd tend to think / I'm inclined to believe / I'd imagine* |
+| Qualifying | *at least in … / for the most part / in many cases* |
+| Degrees of agreement | *wholeheartedly / largely / up to a point / not entirely* |
+| Complexity | *It's not quite as simple as that. / There's more to it.* |
+| Moderate view | *On balance, … / All things considered, …* |
+
+#### ⚡ Life hacks
+- **Hack:** 'Up to a point' = partial agreement, very natural.
+- **Hack:** 'I'd tend to…' softens without sounding unsure.
+- **Hack:** Qualify scope: who, where, when the opinion applies.
+- **Hack:** Don't hedge everything; you still need a clear view.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Extreme views (*always, never*) | Qualify |
+| Over-hedging (no opinion) | End with a view |
+| *I'm agree up to point* | *I agree up to a point* |
+| *I incline to think* | *I'm inclined to think* |
+
+#### ✅ Quick checklist
+- I used a tentative opener.
+- I qualified the scope.
+- I gave a clear moderate view.
+
+#### 🚀 Going further
+Answer five 'Do you agree that…?' questions, each with a degree of agreement and a qualification.
+## model
+title: Part 3: Do you agree that social media has made people more lonely?
+text:
+I agree up to a point. I'd tend to think that heavy users, at least teenagers, can end up comparing themselves to others and feeling isolated. That said, it's not quite as simple as that. For people who live far from their families, social media can be a lifeline. So I'm inclined to believe the effect depends largely on how it's used, rather than the technology itself. All things considered, I'd say it's a tool that can either connect or isolate us.
+notes:
+- Degrees: up to a point, largely. Tentative: I'd tend to think, I'm inclined to believe. Qualifying: at least teenagers. Complexity: not quite as simple as that. Moderate: All things considered.
+## task
+Answer aloud (60–90 seconds each) with a degree of agreement, a qualification and a moderate conclusion: (1) Do you agree that children today have too much homework? (2) Is it true that money can't buy happiness?
+## practice
+Q: Which phrase shows partial agreement?
+O: I wholeheartedly agree. | *I agree up to a point. | I completely disagree.
+T: Nuance · degree of agreement
+H: up to a point = partly
+EV: [A]I agree up to a point.
+K: A=partial agreement
+C: Which shows partial agreement?
+TS: Degrees of agreement
+W: 'Up to a point' = partly.
+M: The others are extremes.
+F: **I agree up to a point.**
+TR: wholeheartedly || full agreement
+WR: full agreement | | full disagreement
+Q: Choose the correct tentative phrase.
+O: I incline to think | *I'm inclined to think | I'm incline thinking
+T: Nuance · inclined to
+H: be inclined to + base verb
+EV: [A]I'm inclined to believe [K]the effect depends largely on how it's used
+K: A=tentative ;; K=view
+C: What is the correct form?
+TS: Tentative language
+W: 'I'm inclined to think/believe' is correct.
+M: The others are ungrammatical.
+F: **I'm inclined to think**
+TR: I incline to think || needs 'be inclined'
+WR: missing 'be' | | wrong form
+Q: Which sentence qualifies the scope of an opinion?
+O: Social media makes everyone lonely. | *Heavy users, at least teenagers, can feel isolated. | Social media is bad.
+T: Nuance · qualifying scope
+H: at least / in the case of
+EV: [K]heavy users, [A]at least teenagers, [K]can end up … feeling isolated
+K: K=claim ;; A=scope qualifier
+C: Which limits who the opinion applies to?
+TS: Qualifying claims
+W: It limits the claim to heavy users, especially teenagers.
+M: The others are absolute.
+F: **…, at least teenagers, …**
+TR: everyone || over-generalised
+WR: over-generalised | | too simple
+Q: Which phrase acknowledges complexity?
+O: That's all. | *It's not quite as simple as that. | Yes, of course.
+T: Nuance · complexity
+H: not quite as simple
+EV: [X]That said, [A]it's not quite as simple as that.
+K: X=contrast ;; A=complexity
+C: Which introduces another side?
+TS: Acknowledging complexity
+W: It signals that the issue has more sides.
+M: The others close the discussion.
+F: **It's not quite as simple as that.**
+TR: Yes, of course || no nuance
+WR: closes the topic | | no nuance
+Q: What is the risk of hedging every sentence?
+O: It sounds too confident. | *It sounds as if you have no opinion. | It is grammatically wrong.
+T: Nuance · balance
+H: Hedge but still conclude
+EV: [A]All things considered, I'd say …
+K: A=final view
+C: What must a nuanced answer still have?
+TS: Clear moderate view
+W: Over-hedging hides your opinion.
+M: Always end with a clear (moderate) view.
+F: It sounds as if you **have no opinion**.
+TR: too confident || the opposite
+WR: the opposite | | it can be correct

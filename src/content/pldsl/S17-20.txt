@@ -1,0 +1,495 @@
+=== S17
+## learn
+#### 🎯 The big idea
+Part 3 often asks you to **speculate about the future**: *How will shopping change? Will people still read books?* Strong answers use a **range of future and probability forms**: *will, might, is likely to, I'd imagine, there's a good chance that*.
+
+#### 🇮🇩 Penjelasan singkat
+Saat menebak masa depan, jangan hanya memakai 'will'. Gunakan berbagai tingkat kepastian: will (yakin), is likely to (cukup yakin), might/could (mungkin), I doubt (ragu). Tambahkan alasan dan contoh agar jawaban berkembang.
+
+#### 🧩 Why it matters in the test
+- Shows grammatical range and lexical flexibility.
+- Speculation questions invite longer, developed answers.
+
+#### 🪜 Step by step
+1. **Give a prediction** with a probability phrase.
+2. **Explain why**: current trend or reason.
+3. **Example**: *We can already see this with …*
+4. **Contrast or condition**: *That said, if …, then …*
+5. **Close**: *So, on balance, I'd expect …*
+
+#### 📋 Useful language and patterns
+| Certainty | Phrases |
+| --- | --- |
+| Very sure | *will definitely / I'm convinced that* |
+| Fairly sure | *is likely to / there's a good chance that / I'd imagine* |
+| Possible | *might / could / may well* |
+| Doubtful | *I doubt that / it's unlikely that* |
+| Trend basis | *Given that … / judging by current trends* |
+
+#### ⚡ Life hacks
+- **Hack:** 'I'd imagine …' sounds natural and buys a second to think.
+- **Hack:** Base predictions on current trends: *Judging by how fast … is growing, …*.
+- **Hack:** Use at least two different certainty levels in one answer.
+- **Hack:** 'may well' = quite possibly (natural Band 7 phrase).
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Only 'will' | Vary certainty |
+| *It is likely that will happen* | *It is likely to happen / It is likely that it will happen* |
+| *Maybe will* | *It might / It will probably* |
+| No reason | Add *given that …* |
+
+#### ✅ Quick checklist
+- I used 2+ certainty levels.
+- I gave a reason based on current trends.
+- I added an example.
+
+#### 🚀 Going further
+Answer five 'future' questions aloud, using a different certainty phrase to start each one.
+## model
+title: Part 3: Will people still go to cinemas in the future?
+text:
+I'd imagine cinemas will still exist, but they're likely to become more of a special experience than an everyday activity. Given that streaming services are getting cheaper and offer huge choice, most people will probably watch new films at home. That said, there's a good chance that cinemas will survive by offering things you can't get at home, like giant IMAX screens or luxury seats. We can already see this in Jakarta, where premium cinemas are often fully booked at weekends. So, on balance, I doubt they'll disappear completely.
+notes:
+- Certainty range: I'd imagine, likely to, will probably, there's a good chance, I doubt. Trend: Given that … Example: in Jakarta.
+## task
+Answer aloud (45–60 seconds each) using at least three certainty phrases: (1) How will education change in the next 20 years? (2) Do you think people will stop using cash?
+## practice
+Q: Choose the correct sentence.
+O: It is likely that will rain. | *It is likely to rain. | It likely will rains.
+T: Speculating · likely
+H: be likely to + base verb
+EV: [K]It [A]is likely to rain.
+K: K=subject ;; A=likely to + base
+C: What follows 'likely to'?
+TS: Probability structures
+W: 'is likely to + base verb' is correct.
+M: 'likely that will' lacks a subject.
+F: It **is likely to** rain.
+TR: likely that will || missing subject
+WR: missing subject | | wrong verb form
+Q: Which phrase shows the least certainty?
+O: will definitely | is likely to | *might
+T: Speculating · certainty scale
+H: might = possible
+EV: [A]might
+K: A=low certainty
+C: Which is weakest?
+TS: Certainty levels
+W: 'Might' shows possibility, not strong certainty.
+M: 'Will definitely' is strongest.
+F: **might**
+TR: is likely to || fairly sure
+WR: very sure | fairly sure |
+Q: Which answer is best developed?
+O: Yes, it will. | *I'd imagine it will, given that more people work online; that said, some may prefer offices. | Maybe.
+T: Speculating · development
+H: Prediction + reason + contrast
+EV: [A]I'd imagine it will, [K]given that more people work online; [D]that said, some may prefer offices.
+K: A=prediction ;; K=reason ;; D=contrast
+C: Which answer includes a reason and contrast?
+TS: Developing speculation
+W: It predicts, explains with a trend, and adds a contrast.
+M: The others are too short.
+F: **I'd imagine … given that … that said …**
+TR: Yes, it will || too short
+WR: too short | | too short
+Q: Choose the natural phrase: 'Judging by ___, online shopping will keep growing.'
+O: *current trends | the trends of now | nowadays trend
+T: Speculating · trend basis
+H: judging by current trends
+EV: [A]Judging by current trends, [K]online shopping will keep growing.
+K: A=basis ;; K=prediction
+C: Which phrase is natural?
+TS: Collocation
+W: 'Judging by current trends' is a natural expression.
+M: The others are unnatural.
+F: Judging by **current trends**
+TR: the trends of now || unnatural
+WR: | unnatural | ungrammatical
+Q: Choose the correct form: 'I doubt that cash ___ completely.'
+O: *will disappear | disappear will | disappears will
+T: Speculating · doubt
+H: I doubt that + will + base
+EV: [K]I doubt that cash [A]will disappear completely.
+K: K=doubt ;; A=future form
+C: What is the word order after 'that'?
+TS: Doubt structure
+W: 'I doubt that + subject + will + verb'.
+M: The others have wrong word order.
+F: I doubt that cash **will disappear**.
+TR: disappear will || word order
+WR: | wrong word order | wrong word order
+=== S18
+## learn
+#### 🎯 The big idea
+Part 3 often asks **why** something happens or **what effects** it has. Strong answers use **cause–effect language** (*because of, due to, leads to, as a result, which means that*) and **develop chains**: cause → effect → further effect.
+
+#### 🇮🇩 Penjelasan singkat
+Untuk pertanyaan sebab dan akibat, gunakan frasa: because of / due to (sebab), leads to / results in (mengakibatkan), as a result / which means that (akibatnya). Buat rantai: A menyebabkan B, dan B menyebabkan C. Ini membuat jawaban lebih panjang dan logis.
+
+#### 🧩 Why it matters in the test
+- Cause-effect chains show coherence and depth.
+- Band 7 Fluency & Coherence: 'speaks at length without noticeable effort … uses a range of connectives'.
+
+#### 🪜 Step by step
+1. **State the main cause**: *The main reason is …*
+2. **Explain the effect**: *This leads to …*
+3. **Extend the chain**: *which in turn means that …*
+4. **Give an example**: *In Indonesia, for example …*
+5. **Optional contrast**: *Of course, other factors also play a role, such as …*
+
+#### 📋 Useful language and patterns
+| Function | Phrase |
+| --- | --- |
+| Cause | *because of / due to / owing to / the main reason is* |
+| Effect | *leads to / results in / causes* |
+| Chain | *which in turn … / and this means that …* |
+| Result | *as a result / consequently / so* |
+| Multiple causes | *There are a couple of reasons. Firstly … On top of that …* |
+
+#### ⚡ Life hacks
+- **Hack:** 'which in turn' instantly extends your answer by one step.
+- **Hack:** 'because' + clause; 'because of' + noun.
+- **Hack:** Answer 'Why?' with two reasons, not five.
+- **Hack:** Finish with the most important effect.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *because of people are busy* | *because people are busy* |
+| *lead to increase* | *lead to an increase* |
+| One-step answers | Add *which in turn* |
+| Mixing cause and effect | Check direction |
+
+#### ✅ Quick checklist
+- I gave a clear cause.
+- I extended at least one chain.
+- I used 'because' vs 'because of' correctly.
+
+#### 🚀 Going further
+Pick five social trends (obesity, urbanisation, online shopping) and say a 3-step cause-effect chain for each in 30 seconds.
+## model
+title: Part 3: Why are more young people moving to cities?
+text:
+There are a couple of reasons. The main one is the lack of job opportunities in rural areas, due to the decline of traditional farming. As a result, young people move to cities like Jakarta or Surabaya to find work, which in turn means that villages are left with mostly older residents. On top of that, cities offer better universities and entertainment, so they're simply more attractive to young people. Of course, this leads to overcrowding and higher housing prices in the cities themselves.
+notes:
+- Causes: lack of jobs (due to decline of farming), better universities. Chain: move → villages older. Effect on cities: overcrowding, prices.
+## task
+Answer aloud (45–60 seconds each) with at least one cause-effect chain: (1) Why do people eat more fast food nowadays? (2) What are the effects of tourism on local communities?
+## practice
+Q: Choose the correct sentence.
+O: Many people are stressed because of they work long hours. | *Many people are stressed because they work long hours. | Many people are stressed because work long hours.
+T: Cause–effect · because vs because of
+H: because + clause; because of + noun
+EV: [K]Many people are stressed [A]because they work long hours.
+K: K=effect ;; A=because + clause
+C: Is a clause or a noun after the linker?
+TS: Cause grammar
+W: 'they work long hours' is a clause, so 'because'.
+M: 'because of' needs a noun: because of long working hours.
+F: … **because they work** long hours.
+TR: because of they || needs a noun
+WR: 'because of' needs a noun | | missing subject
+Q: Which phrase extends a cause–effect chain?
+O: *which in turn means that | for example | in my opinion
+T: Cause–effect · chain
+H: which in turn = next effect
+EV: [K]young people move to cities, [A]which in turn means that [K]villages are left with mostly older residents.
+K: K=effects ;; A=chain link
+C: Which phrase links one effect to another?
+TS: Developing chains
+W: 'which in turn' introduces a further effect.
+M: The others introduce examples or opinions.
+F: **which in turn means that**
+TR: for example || that's an example
+WR: | introduces an example | introduces an opinion
+Q: Choose the correct form: 'Fast food has led ___ obesity.'
+O: to increase in | *to an increase in | increasing
+T: Cause–effect · lead to
+H: lead to + noun phrase
+EV: [K]Fast food has led [A]to an increase in [K]obesity.
+K: K=cause and topic ;; A=lead to + noun
+C: What follows 'lead to'?
+TS: Lead to + noun
+W: 'lead to an increase in' is correct.
+M: The article 'an' is needed.
+F: has led **to an increase in** obesity.
+TR: to increase in || missing article
+WR: missing article | | wrong form
+Q: Which answer is most developed for 'Why do people work longer hours?'
+O: Because money. | *Mainly because of rising living costs, which means people need extra income; as a result, they have less family time. | People like work.
+T: Cause–effect · development
+H: Cause → effect → further effect
+EV: [A]Mainly because of rising living costs, [K]which means people need extra income; [K]as a result, they have less family time.
+K: A=cause ;; K=chain
+C: Which answer has a chain?
+TS: Extended answers
+W: It gives a cause and two linked effects.
+M: The others are too short.
+F: **because of … which means … as a result …**
+TR: Because money || ungrammatical and short
+WR: too short and ungrammatical | | too simple
+Q: What is the best way to answer 'What are the effects of tourism?'
+O: List five effects quickly. | *Explain two effects with examples. | Say only one word.
+T: Cause–effect · quantity vs depth
+H: Two developed > five listed
+EV: [A]Explain two effects with examples.
+K: A=depth
+C: Which shows coherence?
+TS: Depth over breadth
+W: Two developed effects are better than a list.
+M: Lists sound memorised and shallow.
+F: **Two effects with examples**.
+TR: list five || shallow
+WR: shallow | | too short
+=== S19
+## learn
+#### 🎯 The big idea
+Part 3 (and sometimes Part 2) invites **hypothetical answers**: *What would you do if…? What if… had happened?* Using **second and third conditionals**, *if I were*, *imagine if*, *suppose* shows advanced grammatical control.
+
+#### 🇮🇩 Penjelasan singkat
+Kondisional kedua (If I had…, I would…) untuk situasi tidak nyata sekarang. Kondisional ketiga (If I had known…, I would have…) untuk masa lalu yang tidak terjadi. Gunakan 'If I were' untuk semua subjek dalam bahasa formal. Ini menunjukkan kemampuan tata bahasa tingkat tinggi.
+
+#### 🧩 Why it matters in the test
+- Band 7 GRA: 'uses a range of complex structures with some flexibility'.
+- Hypothetical questions are common: *If you could change one thing…*
+
+#### 🪜 Step by step
+1. **Recognise the question type**: *would, could, if*.
+2. **Second conditional** for imaginary present/future: *If I had more time, I'd learn Japanese.*
+3. **Third conditional** for imaginary past: *If I had studied harder, I would have passed.*
+4. **Mixed conditional** (advanced): *If I had studied medicine, I'd be a doctor now.*
+5. **Develop**: reason + example + effect.
+
+#### 📋 Useful language and patterns
+| Type | Pattern |
+| --- | --- |
+| Second | *If + past simple, would + base* |
+| Third | *If + had + p.p., would have + p.p.* |
+| Mixed | *If + had + p.p., would + base (now)* |
+| *If I were* | *If I were the president, I'd …* |
+| Alternatives | *Suppose …, Imagine if …, Provided that …, Unless …* |
+
+#### ⚡ Life hacks
+- **Hack:** Use contractions: *I'd, wouldn't, I'd have* -> sounds natural.
+- **Hack:** 'If I were you' is fixed; use it for advice.
+- **Hack:** One correct third conditional in the test is a strong grammar signal.
+- **Hack:** 'Imagine if…' is a natural way to start a hypothetical.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *If I would have money* | *If I had money* |
+| *If I had known, I will go* | *I would have gone* |
+| *If I was you* (formal) | *If I were you* |
+| *would* in both clauses | Only in the result clause |
+
+#### ✅ Quick checklist
+- No 'would' in the if-clause.
+- I used at least one second and one third conditional.
+- I developed the answer.
+
+#### 🚀 Going further
+Answer: 'If you could live anywhere, where would it be?' and 'What would you have done differently at school?' using full conditionals.
+## model
+title: Part 3: If you could change one thing about your city, what would it be?
+text:
+If I could change one thing, I'd definitely improve public transport. If there were a reliable metro across the whole city, people wouldn't need to drive, and the air would be much cleaner. To be honest, if the government had started building it twenty years ago, we wouldn't have such terrible traffic now. Imagine if every neighbourhood had a station within walking distance: it would completely change how people live.
+notes:
+- Second conditional (If I could … I'd), If there were, mixed/third (if … had started, we wouldn't have … now), Imagine if.
+## task
+Answer aloud (45–60 seconds each) using at least one second and one third conditional: (1) If you could study any subject, what would it be? (2) What would you have done differently in your education?
+## practice
+Q: Choose the correct second conditional.
+O: If I would have more money, I would travel. | *If I had more money, I would travel. | If I have more money, I would travel.
+T: Hypothetical · second conditional
+H: If + past simple, would + base
+EV: [A]If I had more money, [K]I would travel.
+K: A=if-clause ;; K=result
+C: Which tense is in the if-clause?
+TS: Second conditional
+W: If + past simple, would + base verb.
+M: No 'would' in the if-clause.
+F: If I **had** more money, I **would** travel.
+TR: If I would have || no would in if-clause
+WR: no 'would' in the if-clause | | mixes first and second
+Q: Choose the correct third conditional.
+O: If I had known, I will go. | If I knew, I would have gone. | *If I had known, I would have gone.
+T: Hypothetical · third conditional
+H: had + p.p. / would have + p.p.
+EV: [A]If I had known, [K]I would have gone.
+K: A=past if-clause ;; K=past result
+C: Is this about the past?
+TS: Third conditional
+W: Third conditional: If + had + p.p., would have + p.p.
+M: The others mix forms.
+F: If I **had known**, I **would have gone**.
+TR: If I knew || second conditional form
+WR: wrong result form | wrong if-clause form |
+Q: Choose the best formal form.
+O: If I was the mayor, I'd build parks. | *If I were the mayor, I'd build parks. | If I am the mayor, I'd build parks.
+T: Hypothetical · if I were
+H: If I were (all persons) in hypotheticals
+EV: [A]If I were [K]the mayor, I'd build parks.
+K: A=subjunctive ;; K=role
+C: Which form is preferred?
+TS: If I were
+W: 'If I were' is the preferred form for hypotheticals.
+M: 'If I was' is common in speech but 'were' sounds more accurate.
+F: If I **were** the mayor, …
+TR: If I was || less formal
+WR: less formal | | mixed tenses
+Q: Choose the correct mixed conditional: past cause, present result.
+O: *If I had studied medicine, I would be a doctor now. | If I studied medicine, I would have been a doctor now. | If I had studied medicine, I will be a doctor now.
+T: Hypothetical · mixed conditional
+H: had + p.p., would + base (now)
+EV: [A]If I had studied medicine, [K]I would be a doctor now.
+K: A=past condition ;; K=present result
+C: The result is about now: which form?
+TS: Mixed conditional
+W: Past condition (had studied) with a present result (would be now).
+M: The others mix forms incorrectly.
+F: If I **had studied** …, I **would be** … now.
+TR: would have been now || 'now' needs would be
+WR: | wrong order of forms | 'will' is not hypothetical
+Q: Which phrase starts a hypothetical naturally?
+O: *Imagine if … | Because if … | When if …
+T: Hypothetical · alternatives
+H: Imagine if / Suppose
+EV: [A]Imagine if [K]every neighbourhood had a station
+K: A=hypothetical opener ;; K=past simple for unreal
+C: Which phrase invites the listener to imagine?
+TS: Alternative openers
+W: 'Imagine if' introduces a hypothetical naturally.
+M: The others are ungrammatical.
+F: **Imagine if** …
+TR: When if || ungrammatical
+WR: | ungrammatical | ungrammatical
+=== S20
+## learn
+#### 🎯 The big idea
+Band 7 Lexical Resource includes **idiomatic language**: natural idioms and **phrasal verbs** used **appropriately**. The key word is *appropriately*: a few well-placed expressions beat a memorised list forced into every answer.
+
+#### 🇮🇩 Penjelasan singkat
+Idiom dan phrasal verb membuat bahasa terdengar alami (contoh: 'a piece of cake', 'catch up with', 'come up with'). Tetapi gunakan dengan tepat dan tidak berlebihan. Idiom yang dipaksakan atau kuno (raining cats and dogs) justru terdengar tidak natural.
+
+#### 🧩 Why it matters in the test
+- Band 7 LR: 'uses some less common and idiomatic vocabulary'.
+- Band 8: 'uses idiomatic vocabulary skilfully'.
+
+#### 🪜 Step by step
+1. **Learn idioms by topic**: work, study, feelings, money.
+2. **Learn phrasal verbs** you can use daily: *catch up, figure out, come up with, cut down on*.
+3. **Use them in context**, not as decoration.
+4. **Avoid clichés** that sound memorised (*raining cats and dogs*).
+5. **Check meaning and form** (separable or not).
+
+#### 📋 Useful language and patterns
+| Idiom / phrasal verb | Meaning |
+| --- | --- |
+| *a piece of cake* | very easy |
+| *hit the books* | study hard |
+| *on the same page* | agree |
+| *cut down on* | reduce |
+| *come up with* | think of (an idea) |
+| *catch up with* | reach the same level / meet again |
+| *once in a blue moon* | very rarely |
+| *get the hang of* | learn how to do |
+
+#### ⚡ Life hacks
+- **Hack:** Use 1–2 idioms per part, where they fit naturally.
+- **Hack:** Phrasal verbs are safer than idioms and very natural.
+- **Hack:** Mark idioms you hear in films and copy the context.
+- **Hack:** If unsure, use the simple word; wrong idioms lose marks.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *It's raining cats and dogs* (forced) | *It was pouring* |
+| *a piece of a cake* | *a piece of cake* |
+| *come up an idea* | *come up with an idea* |
+| Too many idioms | Use a few naturally |
+
+#### ✅ Quick checklist
+- I used 1–2 idioms naturally.
+- I used at least 3 phrasal verbs correctly.
+- No forced clichés.
+
+#### 🚀 Going further
+Learn 3 phrasal verbs a week in Words and use each one in a Part 1 answer.
+## model
+title: Part 1: Do you find it easy to learn new skills?
+text:
+It depends on the skill, to be honest. Some things, like using new apps, are a piece of cake for me. But when I took up the guitar last year, it took me ages to get the hang of it. I had to cut down on social media to find time to practise. Now I can play a few songs, but I only perform for friends once in a blue moon!
+notes:
+- Idioms/phrasal verbs: a piece of cake, took up, get the hang of, cut down on, once in a blue moon. All natural and in context.
+## task
+Answer aloud (30–40 seconds each) using at least one idiom and two phrasal verbs naturally: (1) How do you relax after work or study? (2) Do you like learning languages?
+## practice
+Q: Which use of an idiom is most natural?
+O: My hometown is raining cats and dogs. | *The exam was a piece of cake, so I finished early. | I hit the books on the table.
+T: Idiomatic language · appropriacy
+H: Right meaning, right context
+EV: [A]The exam was a piece of cake, [K]so I finished early.
+K: A=idiom ;; K=context
+C: Which idiom fits its meaning and context?
+TS: Appropriate idioms
+W: 'A piece of cake' means very easy, which fits finishing early.
+M: The first is forced and wrong; the third misuses 'hit the books'.
+F: **The exam was a piece of cake …**
+TR: raining cats and dogs || forced and wrong here
+WR: forced and illogical | | literal misuse
+Q: Choose the correct phrasal verb: 'We need to ___ a solution.'
+O: come up | *come up with | come with up
+T: Idiomatic language · phrasal verb
+H: come up with + noun
+EV: [K]We need to [A]come up with [K]a solution.
+K: K=context ;; A=three-part phrasal verb
+C: Which form takes an object?
+TS: Phrasal verbs
+W: 'come up with' + object means think of.
+M: The others are incomplete or wrong.
+F: **come up with** a solution
+TR: come up || needs 'with'
+WR: needs 'with' | | wrong order
+Q: What does 'cut down on' mean?
+O: increase | *reduce | stop completely
+T: Idiomatic language · meaning
+H: cut down on = reduce
+EV: [A]I had to cut down on [K]social media
+K: A=phrasal verb ;; K=object
+C: Did the speaker stop social media completely?
+TS: Phrasal verb meaning
+W: Cut down on means reduce.
+M: 'cut out' means stop completely.
+F: **reduce**
+TR: stop completely || that's 'cut out'
+WR: the opposite | | that's 'cut out'
+Q: 'Once in a blue moon' means:
+O: often | *very rarely | at night
+T: Idiomatic language · meaning
+H: very rarely
+EV: [A]I only perform for friends once in a blue moon
+K: A=idiom
+C: How often does the speaker perform?
+TS: Idiom meaning
+W: It means very rarely.
+M: It has nothing to do with night-time.
+F: **very rarely**
+TR: at night || literal reading
+WR: the opposite | | literal reading
+Q: How many idioms should you aim for in one Part 1 answer?
+O: as many as possible | *one or two, used naturally | none
+T: Idiomatic language · quantity
+H: Natural > many
+EV: [A]a piece of cake … get the hang of …
+K: A=a few natural idioms
+C: What sounds natural?
+TS: Using idioms well
+W: One or two natural idioms is ideal.
+M: Too many sound memorised; none misses LR credit.
+F: **One or two, naturally**.
+TR: as many as possible || sounds memorised
+WR: sounds forced | | misses chances

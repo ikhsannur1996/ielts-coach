@@ -1,0 +1,501 @@
+=== S29
+## learn
+#### 🎯 The big idea
+Band 8+ pronunciation is **easy to understand throughout**, with **natural rhythm**, **intonation that carries meaning** and **clear individual sounds**. An accent is fine; what matters is that **features are used flexibly** and **L1 influence is minimal**.
+
+#### 🇮🇩 Penjelasan singkat
+Untuk Band 8+, aksen boleh ada, tetapi ucapan harus mudah dipahami sepanjang waktu. Perhatikan ritme (tekanan kata penting), intonasi untuk makna (naik untuk ragu, turun untuk yakin), dan bunyi yang sering sulit bagi penutur Indonesia: /θ/ /ð/ (think, this), /v/ vs /f/, akhiran -s dan -ed.
+
+#### 🧩 Why it matters in the test
+- Pronunciation is 25% of the Speaking score.
+- Band 8: 'uses a wide range of pronunciation features … sustains flexible use … is easy to understand throughout; L1 accent has minimal effect'.
+
+#### 🪜 Step by step
+1. **Fix key sounds**: /θ/ think, /ð/ this, /v/ very, /ʃ/ she.
+2. **Pronounce endings**: *-s* (works), *-ed* (/t/ worked, /d/ played, /ɪd/ wanted).
+3. **Stress content words** and contrastive words.
+4. **Use intonation for meaning**: fall = certain, fall-rise = reservation.
+5. **Shadow and record** regularly.
+
+#### 📋 Useful language and patterns
+| Feature | Example |
+| --- | --- |
+| /θ/ vs /t/ | *three* not *tree* |
+| /ð/ vs /d/ | *they* not *day* |
+| /v/ vs /f/ | *very* not *ferry* |
+| -ed endings | *worked /t/, played /d/, wanted /ɪd/* |
+| Fall-rise (reservation) | *It's GOOD… ↘↗ (but …)* |
+
+#### ⚡ Life hacks
+- **Hack:** Put your tongue between your teeth for /θ/ and /ð/.
+- **Hack:** -ed after /t/ or /d/ adds a syllable: *wan-ted, nee-ded*.
+- **Hack:** Fall-rise signals 'but…' without saying it.
+- **Hack:** Record yourself reading a minimal-pair list weekly.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *tree* for *three* | Tongue between teeth |
+| Dropping final -s | Pronounce endings |
+| *work-ed* (extra syllable) | *workt* |
+| Monotone | Vary pitch for meaning |
+
+#### ✅ Quick checklist
+- /θ/ /ð/ /v/ are clear.
+- Endings -s and -ed are pronounced correctly.
+- Intonation shows my attitude.
+
+#### 🚀 Going further
+Use the Speaking mic to record a 1-minute answer weekly and compare: endings, th-sounds, intonation.
+## model
+title: Pronunciation Focus Sentences
+text:
+1. I think three of them were there. (/θ/ think, three; /ð/ them, there)
+2. We visited a very old village. (/v/ visited, very, village)
+3. She worked hard and wanted to succeed. (-ed: worked /t/, wanted /ɪd/)
+4. The food was GOOD… ↘↗ (implying: but something else wasn't)
+5. I'm SURE it'll work. ↘ (certainty)
+notes:
+- Practise slowly, then at natural speed. Record and compare with the Listening hub voice.
+## task
+Record yourself reading the five focus sentences, then answer: 'Describe a place you visited that was very different from your hometown.' Check th-sounds, v/f, -ed endings and intonation.
+## practice
+Q: How is the -ed in 'wanted' pronounced?
+O: /t/ | /d/ | */ɪd/ (extra syllable)
+T: Pronunciation · -ed endings
+H: After /t/ or /d/ → /ɪd/
+EV: [A]wan-ted
+K: A=extra syllable
+C: Does 'want' end in /t/?
+TS: -ed rules
+W: After /t/ or /d/, -ed is /ɪd/: wan-ted.
+M: 'worked' = /t/; 'played' = /d/.
+F: **/ɪd/**
+TR: /t/ || that's for worked
+WR: for voiceless sounds like 'worked' | for voiced sounds like 'played' |
+Q: How do you make the /θ/ sound in 'think'?
+O: like /t/ | *tongue between teeth, blow air | like /s/
+T: Pronunciation · th sound
+H: Tongue between teeth
+EV: [A]think, three
+K: A=/θ/
+C: Where is the tongue?
+TS: Individual sounds
+W: /θ/ is made with the tongue between the teeth.
+M: Replacing with /t/ or /s/ changes words (tree, sink).
+F: **Tongue between teeth, blow air**.
+TR: like /t/ || 'tree' not 'three'
+WR: changes the word | | changes the word
+Q: What does fall-rise intonation on 'The food was GOOD…' suggest?
+O: complete satisfaction | *a reservation (but something else wasn't good) | a question
+T: Pronunciation · intonation for meaning
+H: fall-rise = reservation
+EV: [A]The food was GOOD… ↘↗
+K: A=fall-rise
+C: What is implied?
+TS: Intonation meaning
+W: Fall-rise implies 'but…', a reservation.
+M: A simple fall would show full satisfaction.
+F: **A reservation**.
+TR: complete satisfaction || that's a fall
+WR: that's a simple fall | | not a question
+Q: Which pair is a common error for Indonesian speakers?
+O: cat / cut | *very / ferry | sit / seat
+T: Pronunciation · v/f
+H: /v/ vs /f/
+EV: [A]very, village, visited
+K: A=/v/
+C: Which sounds are often confused?
+TS: L1 influence
+W: /v/ and /f/ are often confused (Indonesian has no distinct /v/).
+M: Practise with minimal pairs.
+F: **very / ferry**
+TR: sit / seat || also hard, but v/f is the common one here
+WR: less common for Indonesian speakers | | also a pair, but not v/f
+Q: Is an Indonesian accent acceptable at Band 8?
+O: No, you need a British accent. | *Yes, if it has minimal effect on understanding. | No, any accent lowers the score.
+T: Pronunciation · accent
+H: Intelligibility, not accent
+EV: [A]L1 accent has minimal effect
+K: A=descriptor
+C: What does the band descriptor require?
+TS: Accent vs intelligibility
+W: An accent is fine if it barely affects understanding.
+M: Native accents are not required.
+F: **Yes, if it has minimal effect on understanding**.
+TR: need a British accent || not required
+WR: not required | | not true
+=== S30
+## learn
+#### 🎯 The big idea
+Sometimes the examiner asks about a topic you **know nothing about** or never thought about. Band 8 speakers **stay calm**, **buy time naturally**, **connect it to something they know**, and **reason aloud**.
+
+#### 🇮🇩 Penjelasan singkat
+Jika pertanyaan sulit atau tidak terduga, jangan panik atau berkata 'I don't know'. Beli waktu dengan alami, hubungkan dengan hal yang kamu tahu, lalu berpikir keras: kemungkinan penyebab, contoh dari negaramu, dan pendapat sementara.
+
+#### 🧩 Why it matters in the test
+- Part 3 questions increase in difficulty to test your ceiling.
+- 'I don't know' ends the answer and lowers fluency.
+
+#### 🪜 Step by step
+1. **Buy time**: *That's a tricky one; I haven't really thought about it, but…*.
+2. **Clarify if needed**: *Do you mean … or …?* (allowed once).
+3. **Connect**: *I suppose it's a bit like … in my country*.
+4. **Reason aloud**: *One possible reason might be … Another could be …*.
+5. **Give a tentative conclusion**: *So my best guess would be …*.
+
+#### 📋 Useful language and patterns
+| Function | Phrases |
+| --- | --- |
+| Buying time | *That's a tricky one. / I've never really considered that, but …* |
+| Clarifying | *Do you mean … ? / Are you asking about …?* |
+| Connecting | *I suppose it's similar to … / In my experience …* |
+| Reasoning | *One possible explanation might be … / Presumably …* |
+| Tentative conclusion | *So my best guess would be … / I'd imagine …* |
+
+#### ⚡ Life hacks
+- **Hack:** You're tested on language, not knowledge: reasoning aloud is enough.
+- **Hack:** You can ask the examiner to repeat or clarify in Part 3.
+- **Hack:** Connect abstract topics to concrete examples from your life or country.
+- **Hack:** 'Presumably' and 'I'd imagine' sound thoughtful when unsure.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| 'I don't know.' (stop) | 'I'm not sure, but my guess is …' |
+| Long silence | Buy-time phrase |
+| Changing the topic | Connect, don't escape |
+| Repeating the question slowly | Paraphrase and reason |
+
+#### ✅ Quick checklist
+- I never said just 'I don't know'.
+- I reasoned aloud.
+- I gave a tentative conclusion.
+
+#### 🚀 Going further
+Ask a friend or an AI for 10 unusual Part 3 questions (e.g. space exploration, insurance). Answer each for 45 seconds.
+## model
+title: Part 3: Should governments spend money on space exploration?
+text:
+That's a tricky one; I haven't really thought about it in depth, but I'll give it a go. I suppose it's a bit like investing in research in general: you don't always see the benefits straight away. Presumably, a lot of everyday technology, like GPS or weather forecasting, came from space programmes. On the other hand, for a country like Indonesia, where many people still lack basic services, it might be hard to justify. So my best guess would be that it's worth it for wealthy nations, but developing countries should probably focus on more urgent needs first.
+notes:
+- Buying time, connecting (like research in general), reasoning (Presumably …), balance, tentative conclusion (my best guess).
+## task
+Answer these unexpected questions aloud (45–60 seconds each) without saying 'I don't know': (1) Should insurance companies be allowed to use people's health data? (2) Will robots ever create true art?
+## practice
+Q: You don't know much about the topic. What is the best opening?
+O: I don't know. | *That's a tricky one; I haven't really thought about it, but … | Next question, please.
+T: Difficult questions · buying time
+H: Buy time + continue
+EV: [A]That's a tricky one; I haven't really thought about it in depth, [K]but I'll give it a go.
+K: A=buying time ;; K=commitment
+C: Which keeps the answer going?
+TS: Buying time
+W: It buys time naturally and commits to an answer.
+M: The others end the answer.
+F: **That's a tricky one … but …**
+TR: I don't know || ends the answer
+WR: ends the answer | | refuses the task
+Q: Is it acceptable to ask for clarification in Part 3?
+O: No, never. | *Yes, briefly, e.g. 'Do you mean … ?' | Yes, for every question.
+T: Difficult questions · clarifying
+H: Allowed, once in a while
+EV: [A]Do you mean … or …?
+K: A=clarifying question
+C: Can the examiner rephrase in Part 3?
+TS: Clarification
+W: Brief clarification is allowed in Part 3.
+M: Doing it for every question harms fluency.
+F: **Yes, briefly**.
+TR: never || it's allowed
+WR: it's allowed | | overuse harms fluency
+Q: Which sentence connects an unfamiliar topic to something known?
+O: *I suppose it's a bit like investing in research in general. | Space is big. | I don't care about space.
+T: Difficult questions · connecting
+H: It's a bit like …
+EV: [A]I suppose it's a bit like investing in research in general
+K: A=connection
+C: Which links to familiar ideas?
+TS: Connecting ideas
+W: It compares space spending to general research investment.
+M: The others are irrelevant or dismissive.
+F: **I suppose it's a bit like …**
+TR: Space is big || irrelevant
+WR: | irrelevant | dismissive
+Q: Which word helps you reason when you're unsure?
+O: Definitely | *Presumably | Never
+T: Difficult questions · reasoning
+H: presumably = probably, based on reasoning
+EV: [A]Presumably, [K]a lot of everyday technology … came from space programmes.
+K: A=reasoning word ;; K=supposition
+C: Which word signals a reasonable assumption?
+TS: Reasoning aloud
+W: 'Presumably' signals a sensible assumption.
+M: 'Definitely' and 'never' are too certain.
+F: **Presumably**
+TR: Definitely || too certain
+WR: too certain | | too certain
+Q: What is the best way to end an answer when you're unsure?
+O: I don't know really. | *So my best guess would be … | That's it.
+T: Difficult questions · tentative conclusion
+H: best guess
+EV: [A]So my best guess would be [K]that it's worth it for wealthy nations
+K: A=tentative conclusion ;; K=view
+C: Which gives a clear but cautious view?
+TS: Concluding when unsure
+W: 'My best guess would be' gives a tentative conclusion.
+M: The others end weakly.
+F: **So my best guess would be …**
+TR: I don't know really || weak ending
+WR: weak ending | | abrupt
+=== S31
+## learn
+#### 🎯 The big idea
+Band 8–9 Part 2 talks are **engaging**: **vivid detail**, **varied delivery**, a touch of **humour** where natural, and **personal reflection**. The examiner should feel they are listening to a **story**, not a list of answers to bullet points.
+
+#### 🇮🇩 Penjelasan singkat
+Cerita Part 2 yang menarik punya detail hidup (warna, suara, perasaan), variasi nada suara, sedikit humor jika alami, dan refleksi pribadi. Bullet points hanya panduan; susun sebagai cerita yang mengalir.
+
+#### 🧩 Why it matters in the test
+- Engaging delivery naturally improves fluency, vocabulary range and intonation.
+- Band 9 speakers 'speak fluently with only rare repetition … develop topics fully and appropriately'.
+
+#### 🪜 Step by step
+1. **Hook**: start with an interesting line, not 'I will talk about'.
+2. **Set the scene** with sensory detail.
+3. **Build to a moment**: a problem, surprise or turning point.
+4. **Add light humour** if natural: a self-deprecating comment.
+5. **Reflect**: what it means to you now.
+
+#### 📋 Useful language and patterns
+| Technique | Example |
+| --- | --- |
+| Hook | *I'll never forget the day I …* |
+| Sensory detail | *The air smelled of rain and frying garlic.* |
+| Turning point | *And that's when everything went wrong.* |
+| Humour | *Let's just say my cooking skills weren't quite ready for that.* |
+| Reflection | *Looking back, it taught me that …* |
+
+#### ⚡ Life hacks
+- **Hack:** Use direct speech for a moment: *My friend looked at me and said, 'Are you serious?'*
+- **Hack:** Vary pace: slow down at the key moment.
+- **Hack:** Self-deprecating humour is safe and natural.
+- **Hack:** Your 1-minute notes: hook word, 3 details, turning point, reflection.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| 'I will talk about…' every time | Use a hook |
+| Listing bullet answers | Tell a story |
+| Forced jokes | Only natural humour |
+| No reflection | End with meaning |
+
+#### ✅ Quick checklist
+- I started with a hook.
+- I used sensory detail and a turning point.
+- I ended with reflection.
+
+#### 🚀 Going further
+Retell the same story three times on different days, adding one new detail or line of direct speech each time.
+## model
+title: Describe a time you tried something new
+text:
+I'll never forget the first time I tried to cook a full Padang meal for my in-laws. It was a humid Sunday, and the whole kitchen smelled of lemongrass and chilli. I'd watched about twenty videos, so I felt pretty confident. Let's just say my confidence was slightly ahead of my skills. Halfway through the rendang, the coconut milk split, and my mother-in-law walked in, looked at the pot, and said, very kindly, 'Shall we order something?' We ended up laughing about it all evening. Looking back, it taught me that trying something new is less about getting it perfect and more about being willing to laugh at yourself.
+notes:
+- Hook (I'll never forget), sensory detail (smelled of lemongrass and chilli), humour (my confidence was slightly ahead of my skills), direct speech, turning point (the coconut milk split), reflection (Looking back …).
+## task
+Speak for two minutes: 'Describe a time you made a mistake that turned out well. You should say: what happened; who was there; how you felt; and explain what you learned.' Use a hook, a sensory detail, a line of direct speech and a reflection.
+## practice
+Q: Which is the most engaging opening?
+O: I will talk about a time I tried something new. | *I'll never forget the first time I tried to cook a full Padang meal. | Something new is good.
+T: Storytelling · hook
+H: Hook = intriguing start
+EV: [A]I'll never forget [K]the first time I tried to cook a full Padang meal
+K: A=hook ;; K=topic
+C: Which makes the listener curious?
+TS: Hooks
+W: It's specific and intriguing.
+M: The first is formulaic; the third is vague.
+F: **I'll never forget …**
+TR: I will talk about || formulaic
+WR: formulaic | | vague
+Q: Which sentence adds sensory detail?
+O: It was a day. | *The whole kitchen smelled of lemongrass and chilli. | I cooked food.
+T: Storytelling · sensory detail
+H: smell, sound, sight
+EV: [A]the whole kitchen smelled of lemongrass and chilli
+K: A=smell detail
+C: Which uses the senses?
+TS: Vivid detail
+W: It uses smell to create a vivid scene.
+M: The others give no detail.
+F: **smelled of lemongrass and chilli**
+TR: I cooked food || no detail
+WR: no detail | | no detail
+Q: Which is natural, self-deprecating humour?
+O: *Let's just say my confidence was slightly ahead of my skills. | I am the best cook in the world. | Cooking is funny.
+T: Storytelling · humour
+H: Laugh at yourself
+EV: [A]Let's just say my confidence was slightly ahead of my skills.
+K: A=self-deprecating humour
+C: Which is gently funny about yourself?
+TS: Natural humour
+W: It's a light, self-deprecating comment.
+M: Boasting isn't humour; 'cooking is funny' isn't engaging.
+F: **Let's just say my confidence was slightly ahead of my skills.**
+TR: Cooking is funny || not humour
+WR: | boasting | flat
+Q: Why use a line of direct speech?
+O: to fill time with repetition | *to make the moment vivid and show natural intonation | because it's required
+T: Storytelling · direct speech
+H: Brings the scene alive
+EV: [A]said, very kindly, 'Shall we order something?'
+K: A=direct speech
+C: What does direct speech add?
+TS: Engaging delivery
+W: It makes the moment vivid and shows intonation range.
+M: It is not required or repetition.
+F: To **make the moment vivid**.
+TR: required || optional technique
+WR: not repetition | | not required
+Q: What is the best final element of a Part 2 story?
+O: a new event | *a reflection on what it taught you | 'That's all.'
+T: Storytelling · reflection
+H: End with meaning
+EV: [A]Looking back, it taught me that …
+K: A=reflection
+C: Which gives a satisfying ending?
+TS: Reflection
+W: Reflection gives meaning and fills time naturally.
+M: New events or 'That's all' end weakly.
+F: **A reflection on what it taught you**.
+TR: That's all || abrupt
+WR: starts a new story | | abrupt
+=== S32
+## learn
+#### 🎯 The big idea
+On exam day, **performance** matters as much as preparation. A **warm-up**, **managing nerves**, **building rapport** with the examiner and a **post-test self-review** help you show your true level.
+
+#### 🇮🇩 Penjelasan singkat
+Pada hari ujian, lakukan pemanasan berbicara bahasa Inggris sebelum masuk, atur pernapasan untuk mengurangi gugup, bersikap ramah dan alami kepada penguji, dan setelah ujian catat apa yang berjalan baik atau kurang untuk persiapan berikutnya.
+
+#### 🧩 Why it matters in the test
+- Nerves cause short answers and more errors.
+- The first minute sets the tone; a warm-up makes Part 1 smoother.
+
+#### 🪜 Step by step
+1. **Warm up** 20–30 minutes before: speak English aloud (describe your surroundings, answer Part 1 questions).
+2. **Breathe**: slow breaths (4 in, 6 out) while waiting.
+3. **Rapport**: smile, eye contact, 'Good morning, how are you?'.
+4. **During**: extend answers, ask for repetition if needed, keep going after mistakes.
+5. **After**: write down questions and how you felt; plan improvements.
+
+#### 📋 Useful language and patterns
+| Moment | Phrase |
+| --- | --- |
+| Greeting | *Good morning. I'm fine, thanks. How are you?* |
+| Didn't hear | *Sorry, could you repeat the question, please?* |
+| After a mistake | *Sorry, I mean …* (and keep going) |
+| Part 2 start | *Right, so I'd like to tell you about …* |
+| End | *Thank you very much. Have a nice day.* |
+
+#### ⚡ Life hacks
+- **Hack:** Don't speak Indonesian in the hour before the test.
+- **Hack:** Treat the examiner like a friendly stranger at a café.
+- **Hack:** A mistake doesn't ruin a band; stopping does.
+- **Hack:** Bring water; a dry mouth affects fluency.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| No warm-up | Speak English for 20 minutes beforehand |
+| One-word Part 1 answers from nerves | 2–3 sentences each |
+| Freezing after a mistake | Self-correct and continue |
+| Memorised answers | Examiners notice; be natural |
+
+#### ✅ Quick checklist
+- I warmed up in English.
+- I built rapport.
+- I kept going after mistakes.
+
+#### 🚀 Going further
+Do a full mock with the Live examiner tool the day before your test, then rest.
+## model
+title: Exam-Day Routine
+text:
+08:00 Light breakfast, water. Listen to an English podcast on the way.
+08:30 Arrive early. Warm-up: describe the room silently in English, answer three Part 1 questions in your head.
+08:50 Breathing: 4 seconds in, 6 seconds out, ×5.
+09:00 Enter: 'Good morning.' Smile, sit comfortably.
+During: Extend every answer; if you don't hear, ask politely.
+After: Write down the Part 2 topic and Part 3 questions; note one thing to improve.
+notes:
+- Warm-up, breathing, rapport, extension, recovery, self-review.
+## task
+Plan your own exam-day routine (times and actions). Then do a full speaking mock with the Live examiner tool and write a 3-line self-review.
+## practice
+Q: What is the best warm-up before the speaking test?
+O: reviewing grammar rules in Indonesian | *speaking English aloud for 20–30 minutes | staying silent
+T: Exam day · warm-up
+H: Activate English speaking
+EV: [A]Warm up 20–30 minutes before: speak English aloud
+K: A=warm-up
+C: What prepares your mouth and brain for English?
+TS: Warm-up
+W: Speaking English beforehand makes Part 1 smoother.
+M: Studying in Indonesian or silence doesn't warm up speaking.
+F: **Speak English aloud for 20–30 minutes**.
+TR: grammar rules || not speaking practice
+WR: not speaking practice | | no warm-up
+Q: You didn't hear the question. What should you say?
+O: What? | *Sorry, could you repeat the question, please? | (stay silent)
+T: Exam day · asking for repetition
+H: Polite request
+EV: [A]Sorry, could you repeat the question, please?
+K: A=polite phrase
+C: Which is polite and natural?
+TS: Managing the interaction
+W: This polite request is acceptable and natural.
+M: 'What?' is rude; silence wastes time.
+F: **Sorry, could you repeat the question, please?**
+TR: What? || too abrupt
+WR: too abrupt | | wastes time
+Q: You make a grammar mistake in Part 2. What should you do?
+O: stop and apologise at length | *quickly self-correct or just continue | start again from the beginning
+T: Exam day · recovery
+H: Keep going
+EV: [A]Sorry, I mean … (and keep going)
+K: A=recovery
+C: What hurts more: one error or stopping?
+TS: Recovery
+W: Quick correction or continuing protects fluency.
+M: Long apologies and restarting hurt fluency more.
+F: **Quickly self-correct or continue**.
+TR: start again || loses time
+WR: hurts fluency | | loses time
+Q: Which breathing pattern helps calm nerves?
+O: fast short breaths | *slow breaths, 4 seconds in, 6 seconds out | holding your breath
+T: Exam day · nerves
+H: Longer exhale calms
+EV: [A]4 seconds in, 6 seconds out, ×5
+K: A=technique
+C: Which breathing slows your heart rate?
+TS: Managing nerves
+W: Slow breathing with a longer exhale calms nerves.
+M: Fast breaths or holding breath increase tension.
+F: **4 in, 6 out**.
+TR: holding your breath || increases tension
+WR: increases anxiety | | increases tension
+Q: Why write notes after the test?
+O: to complain | *to review what went well and what to improve | it is required
+T: Exam day · self-review
+H: Learn from the experience
+EV: [A]Write down the Part 2 topic and Part 3 questions; note one thing to improve.
+K: A=self-review
+C: How does this help next time?
+TS: Self-review
+W: It helps you improve for a retake or future speaking.
+M: It is not required.
+F: **To review and improve**.
+TR: required || optional, but useful
+WR: not useful | | not required

@@ -1,0 +1,499 @@
+=== L29
+## learn
+#### 🎯 The big idea
+High-band distractors work in **two layers**: a speaker gives one answer, **corrects it**, then **adds a condition**. Or two similar-sounding words appear (*fifteen/fifty, ward/word*). You must hold information until the **final, qualified version** is complete.
+
+#### 🇮🇩 Penjelasan singkat
+Pengecoh tingkat tinggi berlapis: informasi pertama dikoreksi, lalu ada syarat tambahan. Misalnya: 'The meeting is Monday… sorry, Tuesday… but only if the room is free; otherwise Wednesday.' Tunggu sampai informasi selesai sebelum menulis.
+
+#### 🧩 Why it matters in the test
+- Band 8–9 depends on not falling for these traps.
+- Distractors appear in all four parts, especially in forms and multiple choice.
+
+#### 🪜 Step by step
+1. **Don't write instantly**: note the first answer lightly.
+2. **Listen for corrections**: *sorry, I mean, actually, no wait*.
+3. **Listen for conditions**: *but only if, unless, except*.
+4. **Check sound-alikes**: say the options aloud in your head before listening.
+5. **Write the final version**.
+
+#### 📋 Useful language and patterns
+| Layer | Signal |
+| --- | --- |
+| Correction | *Sorry, I mean … / Actually, it's … / No, wait* |
+| Condition | *but only if … / unless … / provided that* |
+| Exception | *except for … / apart from …* |
+| Change of plan | *We were going to … but now …* |
+| Sound-alikes | *fifteen/fifty, ward/word, walk/work* |
+
+#### ⚡ Life hacks
+- **Hack:** Pencil first answers lightly; overwrite after corrections.
+- **Hack:** 'were going to' = the plan changed.
+- **Hack:** 'except' removes one item from a list.
+- **Hack:** For sound-alikes, check grammar and context.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Writing the first number heard | Wait for corrections |
+| Missing a condition | Listen for 'unless' |
+| Ignoring 'except' | Remove that item |
+| Confusing similar words | Use context |
+
+#### ✅ Quick checklist
+- I waited for corrections.
+- I noted conditions.
+- I checked sound-alikes.
+
+#### 🚀 Going further
+Create five sentences with a correction and a condition, read them aloud, and test a friend.
+## model
+title: Booking a conference room
+text:
+Receptionist: So you'd like the conference room on the fifteenth. Sorry, did you say fifteenth or fiftieth anniversary?
+Caller: Fiftieth anniversary, but the date is the fifteenth.
+Receptionist: Right. We were going to put you in the Garden Room, but it's being repainted, so it'll be the Lake Room instead. That holds sixty people, except if you want tables, then it's only forty.
+Caller: We'll need tables. And the price?
+Receptionist: It's normally £300, but you get 10% off unless you book after Friday.
+notes:
+- Two-layer: Garden Room → Lake Room. Capacity: 60, but 40 with tables. Price: £300, 10% off if booked by Friday. Sound-alike: fifteenth/fiftieth.
+## practice
+Q: Which room will the caller have?
+O: Garden Room | *Lake Room | Conference Room 15
+T: Distractors · change of plan
+H: were going to … but … instead
+EV: [D]We were going to put you in the Garden Room, [X]but it's being repainted, [A]so it'll be the Lake Room instead.
+K: D=original plan ;; X=change ;; A=final
+C: Which room is final?
+TS: Changed plans
+W: The Garden Room is being repainted, so it's the Lake Room.
+M: 'were going to' signals the plan changed.
+F: **Lake Room**.
+TR: Garden Room || first plan changed
+WR: being repainted | | not a room name
+Q: How many people can the room hold with tables?
+O: 60 | *40 | 50
+T: Distractors · condition
+H: except if you want tables
+EV: [D]That holds sixty people, [X]except if you want tables, [A]then it's only forty. [K]We'll need tables.
+K: D=general figure ;; X=condition ;; A=figure with tables ;; K=caller's need
+C: Does the caller need tables?
+TS: Conditional information
+W: They need tables, so the capacity is 40.
+M: 60 is without tables; 50 is not said.
+F: **40**.
+TR: 60 || that's without tables
+WR: without tables | | not said
+Q: What is the date of the booking?
+O: the 50th | *the 15th | the 5th
+T: Distractors · sound-alikes
+H: fifteenth (date) vs fiftieth (anniversary)
+EV: [D]Fiftieth anniversary, [X]but [A]the date is the fifteenth.
+K: D=sound-alike ;; X=contrast ;; A=date
+C: Which number is the date?
+TS: Similar sounds
+W: The date is the fifteenth; fiftieth is the anniversary.
+M: Separate the two numbers by meaning.
+F: The **15th**.
+TR: the 50th || that's the anniversary
+WR: the anniversary | | not said
+Q: How can the caller get a discount?
+O: by booking tables | *by booking before or on Friday | by booking the Garden Room
+T: Distractors · unless
+H: unless you book after Friday
+EV: [K]you get 10% off [X]unless [A]you book after Friday.
+K: K=discount ;; X=condition ;; A=after Friday = no discount
+C: When is there no discount?
+TS: Unless conditions
+W: The discount applies unless they book after Friday, so book by Friday.
+M: 'Unless' reverses the condition.
+F: Book **by Friday**.
+TR: after Friday || that cancels the discount
+WR: not related | | room unavailable
+Q: What is the full price before discount?
+O: £270 | *£300 | £330
+T: Distractors · base vs adjusted
+H: normally £300
+EV: [A]It's normally £300, [K]but you get 10% off
+K: A=base price ;; K=discount
+C: Which is the price before discount?
+TS: Base figure
+W: The normal price is £300.
+M: £270 is after the discount.
+F: **£300**.
+TR: £270 || that's after discount
+WR: after discount | | not said
+=== L30
+## learn
+#### 🎯 The big idea
+Band 8–9 listening depends on **degree words** that change a statement's strength: *largely, marginally, by no means, if anything, scarcely, considerably*. Missing one turns a correct answer into a wrong one.
+
+#### 🇮🇩 Penjelasan singkat
+Kata seperti 'largely' (sebagian besar), 'marginally' (sedikit), 'by no means' (sama sekali tidak), 'if anything' (malah sebaliknya) mengubah arti kalimat. Dengarkan kata-kata ini dengan teliti, terutama di soal pilihan ganda tentang pendapat dan hasil.
+
+#### 🧩 Why it matters in the test
+- Options differ only in degree (slightly vs significantly).
+- 'If anything' can reverse the expected answer.
+
+#### 🪜 Step by step
+1. **Underline degree words in options**.
+2. **Listen for degree words in speech**.
+3. **Map strength**: marginally < moderately < considerably < dramatically.
+4. **Note reversal phrases**: *if anything, on the contrary, far from*.
+5. **Match the exact strength**.
+
+#### 📋 Useful language and patterns
+| Strength | Words |
+| --- | --- |
+| Small | *marginally, slightly, fractionally* |
+| Medium | *moderately, fairly, somewhat* |
+| Large | *considerably, substantially, significantly* |
+| Total negative | *by no means, not in the least, far from* |
+| Reversal | *if anything, on the contrary* |
+| Mostly | *largely, predominantly, by and large* |
+
+#### ⚡ Life hacks
+- **Hack:** 'If anything, X' = actually the opposite tendency (X).
+- **Hack:** 'By no means' = definitely not.
+- **Hack:** 'Largely' ≠ 'entirely'.
+- **Hack:** 'Scarcely / barely' = almost not.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Ignoring 'marginally' | Small change ≠ significant |
+| Missing 'if anything' | It reverses the expectation |
+| 'largely' as 'completely' | Mostly, not all |
+| 'by no means' as 'possibly' | Definitely not |
+
+#### ✅ Quick checklist
+- I noted every degree word.
+- I matched strength exactly.
+- I noticed reversal phrases.
+
+#### 🚀 Going further
+Build a strength ladder of 15 degree words and test yourself with example sentences.
+## model
+title: A researcher discusses a new teaching method
+text:
+Researcher: The new method improved test scores, but only marginally: about two percent. It was by no means the breakthrough some had predicted. Student motivation, on the other hand, rose considerably. Teachers' workload didn't fall; if anything, it increased slightly because of the extra preparation. Overall, the results were largely positive, though not entirely convincing.
+notes:
+- marginally (small), by no means (definitely not), considerably (large), if anything (opposite of expected), largely ≠ entirely.
+## practice
+Q: How much did test scores improve?
+O: dramatically | *slightly | not at all
+T: Nuance · marginally
+H: marginally = slightly
+EV: [K]improved test scores, but only [A]marginally: about two percent.
+K: K=result ;; A=small degree
+C: Is 2% big or small?
+TS: Degree words
+W: Marginally means slightly.
+M: Dramatically is too strong; there was some improvement.
+F: **Slightly**.
+TR: not at all || there was a small rise
+WR: too strong | | it did improve
+Q: Was the method a breakthrough?
+O: Yes, completely. | Yes, to some extent. | *No, definitely not.
+T: Nuance · by no means
+H: by no means = definitely not
+EV: [A]It was by no means [K]the breakthrough some had predicted.
+K: A=total negative ;; K=claim
+C: What does 'by no means' mean?
+TS: Strong negatives
+W: By no means = definitely not.
+M: It's not partial.
+F: **No, definitely not**.
+TR: to some extent || by no means = not at all
+WR: opposite | not partial |
+Q: What happened to student motivation?
+O: It rose slightly. | *It rose significantly. | It fell.
+T: Nuance · considerably
+H: considerably = significantly
+EV: [X]on the other hand, [K]Student motivation [A]rose considerably.
+K: K=topic ;; X=contrast ;; A=large degree
+C: Is 'considerably' small or large?
+TS: Degree words
+W: Considerably = significantly.
+M: Slightly is too weak.
+F: It **rose significantly**.
+TR: rose slightly || considerably is large
+WR: too weak | | the opposite
+Q: What happened to teachers' workload?
+O: It fell. | It stayed the same. | *It increased a little.
+T: Nuance · if anything
+H: if anything = actually slightly the opposite
+EV: [D]Teachers' workload didn't fall; [X]if anything, [A]it increased slightly
+K: D=expected outcome denied ;; X=reversal ;; A=actual
+C: What does 'if anything' introduce?
+TS: Reversal phrases
+W: It didn't fall; it actually increased slightly.
+M: 'didn't fall' is not 'stayed the same' here.
+F: It **increased a little**.
+TR: stayed the same || 'if anything, increased'
+WR: the opposite | 'if anything' adds an increase |
+Q: How does the researcher describe the overall results?
+O: entirely positive | *mostly positive but not fully convincing | negative
+T: Nuance · largely
+H: largely ≠ entirely
+EV: [A]the results were largely positive, [D]though not entirely convincing.
+K: A=mostly ;; D=reservation
+C: Does 'largely' mean completely?
+TS: Partial degree
+W: Largely = mostly, with a reservation.
+M: 'Entirely' is contradicted.
+F: **Mostly positive but not fully convincing**.
+TR: entirely positive || largely ≠ entirely
+WR: 'not entirely' contradicts it | | the opposite
+=== L31
+## learn
+#### 🎯 The big idea
+At Band 8–9, **one or two small errors** decide your score: **spelling, plurals, word limits, capitals, numbers**. 39/40 = Band 9; 35/40 = Band 8. A strict **checking routine** removes careless mistakes.
+
+#### 🇮🇩 Penjelasan singkat
+Di skor tinggi, kesalahan kecil sangat berpengaruh: ejaan salah, lupa -s jamak, melebihi batas kata, atau angka salah. Buat rutinitas pemeriksaan: ejaan, jamak, batas kata, dan tata bahasa kalimat untuk setiap jawaban.
+
+#### 🧩 Why it matters in the test
+- Wrong spelling = wrong answer, even if you understood.
+- Exceeding the word limit = wrong.
+
+#### 🪜 Step by step
+1. **Spelling**: check double letters (*accommodation, committee*), silent letters.
+2. **Plurals**: does the sentence need -s? (*several __*).
+3. **Word limit**: count words; hyphenated words count as one; numbers in digits count as one.
+4. **Grammar fit**: read the completed sentence.
+5. **Transfer** carefully (paper test) or check the box (computer).
+
+#### 📋 Useful language and patterns
+| Rule | Example |
+| --- | --- |
+| Commonly misspelt | *accommodation, government, environment, necessary* |
+| Plural clue | *two __, several __, a range of __* |
+| Word count | *ONE WORD AND/OR A NUMBER* → *3 bedrooms* is fine |
+| Hyphen | *well-known* = one word |
+| Capitals | Optional in IELTS, but be consistent |
+
+#### ⚡ Life hacks
+- **Hack:** Keep a personal list of 20 words you misspell; drill them weekly.
+- **Hack:** Number before a gap → check plural.
+- **Hack:** Write numbers as digits to save words.
+- **Hack:** Read the instruction twice: 'NO MORE THAN TWO WORDS'.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *acommodation* | *accommodation* |
+| *two ticket* | *two tickets* |
+| *the old city museum* (3 words, limit 2) | *city museum* |
+| *Febuary* | *February* |
+
+#### ✅ Quick checklist
+- Spelling checked.
+- Plurals checked.
+- Word limit respected.
+
+#### 🚀 Going further
+After every practice test, add every misspelt answer to a personal list and review it before the next test.
+## model
+title: Checking Answers: Before and After
+text:
+Question: Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER.
+1. Students must bring two ______. (answer heard: passport photos)
+2. The course is held in the ______. (answer heard: main library)
+3. Fees must be paid by ______. (answer heard: February 3rd)
+Before: 1. passport photo 2. the main library 3. Febuary 3rd
+After: 1. passport photos 2. main library 3. February 3rd / 3 February
+notes:
+- Fixed: plural after 'two'; 'the' already in sentence (and 3 words); spelling of February.
+## practice
+Q: 'Students must bring two ______.' The speaker says 'passport photos'. Which is correct?
+O: passport photo | *passport photos | passports photo
+T: Accuracy · plural
+H: two + plural noun
+EV: [K]two [A]passport photos
+K: K=number ;; A=plural noun
+C: Does 'two' need a plural?
+TS: Plurals
+W: After 'two', the noun must be plural.
+M: Missing -s makes the answer wrong.
+F: two **passport photos**
+TR: passport photo || needs -s
+WR: missing plural | | wrong noun is plural
+Q: Limit: NO MORE THAN TWO WORDS. 'The course is held in the ______.' Which is correct?
+O: the main library | *main library | main library building
+T: Accuracy · word limit
+H: 'the' is already in the sentence
+EV: [K]held in the [A]main library
+K: K=existing article ;; A=two words
+C: How many words?
+TS: Word limits
+W: 'main library' is two words and fits after 'the'.
+M: 'the main library' repeats 'the' and is three words.
+F: **main library**
+TR: the main library || 3 words and repeats 'the'
+WR: 3 words | | 3 words
+Q: Which spelling is correct?
+O: acommodation | accomodation | *accommodation
+T: Accuracy · spelling
+H: double c, double m
+EV: [A]accommodation
+K: A=correct spelling
+C: How many c's and m's?
+TS: Commonly misspelt words
+W: Accommodation has double c and double m.
+M: This is one of the most misspelt IELTS words.
+F: **accommodation**
+TR: accomodation || needs double m
+WR: missing c | missing m |
+Q: Does 'well-known' count as one word or two?
+O: *one | two | three
+T: Accuracy · hyphens
+H: hyphenated words = one word
+EV: [A]well-known
+K: A=hyphenated
+C: How does IELTS count hyphenated words?
+TS: Word counting
+W: Hyphenated words count as one.
+M: This helps with tight word limits.
+F: **One** word.
+TR: two || hyphenated = one
+WR: | hyphenated = one | not three
+Q: Which is the safest way to write a number in an answer?
+O: twenty-three thousand | *23,000 | twenty three thousand
+T: Accuracy · numbers
+H: digits save words and spelling errors
+EV: [A]23,000
+K: A=digits
+C: Which avoids spelling mistakes and saves words?
+TS: Numbers in answers
+W: Digits are accurate and count as one 'number'.
+M: Words risk spelling errors and use up the word limit.
+F: **23,000**
+TR: words || risk errors and word count
+WR: uses words and risks spelling | | uses three words
+=== L32
+## learn
+#### 🎯 The big idea
+Band 8+ needs **strategy** as well as skill: **use reading time**, **predict** answers, **recover after a miss**, and **use transfer/checking time** well. A weekly **practice plan** turns occasional good scores into consistent ones.
+
+#### 🇮🇩 Penjelasan singkat
+Untuk Band 8+, kamu butuh strategi: baca soal sebelum audio, tebak jenis jawaban, jangan panik bila tertinggal satu jawaban, dan gunakan waktu akhir untuk memeriksa. Buat rencana latihan mingguan agar skormu stabil.
+
+#### 🧩 Why it matters in the test
+- One panic moment can cost 3–4 answers.
+- Many high-level candidates lose marks on transfer and checking.
+
+#### 🪜 Step by step
+1. **Before each part**: read questions, underline keywords, predict word types.
+2. **During**: follow question order; if you miss one, **move on immediately**.
+3. **Between parts**: check previous answers briefly, then read ahead.
+4. **At the end** (paper: 10 min transfer; computer: 2 min check): spelling, plurals, limits.
+5. **Weekly plan**: 2 full tests + error analysis + targeted practice.
+
+#### 📋 Useful language and patterns
+| Stage | Action |
+| --- | --- |
+| Reading time | Predict: noun? number? name? |
+| Miss an answer | Guess later; listen for the next keyword |
+| Between parts | Read ahead > re-check |
+| Final check | Spelling, plural, word limit |
+| Weekly | Test → error log → targeted drills |
+
+#### ⚡ Life hacks
+- **Hack:** On computer tests, you have only 2 minutes at the end -> check as you go.
+- **Hack:** Never leave a blank; guess.
+- **Hack:** Keep an error log: question type + reason.
+- **Hack:** Practise Part 4 most; it has the highest difficulty.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Using reading time to re-check old parts | Read ahead first |
+| Panic after a miss | Move on |
+| No error analysis | Log every mistake type |
+| Only full tests | Add targeted drills |
+
+#### ✅ Quick checklist
+- I read ahead every time.
+- I recovered after misses.
+- I have a weekly plan with an error log.
+
+#### 🚀 Going further
+Use the Question types tool in Coach tools to find your weakest type and spend two sessions a week on it.
+## model
+title: A Band 8+ Listening Week Plan
+text:
+Monday: Full test (30 min) + error log (15 min).
+Tuesday: Part 4 lecture drill ×2 with note-taking.
+Wednesday: Weakest question type (from Question types tool) ×2 sets.
+Thursday: Shadowing 10 min + dictation 10 min (fast speech).
+Friday: Full test + compare error log with Monday.
+Weekend: Podcast listening (30 min) + spelling list review.
+notes:
+- Mix full tests, targeted drills and skills practice; track errors by type.
+## practice
+Q: You miss question 14. What should you do?
+O: keep thinking about 14 | *move on to 15 and guess 14 later | stop and rewind
+T: Strategy · recovery
+H: Move on immediately
+EV: [A]if you miss one, move on immediately
+K: A=strategy
+C: Can you rewind in the real test?
+TS: Recovery
+W: Move on to avoid missing more answers; guess 14 later.
+M: You cannot rewind; dwelling loses more answers.
+F: **Move on and guess later**.
+TR: keep thinking || you'll miss more
+WR: you'll miss more | | you can't rewind
+Q: What is the best use of the pause before a new part?
+O: re-check all previous answers | *read ahead and predict answers | rest
+T: Strategy · reading time
+H: Read ahead > re-check
+EV: [A]read questions, underline keywords, predict word types
+K: A=priority
+C: What helps most for the next part?
+TS: Using time
+W: Reading ahead prepares you for the next part.
+M: Re-checking can wait until the end.
+F: **Read ahead and predict**.
+TR: re-check || later
+WR: less useful now | | wastes time
+Q: In the computer-delivered test, how long do you have to check at the end?
+O: 10 minutes | *2 minutes | no time
+T: Strategy · computer test
+H: Only 2 minutes
+EV: [A]computer: 2 min check
+K: A=time
+C: Paper or computer?
+TS: Test format
+W: Computer tests give about 2 minutes to check.
+M: Paper tests give 10 minutes for transfer.
+F: **2 minutes**.
+TR: 10 minutes || that's paper
+WR: that's the paper test | | there are 2 minutes
+Q: What is an error log?
+O: a list of correct answers | *a record of mistakes by question type and reason | a vocabulary list
+T: Strategy · error analysis
+H: type + reason
+EV: [A]Keep an error log: question type + reason.
+K: A=definition
+C: What does it record?
+TS: Error analysis
+W: It records each mistake with its type and reason.
+M: It helps target weak areas.
+F: **A record of mistakes by type and reason**.
+TR: correct answers || it's about mistakes
+WR: it's about mistakes | | narrower
+Q: Which weekly plan is best for Band 8+?
+O: seven full tests | *two full tests plus targeted drills and error analysis | only podcasts
+T: Strategy · practice plan
+H: Mix tests, drills and analysis
+EV: [A]Full test + error log … Part 4 drill … weakest type … shadowing …
+K: A=balanced plan
+C: Which plan targets weaknesses?
+TS: Practice planning
+W: A mix of tests, targeted drills and analysis works best.
+M: Only tests or only podcasts doesn't target weaknesses.
+F: **Two full tests + targeted drills + error analysis**.
+TR: seven full tests || no targeted work
+WR: no analysis or targeting | | not targeted

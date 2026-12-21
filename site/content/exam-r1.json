@@ -1,0 +1,612 @@
+{
+"id": "R1",
+"skill": "R",
+"title": "Reading Test 1",
+"parts": [
+{
+"n": 1,
+"title": "Passage 1",
+"about": "Mangroves: the forests between land and sea",
+"heading": "Mangroves: the forests between land and sea",
+"text": "A Along tropical coastlines from Indonesia to Brazil, an unusual type of forest grows where the land meets the sea. Mangroves are trees and shrubs that can survive in salty water and in mud that is flooded twice a day by the tide. About 70 species are known, and together they cover roughly 147,000 square kilometres of coastline worldwide. Indonesia alone contains around a fifth of the world's mangroves, more than any other country.\nB Surviving in such conditions requires special adaptations. Most plants die if their roots are surrounded by salt water, but mangroves deal with salt in several ways. Some species filter it out at the roots, preventing up to 90 per cent of it from entering the plant. Others allow salt in but then push it out through their leaves, where it can be seen as white crystals on the surface. Because the mud contains very little oxygen, many mangroves also grow special roots that stick up out of the mud like pencils. These roots, called pneumatophores, take in air directly from the atmosphere at low tide.\nC For many years, mangroves were regarded as useless swamps. Large areas were cleared to make way for shrimp farms, rice fields and coastal developments. Between 1980 and 2000, it is estimated that about 35 per cent of the world's mangroves disappeared. In parts of Southeast Asia, the main cause was the rapid growth of shrimp farming, which offered high profits to local landowners for a few years before the ponds became polluted and were abandoned.\nD Scientists now understand that mangroves provide enormous benefits to people. Their dense roots act as a natural barrier against storms and waves. After the Indian Ocean tsunami of 2004, several studies reported that villages behind healthy mangrove forests suffered less damage than those where the trees had been removed, although researchers continue to debate how large this effect was. Mangroves also act as nurseries for fish: young fish shelter among the roots until they are large enough to survive in the open sea. As a result, coastal fishing communities often depend on mangroves for their income.\nE Perhaps the most surprising discovery concerns carbon. Mangrove forests store far more carbon per hectare than most tropical rainforests, but most of it is not in the trees themselves. Instead, it is held in the deep, waterlogged soil, where dead leaves and roots decay very slowly. When mangroves are cleared, this carbon can be released into the atmosphere, contributing to climate change. For this reason, mangroves are now included in 'blue carbon' programmes, which pay communities to protect coastal ecosystems.\nF Restoring lost mangroves has proved more difficult than expected. Early projects simply planted millions of seedlings, often of a single species, in places where mangroves had never grown. Many of these seedlings died within a year. Experts now argue that the key is to restore the natural flow of water first. If the tides can reach an area again, mangroves will often return by themselves, as seeds are carried in by the water. In Indonesia, community-based projects that follow this approach have reported survival rates of more than 70 per cent, compared with less than 20 per cent for some earlier planting schemes.",
+"letters": true,
+"groups": [
+{
+"t": "tfng",
+"in": "select",
+"q": [
+1,
+5
+],
+"instr": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+"opts": [
+[
+"TRUE",
+"TRUE"
+],
+[
+"FALSE",
+"FALSE"
+],
+[
+"NOT GIVEN",
+"NOT GIVEN"
+]
+],
+"showOpts": false,
+"qs": [
+{
+"n": 1,
+"q": "Indonesia has a larger area of mangroves than any other country.",
+"a": "TRUE",
+"ev": "more than any other country"
+},
+{
+"n": 2,
+"q": "All mangrove species stop salt from entering at the roots.",
+"a": "FALSE",
+"ev": "Others allow salt in but then push it out through their leaves"
+},
+{
+"n": 3,
+"q": "Pneumatophores are most common in mangrove species found in Brazil.",
+"a": "NOT GIVEN",
+"ev": "These roots, called pneumatophores"
+},
+{
+"n": 4,
+"q": "Shrimp farms in Southeast Asia stayed profitable for many decades.",
+"a": "FALSE",
+"ev": "offered high profits to local landowners for a few years"
+},
+{
+"n": 5,
+"q": "Fishing communities in Indonesia earn more than those in Brazil.",
+"a": "NOT GIVEN",
+"ev": "coastal fishing communities often depend on mangroves for their income"
+}
+]
+},
+{
+"t": "info",
+"in": "select",
+"q": [
+6,
+8
+],
+"instr": "Reading Passage 1 has six paragraphs, A–F. Which paragraph contains the following information? You may use any letter more than once.",
+"opts": [
+[
+"A",
+"A"
+],
+[
+"B",
+"B"
+],
+[
+"C",
+"C"
+],
+[
+"D",
+"D"
+],
+[
+"E",
+"E"
+],
+[
+"F",
+"F"
+]
+],
+"showOpts": false,
+"qs": [
+{
+"n": 6,
+"q": "a reason why some early restoration projects failed",
+"a": "F",
+"ev": "in places where mangroves had never grown"
+},
+{
+"n": 7,
+"q": "a description of how some mangroves obtain air",
+"a": "B",
+"ev": "take in air directly from the atmosphere at low tide"
+},
+{
+"n": 8,
+"q": "a reference to paying people to protect mangroves",
+"a": "E",
+"ev": "which pay communities to protect coastal ecosystems"
+}
+]
+},
+{
+"t": "table",
+"in": "gap",
+"q": [
+9,
+11
+],
+"instr": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
+"lim": 1,
+"tpl": "Benefit | Details\nProtection | Roots form a natural {9} against storms and waves\nFishing | Young fish use mangroves as {10}\nClimate | Most carbon is stored in the {11}, not in the trees",
+"qs": [
+{
+"n": 9,
+"a": [
+"barrier"
+],
+"ev": "act as a natural barrier against storms and waves"
+},
+{
+"n": 10,
+"a": [
+"nurseries",
+"nursery"
+],
+"ev": "Mangroves also act as nurseries for fish"
+},
+{
+"n": 11,
+"a": [
+"soil"
+],
+"ev": "it is held in the deep, waterlogged soil"
+}
+]
+},
+{
+"t": "summaryText",
+"in": "gap",
+"q": [
+12,
+14
+],
+"instr": "Complete the summary below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+"lim": 2,
+"title": "Loss and restoration",
+"tpl": "Between 1980 and 2000, about {12} of the world's mangroves were lost. Early restoration projects often planted seedlings of only a {13}, and many died. Today experts focus on bringing back the tides, because mangrove seeds are then carried in by the {14}.",
+"qs": [
+{
+"n": 12,
+"a": [
+"35 per cent",
+"35%",
+"35 percent",
+"thirty-five per cent"
+],
+"ev": "about 35 per cent of the world's mangroves disappeared"
+},
+{
+"n": 13,
+"a": [
+"single species"
+],
+"ev": "often of a single species"
+},
+{
+"n": 14,
+"a": [
+"water"
+],
+"ev": "as seeds are carried in by the water"
+}
+]
+}
+]
+},
+{
+"n": 2,
+"title": "Passage 2",
+"about": "How habits are formed",
+"heading": "How habits are formed",
+"text": "A Every day, people perform hundreds of actions without thinking about them: brushing their teeth, checking their phones, taking the same route to work. Psychologists estimate that around 40 per cent of our daily behaviour is habitual, meaning that it is repeated in the same context with little conscious thought. Understanding how habits form has become an important area of research, not least because many serious health problems, from obesity to smoking, are linked to habitual behaviour.\nB In the 1990s, researchers at the Massachusetts Institute of Technology studied rats running through a simple maze to find chocolate. When the rats first entered the maze, activity in their brains was high throughout the run as they explored. After repeated trials, however, brain activity rose only at the start and end of the run, and dropped in between. The behaviour had become automatic. The scientists concluded that the brain converts repeated sequences of actions into a single automatic routine in order to save effort.\nC This process is often described as a loop with three parts. First comes a cue, a trigger such as a time of day, a place or an emotion. Then comes the routine, which is the behaviour itself. Finally, there is a reward, which tells the brain that the loop is worth remembering. Over time, the brain begins to expect the reward as soon as it notices the cue, and this expectation creates a craving that drives the behaviour.\nD How long does it take for a new habit to form? A popular claim says 21 days, but this figure appears to come from a 1960 book by a plastic surgeon and was never tested scientifically. In 2009, a team at University College London asked 96 volunteers to choose a new daily behaviour, such as eating a piece of fruit with lunch or running before dinner, and to record how automatic it felt each day. On average, it took 66 days for the behaviour to reach its maximum level of automaticity, but the range was enormous, from 18 to 254 days. Simpler behaviours, such as drinking a glass of water, became automatic much faster than complex ones, such as doing fifty sit-ups.\nE The same study produced a more encouraging finding. Missing a single day did not significantly affect the habit-forming process. This suggests that people who give up after one mistake may be abandoning their efforts unnecessarily. Consistency over weeks matters more than perfection on any particular day.\nF Breaking an existing habit is generally harder than creating a new one, because the old loop remains stored in the brain even when it is not used. This is why people who stopped smoking years ago can feel a sudden desire for a cigarette when they find themselves in a familiar situation. Many researchers therefore recommend changing the environment rather than relying on willpower alone. For example, a person who wants to eat less sugar may find it more effective to stop buying sweets than to resist eating sweets that are already in the house.\nG Some experts warn, however, that the habit loop model can be too simple. Human behaviour is influenced by social and economic factors that a three-part loop does not capture. A person may know that a daily walk would be good for them but live in an area without safe pavements. Habit research, they argue, should be combined with wider changes in policy if it is to improve public health.",
+"letters": true,
+"groups": [
+{
+"t": "headings",
+"in": "select",
+"q": [
+15,
+19
+],
+"instr": "Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+"opts": [
+[
+"i",
+"Why one missed day is not a disaster"
+],
+[
+"ii",
+"An experiment showing how the brain saves effort"
+],
+[
+"iii",
+"Three stages that keep a behaviour going"
+],
+[
+"iv",
+"Why avoiding temptation works better than resisting it"
+],
+[
+"v",
+"Testing a well-known figure"
+],
+[
+"vi",
+"The financial cost of bad habits"
+],
+[
+"vii",
+"How habits spread between friends"
+],
+[
+"viii",
+"The limits of a popular explanation"
+]
+],
+"qs": [
+{
+"n": 15,
+"q": "Paragraph B",
+"a": "ii",
+"ev": "in order to save effort"
+},
+{
+"n": 16,
+"q": "Paragraph C",
+"a": "iii",
+"ev": "a loop with three parts"
+},
+{
+"n": 17,
+"q": "Paragraph D",
+"a": "v",
+"ev": "A popular claim says 21 days"
+},
+{
+"n": 18,
+"q": "Paragraph E",
+"a": "i",
+"ev": "Missing a single day did not significantly affect the habit-forming process."
+},
+{
+"n": 19,
+"q": "Paragraph F",
+"a": "iv",
+"ev": "stop buying sweets than to resist eating sweets"
+}
+]
+},
+{
+"t": "sentence",
+"in": "gap",
+"q": [
+20,
+22
+],
+"instr": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+"lim": 2,
+"tpl": "In the MIT study, the rats' brain activity rose only at the start and {20} of each run.\nThe idea that a habit takes 21 days came from a book by a {21}.\nVolunteers in the London study recorded how {22} their new behaviour felt.",
+"qs": [
+{
+"n": 20,
+"a": [
+"end",
+"the end"
+],
+"ev": "rose only at the start and end of the run"
+},
+{
+"n": 21,
+"a": [
+"plastic surgeon"
+],
+"ev": "a 1960 book by a plastic surgeon"
+},
+{
+"n": 22,
+"a": [
+"automatic"
+],
+"ev": "record how automatic it felt each day"
+}
+]
+},
+{
+"t": "list",
+"in": "multi",
+"q": [
+23,
+24
+],
+"instr": "Choose TWO letters, A–E.",
+"pick": 2,
+"q2": "Which TWO findings of the London study are mentioned in the passage?",
+"o": [
+"A habit took 66 days on average to become fully automatic.",
+"Women formed habits faster than men.",
+"Simple behaviours became automatic sooner than complex ones.",
+"Most volunteers gave up before the end of the study.",
+"Morning habits were stronger than evening habits."
+],
+"a": [
+0,
+2
+],
+"ev": "On average, it took 66 days|Simpler behaviours, such as drinking a glass of water, became automatic much faster"
+},
+{
+"t": "short",
+"in": "gap",
+"q": [
+25,
+26
+],
+"instr": "Answer the questions below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+"lim": 1,
+"tpl": "How many volunteers took part in the London study? {25}\nAccording to paragraph E, what matters more than perfection on any particular day? {26}",
+"qs": [
+{
+"n": 25,
+"a": [
+"96",
+"ninety-six"
+],
+"ev": "asked 96 volunteers"
+},
+{
+"n": 26,
+"a": [
+"consistency"
+],
+"ev": "Consistency over weeks matters more than perfection"
+}
+]
+},
+{
+"t": "mc",
+"in": "mc",
+"q": [
+27,
+27
+],
+"instr": "Choose the correct letter, A, B, C or D.",
+"qs": [
+{
+"n": 27,
+"q": "What is the writer's main purpose in paragraph G?",
+"o": [
+"to reject habit research completely",
+"to show that habits are also shaped by wider conditions",
+"to argue that walking is the most useful habit",
+"to describe the MIT study in more detail"
+],
+"a": 1,
+"ev": "Human behaviour is influenced by social and economic factors"
+}
+]
+}
+]
+},
+{
+"n": 3,
+"title": "Passage 3",
+"about": "Who should keep the past?",
+"heading": "Who should keep the past?",
+"text": "For much of the twentieth century, the great museums of Europe and North America presented themselves as 'universal' institutions, holding the cultural heritage of all humanity for the benefit of everyone. Today that claim is increasingly challenged. Countries in Africa, Asia and Latin America are asking for the return of objects that were removed during the colonial period, and a growing number of museums are agreeing.\nThe arguments for keeping objects where they are have not disappeared. Supporters of the universal museum point out that millions of visitors from around the world can see ancient sculptures in London or Berlin, often free of charge. Dr Helen Marsh, a former museum director, argues that objects placed side by side with those from other civilisations tell a story that no national museum can tell. In my view, this argument has some force, but it assumes that the people who made the objects have no stronger claim to them than a tourist passing through a gallery.\nA second argument concerns conservation. It is sometimes said that museums in the countries of origin lack the facilities to care for delicate objects. This may once have been true in certain cases, but it is now largely outdated. New museums in Benin City, Dakar and elsewhere have modern climate control and highly trained staff. Professor Kwame Asante, who advises several West African governments, points out that the expertise exists; what has been missing is the objects. It seems to me that the conservation argument is increasingly used as an excuse rather than a genuine concern.\nThe question of legality is more complex. Many objects were acquired legally under the laws of the time, but those laws were made by colonial powers. The historian Dr Lucia Ferrante suggests that museums should therefore look not only at whether a purchase was legal, but at whether it was fair. She proposes that the history of every object, its 'provenance', should be researched and published online, so that the public can judge for itself. I would argue that this is the most practical first step, since many museums still do not know how a large part of their collections was obtained.\nReturning objects does not necessarily mean emptying museums. Several institutions have developed partnerships in which objects are returned but then lent back for exhibitions, or in which museums share research and staff. Professor Asante believes such arrangements can turn a history of conflict into one of cooperation. Dr Marsh is more cautious, warning that loans can be withdrawn at any time and that collections may become permanently uncertain.\nDigital technology has also been suggested as a solution. High-quality 3D scans allow anyone with an internet connection to examine an object in great detail. Some have proposed that museums keep the originals and send digital copies to the countries of origin. Yet a digital copy, however accurate, cannot replace the original for communities who regard certain objects as sacred or as part of their identity. Technology can support the process of return, but it cannot substitute for it.\nUltimately, the debate is about who has the right to tell the story of an object. For too long, that right has belonged only to the institutions that held the objects. Sharing it will not be simple, and every case will need to be judged on its own facts. But the direction of change is clear, and museums that resist it risk losing the trust of the very public they claim to serve.",
+"letters": false,
+"groups": [
+{
+"t": "ynng",
+"in": "select",
+"q": [
+28,
+31
+],
+"instr": "Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+"opts": [
+[
+"YES",
+"YES"
+],
+[
+"NO",
+"NO"
+],
+[
+"NOT GIVEN",
+"NOT GIVEN"
+]
+],
+"showOpts": false,
+"qs": [
+{
+"n": 28,
+"q": "The argument that universal museums allow more people to see objects has no value at all.",
+"a": "NO",
+"ev": "this argument has some force"
+},
+{
+"n": 29,
+"q": "The conservation argument is often used to avoid returning objects.",
+"a": "YES",
+"ev": "increasingly used as an excuse rather than a genuine concern"
+},
+{
+"n": 30,
+"q": "Museums in Europe receive more visitors than museums in West Africa.",
+"a": "NOT GIVEN",
+"ev": "millions of visitors from around the world"
+},
+{
+"n": 31,
+"q": "Researching the history of each object is a sensible place to begin.",
+"a": "YES",
+"ev": "this is the most practical first step"
+}
+]
+},
+{
+"t": "features",
+"in": "select",
+"q": [
+32,
+34
+],
+"instr": "Look at the following statements and the list of people below. Match each statement with the correct person, A, B or C.",
+"opts": [
+[
+"A",
+"Dr Helen Marsh"
+],
+[
+"B",
+"Professor Kwame Asante"
+],
+[
+"C",
+"Dr Lucia Ferrante"
+]
+],
+"qs": [
+{
+"n": 32,
+"q": "Lending agreements may leave collections in an unstable situation.",
+"a": "A",
+"ev": "collections may become permanently uncertain"
+},
+{
+"n": 33,
+"q": "Information about how objects were acquired should be available to everyone.",
+"a": "C",
+"ev": "should be researched and published online"
+},
+{
+"n": 34,
+"q": "Countries of origin already have the skills to look after objects.",
+"a": "B",
+"ev": "the expertise exists"
+}
+]
+},
+{
+"t": "endings",
+"in": "select",
+"q": [
+35,
+37
+],
+"instr": "Complete each sentence with the correct ending, A–F.",
+"opts": [
+[
+"A",
+"were created by colonial powers."
+],
+[
+"B",
+"objects being lent back after they are returned."
+],
+[
+"C",
+"some communities see the objects as sacred."
+],
+[
+"D",
+"are too expensive for most museums."
+],
+[
+"E",
+"visitors prefer to see real objects."
+],
+[
+"F",
+"allowed museums to sell objects freely."
+]
+],
+"qs": [
+{
+"n": 35,
+"q": "Many objects were obtained under laws that",
+"a": "A",
+"ev": "those laws were made by colonial powers"
+},
+{
+"n": 36,
+"q": "Partnerships between museums can involve",
+"a": "B",
+"ev": "objects are returned but then lent back for exhibitions"
+},
+{
+"n": 37,
+"q": "Digital copies cannot fully replace originals because",
+"a": "C",
+"ev": "communities who regard certain objects as sacred"
+}
+]
+},
+{
+"t": "summaryBox",
+"in": "select",
+"q": [
+38,
+40
+],
+"instr": "Complete the summary using the list of words, A–G, below.",
+"opts": [
+[
+"A",
+"story"
+],
+[
+"B",
+"value"
+],
+[
+"C",
+"institutions"
+],
+[
+"D",
+"governments"
+],
+[
+"E",
+"individually"
+],
+[
+"F",
+"quickly"
+],
+[
+"G",
+"together"
+]
+],
+"title": "The writer's conclusion",
+"tpl": "The writer believes the debate is really about who has the right to tell an object's {38}. In the past, this right belonged only to the {39} that held the objects. Each case must be judged {40}, but museums that resist change may lose the public's trust.",
+"qs": [
+{
+"n": 38,
+"a": "A",
+"ev": "who has the right to tell the story of an object"
+},
+{
+"n": 39,
+"a": "C",
+"ev": "belonged only to the institutions that held the objects"
+},
+{
+"n": 40,
+"a": "E",
+"ev": "every case will need to be judged on its own facts"
+}
+]
+}
+]
+}
+]
+}

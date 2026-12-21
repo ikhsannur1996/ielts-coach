@@ -1,0 +1,72 @@
+{
+"items": [
+{
+"id": "w1-cycling",
+"skill": "W",
+"part": "Task 1 · Bar chart",
+"band": "7–8",
+"task": "The chart shows the percentage of workers who cycled to work in four cities in 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+"data": "| City | 2000 (%) | 2020 (%) |\n| --- | --- | --- |\n| Amsterdam | 38 | 49 |\n| Copenhagen | 30 | 45 |\n| London | 2 | 7 |\n| Jakarta | 4 | 3 |",
+"model": "The bar chart compares the proportion of commuters who travelled to work by bicycle in Amsterdam, Copenhagen, London and Jakarta in 2000 and 2020.\nOverall, cycling was far more common in the two northern European cities than in London or Jakarta, and it became more popular over the period everywhere except Jakarta.\nIn 2000, Amsterdam had the highest rate of cycle commuting, at 38%, followed by Copenhagen at 30%. Twenty years later, both figures had risen considerably, to 49% and 45% respectively. Copenhagen saw the larger increase, of 15 percentage points, which narrowed the gap between the two cities to just 4 points.\nBy contrast, cycling remained a minor form of transport in London and Jakarta. London's figure more than tripled, from 2% to 7%, but this was still only a fraction of the European leaders. Jakarta was the only city where the proportion fell, dipping slightly from 4% to 3%, so that by 2020 it had the lowest rate of the four.",
+"why": "An overview in paragraph 2, data grouped by pattern rather than city by city, accurate comparisons (\"more than tripled\", \"percentage points\"), and no opinion."
+},
+{
+"id": "w2-fees",
+"skill": "W",
+"part": "Task 2 · Discussion + opinion",
+"band": "7.5–8",
+"task": "Some people think university students should pay the full cost of their studies. Others believe higher education should be free. Discuss both views and give your own opinion.",
+"model": "Whether university should be paid for by students or by the state is a long-running debate. While there are reasonable arguments for charging full fees, I believe higher education should be largely free, with some contribution from graduates who go on to earn high salaries.\nThose in favour of full fees argue that a degree mainly benefits the individual. Graduates typically earn more over their lifetime than those without a degree, so it seems fair that they, rather than all taxpayers, should cover the cost. Supporters also claim that paying fees makes students more serious about their studies and pushes universities to offer courses that lead to employment.\nOn the other hand, free higher education brings advantages for society as a whole. A country needs doctors, engineers and teachers, and if fees are high, talented students from poorer families may decide not to apply. This wastes ability and widens inequality. In addition, graduates already repay society indirectly, because higher incomes mean they pay more tax. In countries such as Germany, where tuition is free at public universities, participation remains high without any obvious fall in standards.\nIn my view, the strongest argument is about access. Charging the full cost upfront would exclude many capable young people, which harms both them and the economy. However, I accept that free education is expensive for governments. A balanced solution would be to make tuition free at the point of study and ask graduates who earn above a certain level to repay part of the cost through the tax system.\nIn conclusion, although students do gain personally from a degree, the wider benefits to society justify public funding, provided that high-earning graduates make a fair contribution.",
+"why": "A clear position in the introduction kept to the end, one developed idea per paragraph with an example, a balanced concession, and natural linking."
+},
+{
+"id": "s1-food",
+"skill": "S",
+"part": "Part 1 · Food",
+"band": "7–8",
+"task": "Do you prefer eating at home or eating out?",
+"model": "Mostly at home, to be honest. My mother is a great cook, and home food is cheaper and usually healthier. That said, at weekends I like going out with friends for satay or noodles, because it's more about spending time together than the food itself.",
+"why": "A direct answer, a reason, then a contrast. Two to four sentences is enough for Part 1."
+},
+{
+"id": "s2-skill",
+"skill": "S",
+"part": "Part 2 · Cue card",
+"band": "7–8",
+"task": "Describe a skill you learned that took a long time. You should say: what the skill was, when you started learning it, how you learned it, and explain why it took so long.",
+"model": "I'd like to talk about learning to swim properly, which honestly took me much longer than I expected.\nI started when I was about nineteen, which is quite late. I grew up in Bandung, which is in the mountains, so we didn't go to the beach much, and I never had lessons as a child. When I moved to Surabaya for university, my friends often went swimming, and I felt embarrassed just sitting by the pool.\nAt first I tried to teach myself by watching videos, but that didn't really work, because I couldn't see what I was doing wrong. So eventually I signed up for adult classes at a public pool, twice a week before lectures. The instructor was patient, and she broke everything down into small steps: breathing first, then floating, then kicking.\nThe reason it took so long was mainly fear. I was fine in the shallow end, but as soon as I couldn't touch the bottom, I panicked and forgot everything. It took almost a year before I could swim a full length without stopping.\nLooking back, I'm really proud of it. It taught me that being a slow learner isn't a problem as long as you keep going, and now swimming is my favourite way to relax.",
+"why": "Covers every prompt in order, uses past tenses accurately, and adds a personal reflection at the end."
+},
+{
+"id": "s3-internet",
+"skill": "S",
+"part": "Part 3 · Discussion",
+"band": "7–8",
+"task": "How has the internet changed the way people learn skills?",
+"model": "I'd say it has made learning far more accessible. Twenty years ago, if you wanted to learn guitar, you needed a teacher, which cost money. Now there are thousands of free tutorials. The downside, though, is that there's no one to correct you, so people can pick up bad habits, as I did with swimming. So I think the internet is excellent for getting started, but for reaching a high level, a real teacher is still hard to replace.",
+"why": "A view, a reason, an example and a balancing point: longer and more abstract than Part 1."
+}
+],
+"b6to7": [
+[
+"Education is very important for everyone in the world.",
+"Whether university should be paid for by students or by the state is a long-running debate.",
+"Introduction states the actual issue"
+],
+[
+"Firstly, students get good job. Secondly, they get more money.",
+"Graduates typically earn more over their lifetime, so it seems fair that they should cover the cost.",
+"One idea, explained, instead of a list"
+],
+[
+"In my opinion, free is good.",
+"I believe higher education should be largely free, with some contribution from high earners.",
+"A clear, specific position"
+],
+[
+"Moreover, furthermore, in addition, the government pay a lot.",
+"However, I accept that free education is expensive for governments.",
+"Natural linking and correct agreement"
+]
+]
+}

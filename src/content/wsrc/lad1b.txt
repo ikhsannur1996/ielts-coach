@@ -1,0 +1,80 @@
+## t1-table-1
+B6:
+The table shows information about smartphone users in five countries in 2024.
+China has the most users with 1100 million. India has 750 million, USA has 280 million, Indonesia has 200 million and Brazil has 150 million.
+For daily use, Indonesia is the highest with 5.1 hours and Brazil is 5.0 hours. USA is 4.2 hours, India is 3.8 hours and China is 3.5 hours.
+For monthly data, India use the most data with 24 GB. China use 18 GB, Indonesia 16 GB, USA 15 GB and Brazil 12 GB.
+Overall, China has many users but Indonesia use phone the longest time.
+N6: Every number is copied in order with no selection or grouping. The overview comes last and is incomplete. Present tense is used for 2024 data, and there are agreement errors ('India use', 'Indonesia use phone').
+B7:
+The table shows the number of smartphone users, the average daily use and the average monthly data use in five countries in 2024.
+Overall, China had the largest number of users, but people in Indonesia and Brazil spent the most time on their phones, and Indian users used the most data.
+China had 1.1 billion users, followed by India with 750 million. The USA, Indonesia and Brazil had far fewer users, between 150 and 280 million.
+Indonesians used their phones for 5.1 hours a day on average, almost the same as Brazilians at 5 hours, while Chinese users spent only 3.5 hours. In terms of data, Indian users used 24 GB per month, compared with 18 GB in China and 12 to 16 GB in the other countries.
+N7: The overview covers all three measures. Data is selected and grouped by category, with clear comparisons. Some repetition ('used') and fairly simple linking.
+N8: Clear overview and well-selected comparisons ('around 350 million more than India', 'ranging from... to...'). Precise, flexible language with almost no errors.
+B9:
+The table presents data on smartphone use in five populous countries in 2024, covering the number of users, average daily screen time and average monthly data consumption.
+Overall, there was no direct link between the size of a country's smartphone market and the intensity of use. China had by far the largest user base, yet Indonesians and Brazilians spent the longest on their devices, and Indian users consumed the most data.
+With 1.1 billion users, China's market was almost one and a half times the size of India's, at 750 million, and dwarfed those of the USA, Indonesia and Brazil, which ranged from 280 million down to 150 million.
+Usage patterns, however, told a different story. Indonesians averaged 5.1 hours on their phones each day, narrowly ahead of Brazilians at 5 hours, whereas Chinese users spent the least time, at 3.5 hours. Data consumption was highest in India, at 24 GB per month, a third higher than in China and double the Brazilian figure of 12 GB.
+N9: The overview offers an insightful interpretation ('no direct link between size and intensity'). Comparisons are precise and varied ('dwarfed', 'a third higher', 'double'), and the response reads naturally with flawless control.
+## t1-mixed-1
+B6:
+The bar chart shows the number of tourists who visited an island in 2024 and the pie chart shows why they visited.
+In January there were 40 thousand tourists and in March 55 thousand. In May it was 60 thousand and in July it was 110 thousand which is the highest. In September it decreased to 70 thousand and in November 45 thousand.
+The pie chart shows that 45% of tourists came for beach holiday, 20% for diving, 15% for culture, 12% for visiting family and 8% for business.
+Overall, July is the most popular month and most people come for beach holiday.
+N6: Both charts are covered, but the overview is placed at the end and in the wrong tense. Data is listed without describing trends (rising, peak, falling). Articles are missing ('for beach holiday').
+B7:
+The bar chart shows the number of tourists visiting an island in six months of 2024, and the pie chart shows the main reasons for their visits.
+Overall, the island was busiest in July, and most tourists came for a beach holiday.
+The number of tourists rose steadily from 40,000 in January to 60,000 in May. It then increased sharply to a peak of 110,000 in July before falling to 70,000 in September and 45,000 in November.
+According to the pie chart, 45% of visitors came for a beach holiday, while a fifth came to go diving. Culture and visiting family accounted for 15% and 12% respectively, and business travellers were the smallest group, at 8%.
+N7: A clear overview links both charts. Trends are described with appropriate verbs and the data is accurate. Organisation is logical, but the description of the pie chart is quite list-like.
+N8: Clear overview; the trend is described precisely ('almost doubled', 'only slightly above the January figure') and the pie chart is ranked and compared. Very few errors.
+B9:
+The bar chart depicts the monthly number of tourists visiting an island at two-month intervals in 2024, while the pie chart breaks down their main reasons for travelling there.
+Overall, tourism on the island was highly seasonal, peaking sharply in July, and the majority of visitors were drawn by its beaches.
+Visitor numbers climbed gradually during the first half of the year, from 40,000 in January to 60,000 in May, before almost doubling to a high of 110,000 in July, presumably because of the summer holidays. They then tailed off to 70,000 in September and 45,000 in November, close to the level at the start of the year.
+As for the purpose of visits, beach holidays accounted for 45% of tourists, more than double the proportion who came to dive (20%). Cultural tourism and visiting relatives attracted 15% and 12% respectively, whereas business travellers made up a mere 8%, underlining the island's role as a leisure destination.
+N9: Sophisticated overview ('highly seasonal'). The two charts are connected and interpreted naturally ('underlining the island's role as a leisure destination'). Precise vocabulary ('tailed off', 'a mere') and flawless grammar.
+## t1-map-1
+B6:
+The maps show the town centre in 1990 and now.
+There are many changes. In 1990 there was a main road in the centre but now it is only for people walking and the road is in the north. The market square became a park with a fountain. The post office became a cafe.
+The small car park changed to a shopping centre and the cinema was demolished and there is a multi-storey car park. The houses in the south are the same.
+Overall, the town centre changed a lot and it is better for people now.
+N6: Most changes are mentioned, but the overview is vague and comes at the end with an opinion ('it is better'). Passive forms are limited and simple ('became', 'changed to'), and linking is repetitive ('and').
+B7:
+The maps show the changes to the centre of a small town between 1990 and today.
+Overall, the town centre has changed from a busy area with a main road into a pedestrian zone with more shops and green space.
+In 1990, a main road went through the middle of the town. Now the centre is only for pedestrians, and a new bypass has been built to the north. The market square has been turned into a park with a fountain, and the post office has become a café.
+The small car park has been replaced by a shopping centre, and the cinema on the east side has been knocked down to make space for a multi-storey car park. The houses to the south have not changed.
+N7: Clear overview of the main transformation. Good use of the present perfect passive ('has been replaced', 'has been turned into'). Organisation is logical; vocabulary is appropriate but not very wide.
+N8: Strong overview and well-organised description, from the centre to the edges. Accurate, varied passive forms and location language ('to make way for', 'remain as they were').
+B9:
+The maps compare the layout of a small town centre in 1990 with its present-day form.
+Overall, the centre has been transformed from a traffic-dominated area into a largely pedestrianised space devoted to shopping and leisure, with only the residential area to the south left untouched.
+The most fundamental change concerns transport. The main road that once bisected the town has been closed to vehicles, and through traffic is now diverted along a bypass to the north. In the heart of the town, the former market square has been landscaped into a park with a central fountain, while the old post office has been repurposed as a café.
+On the periphery, the modest car park has given way to a shopping centre, and the cinema on the eastern side has been demolished to accommodate a multi-storey car park, presumably to compensate for the loss of on-street parking. The houses to the south, however, remain exactly as they were.
+N9: Excellent overview and logical organisation (transport, centre, periphery). Highly precise vocabulary ('bisected', 'repurposed', 'given way to', 'accommodate') and insightful inference, all with flawless grammar.
+## t1-process-1
+B6:
+The diagram shows how coffee is made.
+First the coffee cherries are picked by hand. Then they wash the cherries and take out the beans. After that the beans are dry in the sun for 10 to 20 days. Then they sort the beans by size and quality.
+Next the beans are put in sacks and send to other countries. Then they roast the beans at 200-240 degrees. Finally the beans are grind and packed for sale.
+N6: The stages are in order, but there is no overview. Passive forms contain errors ('are dry', 'send', 'are grind'), and the writer switches between active and passive. Linking is limited to 'then' and 'next'.
+B7:
+The diagram shows the stages in producing coffee, from picking the cherries to packing ground coffee.
+Overall, there are seven stages, starting on the farm and finishing in a factory.
+First, the coffee cherries are picked by hand. They are then washed, and the beans are removed. After that, the beans are dried in the sun for 10 to 20 days, and then they are sorted according to size and quality.
+Next, the beans are packed into sacks and shipped abroad. They are roasted at a temperature of between 200 and 240°C. Finally, the roasted beans are ground and packed so that they can be sold.
+N7: Clear overview and accurate use of the passive. All stages are covered in a logical order with a range of sequencers. Vocabulary is accurate but sometimes repeats the diagram's words.
+N8: Clear overview and smooth sequencing ('In the next stage', 'There', 'Finally'). The passive is used naturally and accurately, with good paraphrasing of the diagram.
+B9:
+The diagram outlines the sequence of steps involved in producing coffee, from the harvesting of the fruit to the packaging of the finished product.
+Overall, the process comprises seven distinct stages and can be divided into two phases: the initial processing of the beans on the farm, and the roasting and grinding that take place after the beans have been exported.
+The process begins with coffee cherries being harvested by hand. These are then washed, and the beans are extracted from the fruit before being laid out to dry in the sun for a period of 10 to 20 days. Once dried, the beans are graded according to size and quality.
+In the second phase, the sorted beans are bagged and shipped overseas, where they are roasted at temperatures of between 200 and 240°C. In the final stage, the roasted beans are ground and packaged, ready for retail sale.
+N9: The overview groups the process into two phases, showing excellent analysis. Sequencing is seamless, with a wide range of passive and participle structures ('being harvested', 'Once dried') and precise vocabulary ('extracted', 'graded', 'retail').

@@ -1,0 +1,154 @@
+=== T33
+sc | I ___ in Jakarta since 2018. | live | lived | *have lived | am living | 'since' + a point in time: present perfect.
+sc | She ___ her homework yet. | didn't finish | *hasn't finished | doesn't finish | wasn't finishing | 'yet' in negatives: present perfect.
+sc | ___ you ever been to Japan? | Did | *Have | Were | Do | Life experience question: Have you ever been.
+sc | The number of tourists ___ over the last decade. | doubled | *has doubled | doubles | is doubling | 'over the last decade' (up to now): present perfect.
+sc | We ___ the report last Monday. | have sent | *sent | have send | send | Finished past time (last Monday): past simple.
+sc | They ___ just arrived at the airport. | has | *have | had been | are | Plural subject + just: have just arrived.
+we | I {A:have} {B:saw} that film {C:three} {D:times}. | B | Present perfect uses the past participle: seen.
+we | She {A:has} {B:worked} here {C:since} {D:five years}. | C | Use 'for' with a period: for five years.
+we | Scientists {A:have} {B:discovered} the planet {C:in} {D:2015}. | A | A finished past time needs the past simple: discovered.
+sc | How long ___ English? | do you study | *have you studied | did you study | are you study | Duration up to now: have you studied.
+=== T35
+sc | I ___ for two hours, and I'm tired. | have studied | *have been studying | studied | am studying | Continuous activity up to now with visible result: present perfect continuous.
+sc | It ___ all day, so the roads are wet. | rains | *has been raining | rained | is rain | Recent continuous activity with a present result.
+sc | How long ___ waiting for the bus? | are you | *have you been | did you | had you | Duration of an ongoing action: have you been waiting.
+sc | She ___ English since she was ten. | is learning | *has been learning | learns | learned | 'since' + continuing action: has been learning.
+sc | Researchers ___ this disease for decades. | study | *have been studying | are study | studied for | Long ongoing activity up to now.
+sc | They ___ on the project since January. | worked | *have been working | are working | work | From January until now: present perfect continuous.
+we | We {A:have} {B:been} {C:know} each other for {D:years}. | C | 'know' is a state verb: have known.
+we | He {A:has} {B:been} {C:play} football {D:since} morning. | C | Present perfect continuous: has been playing.
+we | I {A:have been} {B:writing} three {C:essays} {D:today}. | A | A completed number of things: have written.
+sc | Your eyes are red. ___ crying? | Did you | *Have you been | Are you | Were you | Visible present evidence of recent activity.
+=== T36
+sc | When we arrived, the film ___. | already started | *had already started | has already started | already starts | Earlier past action: past perfect.
+sc | She ___ never seen snow before she visited Korea. | has | *had | was | did | Before a past event: had never seen.
+sc | By 2010, the company ___ 500 stores. | opens | *had opened | has opened | was opening | 'By' + past time: past perfect.
+sc | I realised I ___ my passport at home. | leave | *had left | have left | was leaving | Earlier action than 'realised'.
+sc | After they ___ dinner, they went for a walk. | have finished | *had finished | finish | were finishing | First action before 'went': past perfect.
+sc | He was tired because he ___ all night. | worked | *had worked | has worked | works | Earlier past cause: had worked.
+we | When I {A:got} home, my family {B:already} {C:ate} {D:dinner}. | C | Earlier action: had already eaten.
+we | She {A:had} {B:went} to bed {C:before} the {D:storm}. | B | Past perfect uses the past participle: gone.
+we | By the time the police {A:had arrived}, the thief {B:had} {C:escaped} {D:already}. | A | The later action is simple past: arrived.
+sc | Prices ___ sharply before the government introduced controls. | have risen | *had risen | rise | are rising | Before a past action: past perfect.
+=== T38
+sc | Look at those clouds. It ___ rain. | will | *is going to | going | is going | Evidence now → going to.
+sc | I think people ___ more electric cars in the future. | are buying | *will buy | buy | bought | Prediction/opinion: will.
+sc | The train ___ at 6.15 tomorrow morning. | will leaving | *leaves | is leave | leave | Timetable: present simple.
+sc | We ___ our grandparents this weekend; it's all arranged. | visit | *are visiting | will visiting | visited | Fixed personal arrangement: present continuous.
+sc | "The phone is ringing." "I ___ it." | am answering | *'ll answer | answer | going to answer | Decision at the moment of speaking: will.
+sc | She ___ study medicine next year; she has already applied. | will to | *is going to | going | is go to | Plan/intention: be going to.
+we | I {A:will} {B:to} {C:call} you {D:tomorrow}. | B | After will use the base verb: will call.
+we | {A:By} 2050, the population {B:is going} {C:reach} ten {D:billion}. | B | Use 'is going to reach' or 'will reach'.
+we | When she {A:will arrive}, {B:we} {C:will} {D:start}. | A | After when (future time) use present simple: arrives.
+sc | Experts predict that temperatures ___ by 2 degrees. | rise | *will rise | are rising to | rose | Prediction: will.
+=== T50
+sc | You ___ wear a helmet when you ride a motorbike. It's the law. | can | might | *must | could | Legal obligation: must.
+sc | ___ I borrow your pen? | Must | *Can | Should | Would to | Asking permission: Can I.
+sc | You look tired. You ___ get some rest. | must not | *should | can | might not | Advice: should.
+sc | She ___ speak three languages when she was ten. | can | *could | must | should | Past ability: could.
+sc | Students ___ use phones during the exam. | don't have to | *mustn't | needn't | shouldn't to | Prohibition: mustn't.
+sc | You ___ bring food; lunch is provided. | mustn't | *don't have to | must | can't | No necessity: don't have to.
+we | You {A:should} {B:to} {C:study} {D:harder}. | B | After modals use the base verb: should study.
+we | {A:Can} you {B:to} help {C:me} with {D:this}? | B | No 'to' after can: Can you help.
+we | She {A:musts} {B:finish} the {C:report} {D:today}. | A | Modals have no -s: must.
+sc | I ___ swim very well, but I'm improving. | mustn't | *can't | shouldn't | needn't | Lack of ability: can't.
+=== T63
+sc | If you heat ice, it ___. | will melt | *melts | melted | would melt | Zero conditional (general truth): present + present.
+sc | If it rains tomorrow, we ___ the match. | cancel | *will cancel | would cancel | cancelled | First conditional: if + present, will + base.
+sc | If she ___ hard, she will pass. | will study | *studies | studied | would study | No 'will' in the if-clause: studies.
+sc | Plants die if they ___ water. | won't get | *don't get | didn't get | wouldn't get | Zero conditional: present simple.
+sc | ___ you leave now, you'll catch the train. | Unless | *If | When if | Although | Condition: If.
+sc | You won't improve ___ you practise. | if | *unless | when | so | 'unless' = if not.
+we | If the government {A:will invest} more, {B:unemployment} {C:will} {D:fall}. | A | No will in the if-clause: invests.
+we | If you {A:mix} red and blue, you {B:will} {C:getting} {D:purple}. | C | Use get (or zero conditional: you get).
+we | {A:Unless} you {B:don't} hurry, {C:you} will {D:miss} the bus. | B | 'unless' already means 'if not': Unless you hurry.
+sc | If prices continue to rise, people ___ less. | buy | *will buy | would buy | bought | First conditional result: will buy.
+=== T71
+sc | She asked me where I ___. | do live | *lived | did live | do I live | Reported question: statement word order + backshift: where I lived.
+sc | He asked if I ___ coffee. | do like | *liked | did like | like did | Reported yes/no question: if + statement order.
+sc | The teacher told us ___ late. | not be | *not to be | don't be | to not being | Reported command: told + object + not to + verb.
+sc | They asked me ___ I could help. | that | *whether | what | do | Reported yes/no question: whether/if.
+sc | The manager ___ that the staff would get a bonus. | told | *announced | said us | spoke | 'announce that'; 'tell' needs an object.
+sc | She recommended ___ a taxi. | to take | *taking | take | to taking | recommend + -ing.
+we | He asked me {A:where} {B:was} {C:the} {D:station}. | B | Statement order: where the station was.
+we | The doctor {A:told} {B:to me} {C:to rest} for {D:a week}. | B | tell + object without 'to': told me.
+we | She {A:suggested} {B:me} {C:to join} {D:the club}. | C | suggest + -ing or that-clause: suggested joining / suggested that I join.
+sc | Officials denied ___ the data. | to hide | *hiding | hide | that hide | deny + -ing.
+=== T77
+sc | The policy was expensive. ___, it was very effective. | Therefore | *However | Moreover | For example | Contrast: However.
+sc | Fuel prices rose. ___, many people switched to buses. | However | *As a result | Although | In contrast | Result: As a result.
+sc | ___ it was raining, the event continued. | Despite | *Although | However | Because | Although + clause (contrast).
+sc | ___ the rain, the event continued. | Although | *Despite | However | Even | Despite + noun.
+sc | Cycling is healthy. ___, it reduces pollution. | However | *In addition | Otherwise | Instead | Adding a point: In addition.
+sc | Some cities have banned cars, ___ others have built more roads. | because | *whereas | so | despite | Contrast between two clauses: whereas.
+we | {A:Although} the test was hard, {B:but} most students {C:passed} {D:it}. | B | Don't use 'although' and 'but' together.
+we | {A:Despite} {B:of} the cost, {C:the project} {D:continued}. | B | 'despite' takes no 'of': despite the cost.
+we | The city is crowded. {A:Moreover}, it is {B:very} {C:cheap} to {D:live there}. | A | Contrast, not addition: However.
+sc | Many students work part-time; ___, they have little time to study. | in contrast | *consequently | although | despite | Result: consequently.
+=== T85
+sc | I wanted to go, ___ I was too busy. | and | *but | so | because of | Contrast between two independent clauses: but.
+sc | She studied hard, ___ she passed easily. | but | *so | although | despite | Result: so.
+sc | ___ he was tired, he finished the report. | Despite | *Although | But | So | Subordinate contrast clause: Although.
+sc | The project failed ___ there was not enough funding. | so | *because | although | and | Reason clause: because.
+sc | Online courses are cheap; ___, they are flexible. | but | *moreover | because | although | Semicolon + adverb linker: moreover.
+sc | The research, ___ took five years, was published in 2022. | that | *which | who | what | Non-defining clause about a thing: which.
+we | {A:Because} the weather was bad, {B:so} the flight {C:was} {D:cancelled}. | B | Don't use 'because' and 'so' together.
+we | The city is growing {A:fast}, {B:it} needs {C:more} {D:housing}. | B | Comma splice: add 'and' or 'so' (…fast, so it needs…).
+we | {A:When} the bell {B:rang}, {C:and} the students {D:left}. | C | Remove 'and': When the bell rang, the students left.
+sc | ___ the population grows, demand for water increases. | Although | *As | Despite | Unless | 'As' = at the same time / because: As the population grows.
+=== T96
+sc | The ___ of new roads has reduced travel times. | construct | *construction | constructing of | constructed | Nominalisation: construction.
+sc | There has been a sharp ___ in unemployment. | rise up | *rise | rising up | rose | Noun form: a sharp rise.
+sc | The government's ___ to raise taxes was unpopular. | decide | *decision | deciding | decisive | Noun form after possessive: decision.
+sc | The rapid ___ of cities causes many problems. | expand | *expansion | expanding of | expanded | Noun: expansion.
+sc | A ___ in carbon emissions is urgently needed. | reduce | *reduction | reducing | reduced | Noun after 'A': reduction.
+sc | The ___ of the policy took two years. | implement | *implementation | implementing of | implemented | Noun: implementation.
+we | The {A:fail} of the {B:project} {C:was} {D:costly}. | A | Noun form: failure.
+we | There was a {A:significant} {B:improve} {C:in} {D:results}. | B | Noun form: improvement.
+we | {A:The} {B:analyse} of the data {C:took} {D:weeks}. | B | Noun form: analysis.
+sc | Increased ___ to education has reduced poverty. | accessed | *access | accessing | accessible | After the adjective 'Increased' we need a noun: access.
+=== T97
+sc | This trend ___ to continue in the coming years. | will definitely | *is likely | surely is | is certain | Hedging: is likely to.
+sc | The results ___ that sleep improves memory. | prove certainly | *suggest | show always | are proving | Cautious claim: suggest.
+sc | It ___ be argued that cities are safer than villages. | must | *could | will | shall | Hedged claim: It could be argued.
+sc | Young people ___ to spend more time online than older people. | always | *tend | are always | prove | Generalisation hedged: tend to.
+sc | This ___ partly explain the decline in sales. | must | *may | will | shall | Possibility: may.
+sc | ___, the policy has been a success. | Definitely totally | *On the whole | Absolutely always | Every time | Hedged evaluation: On the whole.
+we | The data {A:proves} {B:beyond doubt} that coffee {C:may} {D:help} memory. | A | Hedge consistently: The data suggest that coffee may help memory.
+we | {A:It} {B:seems} {C:that} {D:always} prices rise. | D | Remove 'always' or hedge: prices tend to rise.
+we | {A:Arguably}, this {B:is} {C:certainly} the {D:best} solution. | C | 'Arguably' and 'certainly' conflict.
+sc | There is ___ evidence that the treatment works. | absolute | *some | total | perfect | Cautious quantity: some evidence.
+=== T100
+sc | The number of visitors ___ sharply between 2010 and 2015. | rise | *rose | has risen | raised | Finished past period: past simple rose.
+sc | Sales increased ___ in the first quarter. | dramatic | *dramatically | drama | dramatics | Verb + adverb: increased dramatically.
+sc | There was a ___ decline in car use. | gradually | *gradual | graduate | gradualness | Adjective + noun: a gradual decline.
+sc | The figure ___ at 60% in 2018. | peak | *peaked | was peak | peaking | Past: peaked at.
+sc | The percentage is expected to ___ by 2030. | doubles | *double | doubled | doubling | After 'to' use the base verb.
+sc | Since 2015, prices ___ steadily. | rose | *have risen | rise | are rise | 'Since' + up to now: present perfect.
+we | Unemployment {A:raised} {B:steadily} {C:from} 5% {D:to} 8%. | A | Intransitive: rose.
+we | There was a {A:sharply} {B:increase} {C:in} {D:sales}. | A | Adjective before noun: sharp.
+we | The number {A:of} students {B:felt} {C:to} 20% {D:in} 2019. | B | Past of fall is fell (felt is the past of feel).
+sc | Car sales ___ between 2000 and 2005, then fell. | fluctuate | *fluctuated | fluctuating | fluctuation | Past simple for a finished period.
+=== T101
+sc | Spending on food was ___ than spending on rent. | more high | *higher | highest | the higher | Comparative of short adjective: higher.
+sc | Japan had ___ rate of all five countries. | the high | *the highest | higher | most high | Superlative: the highest.
+sc | Exports were twice ___ imports. | than | *as high as | as higher as | more than | Multiple: twice as high as.
+sc | ___ 2010, sales doubled in 2020. | Compare | *Compared with | Comparing | In compare | Compared with + noun.
+sc | Men preferred football, ___ women chose tennis. | because | *whereas | so | despite | Contrast: whereas.
+sc | The figure for A was ___ higher than for B. | much more | *considerably | very | most | Modify comparative: considerably higher.
+we | Prices in Tokyo were {A:more} {B:expensiver} {C:than} {D:in Seoul}. | B | Comparative: more expensive.
+we | Car use was {A:the} {B:most} {C:lower} {D:in} Copenhagen. | C | Superlative: the lowest.
+we | Twice as {A:much} {B:students} {C:studied} {D:online}. | A | Countable plural: twice as many.
+sc | The proportion of graduates was similar ___ both countries. | on | *in | at | to | similar in both countries.
+=== T103
+sc | ___, I believe that university education should be free. | In my opinion I think | *Personally | My opinion is | I am agree | Clear opinion marker: Personally.
+sc | ___ some people prefer living alone, most choose to live with family. | Despite | *While | However | Moreover | Concession + clause: While.
+sc | One reason for this is ___ public transport is unreliable. | because | *that | because of | so | 'The reason is that…'.
+sc | A good example of this is Singapore, ___ public transport is excellent. | which | *where | that | when | Relative for a place: where.
+sc | ___, online learning has some disadvantages. | Admitted | *Admittedly | Admitting | Admit | Concession adverb: Admittedly.
+sc | In conclusion, the advantages ___ the disadvantages. | outweighs | *outweigh | outweighing | are outweigh | Plural subject: outweigh.
+we | {A:In} my opinion, {B:I think} that {C:the government} should {D:act}. | B | Redundant: In my opinion, the government should act.
+we | {A:Although} technology helps, {B:however} it {C:also} {D:isolates} people. | B | Don't combine although + however.
+we | {A:For example} {B:like} Japan, {C:many} countries {D:are ageing}. | B | Use either 'For example,' or 'like', not both.
+sc | This is mainly ___ the high cost of housing. | because | *because of | due | so | Reason + noun phrase: because of.

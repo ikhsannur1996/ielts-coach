@@ -1,0 +1,497 @@
+=== W25
+## learn
+#### 🎯 The big idea
+Band 8–9 Task 1 uses **precise data language**: accurate **approximations**, **proportions**, **fractions** and **comparisons**. Every number is described **correctly** and **naturally**, without listing.
+
+#### 🇮🇩 Penjelasan singkat
+Untuk Band 8–9, gunakan bahasa data yang tepat: 'just under a third', 'the vast majority', 'a threefold increase', 'twice as many as'. Bedakan percent dan percentage points. Pastikan setiap perkiraan akurat.
+
+#### 🧩 Why it matters in the test
+- Band 8 TA: 'covers all requirements … clearly presents and highlights key features'.
+- Band 8 LR: 'skilfully uses uncommon lexical items … with only rare errors'.
+
+#### 🪜 Step by step
+1. **Convert percentages to fractions** where natural: 26% → *just over a quarter*.
+2. **Use multiples**: *a threefold rise, half as many as*.
+3. **Distinguish** percent vs percentage points (*rose from 20% to 30%* = 10 points, 50%).
+4. **Use proportion nouns**: *the proportion / share / figure for*.
+5. **Check accuracy** of every approximation.
+
+#### 📋 Useful language and patterns
+| Data | Precise phrase |
+| --- | --- |
+| 24% | *just under a quarter* |
+| 52% | *just over half* |
+| 78% | *more than three-quarters / the vast majority* |
+| 10 → 30 | *a threefold increase / tripled* |
+| 20% → 30% | *rose by ten percentage points* |
+| A=200, B=100 | *A was twice as high as B / B was half that of A* |
+
+#### ⚡ Life hacks
+- **Hack:** 'percentage points' for differences between percentages.
+- **Hack:** 'the figure for X' avoids repeating nouns.
+- **Hack:** 'a mere 5%' / 'as much as 60%' add emphasis.
+- **Hack:** Don't approximate exact round numbers; 50% = half.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| 20% → 30% 'rose by 10%' | 'rose by ten percentage points' |
+| 'two times more than' | 'twice as much/many as' |
+| 'almost half' for 52% | 'just over half' |
+| 'majority' for 45% | 'a large minority' |
+
+#### ✅ Quick checklist
+- Every approximation is accurate.
+- Percentage points used correctly.
+- Multiples expressed naturally.
+
+#### 🚀 Going further
+Take any data table and write each figure as a fraction or multiple. Check against the numbers.
+## model
+title: Precise Data Language: Energy Sources, 2000 vs 2020
+text:
+In 2000, coal generated just over half of the country's electricity (52%), while renewables accounted for a mere 6%. By 2020, the share of renewables had risen by 24 percentage points to 30%, a fivefold increase. Meanwhile, coal's share fell to just under a third (31%). Gas remained relatively stable, at roughly a fifth throughout the period.
+notes:
+- just over half (52%), a mere 6%, percentage points, fivefold, just under a third (31%), roughly a fifth (~20%).
+## task
+Write a body paragraph (80–100 words) with precise data language: 'Share of students studying abroad by region, 2010 → 2020: Asia 48% → 62%; Europe 30% → 22%; Africa 8% → 9%; Others 14% → 7%.'
+## practice
+Q: A figure rose from 20% to 30%. Which is accurate?
+O: It rose by 10%. | *It rose by ten percentage points. | It doubled.
+T: Data language · percentage points
+H: Difference between percentages = points
+EV: [A]rose by ten percentage points
+K: A=precise phrase
+C: Is the increase 10% of 20% or ten points?
+TS: Percent vs points
+W: The difference between 20% and 30% is ten percentage points.
+M: 'By 10%' would mean 22%; doubling would be 40%.
+F: rose by **ten percentage points**
+TR: by 10% || that's 22%
+WR: inaccurate | | 40% would be doubled
+Q: How should you describe 26%?
+O: almost a quarter | *just over a quarter | about a third
+T: Data language · fractions
+H: 25% = a quarter; 26% just over
+EV: [A]just over a quarter
+K: A=approximation
+C: Is 26% more or less than 25%?
+TS: Approximation accuracy
+W: 26% is just over a quarter.
+M: 'Almost' means less than; a third is 33%.
+F: **just over a quarter**
+TR: almost a quarter || 26 > 25
+WR: 'almost' = less | | 33% is a third
+Q: Sales rose from 10,000 to 30,000. Which is precise?
+O: *Sales tripled. | Sales rose by three times more. | Sales doubled.
+T: Data language · multiples
+H: ×3 = tripled / threefold
+EV: [A]Sales tripled.
+K: A=multiple
+C: What is 30,000 ÷ 10,000?
+TS: Multiples
+W: 30,000 is three times 10,000: tripled.
+M: 'three times more' is ambiguous; 'doubled' is wrong.
+F: Sales **tripled**.
+TR: three times more || ambiguous
+WR: | ambiguous | wrong multiple
+Q: Which phrase is best for 45%?
+O: the majority | *a large minority | most
+T: Data language · majority/minority
+H: <50% = minority
+EV: [A]a large minority
+K: A=precise phrase
+C: Is 45% more than half?
+TS: Majority vs minority
+W: 45% is under half: a large minority.
+M: 'Majority' and 'most' mean over 50%.
+F: **a large minority**
+TR: the majority || over 50%
+WR: over 50% | | over 50%
+Q: Which phrase emphasises how small a figure is?
+O: as much as 3% | *a mere 3% | over 3%
+T: Data language · emphasis
+H: a mere = small
+EV: [A]a mere 6%
+K: A=emphasis on small
+C: Which word stresses smallness?
+TS: Emphasis
+W: 'A mere' emphasises smallness.
+M: 'As much as' emphasises largeness.
+F: **a mere 3%**
+TR: as much as || emphasises large
+WR: emphasises large | | neutral
+=== W26
+## learn
+#### 🎯 The big idea
+Band 8–9 Task 2 positions are **nuanced**: partial agreement, **concession** and **qualification**. Instead of 'I agree', a top writer says *I agree to a large extent, provided that…* and shows **exactly where** the line is.
+
+#### 🇮🇩 Penjelasan singkat
+Posisi bernuansa berarti menyatakan sejauh mana kamu setuju dan dalam kondisi apa. Contoh: 'I largely agree, although this only applies to…'. Konsesi mengakui argumen lawan; kualifikasi membatasi klaimmu agar lebih akurat.
+
+#### 🧩 Why it matters in the test
+- Band 8 TR: 'sufficiently addresses all parts … well-developed response'.
+- Nuance shows critical thinking and lexical/grammatical range.
+
+#### 🪜 Step by step
+1. **Choose your degree**: fully, largely, partly, slightly.
+2. **Define the condition or scope**: *provided that, in the case of, for most …*.
+3. **Concede** the strongest opposing point.
+4. **Respond** to the concession.
+5. **Keep the position consistent** from intro to conclusion.
+
+#### 📋 Useful language and patterns
+| Function | Phrase |
+| --- | --- |
+| Partial agreement | *I agree to a large extent, but …* |
+| Scope | *This is particularly true for … / at least in the case of …* |
+| Condition | *provided that / as long as / only if* |
+| Concession | *Admittedly, … / It cannot be denied that …* |
+| Response | *Nevertheless, … / Even so, …* |
+| Qualification | *in most cases / generally / to some degree* |
+
+#### ⚡ Life hacks
+- **Hack:** 'to a large extent' signals Band 8 nuance immediately.
+- **Hack:** Give your position a boundary: *for young children*, *in developing countries*.
+- **Hack:** Concede once, strongly; don't concede everything.
+- **Hack:** Nuance ≠ sitting on the fence: be clear about your side.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| 'I totally agree' with no limits | Qualify your claim |
+| No clear position ('both are good') | Choose a side with a condition |
+| Conceding too much | One strong concession |
+| Changing position mid-essay | Stay consistent |
+
+#### ✅ Quick checklist
+- My position has a degree and scope.
+- I conceded one point and responded.
+- I'm consistent throughout.
+
+#### 🚀 Going further
+Rewrite five simple opinion statements with a degree, a condition and a concession.
+## model
+title: Nuanced Introduction and Concession
+text:
+Question: Governments should make public transport free. To what extent do you agree?
+Introduction: While free public transport would undoubtedly benefit low-income commuters, I agree with this proposal only to a limited extent, as the cost would be unsustainable for most governments unless the policy were targeted at specific groups.
+Concession paragraph opener: Admittedly, abolishing fares would encourage more people to leave their cars at home. Even so, the resulting loss of revenue could lead to poorer services, which would ultimately discourage passengers.
+notes:
+- Degree: only to a limited extent. Condition: unless targeted. Concession: Admittedly … Even so …
+## task
+Write a nuanced introduction (50–60 words) for: 'Children should be allowed to use smartphones at school. To what extent do you agree or disagree?' Include a degree, a condition and a concession.
+## practice
+Q: Which position is most nuanced?
+O: I agree. | *I agree to a large extent, particularly for older students, provided that use is supervised. | Both sides are right.
+T: Nuance · degree + scope + condition
+H: Degree, scope and condition
+EV: [A]I agree to a large extent, [K]particularly for older students, [D]provided that use is supervised.
+K: A=degree ;; K=scope ;; D=condition
+C: Which shows how far and when?
+TS: Nuanced positions
+W: It gives a degree, scope and condition.
+M: The others are too simple or unclear.
+F: **I agree to a large extent, particularly …, provided that …**
+TR: Both sides are right || no position
+WR: too simple | | no position
+Q: Choose the best concession + response.
+O: Admittedly, free transport is good. It is good. | *Admittedly, free fares would attract passengers. Even so, the lost revenue could damage services. | Free fares are bad.
+T: Nuance · concession and response
+H: Admittedly …, Even so …
+EV: [D]Admittedly, free fares would attract passengers. [X]Even so, [A]the lost revenue could damage services.
+K: D=concession ;; X=response signal ;; A=counterpoint
+C: Which admits a point and then answers it?
+TS: Concession structure
+W: It admits a benefit then gives a stronger counterpoint.
+M: The others lack a response or nuance.
+F: **Admittedly, … Even so, …**
+TR: Free fares are bad || no concession
+WR: no response | | no concession
+Q: Which word adds a condition?
+O: however | *provided that | moreover
+T: Nuance · conditions
+H: provided that = only if
+EV: [A]provided that [K]use is supervised
+K: A=condition ;; K=content
+C: Which word limits when something is true?
+TS: Conditional qualification
+W: 'Provided that' adds a condition.
+M: However = contrast; moreover = addition.
+F: **provided that**
+TR: however || contrast
+WR: contrast | | addition
+Q: What is the problem with 'I partly agree and partly disagree' with no further detail?
+O: It is too long. | *It doesn't show where the line is. | It's a strong position.
+T: Nuance · clarity
+H: Partial positions need specifics
+EV: [D]I partly agree and partly disagree.
+K: D=vague position
+C: Which part do you agree with?
+TS: Clear partial positions
+W: It's vague; you must say which part and why.
+M: Nuance needs precision.
+F: It **doesn't show where the line is**.
+TR: strong position || it's vague
+WR: it's short | | it's vague
+Q: Which conclusion keeps the nuanced position consistent?
+O: In conclusion, free transport is a perfect idea. | *In conclusion, free transport should be limited to targeted groups, as universal free fares would be unaffordable. | In conclusion, I disagree completely.
+T: Nuance · consistency
+H: Same degree and condition as intro
+EV: [A]free transport should be limited to targeted groups, [K]as universal free fares would be unaffordable.
+K: A=qualified view ;; K=reason
+C: Which matches the intro's 'only to a limited extent'?
+TS: Consistent positions
+W: It repeats the limited, targeted position.
+M: The others change the position.
+F: **… limited to targeted groups …**
+TR: disagree completely || changes position
+WR: changes position | | changes position
+=== W27
+## learn
+#### 🎯 The big idea
+Academic style uses **nominalisation** (*the reduction of costs*) and **hedging** (*may, tends to, it could be argued*) to sound **formal and objective**. Band 8 writers use them **naturally**, without becoming heavy or unclear.
+
+#### 🇮🇩 Penjelasan singkat
+Gaya akademik memakai kata benda dari kata kerja (reduce → reduction) dan pelunak (may, tend to) agar tulisan formal dan hati-hati. Tetapi jangan berlebihan: kalimat yang terlalu banyak kata benda abstrak menjadi sulit dibaca.
+
+#### 🧩 Why it matters in the test
+- Band 8 LR and GRA reward appropriate style.
+- Over-certain claims ('always', 'everyone') weaken arguments.
+
+#### 🪜 Step by step
+1. **Nominalise key actions**: *people consume more* → *higher consumption*.
+2. **Hedge generalisations**: *Young people use phones* → *Young people tend to use phones heavily*.
+3. **Use impersonal structures**: *It is often argued that…*.
+4. **Avoid informal words**: *a lot of → a great deal of / numerous*.
+5. **Keep it clear**: max 2 nominalisations per clause.
+
+#### 📋 Useful language and patterns
+| Informal | Academic |
+| --- | --- |
+| *Prices went up a lot.* | *There was a significant increase in prices.* |
+| *Everyone knows that…* | *It is widely accepted that…* |
+| *Kids are always on phones.* | *Children tend to spend considerable time on phones.* |
+| *This will fix it.* | *This may help to address the issue.* |
+| *a lot of* | *a great deal of / numerous / a substantial number of* |
+
+#### ⚡ Life hacks
+- **Hack:** One hedge per claim is enough; too many sound uncertain.
+- **Hack:** 'It could be argued that' is a safe Band 8 hedge.
+- **Hack:** Nominalise the subject of a sentence for cohesion: *This increase …*.
+- **Hack:** Avoid contractions in Task 2 (don't → do not).
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Over-nominalising (*the implementation of the reduction of …*) | Keep it simple |
+| No hedging (*always, never, everyone*) | Hedge |
+| Informal phrases (*kids, a lot of, stuff*) | Formal equivalents |
+| Contractions | Full forms |
+
+#### ✅ Quick checklist
+- At least 3 natural nominalisations.
+- Generalisations hedged.
+- No informal words or contractions.
+
+#### 🚀 Going further
+Rewrite an informal blog paragraph into academic style, then check it's still clear.
+## model
+title: Informal vs Academic Paragraph
+text:
+Informal: Lots of people are moving to cities, and this makes housing really expensive. Governments always fail to build enough homes, so things get worse.
+Academic: The rapid growth of urban populations has led to a substantial rise in housing costs. Governments have often struggled to keep pace with demand, which may exacerbate the shortage.
+notes:
+- Nominalisation: growth, rise, demand, shortage. Hedging: often, may. Formal vocabulary: substantial, exacerbate.
+## task
+Rewrite in academic style (60–80 words): 'Kids today play video games a lot, and this is really bad for them. Parents never stop it, so kids get lazy and fat.'
+## practice
+Q: Which is the most academic version?
+O: Prices went up a lot. | *There was a significant increase in prices. | Prices got really high.
+T: Academic style · nominalisation
+H: There was + adjective + noun
+EV: [A]There was a significant increase [K]in prices.
+K: A=nominalisation ;; K=topic
+C: Which uses a noun form and formal adjective?
+TS: Nominalisation
+W: 'A significant increase' is formal and precise.
+M: The others are informal.
+F: **There was a significant increase in prices.**
+TR: went up a lot || informal
+WR: informal | | informal
+Q: Hedge this claim: 'Young people use social media too much.'
+O: Young people always use social media too much. | *Young people tend to spend excessive time on social media. | All young people are addicted.
+T: Academic style · hedging
+H: tend to
+EV: [A]tend to [K]spend excessive time on social media
+K: A=hedge ;; K=claim
+C: Which avoids over-generalising?
+TS: Hedging
+W: 'Tend to' softens the claim appropriately.
+M: 'Always' and 'all' over-generalise.
+F: Young people **tend to** …
+TR: always || over-generalised
+WR: over-generalised | | over-generalised
+Q: Which is too heavy and unclear?
+O: The reduction of costs helped businesses. | *The implementation of the introduction of the reduction of taxes … | Lower taxes helped businesses.
+T: Academic style · over-nominalising
+H: Too many abstract nouns in a row
+EV: [D]The implementation of the introduction of the reduction of taxes
+K: D=over-nominalised
+C: Which is hard to read?
+TS: Clarity
+W: Stacking nominalisations makes writing unclear.
+M: Keep one or two per clause.
+F: The **over-nominalised** sentence.
+TR: Lower taxes helped || that's clear
+WR: clear | | clear
+Q: Replace 'a lot of' formally: 'There are ___ reasons.'
+O: lots of | *numerous | loads of
+T: Academic style · formal vocabulary
+H: numerous / a number of
+EV: [A]numerous [K]reasons
+K: A=formal quantifier ;; K=noun
+C: Which is formal?
+TS: Register
+W: 'Numerous' is formal.
+M: 'Lots of' and 'loads of' are informal.
+F: **numerous** reasons
+TR: lots of || informal
+WR: informal | | very informal
+Q: Which impersonal opener is best?
+O: Everybody knows that … | *It is widely accepted that … | I reckon that …
+T: Academic style · impersonal structures
+H: It is + past participle + that
+EV: [A]It is widely accepted that …
+K: A=impersonal passive
+C: Which is formal and objective?
+TS: Impersonal structures
+W: 'It is widely accepted that' is formal and objective.
+M: 'Everybody knows' over-generalises; 'I reckon' is informal.
+F: **It is widely accepted that …**
+TR: Everybody knows || over-generalised
+WR: over-generalised | | informal
+=== W28
+## learn
+#### 🎯 The big idea
+Band 8–9 cohesion comes from **thematic progression**: each sentence starts with **given information** (something already mentioned) and ends with **new information**. This creates **flow** without relying on linkers.
+
+#### 🇮🇩 Penjelasan singkat
+Kalimat yang mengalir dimulai dengan informasi yang sudah disebut (given) dan diakhiri dengan informasi baru (new). Kalimat berikutnya memulai dari informasi baru tadi. Cara ini membuat paragraf terasa alami dan kohesif tanpa banyak kata penghubung.
+
+#### 🧩 Why it matters in the test
+- Band 8 CC: 'sequences information and ideas logically … manages all aspects of cohesion well'.
+- Paragraphs that 'jump' feel disconnected even with linkers.
+
+#### 🪜 Step by step
+1. **Start sentences with known information**: *This trend …, These changes …*.
+2. **End with new information** (the point you want to emphasise).
+3. **Pick up the new information** at the start of the next sentence.
+4. **Use summary nouns**: *this problem, such measures*.
+5. **Check flow** by reading only the first 4 words of each sentence.
+
+#### 📋 Useful language and patterns
+| Pattern | Example |
+| --- | --- |
+| Given → new | *Cities are growing. **This growth** puts pressure on housing.* |
+| Summary noun | *… **Such policies** have been successful in …* |
+| Passive for flow | *… solar panels. **These panels** are installed by …* |
+| Fronting the topic | *As for public transport, …* |
+
+#### ⚡ Life hacks
+- **Hack:** 'This + summary noun' is the simplest given-information starter.
+- **Hack:** Use the passive to keep the topic at the start of the sentence.
+- **Hack:** Read only the first words of each sentence: they should form a chain.
+- **Hack:** If a sentence starts with something completely new, consider reordering.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| New topic at the start of each sentence | Start with given info |
+| Overusing linkers instead of flow | Use given-new |
+| Vague 'this' | 'This + noun' |
+| Active voice breaking flow | Use passive where helpful |
+
+#### ✅ Quick checklist
+- Sentences start with given information.
+- New information comes at the end.
+- I used summary nouns.
+
+#### 🚀 Going further
+Analyse a paragraph from The Economist: underline the given information at the start of each sentence.
+## model
+title: Thematic Progression
+text:
+Poor flow: Many cities have introduced bike-sharing schemes. Air pollution has fallen in Paris. Cars are being used less. Health has improved.
+Good flow: Many cities have introduced bike-sharing schemes. These schemes have encouraged residents to use cars less often. This reduction in car use has, in turn, contributed to lower air pollution, most notably in Paris. Cleaner air, of course, brings significant health benefits.
+notes:
+- Given → new chain: schemes → car use → pollution → cleaner air → health.
+## task
+Rewrite this paragraph with given–new flow (70–90 words): 'Online learning has grown. Students can study anywhere. Teachers have less contact with students. Motivation can fall. Universities need new support systems.'
+## practice
+Q: Which second sentence flows best? 'Many cities have introduced bike-sharing schemes. ___'
+O: Air pollution has fallen in Paris. | *These schemes have encouraged residents to drive less. | Health is important.
+T: Cohesion · given → new
+H: Start with given information
+EV: [K]bike-sharing schemes. [A]These schemes [K]have encouraged residents to drive less.
+K: K=new → given link ;; A=given information
+C: Which sentence starts with something already mentioned?
+TS: Thematic progression
+W: 'These schemes' picks up the previous new information.
+M: The others jump to new topics.
+F: **These schemes have encouraged …**
+TR: Air pollution || jumps
+WR: jumps to new topic | | unrelated
+Q: Choose the best summary noun: 'Governments raised taxes on sugary drinks. ___ have reduced consumption in several countries.'
+O: They | *Such measures | It
+T: Cohesion · summary noun
+H: Such + noun
+EV: [A]Such measures [K]have reduced consumption
+K: A=summary noun ;; K=new info
+C: Which phrase clearly refers back to the tax policy?
+TS: Summary nouns
+W: 'Such measures' sums up the tax policy.
+M: 'They' is ambiguous (governments?); 'It' is singular.
+F: **Such measures** have reduced …
+TR: They || ambiguous
+WR: ambiguous | | wrong number
+Q: Which passive keeps the topic at the start? Topic: solar panels.
+O: Engineers install solar panels on roofs. | *Solar panels are installed on roofs by engineers. | Roofs have solar panels.
+T: Cohesion · passive for flow
+H: Topic first
+EV: [A]Solar panels [K]are installed on roofs by engineers.
+K: A=topic first ;; K=new info
+C: Which starts with the topic?
+TS: Passive for thematic flow
+W: The passive keeps 'solar panels' at the start.
+M: The active version starts with 'engineers'.
+F: **Solar panels are installed …**
+TR: Engineers install || topic not first
+WR: topic not first | | changes focus
+Q: What is wrong with this paragraph? 'Online learning has grown. Teachers have less contact. Motivation can fall.'
+O: It is too formal. | *Each sentence starts a new topic, so it feels disconnected. | It uses too many linkers.
+T: Cohesion · diagnosing flow
+H: Given → new missing
+EV: [D]Online learning has grown. [D]Teachers have less contact. [D]Motivation can fall.
+K: D=disconnected starts
+C: Do the sentences connect?
+TS: Flow problems
+W: Each sentence starts with new information, so ideas jump.
+M: It has no linkers at all.
+F: **Each sentence starts a new topic**.
+TR: too many linkers || there are none
+WR: not formal | | no linkers
+Q: What is the best test for flow?
+O: counting words | *reading only the first few words of each sentence | checking spelling
+T: Cohesion · checking
+H: First words should form a chain
+EV: [A]schemes → These schemes → This reduction → Cleaner air
+K: A=chain of starts
+C: How can you see the chain quickly?
+TS: Self-checking flow
+W: Reading sentence starts reveals whether ideas connect.
+M: Word count and spelling don't test flow.
+F: **Read only the first words of each sentence**.
+TR: counting words || irrelevant
+WR: irrelevant | | irrelevant

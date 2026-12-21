@@ -1,0 +1,300 @@
+=== T6
+## rules
+#### Rule 1: Use 's for people and animals
+- Add **'s** to a singular noun to show that something belongs to it.
+- Example: *the teacher's notes*, *my sister's laptop*
+
+#### Rule 2: Plural nouns ending in -s take only an apostrophe
+- Example: *the students' results* (many students), *my parents' house*
+- Irregular plurals take 's: *children's books*, *women's rights*, *people's opinions*
+
+#### Rule 3: Use of for things, ideas and long phrases
+- Example: *the cost of living*, *the end of the film*, *the population of Indonesia*
+- Use **of** when the owner is a long phrase: *the opinion of most people in the survey*
+
+#### Rule 4: Places, organisations and time words can take 's
+- Example: *the world's largest city*, *the government's plan*, *today's news*, *two weeks' holiday*
+
+#### Rule 5: The noun after 's has no article
+- *the manager's office*, not *the manager's the office*
+
+#### Rule 6: it's is not a possessive
+- **its** = belonging to it (*The company changed its name.*)
+- **it's** = it is / it has (*It's important.*)
+## tables
+| Owner | Form | Example |
+| --- | --- | --- |
+| Singular person | noun + 's | *the student's essay* |
+| Plural ending in -s | noun + ' | *the students' essays* |
+| Irregular plural | noun + 's | *children's health*, *people's lives* |
+| Two owners together | only the last takes 's | *Tom and Ana's project* |
+| Thing or idea | the … of … | *the size of the room* |
+| Country, organisation, time | 's or of | *Japan's economy* / *the economy of Japan* |
+## examples
+- The **government's decision** surprised many people. (cities)
+- The **students' scores** improved after the course. (education)
+- **Children's screen time** has risen sharply. (technology)
+- The **cost of public transport** is high in many cities. (cities)
+- **Indonesia's population** is over 270 million. (charts)
+- The **causes of air pollution** are well known. (environment)
+- **Today's young people** spend more time online. (technology)
+- The **number of tourists** doubled between 2010 and 2020. (charts)
+- The **company changed its policy** last year. (work)
+- **Women's participation** in the workforce grew steadily. (charts)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| the book of my friend | my **friend's** book | Use 's for people. |
+| the students's results | the **students'** results | Plural -s takes only an apostrophe. |
+| the childrens' toys | the **children's** toys | Irregular plurals take 's. |
+| the table's leg | the **leg of the table** | Use of for most objects. |
+| The city has it's own airport. | The city has **its** own airport. | its = possessive; it's = it is. |
+| the people opinions | **people's** opinions | Show possession with 's. |
+| the country's the economy | the **country's economy** | No article after 's. |
+## ielts
+#### Writing Task 1
+- Name the data clearly: *the proportion of women*, *the number of visitors*, *Japan's exports*.
+- Model: *The country's energy use rose by 20% over the period.*
+
+#### Writing Task 2
+- Use 's and of to make noun phrases shorter and more formal.
+- Model: *Governments' main duty is to protect citizens' health.*
+
+#### Speaking
+- *My parents' house*, *my best friend's wedding* sound natural in Part 2 stories.
+
+#### Tip
+- Check every plural owner: one student = *student's*, many students = *students'*.
+## questions
+sc | The ___ results were better than last year. | *students' | student's | students's | students | Many students: plural -s takes only an apostrophe.
+sc | ___ rights have improved in many countries. | Womens' | Womans' | *Women's | Women | Women is an irregular plural, so it takes 's.
+sc | The report describes ___. | the city's the population | *the population of the city | the population's city | city population's | Use of for a thing, and no article after 's.
+sc | The company announced ___ new strategy yesterday. | it's | *its | it is | its' | its is the possessive form.
+sc | ___ news was mostly about the floods. | *Today's | Todays | Today | Todays' | Time words take 's.
+sc | ___ opinions were collected in a survey. | Peoples | *People's | Peoples' | People | People is an irregular plural: people's.
+sc | We visited ___ new house in Bandung. | *my parents' | my parent's of | my parents | the my parents' | Two parents (plural -s): parents'.
+we | {A:The} {B:governments} plan {C:to build} new roads {D:was popular}. | B | One government: government's plan.
+we | {A:Many} {B:childrens'} books {C:are} now {D:available} online. | B | Irregular plural: children's.
+we | {A:The} cost {B:of the living} {C:has risen} {D:sharply}. | B | The fixed phrase is the cost of living, without the.
+we | {A:The} {B:university} changed {C:it's} {D:entry rules}. | C | Possessive its has no apostrophe.
+we | {A:Indonesias} {B:economy} {C:grew} {D:steadily} in 2019. | A | Indonesia's economy needs 's.
+we | {A:Peoples} {B:opinions} about {C:the plan} {D:were mixed}. | A | Possession with an irregular plural: People's opinions.
+we | {A:The} {B:students's} essays {C:were marked} {D:quickly}. | B | Plural students takes only an apostrophe: students'.
+=== T9
+## rules
+#### Rule 1: Reflexive forms
+- myself, yourself, himself, herself, itself, ourselves, yourselves, themselves
+- Use them when the subject and object are the same person: *She taught herself Python.*
+
+#### Rule 2: Common verbs with reflexives
+- enjoy yourself, hurt yourself, introduce yourself, help yourself, teach yourself, express yourself, prepare yourself
+
+#### Rule 3: Emphasis
+- A reflexive can stress *that person and nobody else*: *The president himself opened the hospital.*
+
+#### Rule 4: by + reflexive = alone, without help
+- *Many old people live by themselves.* / *I fixed it by myself.*
+
+#### Rule 5: Do not use reflexives after verbs like feel, relax, concentrate, meet, wash (usually), dress (usually)
+- *I feel tired.* not *I feel myself tired.* / *Try to relax.* not *relax yourself*
+
+#### Rule 6: each other vs themselves
+- *They blamed themselves.* = each person blamed himself or herself.
+- *They blamed each other.* = A blamed B and B blamed A.
+## tables
+| Subject | Reflexive | Example |
+| --- | --- | --- |
+| I | myself | *I taught myself English.* |
+| you (one) | yourself | *Look after yourself.* |
+| he / she / it | himself / herself / itself | *The system protects itself.* |
+| we | ourselves | *We prepared ourselves well.* |
+| you (many) | yourselves | *Enjoy yourselves!* |
+| they | themselves | *Students should test themselves.* |
+## examples
+- Many learners **teach themselves** English online. (education)
+- The **manager himself** answered the complaints. (work)
+- Young adults often **live by themselves** in big cities. (cities)
+- The machine **switches itself off** at night. (technology)
+- We need to **protect ourselves** from air pollution. (health)
+- Researchers **asked themselves** why sales fell. (charts)
+- Children who **express themselves** well do better at school. (education)
+- The two companies **compete with each other** for customers. (work)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| I feel myself tired. | I **feel** tired. | feel is not reflexive. |
+| He hurt him while cooking. | He hurt **himself**. | Same person = reflexive. |
+| They helped theirselves. | They helped **themselves**. | theirselves does not exist. |
+| She made it by her own. | She made it **by herself** / **on her own**. | Two separate fixed phrases. |
+| We enjoyed at the party. | We **enjoyed ourselves**. | enjoy needs an object. |
+| Please relax yourself. | Please **relax**. | relax is not reflexive. |
+| The partners trusted themselves. (meaning: trusted each other) | They trusted **each other**. | each other = mutual action. |
+## ielts
+#### Writing Task 2
+- *Individuals should take responsibility for themselves.* / *Governments themselves must act.*
+- Use reflexives sparingly; they add emphasis, not formality.
+
+#### Speaking
+- Part 1: *I taught myself to cook during the pandemic.*
+- Part 2: *We really enjoyed ourselves at the festival.*
+
+#### Tip
+- After enjoy, hurt, teach, introduce, check that you added the reflexive.
+## questions
+sc | Many people taught ___ new skills during the lockdown. | them | *themselves | theirselves | each other | Subject and object are the same people.
+sc | The mayor ___ opened the new library. | *himself | him | his | by him | Emphatic reflexive: the mayor and nobody else.
+sc | Older people sometimes live ___. | by their own | *by themselves | by them | on themselves | by + reflexive = alone.
+sc | After the exam, try to ___. | relax yourself | *relax | relaxing yourself | relax you | relax is not reflexive.
+sc | Did you enjoy ___ at the conference? | *yourself | you | your | yours | enjoy needs a reflexive object.
+sc | The two scientists criticised ___ in public. | themselves | *each other | theirselves | ourselves | Mutual action: A criticised B and B criticised A.
+sc | The software updates ___ automatically. | it | its | *itself | themselves | The software updates the software: itself.
+we | {A:Many} students {B:prepare} {C:theirselves} {D:for the test}. | C | The correct form is themselves.
+we | {A:I} {B:felt} {C:myself} {D:very nervous}. | C | feel is not reflexive.
+we | {A:She} {B:hurt} {C:her} {D:while running}. | C | Same person: herself.
+we | {A:We} really {B:enjoyed} {C:at the} {D:festival}. | C | enjoyed ourselves at the festival.
+we | {A:The two leaders} {B:shook hands} and {C:thanked} {D:themselves}. | D | Mutual action: thanked each other.
+we | {A:Young people} {B:should learn} {C:to look after} {D:theirself}. | D | Plural subject: themselves.
+we | {A:The president} {B:herself} {C:were} {D:at the opening}. | C | Singular subject: was.
+=== T12
+## rules
+#### Rule 1: some in positive sentences
+- *There are some problems with public transport.*
+
+#### Rule 2: any in negatives and most questions
+- *There aren't any parks near here.* / *Are there any solutions?*
+
+#### Rule 3: some in offers and requests
+- *Would you like some water?* / *Could I have some information?*
+
+#### Rule 4: any in positive sentences = it does not matter which
+- *Any student can join the club.* / *You can take any bus from here.*
+
+#### Rule 5: no = not any
+- *There are no easy answers.* = *There aren't any easy answers.*
+- Do not use no with a negative verb: *There isn't no time* is wrong.
+
+#### Rule 6: Compounds follow the same rules
+- someone / anyone / no one, something / anything / nothing, somewhere / anywhere / nowhere
+## tables
+| Sentence | Word | Example |
+| --- | --- | --- |
+| Positive | some | *Some cities have free buses.* |
+| Negative | any / no | *There aren't any jobs. / There are no jobs.* |
+| Question | any | *Is there any evidence?* |
+| Offer / request | some | *Would you like some help?* |
+| Any one, it doesn't matter | any | *Any answer is fine.* |
+## examples
+- **Some governments** offer free university education. (education)
+- There **isn't any evidence** that the policy works. (charts)
+- **No country** can solve climate change alone. (environment)
+- Are there **any disadvantages** to online learning? (technology)
+- **Anyone** can learn a language with practice. (education)
+- **Some people** prefer living in the countryside. (cities)
+- There was **no change** in sales between May and June. (charts)
+- Could you give me **some advice** about my essay? (speaking)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| There isn't no time. | There isn't **any** time. / There is **no** time. | Double negative. |
+| Are there some questions? (neutral question) | Are there **any** questions? | Questions usually use any. |
+| I have any ideas. | I have **some** ideas. | Positive sentence: some. |
+| Nobody didn't come. | Nobody came. | No double negative. |
+| Would you like any coffee? (offer) | Would you like **some** coffee? | Offers use some. |
+| Any people think … | **Some** people think … | some = a number of people. |
+## ielts
+#### Writing Task 1
+- *There was no change in …*, *Some categories rose while others fell.*
+
+#### Writing Task 2
+- *Some people believe that …* is a common start for discussion essays. Vary it: *It is argued by some that …*
+- *There is no doubt that …* for a strong statement.
+
+#### Speaking
+- *I don't have any brothers, but I have two sisters.*
+## questions
+sc | ___ people believe that homework is unnecessary. | Any | *Some | No any | Something | Positive statement about a number of people: some.
+sc | There aren't ___ hospitals in the village. | some | *any | no | none | Negative verb: any.
+sc | Would you like ___ more information? | any | no | *some | anything | Offers use some.
+sc | There was ___ change in the unemployment rate in 2015. | *no | any | none | not | no + noun = not any.
+sc | ___ student can apply for the scholarship. | Some | *Any | No any | Every any | any = it does not matter which student.
+sc | Is there ___ evidence that the treatment works? | some | *any | no | none of | Questions usually use any.
+sc | I looked everywhere, but I couldn't find ___. | nothing | something | *anything | nobody | Negative verb + anything.
+we | {A:There} {B:isn't} {C:no} {D:solution} yet. | C | Double negative: isn't any or is no.
+we | {A:Any} {B:people} {C:think} {D:that cities are safer}. | A | Some people think.
+we | {A:Nobody} {B:didn't} {C:answer} {D:the question}. | B | No double negative: Nobody answered.
+we | {A:Would} you {B:like} {C:any} {D:tea}? (an offer) | C | Offers use some: some tea.
+we | {A:I} {B:have} {C:any} {D:ideas} for my essay. | C | Positive sentence: some ideas.
+we | {A:There} {B:were} {C:not any} {D:no} changes. | D | Only one negative: not any changes.
+we | {A:Could} {B:you} {C:give} me {D:any} advice? (a polite request) | D | Requests use some.
+=== T15
+## rules
+#### Rule 1: Present simple for habits, facts and timetables
+- *The sun rises in the east.* / *Most students use smartphones.* / *The train leaves at 7.*
+
+#### Rule 2: Present continuous for actions now and temporary situations
+- *She is writing her essay now.* / *I'm living with my aunt this year.*
+
+#### Rule 3: Present continuous for changing trends
+- *The population is ageing.* / *Prices are rising.*
+
+#### Rule 4: Stative verbs are not usually continuous
+- Mind: know, believe, think (opinion), understand, remember
+- Feelings: like, love, hate, prefer, want, need
+- Having and being: have (own), own, belong, contain, consist of, seem, cost
+- *I know the answer.* not *I am knowing*
+
+#### Rule 5: Some verbs change meaning
+- *I think it's a good idea* (opinion) / *I'm thinking about my plans* (process)
+- *She has a car* (own) / *She's having lunch* (action)
+## tables
+| Use | Tense | Signal words | Example |
+| --- | --- | --- | --- |
+| Habit / fact | Present simple | always, usually, every day | *Many people commute by train.* |
+| Now | Present continuous | now, at the moment | *He is talking on the phone.* |
+| Temporary | Present continuous | this week, currently | *I'm studying for IELTS this month.* |
+| Trend | Present continuous | increasingly, more and more | *Online shopping is growing.* |
+| State | Present simple | (stative verbs) | *This book belongs to me.* |
+## examples
+- Most teenagers **use** social media every day. (technology)
+- The number of electric cars **is increasing** rapidly. (environment)
+- Many experts **believe** that exercise **improves** mental health. (health)
+- I **am preparing** for the IELTS test this month. (education)
+- Water **boils** at 100 degrees. (science)
+- More people **are working** from home these days. (work)
+- The report **contains** data from 20 countries. (charts)
+- Cities **are becoming** more crowded. (cities)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| I am knowing the answer. | I **know** the answer. | know is stative. |
+| She is having two brothers. | She **has** two brothers. | have = own is stative. |
+| Look! It rains. | Look! It **is raining**. | Action now. |
+| Every day I am going to work by bus. | Every day I **go** to work by bus. | Habit. |
+| The price of houses rises these years. | The price of houses **is rising**. | Changing trend. |
+| This bag is belonging to me. | This bag **belongs** to me. | belong is stative. |
+| I am preferring tea. | I **prefer** tea. | prefer is stative. |
+## ielts
+#### Writing Task 2
+- Use the present continuous for trends in introductions: *More and more people are moving to cities.*
+- Use the present simple for general truths and opinions: *I believe that …*, *Technology makes life easier.*
+
+#### Speaking Part 1
+- Habits: *I usually go to the gym after work.* Temporary: *I'm working on a big project at the moment.*
+
+#### Tip
+- Never use *I am agree*: agree is a verb. Say *I agree*.
+## questions
+sc | Most people ___ that education is important. | are believing | *believe | believes | is believing | believe is stative.
+sc | The number of online courses ___ every year. | grow | *is growing | are growing | growing | Singular subject and a changing trend.
+sc | Please be quiet. The students ___ an exam. | take | takes | *are taking | is taking | Action now, plural subject.
+sc | This box ___ old documents. | is containing | *contains | contain | containing | contain is stative.
+sc | I ___ with my cousin until I find a flat. | stay | *am staying | stays | am stay | Temporary situation.
+sc | The library ___ at 9 a.m. every day. | is opening | *opens | open | opening | Timetable or routine.
+sc | My brother ___ two cars. | is having | *has | have | is has | have = own is stative.
+we | {A:I} {B:am agree} {C:with} {D:this view}. | B | agree is a verb: I agree.
+we | {A:More people} {B:work} from home {C:these days} {D:than before}. | B | A current trend: are working.
+we | {A:She} {B:is knowing} {C:three languages} {D:well}. | B | know is stative: knows.
+we | {A:Every summer} {B:my family} {C:is visiting} {D:Bali}. | C | Habit: visits.
+we | {A:Look}, {B:the price} of petrol {C:goes up} {D:again}. | C | Happening now: is going up.
+we | {A:This phone} {B:is belonging} {C:to} {D:my sister}. | B | belong is stative: belongs.
+we | {A:Many cities} {B:are becoming} {C:more crowded} {D:every years}. | D | every year (singular).

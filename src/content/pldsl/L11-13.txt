@@ -1,0 +1,373 @@
+=== L11
+## learn
+#### 🎯 The big idea
+In IELTS multiple choice, the recording usually **mentions all three options**. Two are traps: one is rejected, one is true but answers a different question. You choose the option that matches the **exact question**, not the one you hear first or most clearly.
+
+#### 🇮🇩 Penjelasan singkat
+Dalam soal pilihan ganda Listening, ketiga pilihan biasanya disebut di rekaman. Jangan memilih karena kamu mendengar katanya. Pilih yang benar-benar menjawab pertanyaan. Perhatikan kata seperti *main reason*, *most*, *first*, dan kata yang menolak pilihan (*but*, *not really*).
+
+#### 🧩 Why it matters in the test
+- Multiple choice appears in Parts 2, 3 and 4, often 5–10 questions per test.
+- It is the question type where Band 6 and Band 7 listeners differ most, because of the traps.
+
+#### 🪜 Step by step
+1. **Read the stem first** and underline the question focus: *main reason*, *biggest problem*, *what surprised*.
+2. **Paraphrase each option** in your head: *expensive* → *cost a lot, not cheap*.
+3. **Listen for all three**: tick lightly when one is mentioned.
+4. **Cross out** options that are rejected (*not really*, *that wasn't the problem*) or that answer something else.
+5. **Choose at the end of the section of talk** about that question, not at the first mention.
+
+#### 📋 Useful language and patterns
+| Signal | What it tells you |
+| --- | --- |
+| *The main / real reason was …* | the answer for a "main reason" question |
+| *Of course, X, but what really …* | X is a trap; the answer follows |
+| *It wasn't so much X as Y* | Y is the answer |
+| *I'd expected X, but in fact …* | X is wrong |
+| *Not only X but also Y* | both are true: check the question |
+
+#### ⚡ Life hacks
+- **Hack:** Question says *main* / *most* -> listen for *really, mainly, above all, the key thing*.
+- **Hack:** You hear an option word exactly -> be suspicious; answers are usually paraphrased.
+- **Hack:** An option is true but about another person or time -> it is a trap.
+- **Hack:** If you miss one, guess and move on; the next question's words tell you where you are.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Choosing the first option mentioned | Wait until the speaker finishes the point |
+| Matching one word | Match the whole meaning of the option |
+| Ignoring the stem (*main*, *first*) | Underline the focus before listening |
+| Spending too long on one question | Guess and follow the next stem |
+
+#### ✅ Quick checklist
+- I underlined the focus of each question.
+- I paraphrased the options before the recording.
+- I crossed out rejected options.
+- I chose the option that answers the exact question.
+
+#### 🚀 Going further
+In Part 4 lectures, multiple choice often tests the speaker's **conclusion** or **attitude**. Listen for evaluating language: *surprisingly*, *the most significant finding*, *this suggests*.
+## model
+title: A talk about a new community garden
+text:
+Speaker: Good evening, everyone. I'd like to tell you about the new community garden on Hill Street. Many people assume we started it to grow cheap vegetables, and of course the vegetables are a nice bonus. But the real reason was loneliness. A survey showed that many older residents hardly spoke to anyone during the week, so the garden was designed as a place to meet.
+We expected the biggest problem to be money, but in fact the council gave us a generous grant. What actually slowed us down was the soil. It was full of builders' rubble, so we had to bring in new topsoil, which took three months.
+As for volunteers, we hoped for students from the college, and a few did come. However, most of our regular helpers turned out to be retired people from the flats next door.
+Finally, the next event is a seed swap on the first Saturday in May, not in April as it says on our old leaflet.
+notes:
+- Each question has three options mentioned in the talk; two are traps.
+- Signals: *the real reason was*, *in fact*, *what actually*, *turned out to be*, *not … as it says*.
+## practice
+Q: What was the main reason the garden was started?
+O: to grow cheap vegetables | *to help lonely residents meet people | to use empty council land
+T: Multiple choice · main reason
+H: 'the real reason' -> answer; 'of course … but' -> trap first
+EV: [D]Many people assume we started it to grow cheap vegetables, [X]but [A]the real reason was loneliness.
+K: D=cheap vegetables: popular belief ;; X=but: contrast signal ;; A=loneliness: real reason
+C: Which reason does the speaker call real?
+TS: Main reason vs a bonus
+W: The speaker says the real reason was loneliness, and the garden was designed as a place to meet.
+M: Vegetables are only "a nice bonus". Council land is not mentioned as a reason.
+F: The garden was started mainly **to help lonely residents meet people**.
+TR: cheap vegetables, which you hear first || loneliness, which the speaker calls the real reason
+WR: called a bonus, not the main reason | | not mentioned as a reason
+Q: What was the biggest problem when setting up the garden?
+O: money | *poor soil | finding volunteers
+T: Multiple choice · expected vs actual
+H: 'we expected X, but in fact' -> X is wrong
+EV: [D]We expected the biggest problem to be money, [X]but in fact [D]the council gave us a generous grant. [A]What actually slowed us down was the soil.
+K: D=money: expected, not real ;; X=but in fact: correction ;; A=the soil: actual problem
+C: What actually slowed them down?
+TS: Expectation versus reality
+W: Money was expected to be a problem, but the grant solved it. The soil actually slowed them down.
+M: The soil was full of rubble and needed three months of work.
+F: The biggest problem was **the poor soil**.
+TR: money, the expected problem || the soil, the actual problem
+WR: a grant solved it | | volunteers are discussed later, not as the biggest problem
+Q: Who are most of the regular volunteers?
+O: college students | *retired neighbours | council workers
+T: Multiple choice · hoped vs actual
+H: 'turned out to be' -> the real result
+EV: [D]we hoped for students from the college, and a few did come. [X]However, [A]most of our regular helpers turned out to be retired people from the flats next door.
+K: D=students: only a few ;; X=However: contrast ;; A=retired people next door: most helpers
+C: Which group is "most"?
+TS: Most versus a few
+W: Most regular helpers turned out to be retired people from the flats next door.
+M: Students came, but only "a few". Council workers are not mentioned as volunteers.
+F: Most volunteers are **retired neighbours**.
+TR: students, who are mentioned first || retired people, who are most of the helpers
+WR: only a few came | | not mentioned as volunteers
+Q: When is the seed swap?
+O: the first Saturday in April | *the first Saturday in May | the last Saturday in May
+T: Multiple choice · correction
+H: 'not X as it says' -> X is the old, wrong information
+EV: [A]the next event is a seed swap on the first Saturday in May, [X]not in April [D]as it says on our old leaflet.
+K: A=first Saturday in May: correct ;; X=not in April: correction ;; D=old leaflet: wrong source
+C: Which date does the speaker say is correct?
+TS: Corrected date
+W: The speaker says May, and says April on the old leaflet is wrong.
+M: Nothing is said about the last Saturday.
+F: The seed swap is on **the first Saturday in May**.
+TR: April, printed on the old leaflet || May, the corrected date
+WR: the old, wrong date | | never mentioned
+Q: How long did it take to fix the soil?
+O: three weeks | *three months | three years
+T: Multiple choice · detail
+H: Number options -> listen for the unit (weeks, months)
+EV: [A]so we had to bring in new topsoil, which took three months.
+K: A=three months: time to fix the soil
+C: Which unit of time follows three?
+TS: Detail with a time unit
+W: The speaker says it took three months.
+M: Weeks and years are not mentioned.
+F: It took **three months** to fix the soil.
+TR: three weeks, which sounds similar || three months, the unit you hear
+WR: wrong unit | | wrong unit
+=== L12
+## learn
+#### 🎯 The big idea
+In matching tasks you connect items (people, places, days) to a **list of options** (A–G). There are more options than questions, the items come **in order**, but the options do **not**. You must hold the list in your head while you listen.
+
+#### 🇮🇩 Penjelasan singkat
+Soal matching: kamu mencocokkan nomor (misalnya nama tempat) dengan huruf dari daftar pilihan. Urutan nomor mengikuti rekaman, tetapi urutan huruf tidak. Ada pilihan yang tidak dipakai. Baca semua pilihan dulu dan ubah ke kata kunci singkat.
+
+#### 🧩 Why it matters in the test
+- Matching appears in Parts 2 and 3: features of places, opinions of students, comments on options.
+- It feels hard because you listen and read a long list at the same time.
+
+#### 🪜 Step by step
+1. **Read the options first** and reduce each to 1–2 keywords: *A crowded → busy*.
+2. **Predict paraphrases** for each keyword.
+3. **Follow the numbered items**: the speaker will name item 1 (e.g. *the museum*), then give its feature.
+4. **Write the letter** when the feature is confirmed; cross it out on the list if each option is used once.
+5. **Watch for "used more than once"** in the instructions.
+
+#### 📋 Useful language and patterns
+| In the option | You may hear |
+| --- | --- |
+| *suitable for children* | *great for families with young kids* |
+| *recently renovated* | *it's just reopened after the work* |
+| *free entry* | *you don't have to pay to get in* |
+| *needs booking* | *you have to reserve a place* |
+| *closed on Mondays* | *it doesn't open at the start of the week* |
+
+#### ⚡ Life hacks
+- **Hack:** Long option list -> turn each option into one keyword before the audio starts.
+- **Hack:** Item names are said clearly -> use them as signposts to know which question you are on.
+- **Hack:** Two options sound right -> the speaker usually rejects one with *but* or *although*.
+- **Hack:** Options used once -> cross them out to shorten the list.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Reading the whole list again for every question | Use keywords |
+| Choosing the option whose word you hear | Match meaning, not words |
+| Forgetting extra options exist | Some letters are never used |
+| Losing your place | Listen for the next item's name |
+
+#### ✅ Quick checklist
+- I turned options into keywords.
+- I know if options can be used more than once.
+- I used item names as signposts.
+
+#### 🚀 Going further
+In Part 3, matching may connect **opinions** to **people** (*Which student says …?*). Listen for who agrees: *Exactly*, *I'm not so sure*.
+## model
+title: A guide describes places on a town tour
+text:
+Guide: Our first stop is the Old Mill. It's just reopened after two years of building work, and it's well worth a visit. Next is the Riverside Gallery. People often think you need to pay, but actually you don't have to pay anything to get in. After that we'll pass the Town Library. It's a lovely building, but do remember it doesn't open on Mondays, so the inside will have to wait. Then there's the Science Centre, which is perfect for families with young kids, with lots of hands-on activities. Finally, the Castle Tower. The views are amazing, but there are only twenty places per climb, so you have to reserve a place at the ticket office.
+notes:
+- Options: A free entry, B suitable for children, C recently renovated, D needs booking, E closed on Mondays, F has a café.
+- F is never mentioned: it is an extra option.
+## practice
+Q: The Old Mill
+O: *recently renovated | free entry | has a café
+T: Matching · features
+H: 'just reopened after building work' -> recently renovated
+EV: [K]the Old Mill. [A]It's just reopened after two years of building work
+K: K=Old Mill: item name ;; A=just reopened after building work = recently renovated
+C: What happened to the Old Mill recently?
+TS: Paraphrase of renovated
+W: Reopened after building work means it was recently renovated.
+M: Free entry is about the gallery; a café is never mentioned.
+F: The Old Mill: **recently renovated**.
+TR: free entry, said about the next place || reopened after building work
+WR: said about the gallery | | never mentioned
+Q: The Riverside Gallery
+O: needs booking | *free entry | closed on Mondays
+T: Matching · features
+H: 'don't have to pay to get in' -> free entry
+EV: [K]the Riverside Gallery. [D]People often think you need to pay, [X]but actually [A]you don't have to pay anything to get in.
+K: K=Riverside Gallery ;; D=need to pay: wrong belief ;; A=don't have to pay = free entry
+C: Do visitors pay?
+TS: Correction of a belief
+W: The guide says you don't have to pay anything to get in.
+M: Booking is for the Castle Tower; Mondays is the library.
+F: The Riverside Gallery: **free entry**.
+TR: you need to pay, the belief || you don't have to pay
+WR: said about the Castle Tower | | said about the library
+Q: The Town Library
+O: suitable for children | recently renovated | *closed on Mondays
+T: Matching · features
+H: 'doesn't open on Mondays' -> closed on Mondays
+EV: [K]the Town Library. It's a lovely building, [X]but do remember [A]it doesn't open on Mondays
+K: K=Town Library ;; X=but: important point ;; A=doesn't open on Mondays
+C: When is the library closed?
+TS: Paraphrase of closed
+W: Doesn't open on Mondays means closed on Mondays.
+M: Children and renovation are linked to other places.
+F: The Town Library: **closed on Mondays**.
+TR: lovely building (not an option) || doesn't open on Mondays
+WR: said about the Science Centre | said about the Old Mill |
+Q: The Science Centre
+O: *suitable for children | has a café | needs booking
+T: Matching · features
+H: 'families with young kids' -> suitable for children
+EV: [K]the Science Centre, [A]which is perfect for families with young kids
+K: K=Science Centre ;; A=families with young kids = suitable for children
+C: Who is it perfect for?
+TS: Paraphrase of children
+W: Perfect for families with young kids = suitable for children.
+M: No café is mentioned; booking is for the tower.
+F: The Science Centre: **suitable for children**.
+TR: hands-on activities (true but not an option) || families with young kids
+WR: | never mentioned | said about the Castle Tower
+Q: The Castle Tower
+O: free entry | *needs booking | recently renovated
+T: Matching · features
+H: 'reserve a place' -> needs booking
+EV: [K]the Castle Tower. The views are amazing, [X]but there are only twenty places per climb, so [A]you have to reserve a place
+K: K=Castle Tower ;; X=only twenty places: reason ;; A=reserve a place = needs booking
+C: What must visitors do first?
+TS: Paraphrase of booking
+W: You have to reserve a place at the ticket office.
+M: Paying at the ticket office does not mean free entry.
+F: The Castle Tower: **needs booking**.
+TR: amazing views (not an option) || reserve a place
+WR: the gallery is free | | the mill was renovated
+=== L13
+## learn
+#### 🎯 The big idea
+Map and plan questions test **direction and position language**. The speaker walks you through the place in order. If you know where you are standing and which way you are facing, the answers become simple.
+
+#### 🇮🇩 Penjelasan singkat
+Soal peta: pembicara memandu kamu berjalan di sebuah tempat. Cari titik awal (*You are here*, pintu masuk), lalu ikuti arah: *straight ahead, on your left, opposite, beyond*. Jawaban biasanya berurutan sesuai rute.
+
+#### 🧩 Why it matters in the test
+- Usually in Part 2: a museum, park, campus, farm or town centre.
+- One wrong turn can make you lose 3 answers, so orientation matters.
+
+#### 🪜 Step by step
+1. **Find the starting point** and the compass (north arrow) before the audio.
+2. **Look at what is already labelled**: those places are your signposts.
+3. **Predict** which unlabelled places are near which labelled ones.
+4. **Move your pencil** along the route as the speaker talks.
+5. **Write the letter** only when the position is confirmed (*it's the second building on the left*).
+
+#### 📋 Useful language and patterns
+| Position | Example |
+| --- | --- |
+| opposite / facing | *opposite the café* |
+| beyond / past | *just beyond the bridge* |
+| alongside / next to | *alongside the river* |
+| at the far end | *at the far end of the hall* |
+| in the north-east corner | *in the north-east corner of the park* |
+| to the right of / to the left of | *to the right of the entrance* |
+| on the corner of | *on the corner of Hill Road and Bank Street* |
+
+#### ⚡ Life hacks
+- **Hack:** Speaker says 'as you come in' -> imagine yourself at the entrance, facing inside.
+- **Hack:** 'north-east' -> top right of a normal map; check the arrow first.
+- **Hack:** Answers follow the route -> if you lose one, find the next labelled place.
+- **Hack:** 'opposite' -> across a path or road, not next to.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Confusing left and right after turning | Turn the map in your mind |
+| Ignoring the compass | Check north first |
+| Mixing *in the north* and *to the north* | in = inside the area; to = outside |
+| Writing the place name instead of a letter | Read the instructions |
+
+#### ✅ Quick checklist
+- I found the start point and north.
+- I used labelled places as signposts.
+- I followed the route with my pencil.
+
+#### 🚀 Going further
+Some map tasks are labelling with words, not letters. Then spelling and word limits also matter.
+## model
+title: A guided tour of Greenfield Park
+text:
+Guide: Welcome to Greenfield Park. We're standing at the main gate, on the south side of the park. If you walk straight ahead along the main path, the first building on your right is the visitor centre. Opposite the visitor centre, on the left of the path, you'll see the children's playground.
+Keep going and you'll come to the lake. The café is right alongside the lake, on its western shore. If you follow the path round to the north-east corner of the park, you'll find the rose garden. And the toilets? They're just beyond the café, before you reach the boathouse.
+notes:
+- Start: main gate (south). Facing north. Right = east, left = west.
+- Signposts: the path, the lake, the boathouse.
+## practice
+Q: Where is the visitor centre?
+O: *first building on the right of the main path | first building on the left of the main path | beside the lake
+T: Map · position
+H: 'walk straight ahead … first building on your right' -> follow the route from the gate
+EV: [K]If you walk straight ahead along the main path, [A]the first building on your right is the visitor centre.
+K: K=straight ahead from the gate ;; A=first building on your right
+C: Which side, after the gate?
+TS: Route + right
+W: Walking north from the gate, the first building on the right is the visitor centre.
+M: The playground is on the left; the lake comes later.
+F: The visitor centre is **the first building on the right of the main path**.
+TR: on the left, where the playground is || on your right
+WR: that is the playground | | the café is beside the lake
+Q: Where is the children's playground?
+O: next to the visitor centre | *opposite the visitor centre | behind the café
+T: Map · opposite
+H: 'opposite' -> across the path
+EV: [A]Opposite the visitor centre, on the left of the path, you'll see the children's playground.
+K: A=opposite the visitor centre, on the left
+C: Across or beside?
+TS: opposite
+W: The guide says opposite, on the left of the path.
+M: Next to would mean on the same side.
+F: The playground is **opposite the visitor centre**.
+TR: next to, a different position || opposite, across the path
+WR: next to = same side | | not mentioned
+Q: Where is the café?
+O: on the eastern shore of the lake | *on the western shore of the lake | in the north-east corner
+T: Map · compass direction
+H: 'western shore' -> left side of the lake on a north-up map
+EV: [A]The café is right alongside the lake, on its western shore.
+K: A=alongside the lake, western shore
+C: Which side of the lake?
+TS: Compass direction
+W: The guide says the western shore.
+M: The north-east corner is the rose garden.
+F: The café is **on the western shore of the lake**.
+TR: north-east corner, which is the rose garden || western shore
+WR: wrong side | | rose garden
+Q: Where is the rose garden?
+O: near the main gate | beside the boathouse | *in the north-east corner
+T: Map · corner
+H: 'follow the path round to the north-east corner' -> top right
+EV: [A]If you follow the path round to the north-east corner of the park, you'll find the rose garden.
+K: A=north-east corner = rose garden
+C: Which corner?
+TS: Corner position
+W: The rose garden is in the north-east corner.
+M: The gate is in the south.
+F: The rose garden is **in the north-east corner**.
+TR: near the gate (south) || north-east corner
+WR: the gate is south | the boathouse is near the toilets |
+Q: Where are the toilets?
+O: *between the café and the boathouse | opposite the playground | next to the main gate
+T: Map · beyond / before
+H: 'just beyond X, before Y' -> between X and Y
+EV: [A]They're just beyond the café, before you reach the boathouse.
+K: A=beyond the café, before the boathouse = between them
+C: What comes before and after?
+TS: beyond + before
+W: Beyond the café and before the boathouse = between them.
+M: The playground and the gate are far from the toilets.
+F: The toilets are **between the café and the boathouse**.
+TR: next to the gate, where you start || beyond the café
+WR: | not mentioned | not mentioned

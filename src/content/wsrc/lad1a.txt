@@ -1,0 +1,61 @@
+## t1-bar-1
+B6:
+The bar chart shows the percentage of households which have a car in five countries in 2000 and 2020.
+Overall, Germany and USA had the most cars and Vietnam had the least.
+In 2000, USA was 90% and Germany was 80%. In 2020 USA increased a little to 91% but Germany decreased to 78%. Brazil was 40% in 2000 and it increased to 55% in 2020.
+Indonesia had 5% in 2000 and it went up to 12% in 2020. Vietnam was only 1% in 2000 and in 2020 it was 6%. So Indonesia and Vietnam was very low compare with other countries.
+In conclusion, the developed countries had more car than developing countries but developing countries increased more.
+N6: There is an overview, but it misses the key contrast (growth in poorer countries). The answer lists numbers one by one with little comparison, repeats 'was' and 'increased', and has grammar slips ('Indonesia and Vietnam was', 'compare with', 'more car'). A conclusion is not needed in Task 1.
+B7:
+The bar chart compares the proportion of households owning a car in Indonesia, Vietnam, Brazil, Germany and the USA in 2000 and 2020.
+Overall, car ownership was much higher in Germany and the USA than in the other countries. However, the developing countries saw the biggest increases, while the figures for the richer countries stayed almost the same.
+In 2000, 90% of American households had a car, compared with 80% in Germany. By 2020, the US figure had risen slightly to 91%, whereas the German figure had dropped to 78%.
+In the other three countries, ownership grew considerably. Brazil's figure increased from 40% to 55%. In Indonesia, the percentage more than doubled from 5% to 12%, and in Vietnam it rose from just 1% to 6%.
+N7: Clear overview with the main trend and a contrast. Paragraphs group the countries logically and use comparison words (compared with, whereas). Vocabulary is accurate but fairly common, and there is little precise language such as 'percentage points' or 'sixfold'.
+N8: A clear overview identifies both key features. Data is grouped and compared precisely ('by just one percentage point', 'the largest rise in percentage points', 'sixfold'). Sentence structures are varied and almost error-free.
+B9:
+The bar chart illustrates the proportion of households with access to a car in five countries at two points in time, 2000 and 2020.
+Overall, car ownership was concentrated in the two wealthiest nations, Germany and the USA, throughout the period. The most notable change, however, was the rapid growth in ownership in the three developing economies, while the rates in the richer countries remained essentially static.
+At the start of the period, nine in ten American households owned a car, marginally ahead of Germany at 80%. Two decades later, the American figure had edged up to 91%, whereas Germany's had slipped slightly to 78%, suggesting that ownership in both countries had reached saturation point.
+The picture was markedly different elsewhere. Brazil recorded the largest absolute increase, of fifteen percentage points, to reach 55%. Growth was even more striking in relative terms in Asia: the Indonesian figure more than doubled to 12%, and in Vietnam, where car ownership had been negligible at 1%, it multiplied sixfold. Nevertheless, both Asian countries remained far behind the other three.
+N9: Fully developed response with a sophisticated overview and insightful interpretation ('saturation point', 'absolute' versus 'relative' growth). Ideas flow effortlessly, vocabulary is precise and natural ('edged up', 'negligible', 'markedly'), and grammar is varied and flawless.
+## t1-line-1
+B6:
+The line graph shows the rent of a one-bedroom flat in Singapore, Jakarta and Kuala Lumpur from 2010 until 2025.
+Overall, Singapore is the most expensive and all cities increased.
+Singapore started at $1800 in 2010. Then it increased to $2100 in 2015 and it decreased to $1900 in 2020. After that it increased a lot to $2900 in 2025.
+Jakarta was $500 in 2010 and increased to $650 in 2015. In 2020 it decreased to $600 and in 2025 it became $800. Kuala Lumpur was $450 in 2010 and it was $500 in 2015, $480 in 2020 and $600 in 2025. Kuala Lumpur is the cheapest city.
+N6: The overview is too short and uses the wrong tense ('is'). Each city is described year by year with the same verbs (increased, decreased), so it reads like a list. There is almost no comparison between the cities, and the 2020 dip is not identified as a shared feature.
+B7:
+The line graph shows how the average monthly rent for a one-bedroom flat changed in Singapore, Jakarta and Kuala Lumpur between 2010 and 2025.
+Overall, rents went up in all three cities, although they all fell slightly in 2020. Singapore was by far the most expensive city throughout the period.
+Rent in Singapore was $1,800 in 2010 and rose to $2,100 in 2015. It then fell to $1,900 in 2020 but increased sharply to $2,900 by 2025.
+Jakarta and Kuala Lumpur were much cheaper and followed a similar trend. In Jakarta, rent increased from $500 to $650, dropped to $600 in 2020 and then reached $800. Kuala Lumpur's rent grew more slowly, from $450 to $600 over the whole period, after a small fall in 2020.
+N7: Good overview including the shared dip in 2020. The two cheaper cities are grouped together, and the writer uses a range of trend verbs (rose, fell, dropped, reached). Accurate but slightly mechanical; few complex structures.
+N8: Clear overview and logical grouping. Uses precise trend language ('dipped', 'rose steeply', 'an increase of around 60%') and compares cities directly ('just below Jakarta'). Very few errors.
+B9:
+The line graph charts changes in the average monthly cost of renting a one-bedroom flat in three South-East Asian cities over a fifteen-year period.
+Overall, rents in all three cities followed broadly the same pattern, rising for most of the period but dipping temporarily in 2020. Singapore was consistently and dramatically more expensive than its neighbours, and it also experienced the steepest growth.
+In 2010, tenants in Singapore paid around $1,800 a month, more than three times the rent in Jakarta or Kuala Lumpur. After climbing to $2,100 in 2015 and easing back to $1,900 in 2020, Singaporean rents surged to $2,900 by 2025, a rise of roughly 60% over the period as a whole.
+Jakarta and Kuala Lumpur, by contrast, remained comparatively affordable. Jakarta's rents increased from $500 to $650, fell back marginally to $600 and then reached $800, while Kuala Lumpur, which began slightly below Jakarta, saw more modest growth, from $450 to $600. Consequently, the gap between the two cities widened over time.
+N9: Precise, natural reporting with insightful comparisons ('more than three times', 'the gap widened'). A wide range of structures (participle clauses, relative clauses) is used accurately, and cohesion is seamless.
+## t1-pie-1
+B6:
+The pie charts show the household spending in one country in 1980 and 2020.
+In 1980 the biggest spending was food with 38% but in 2020 the biggest was housing with 33%.
+In 1980, food was 38%, housing was 22%, transport was 10%, leisure was 8% and other was 22%. In 2020, food decreased to 17% and housing increased to 33%. Transport increased to 15% and leisure increased to 18%. Other was 17%.
+To sum up, people spend more money for housing and leisure and less for food.
+N6: The key change is mentioned, but the main body simply lists every figure. The 'overview' is mixed with details, and language is repetitive (increased, decreased). The conclusion uses present tense ('spend') for past data, and 'spend for' is incorrect.
+B7:
+The pie charts compare how an average household in one country divided its spending among five categories in 1980 and 2020.
+Overall, food was the largest expense in 1980, but by 2020 housing had become the biggest category. The shares of transport and leisure also grew.
+In 1980, food made up 38% of the budget, while housing and other items each accounted for 22%. Transport and leisure were much smaller, at 10% and 8%.
+By 2020, the proportion spent on food had fallen to 17%, less than half of the 1980 figure. In contrast, housing rose to 33%, and leisure more than doubled to 18%. Transport increased to 15%, and other items decreased slightly to 17%.
+N7: Clear overview with the main change. Figures are grouped and compared, and the writer uses a good range of phrases (made up, accounted for, more than doubled). Mostly accurate with some repetitive structures.
+N8: Strong overview and logical comparison of the two years. Precise phrasing ('rose to a third of the budget', 'fell by more than half', 'five percentage points less') and flexible sentence structures.
+B9:
+The two pie charts illustrate how the average household budget in one country was allocated across five categories of expenditure in 1980 and 2020.
+Overall, there was a marked shift away from spending on essentials such as food towards housing and discretionary items. While food had been the single largest expense in 1980, housing had taken its place by 2020.
+In 1980, food absorbed 38% of household spending, considerably more than housing and miscellaneous items, which each accounted for 22%. Transport and leisure represented relatively minor costs, at 10% and 8% respectively.
+Four decades later, the share devoted to food had more than halved to 17%, whereas housing had climbed to a third of the budget, becoming the dominant expense. Spending on leisure grew more than twofold to 18%, overtaking transport, which itself rose to 15%. The proportion allocated to other items fell modestly to 17%.
+N9: Sophisticated overview that interprets the data ('essentials' versus 'discretionary items'). Vocabulary is precise and varied ('absorbed', 'allocated', 'devoted to'), and every comparison is accurate and naturally expressed.

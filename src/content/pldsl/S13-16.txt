@@ -1,0 +1,500 @@
+=== S13
+## learn
+#### 🎯 The big idea
+Part 3 often asks how things **have changed**: *How has shopping changed?* Strong answers compare **past and present** using *used to, would, nowadays, compared with* and the **present perfect** for change up to now.
+
+#### 🇮🇩 Penjelasan singkat
+Untuk membandingkan dulu dan sekarang: used to + kata kerja dasar (dulu sering), nowadays / these days (sekarang), has/have + past participle (perubahan sampai sekarang). Contoh: People used to write letters, but nowadays most people message.
+
+#### 🧩 Why it matters in the test
+- Very common question type in Part 3 (technology, family, work, education).
+- Shows grammatical range: *used to*, present perfect, comparatives.
+
+#### 🪜 Step by step
+1. **Past:** *In the past, people used to …*
+2. **Present:** *Nowadays, / These days, most people …*
+3. **Change:** *This has changed because …*
+4. **Example:** *For instance, my parents … whereas I …*
+5. **Evaluate:** *On the whole, I think this change is positive/negative because …*
+
+#### 📋 Useful language and patterns
+| Function | Pattern |
+| --- | --- |
+| Past habit | *used to + base verb* (*used to walk*) |
+| Present | *nowadays / these days / currently* |
+| Change | *has/have + changed / become / grown* |
+| Compare | *compared with 20 years ago, … / far more … than before* |
+| Trend | *more and more people …* |
+
+#### ⚡ Life hacks
+- **Hack:** 'used to' + base verb, never 'used to went'.
+- **Hack:** Compare generations: *My grandparents … whereas my generation …*.
+- **Hack:** 'more and more' and 'fewer and fewer' show trends easily.
+- **Hack:** End with your evaluation; it shows a clear opinion.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *I use to play* (past habit) | *I used to play* |
+| *used to played* | *used to play* |
+| *Nowadays people are used smartphones* | *Nowadays people use smartphones* |
+| *It changed a lot since 2010* | *It has changed a lot since 2010* |
+
+#### ✅ Quick checklist
+- I used *used to* correctly.
+- I used *has/have* + past participle for change.
+- I gave an example and an evaluation.
+
+#### 🚀 Going further
+Choose three topics (food, communication, travel) and give a 40-second past-vs-present answer for each.
+## model
+title: Part 3: How has communication changed?
+text:
+Question: How has the way people communicate changed in your country?
+Answer: It has changed enormously. In the past, people used to write letters or make expensive phone calls, and families would often wait weeks for news. Nowadays, almost everyone uses messaging apps, so we can talk to relatives abroad instantly and for free. For instance, my grandmother used to send letters to her sister in Malaysia, whereas now she video-calls her every weekend. On the whole, I think this change has been positive, although some people feel that conversations have become shorter and less personal.
+notes:
+- used to + base verb, would (past habit), nowadays, has changed, whereas, On the whole.
+## task
+Answer aloud (40–60 seconds each): (1) How have people's shopping habits changed? (2) How has education changed compared with when your parents were young?
+## practice
+Q: Choose the correct sentence.
+O: When I was a child, I use to walk to school. | *When I was a child, I used to walk to school. | When I was a child, I used to walked to school.
+T: Past vs present · used to
+H: used to + base verb
+EV: [K]When I was a child, [A]I used to walk [K]to school.
+K: K=past time ;; A=used to + base verb
+C: What form follows 'used to'?
+TS: Past habits
+W: 'used to' + base verb 'walk'.
+M: 'use to' is wrong in positive sentences; 'walked' is the wrong form.
+F: I **used to walk** to school.
+TR: used to walked || base verb after 'to'
+WR: missing -d | | base verb needed
+Q: Choose the correct sentence.
+O: Shopping changed a lot since 2015. | *Shopping has changed a lot since 2015. | Shopping is changing a lot since 2015.
+T: Past vs present · present perfect
+H: since + time -> present perfect
+EV: [K]Shopping [A]has changed [K]a lot since 2015.
+K: K=subject + since ;; A=present perfect
+C: Which tense goes with 'since'?
+TS: Present perfect for change
+W: Change from a past point until now needs the present perfect.
+M: Past simple does not connect to now.
+F: Shopping **has changed** since 2015.
+TR: changed || 'since' needs has/have
+WR: past simple with since | | present continuous with since
+Q: Which sentence best shows a trend?
+O: People shop online. | *More and more people are shopping online. | Online shopping is.
+T: Past vs present · trend
+H: more and more + present continuous
+EV: [A]More and more people [K]are shopping online.
+K: A=trend phrase ;; K=ongoing change
+C: Which shows something increasing?
+TS: Trend language
+W: 'More and more' shows a growing trend.
+M: The first is a simple fact; the third is incomplete.
+F: **More and more people are shopping online.**
+TR: People shop online || no change shown
+WR: no trend | | incomplete sentence
+Q: Which comparison is best?
+O: *My parents used to cook every meal, whereas my generation often orders food online. | My parents cook, I order food. | Parents and me different.
+T: Past vs present · comparison
+H: used to … whereas …
+EV: [A]My parents used to cook every meal, [X]whereas [K]my generation often orders food online.
+K: A=past ;; X=contrast ;; K=present
+C: Which joins past and present smoothly?
+TS: Generational comparison
+W: It contrasts past and present in one sentence.
+M: The others are too simple or ungrammatical.
+F: **used to …, whereas …**
+TR: My parents cook, I order food || no past form
+WR: | no past tense or linker | ungrammatical
+Q: How should you finish a past-vs-present answer?
+O: by stopping suddenly | *with an evaluation: 'On the whole, I think this change is positive because …' | by repeating the question
+T: Past vs present · evaluation
+H: Finish with your opinion of the change
+EV: [A]On the whole, I think this change has been positive, [D]although some people feel …
+K: A=evaluation ;; D=balance
+C: What gives the answer a clear end?
+TS: Concluding an answer
+W: An evaluation shows your opinion and closes the answer.
+M: Stopping or repeating sounds unfinished.
+F: **On the whole, I think …**
+TR: stop suddenly || sounds unfinished
+WR: unfinished | | adds nothing
+=== S14
+## learn
+#### 🎯 The big idea
+English is a **stress-timed** language: important words (nouns, main verbs, adjectives, negatives) are **stressed**, and small words are **weak**. **Intonation** (rising or falling tone) shows whether you are finishing, asking, or listing. Good stress and intonation raise your **Pronunciation** score even with an accent.
+
+#### 🇮🇩 Penjelasan singkat
+Dalam bahasa Indonesia, semua suku kata hampir sama kuat. Dalam bahasa Inggris, kata penting diucapkan lebih keras dan panjang, kata kecil (a, the, to, of) diucapkan cepat dan lemah. Nada turun di akhir pernyataan; nada naik untuk pertanyaan ya/tidak dan saat menyebutkan daftar (kecuali item terakhir).
+
+#### 🧩 Why it matters in the test
+- Band 6 Pronunciation: 'uses a range of features with mixed control'.
+- Band 7: 'shows all positive features of Band 6 and some of Band 8', including **stress and intonation**.
+- Flat, robotic speech sounds less fluent even if words are correct.
+
+#### 🪜 Step by step
+1. **Find content words** in your sentence: nouns, verbs, adjectives, adverbs, *not*.
+2. **Stress** them: louder, longer, higher.
+3. **Reduce** function words: *to → /tə/, and → /ən/, of → /əv/*.
+4. **Fall** at the end of statements and wh-questions.
+5. **Rise** for yes/no questions and before the last item in a list.
+
+#### 📋 Useful language and patterns
+| Pattern | Example (stress in CAPS) |
+| --- | --- |
+| Content words | *I WENT to the MARKET to buy some FRUIT.* |
+| Contrast stress | *I said TUESDAY, not THURSDAY.* |
+| Statement ↘ | *I live in Bandung.↘* |
+| Yes/no ↗ | *Do you like it?↗* |
+| List ↗ ↗ ↘ | *apples↗, bananas↗ and oranges↘* |
+
+#### ⚡ Life hacks
+- **Hack:** Stress the word that carries new or contrasting information.
+- **Hack:** Shadow a 30-second clip of a native speaker daily: copy the rhythm, not just the words.
+- **Hack:** Use the Listening hub's speed setting to shadow at 0.8×, then 1×.
+- **Hack:** A fall at the end tells the examiner you have finished a point -> sounds confident.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Every word equally strong | Stress content words only |
+| Rising at the end of every sentence | Fall for statements |
+| Stressing *the, a, to* | Make them weak |
+| Wrong word stress (*deVElop* → *dePOsit*) | Check dictionary stress marks |
+
+#### ✅ Quick checklist
+- I stressed nouns, verbs and adjectives.
+- My statements end with a falling tone.
+- I used contrast stress at least once.
+
+#### 🚀 Going further
+Record one Part 1 answer, then underline the words you should stress. Record again exaggerating them; compare.
+## model
+title: Stress and Intonation Practice
+text:
+(Stressed words in CAPS)
+I'm a STUDENT at the UNIVERSITY of INDONESIA. I'm STUDYING ECONOMICS, and I'm in my THIRD YEAR.↘
+In my FREE time, I like READING↗, SWIMMING↗ and PLAYING the GUITAR.↘
+Q: Do you like COOKING?↗ A: NOT REALLY.↘ I PREFER EATING OUT.↘
+I said I DON'T like CROWDS, not that I don't like PEOPLE.↘
+notes:
+- Content words stressed; lists rise then fall; statements fall; contrast stress on DON'T, CROWDS, PEOPLE.
+## task
+Record yourself answering three Part 1 questions (work/study, hometown, free time). Before recording, write each answer and mark the stressed words in CAPS and arrows for tone. Then speak with the mic.
+## practice
+Q: Which words should be stressed? 'I went to the market to buy some fruit.'
+O: I, to, the, to | *went, market, buy, fruit | the, some
+T: Stress · content words
+H: Content words = nouns, verbs, adjectives
+EV: [K]I [A]WENT [K]to the [A]MARKET [K]to [A]BUY [K]some [A]FRUIT.
+K: K=weak words ;; A=stressed content words
+C: Which words carry the meaning?
+TS: Sentence stress
+W: The verbs and nouns carry the meaning.
+M: Function words like to, the and some are weak.
+F: **WENT, MARKET, BUY, FRUIT**
+TR: stress every word || that sounds robotic
+WR: these are weak function words | | these are weak function words
+Q: What tone usually ends a statement?
+O: rising ↗ | *falling ↘ | flat
+T: Intonation · statements
+H: Finished idea = falling tone
+EV: [K]I live in Bandung.[A]↘
+K: K=statement ;; A=falling tone
+C: How do you sound finished?
+TS: Falling intonation
+W: Statements usually end with a fall.
+M: Rising at the end can sound unsure or like a question.
+F: **Falling ↘**
+TR: rising || sounds like a question
+WR: sounds like a question | | sounds robotic
+Q: How do you say a list: 'reading, swimming and playing the guitar'?
+O: ↘ ↘ ↘ | *↗ ↗ ↘ | ↗ ↗ ↗
+T: Intonation · lists
+H: rise, rise, fall on the last item
+EV: [A]READING↗, SWIMMING↗ [K]and PLAYING the GUITAR↘
+K: A=rising items ;; K=falling last item
+C: How does the listener know the list has ended?
+TS: List intonation
+W: Rise on each item, fall on the last to show the end.
+M: All falls sound like separate statements; all rises sound unfinished.
+F: **↗ ↗ ↘**
+TR: all falling || the list sounds broken
+WR: sounds like separate sentences | | sounds unfinished
+Q: 'I said TUESDAY, not Thursday.' Why is TUESDAY stressed?
+O: it is the first word | *it contrasts with another day | days are always stressed
+T: Stress · contrast
+H: Contrast stress = correct information
+EV: [K]I said [A]TUESDAY, [D]not THURSDAY.
+K: K=setup ;; A=corrected info ;; D=contrasted info
+C: What is being corrected?
+TS: Contrastive stress
+W: The speaker corrects a misunderstanding, so the contrasting word is stressed.
+M: Contrast stress highlights new or corrected information.
+F: Stress for **contrast**.
+TR: days are always stressed || only when important
+WR: it is not first | | not always
+Q: What tone usually ends a yes/no question like 'Do you like cooking?'
+O: *rising ↗ | falling ↘ | no change
+T: Intonation · yes/no questions
+H: Yes/no question = rise
+EV: [K]Do you like [A]COOKING?↗
+K: K=yes/no question ;; A=rising tone
+C: How does a yes/no question sound?
+TS: Rising intonation
+W: Yes/no questions usually rise at the end.
+M: Wh-questions (What, Where) usually fall.
+F: **Rising ↗**
+TR: falling || that is wh-questions
+WR: | that is for wh-questions | sounds flat
+=== S15
+## learn
+#### 🎯 The big idea
+Written linkers like *Furthermore* and *Nevertheless* sound stiff in speech. Natural speakers use **spoken linkers**: *on top of that, the thing is, mind you, to be honest, I mean, as I said*. Using these improves **Fluency and Coherence** and sounds more natural.
+
+#### 🇮🇩 Penjelasan singkat
+Kata penghubung lisan berbeda dengan tulisan. Gunakan 'on top of that' (selain itu), 'the thing is' (masalahnya), 'mind you' (tapi perlu diingat), 'to be honest' (jujur saja), 'I mean' (maksud saya). Jangan memakai 'Moreover' atau 'Furthermore' terus-menerus saat berbicara.
+
+#### 🧩 Why it matters in the test
+- Band 7 F&C: 'uses a range of connectives and discourse markers with some flexibility'.
+- Written linkers in speech sound memorised.
+
+#### 🪜 Step by step
+1. **Adding:** *on top of that / not only that, but … / and another thing*.
+2. **Contrast:** *mind you / having said that / but then again*.
+3. **Explaining:** *the thing is / what I mean is / I mean*.
+4. **Honesty / opinion:** *to be honest / personally / if you ask me*.
+5. **Returning:** *anyway / as I was saying*.
+
+#### 📋 Useful language and patterns
+| Function | Spoken | (Written) |
+| --- | --- | --- |
+| Add | *on top of that, plus* | *Furthermore* |
+| Contrast | *mind you, then again* | *Nevertheless* |
+| Explain | *the thing is, I mean* | *That is to say* |
+| Opinion | *to be honest, if you ask me* | *In my opinion* |
+| Return | *anyway, so* | *To return to the point* |
+
+#### ⚡ Life hacks
+- **Hack:** Learn 2 per function, not 20 -> use them naturally.
+- **Hack:** 'The thing is, …' is a great way to start a reason.
+- **Hack:** 'Mind you' adds a small contrast after a point: *It's expensive. Mind you, it's worth it.*
+- **Hack:** Avoid using the same linker more than twice in an answer.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *Moreover … Furthermore …* in speech | *Plus … on top of that …* |
+| *Firstly, secondly, thirdly* in Part 1 | Speak naturally |
+| Overusing *actually* | Vary with *to be honest* |
+| *Mind you* to add, not contrast | Only for a small contrast |
+
+#### ✅ Quick checklist
+- I used at least two spoken linkers.
+- No written linkers like *Furthermore*.
+- No linker repeated more than twice.
+
+#### 🚀 Going further
+Listen to a podcast for 5 minutes and write down every linker you hear. Add your favourite three to your speaking notes.
+## model
+title: Part 1: Do you like living in a big city?
+text:
+To be honest, I have mixed feelings about it. I love the fact that everything is so convenient: there are cafés, shops and cinemas on every corner. On top of that, there are lots of job opportunities. The thing is, the traffic is terrible, and it can take me two hours to get to work. Mind you, the new MRT line has helped a lot. So, overall, I'd say I like it, but I wouldn't want to live there forever.
+notes:
+- Spoken linkers: To be honest, On top of that, The thing is, Mind you, So, overall.
+## task
+Answer aloud using at least three spoken linkers: (1) Do you prefer to study in the morning or in the evening? (2) Is it easy to make friends in your hometown? (3) Would you like to live abroad?
+## practice
+Q: Which is the most natural in speech?
+O: Moreover, the food is cheap. | *On top of that, the food is cheap. | Furthermore, the food is cheap.
+T: Spoken linkers · adding
+H: Spoken add = on top of that / plus
+EV: [A]On top of that, [K]the food is cheap.
+K: A=spoken linker ;; K=added point
+C: Which sounds like conversation?
+TS: Register
+W: 'On top of that' is natural spoken English.
+M: Moreover and Furthermore are written style.
+F: **On top of that**, …
+TR: Moreover || sounds like an essay
+WR: too formal for speech | | too formal for speech
+Q: Choose the best linker: 'It's quite expensive. ___, it's worth every penny.'
+O: On top of that | *Mind you | The thing is
+T: Spoken linkers · contrast
+H: Small contrast after a point = mind you
+EV: [K]It's quite expensive. [X]Mind you, [D]it's worth every penny.
+K: K=negative ;; X=contrast ;; D=positive
+C: Do the two ideas contrast?
+TS: Spoken contrast
+W: 'Mind you' adds a contrasting point.
+M: On top of that adds a similar idea; the thing is explains a problem.
+F: **Mind you**, it's worth it.
+TR: On top of that || adds, doesn't contrast
+WR: adds, not contrasts | | introduces a problem
+Q: Which linker introduces a reason or problem?
+O: *The thing is, | Anyway, | Plus,
+T: Spoken linkers · explaining
+H: The thing is = here is the key point / problem
+EV: [A]The thing is, [K]the traffic is terrible.
+K: A=explaining linker ;; K=problem
+C: Which phrase signals 'here's the issue'?
+TS: Explaining
+W: 'The thing is' introduces the key point or problem.
+M: Anyway returns to a topic; plus adds.
+F: **The thing is**, …
+TR: Plus || adds
+WR: | changes topic | adds a point
+Q: Why might a Band 7 speaker avoid 'Firstly, secondly, thirdly' in Part 1?
+O: It is grammatically wrong. | *It sounds memorised and too formal for a short answer. | Examiners don't understand it.
+T: Spoken linkers · naturalness
+H: Part 1 = conversation
+EV: [D]Firstly, … Secondly, … Thirdly, …
+K: D=too formal for Part 1
+C: Do people talk like this in casual conversation?
+TS: Natural speech
+W: It sounds like a written list, not conversation.
+M: It is grammatical, but unnatural in short answers.
+F: It sounds **memorised and too formal**.
+TR: It is wrong || it's correct but unnatural
+WR: it is grammatically fine | | examiners understand it
+Q: Which phrase best returns to your main point after a side comment?
+O: Mind you, | *Anyway, | On top of that,
+T: Spoken linkers · returning
+H: Anyway = back to the main topic
+EV: [A]Anyway, [K]as I was saying, I really enjoy it.
+K: A=return signal ;; K=main point
+C: Which phrase brings you back?
+TS: Topic management
+W: 'Anyway' signals a return to the main point.
+M: Mind you contrasts; on top of that adds.
+F: **Anyway**, …
+TR: Mind you || contrasts
+WR: introduces a contrast | | adds a point
+=== S16
+## learn
+#### 🎯 The big idea
+Indonesian speakers often make the **same few speaking errors**: tense (no time on the verb), articles, word order in questions, plural -s, *he/she* mix-ups, and **false friends** (words that look like Indonesian but mean something else). Fixing these quickly raises **Grammatical Range and Accuracy** and **Lexical Resource**.
+
+#### 🇮🇩 Penjelasan singkat
+Bahasa Indonesia tidak membedakan he/she (dia), tidak mengubah kata kerja berdasarkan waktu, dan tidak wajib memakai jamak. Beberapa kata mirip tetapi artinya berbeda: 'actually' bukan 'sebenarnya selalu', 'sympathetic' bukan 'simpatik (ramah)'. Kenali kesalahanmu sendiri dan perbaiki saat berlatih.
+
+#### 🧩 Why it matters in the test
+- Examiners hear these errors across the whole test, so they affect the grammar score more than one-off mistakes.
+- Self-correction (*sorry, I mean …*) is acceptable and shows control.
+
+#### 🪜 Step by step
+1. **Tense:** mark past time on the verb: *Last year I go → went*.
+2. **He/she:** decide gender before speaking about a person.
+3. **Plurals:** *many friend → many friends*.
+4. **Questions:** auxiliary before subject: *Why you are … → Why are you …*.
+5. **False friends:** check the meaning, not the sound.
+
+#### 📋 Useful language and patterns
+| Error | Correct |
+| --- | --- |
+| *My mother, he is a teacher.* | *My mother is a teacher. / She is …* |
+| *Yesterday I go to the mall.* | *Yesterday I went to the mall.* |
+| *I have many friend.* | *I have many friends.* |
+| *Can you explain me?* | *Can you explain it to me?* |
+| *He is very sympathetic.* (=friendly) | *He is very friendly / nice.* |
+| *I'm boring.* (=bored) | *I'm bored.* |
+
+#### ⚡ Life hacks
+- **Hack:** -ed = feeling (I'm bored, interested); -ing = cause (the film is boring, interesting).
+- **Hack:** Quick self-correction is fine: *She go- sorry, she went…*
+- **Hack:** Keep a list of your top 3 errors and listen for them in recordings.
+- **Hack:** 'Discuss' takes no 'about': *discuss the problem*.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *I'm agree* | *I agree* |
+| *Discuss about it* | *Discuss it* |
+| *He married with her* | *He married her* |
+| *Make a photo* | *Take a photo* |
+
+#### ✅ Quick checklist
+- My past stories use past verbs.
+- He/she is correct for each person.
+- No *I'm agree* or *discuss about*.
+
+#### 🚀 Going further
+Record a 2-minute Part 2 answer and transcribe it. Underline every error from the table above and record the answer again.
+## model
+title: Error Correction: A Part 1 Answer
+text:
+Before: My sister, he is work in Jakarta. Last year she move there because she get a good job. I'm very boring because I don't have many friend here. I'm agree that big city is more interesting.
+After: My sister works in Jakarta. She moved there last year because she got a good job. I'm quite bored here because I don't have many friends. I agree that big cities are more interesting.
+notes:
+- Fixed: he → (removed, she), is work → works, move → moved, get → got, boring → bored, friend → friends, I'm agree → I agree, big city → big cities.
+## task
+Record a Part 1 answer about your family (45–60 seconds). Listen back and correct any errors with he/she, past tense, plurals and 'I'm agree'. Then record again.
+## practice
+Q: Choose the correct sentence.
+O: I'm agree with you. | *I agree with you. | I am agreeing with you.
+T: Common errors · agree
+H: agree is a verb; no 'am'
+EV: [A]I agree [K]with you.
+K: A=agree (verb) ;; K=with
+C: Is 'agree' a verb or an adjective?
+TS: Verb use
+W: Agree is a verb: 'I agree'.
+M: 'I'm agree' mixes be + verb (Indonesian: saya setuju).
+F: **I agree** with you.
+TR: I'm agree || agree is a verb
+WR: be + verb is wrong | | state verbs rarely use -ing
+Q: Choose the correct sentence.
+O: The lesson was so bored. | *I was bored because the lesson was boring. | I was boring in the lesson.
+T: Common errors · -ed/-ing
+H: -ed = feeling, -ing = cause
+EV: [A]I was bored [X]because [K]the lesson was boring.
+K: A=feeling (-ed) ;; X=because ;; K=cause (-ing)
+C: Who feels, and what causes it?
+TS: -ed/-ing adjectives
+W: People feel bored; things are boring.
+M: 'I was boring' means you made others bored.
+F: I was **bored**; the lesson was **boring**.
+TR: I was boring || that means you are dull
+WR: a lesson cannot feel bored | | you were not the cause
+Q: Correct: 'My mother, he is a nurse.'
+O: My mother, she is a nurse. | *My mother is a nurse. | My mother he nurse.
+T: Common errors · he/she and repeating subjects
+H: No double subject; correct pronoun
+EV: [A]My mother [K]is a nurse.
+K: A=subject ;; K=verb + complement
+C: Do we need a pronoun after 'My mother'?
+TS: Subject pronouns
+W: 'My mother is a nurse' needs no extra pronoun.
+M: Repeating the subject with he/she is a common error; 'he' is also wrong for a woman.
+F: **My mother is** a nurse.
+TR: My mother, she is || double subject
+WR: double subject | | no verb
+Q: Choose the correct question.
+O: Why you are studying English? | *Why are you studying English? | Why you studying English?
+T: Common errors · question word order
+H: Wh- + auxiliary + subject + verb
+EV: [K]Why [A]are you [K]studying English?
+K: K=question word ;; A=auxiliary before subject
+C: Where does 'are' go in a question?
+TS: Question formation
+W: The auxiliary 'are' comes before 'you'.
+M: Indonesian keeps statement word order in questions.
+F: Why **are you** studying …?
+TR: Why you are || statement order
+WR: statement word order | | missing auxiliary
+Q: Choose the correct sentence.
+O: We discussed about the problem. | *We discussed the problem. | We discussed of the problem.
+T: Common errors · discuss
+H: discuss + object, no preposition
+EV: [K]We [A]discussed the problem.
+K: K=subject ;; A=discuss + object
+C: Does 'discuss' need a preposition?
+TS: Verb patterns
+W: 'Discuss' takes a direct object.
+M: 'A discussion about' is fine, but 'discuss about' is not.
+F: We **discussed the problem**.
+TR: discussed about || no preposition after discuss
+WR: no 'about' after discuss | | no 'of' after discuss

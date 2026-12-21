@@ -1,0 +1,35 @@
+## map
+Q: The maps below show the centre of a small town in 1990 and today.
+D: map|Town centre, 1990 and today|1990: Main road through the centre; Market square with stalls; Post office; Small car park; Cinema on the east side; Houses to the south|Today: Centre is pedestrian only; road moved to a bypass in the north; Market square is a park with a fountain; Post office is now a café; Car park replaced by a shopping centre; Cinema demolished, new multi-storey car park; Houses to the south remain
+M: The maps illustrate the changes that have taken place in the centre of a small town between 1990 and the present day.
+Overall, the town centre has been transformed from an area dominated by traffic into a pedestrian zone with more shops and leisure space, although the housing area has not changed.
+In 1990, a main road ran through the middle of the town. Today, this road has been closed to traffic, and vehicles use a new bypass to the north. The market square, which used to have stalls, has been turned into a park with a fountain, and the old post office has been converted into a café.
+There have also been changes to the buildings on the edges of the centre. The small car park has been replaced by a shopping centre, and the cinema on the east side has been demolished to make way for a multi-storey car park. The houses to the south of the centre, however, remain as they were.
+## map
+Q: The maps below show a university campus in 2005 and after redevelopment in 2025.
+D: map|University campus, 2005 and 2025|2005: Main building in the centre; Library to the west; Sports field to the east; Car park at the south entrance; Small café next to the library; Woodland in the north|2025: Main building unchanged; Library extended with a new study centre; Sports field replaced by student accommodation; New sports centre in the north, some woodland cleared; Car park replaced by a bus station; Café moved into the main building
+M: The maps compare a university campus in 2005 with its layout after redevelopment in 2025.
+Overall, the campus has been developed to provide more facilities for students, especially accommodation and study space, while parking has been removed and some woodland has been lost.
+The main building in the centre has not changed. However, the library to the west has been extended with a new study centre, and the small café next to it has been moved into the main building. The car park at the south entrance has been replaced by a bus station, which suggests that the university now encourages public transport.
+The most significant changes are in the east and north of the campus. The sports field in the east has been replaced by student accommodation, and a new sports centre has been built in the north. To make room for it, part of the woodland has been cleared.
+## map
+Q: The maps below show an island before and after the construction of tourist facilities.
+D: map|An island before and after development|Before: Undeveloped island with trees; Beach on the west coast; Small fishing pier in the south; No roads or buildings|After: Hotel reception and restaurant in the centre; Accommodation huts near the west beach; Swimming area off the beach; Footpaths connect all buildings; Vehicle track from the pier to the reception; Pier extended for larger boats; Some trees remain in the east
+M: The two maps show an island before and after it was developed for tourism.
+Overall, the island has been changed from an untouched natural area into a tourist resort, although some of its trees have been kept.
+Before the development, the island was covered with trees and had no roads or buildings. There was a beach on the west coast and a small fishing pier in the south.
+After the development, a reception building and a restaurant were constructed in the centre of the island, and accommodation huts were built near the western beach, where an area for swimming has been marked out in the sea. The buildings are linked by footpaths, and a vehicle track runs from the pier, which has been extended so that larger boats can use it, to the reception. Trees still cover the eastern part of the island.
+## map
+Q: The maps below show a hospital site in 2000 and in 2025.
+D: map|Hospital site, 2000 and 2025|2000: Main hospital building; Large car park to the north; Gardens to the east; Staff housing to the west; One entrance on the south road|2025: Main hospital building with a new wing to the east, built on part of the gardens; Car park now multi-storey; Staff housing replaced by a medical research centre; Helicopter pad on the roof of the new wing; Second entrance added from the north road; Small garden remains in the south-east
+M: The maps illustrate how a hospital site changed between 2000 and 2025.
+Overall, the hospital has expanded considerably, with new medical buildings and improved access, mainly at the expense of green space and staff housing.
+In 2000, the site consisted of a main hospital building with gardens to the east and staff housing to the west. There was a large car park in the north, and the only entrance was from the south road.
+By 2025, a new wing had been added to the east of the main building, on part of the former gardens, and a helicopter pad had been built on its roof. Only a small garden remains in the south-east corner. The staff housing has been replaced by a medical research centre, and the car park has been turned into a multi-storey building. Access has also been improved with a second entrance from the north road.
+## map
+Q: The maps below show changes to a village between 1980 and today.
+D: map|A village, 1980 and today|1980: Farmland around the village; One road from north to south; School; Shop; About 20 houses; River to the east|Today: Farmland to the west replaced by a housing estate; New road to the housing estate; School extended; Shop now a supermarket with a car park; Bridge over the river to a new industrial area in the east; Farmland remains in the south
+M: The maps compare a village in 1980 with the village as it is today.
+Overall, the village has grown considerably and has become more developed, with new housing, larger services and an industrial area, while most of its farmland has disappeared.
+In 1980, the village consisted of around 20 houses, a school and a shop along a single north–south road, and it was surrounded by farmland, with a river to the east.
+Today, the farmland to the west has been replaced by a housing estate, which is reached by a new road. To serve the larger population, the school has been extended, and the shop has been replaced by a supermarket with its own car park. In addition, a bridge has been built across the river, leading to a new industrial area in the east. Only the farmland to the south of the village remains.

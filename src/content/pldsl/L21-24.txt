@@ -1,0 +1,491 @@
+=== L21
+## learn
+#### 🎯 The big idea
+Part 4 is a **monologue lecture** of about 10 questions with **no break in the middle**. Lectures follow a predictable **shape**: introduction → main points → examples → conclusion. If you know the shape, you can **predict** where answers come and recover if you get lost.
+
+#### 🇮🇩 Penjelasan singkat
+Bagian 4 adalah kuliah satu orang tanpa jeda. Kuliah biasanya punya pendahuluan (topik dan rencana), poin-poin utama, contoh, lalu kesimpulan. Dengarkan kalimat pendahuluan yang menjelaskan apa yang akan dibahas; itu peta untuk seluruh soal.
+
+#### 🧩 Why it matters in the test
+- Part 4 is the hardest section; Band 7 needs most of it right.
+- Headings in the notes match the lecturer's signposts.
+
+#### 🪜 Step by step
+1. **Use the 30–45 seconds** before Part 4 to read all questions and headings.
+2. **Listen to the introduction**: it lists the parts (*I'll look at three aspects…*).
+3. **Follow signposts** (*Turning now to… / Another example is…*).
+4. **Expect examples** after general points; answers often sit in examples.
+5. **The conclusion** may contain the last answer.
+
+#### 📋 Useful language and patterns
+| Part | Signpost |
+| --- | --- |
+| Introduction | *Today I'm going to talk about… / I'll focus on three aspects* |
+| New point | *Let's turn to… / My second point concerns…* |
+| Example | *Take, for instance… / A case in point is…* |
+| Contrast | *By contrast… / On the other hand…* |
+| Conclusion | *To sum up… / What this shows is…* |
+
+#### ⚡ Life hacks
+- **Hack:** The introduction often says how many points -> count them on your paper.
+- **Hack:** Headings in the question paper = the lecturer's signposts.
+- **Hack:** If you miss a gap, listen for the next heading and catch up.
+- **Hack:** 'A case in point is' = an example with a likely answer.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Not reading ahead | Read all 10 questions first |
+| Panicking after one miss | Jump to the next heading |
+| Ignoring the intro | It's your map |
+| Writing general points instead of examples | Check what the gap needs |
+
+#### ✅ Quick checklist
+- I read every heading before the lecture.
+- I noted the number of points in the intro.
+- I followed signposts.
+
+#### 🚀 Going further
+Listen to a TED-style talk and write only its structure: intro, point 1, 2, 3, conclusion, in under 30 words.
+## model
+title: A lecture on the history of the bicycle
+text:
+Lecturer: Today I'm going to talk about the development of the bicycle, and I'll focus on three stages: early designs, the safety bicycle, and modern innovations.
+Let's begin with early designs. The first bicycle-like machine, built in 1817, had no pedals at all; riders pushed it along with their feet.
+My second point concerns the safety bicycle, introduced in the 1880s. A case in point is the Rover, which had two wheels of equal size and a chain drive, making it far more stable than earlier models.
+Turning now to modern innovations, the most important is probably the electric bike, which has made cycling accessible to older people.
+To sum up, the bicycle has evolved from a toy into a practical form of transport.
+notes:
+- Intro lists 3 stages. Signposts: Let's begin with / My second point concerns / Turning now to / To sum up.
+## practice
+Q: How many stages does the lecturer say she will cover?
+O: two | *three | four
+T: Part 4 · introduction
+H: Intro tells the plan
+EV: [K]I'll focus on [A]three stages: [K]early designs, the safety bicycle, and modern innovations.
+K: K=plan ;; A=number
+C: How many items are in the list?
+TS: Lecture structure
+W: She says three stages.
+M: Count the listed items.
+F: **Three** stages.
+TR: four, counting the conclusion || the conclusion is not a stage
+WR: | | the conclusion is not a stage
+Q: The first bicycle-like machine had no ___.
+O: wheels | *pedals | chain
+T: Part 4 · detail after signpost
+H: 'Let's begin with' = stage 1
+EV: [X]Let's begin with early designs. [K]The first bicycle-like machine, built in 1817, [A]had no pedals at all
+K: X=signpost ;; K=first machine ;; A=no pedals
+C: What was missing?
+TS: Detail
+W: It had no pedals.
+M: It had wheels; the chain came later.
+F: No **pedals**.
+TR: chain || chain belongs to the safety bicycle
+WR: it had wheels | | the chain is the Rover
+Q: The Rover was more stable because it had wheels of ___ size.
+O: larger | *equal | smaller
+T: Part 4 · example
+H: 'A case in point' = example with an answer
+EV: [X]A case in point is [K]the Rover, which had [A]two wheels of equal size [K]and a chain drive
+K: X=example signal ;; K=Rover ;; A=equal size
+C: What size were the wheels?
+TS: Answers in examples
+W: The wheels were of equal size.
+M: Larger and smaller are not said.
+F: Wheels of **equal** size.
+TR: larger || not said
+WR: | not said | not said
+Q: Which innovation does the lecturer call the most important?
+O: the chain drive | *the electric bike | the safety bicycle
+T: Part 4 · signpost to new section
+H: 'Turning now to' = stage 3
+EV: [X]Turning now to modern innovations, [A]the most important is probably the electric bike
+K: X=signpost ;; A=most important
+C: What does 'the most important' refer to?
+TS: Following signposts
+W: She says the electric bike is the most important modern innovation.
+M: The chain drive and safety bicycle are stage 2.
+F: **The electric bike**.
+TR: safety bicycle || stage 2
+WR: stage 2 | | stage 2
+Q: What is the main idea of the conclusion?
+O: Bicycles are dangerous. | *Bicycles changed from a toy into practical transport. | Electric bikes are only for older people.
+T: Part 4 · conclusion
+H: 'To sum up' = main message
+EV: [X]To sum up, [A]the bicycle has evolved from a toy into a practical form of transport.
+K: X=conclusion signal ;; A=main message
+C: What follows 'To sum up'?
+TS: Conclusion
+W: The bicycle evolved from a toy into practical transport.
+M: 'Only for older people' exaggerates the earlier point.
+F: From a **toy** to **practical transport**.
+TR: only for older people || 'accessible to' ≠ only
+WR: not said | | exaggerated
+=== L22
+## learn
+#### 🎯 The big idea
+In Part 4 you must **write while listening** without pauses. Fast **note-taking** with **symbols and abbreviations** keeps you up with the lecture, so you can write short notes and turn them into full answers at the end.
+
+#### 🇮🇩 Penjelasan singkat
+Saat kuliah berjalan, tulis singkat dengan simbol: ↑ naik, ↓ turun, → menyebabkan, = sama, ≠ berbeda, e.g. contoh, b/c karena. Pada akhir rekaman ada waktu memeriksa, saat itu lengkapi ejaan dan bentuk kata.
+
+#### 🧩 Why it matters in the test
+- Part 4 answers can come every 10–15 seconds.
+- Writing full words makes you miss the next answer.
+
+#### 🪜 Step by step
+1. **Prepare symbols** you will use every time.
+2. **Write the first letters** of long words: *envir* for environment.
+3. **Write only the gap answer**, not the full sentence.
+4. **Keep your eyes one gap ahead**.
+5. **At the end**, rewrite answers with full spelling.
+
+#### 📋 Useful language and patterns
+| Symbol | Meaning |
+| --- | --- |
+| ↑ / ↓ | increase / decrease |
+| → | leads to / causes |
+| = / ≠ | same / different |
+| b/c | because |
+| e.g. | for example |
+| govt, dev, info | government, development, information |
+
+#### ⚡ Life hacks
+- **Hack:** Use the same 10 symbols every practice -> they become automatic.
+- **Hack:** Note answers in the margin quickly; copy neatly at the end.
+- **Hack:** Never write full sentences in Part 4.
+- **Hack:** If two answers come fast, write both in short form and fix later.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Writing whole words slowly | Use abbreviations |
+| Forgetting what an abbreviation meant | Use the same set every time |
+| Not rewriting at the end | Always copy full spellings |
+| Eyes stuck on a missed gap | Move on |
+
+#### ✅ Quick checklist
+- I used symbols during listening.
+- I kept up with each gap.
+- I rewrote answers fully at the end.
+
+#### 🚀 Going further
+Listen to a 3-minute news report and take notes using only symbols and abbreviations. Then write a 3-sentence summary from your notes.
+## model
+title: A lecture on coffee production
+text:
+Lecturer: Coffee production has increased dramatically in Vietnam since the 1990s, largely because of government support for farmers. Today, Vietnam is the second-largest producer in the world, after Brazil. However, rapid expansion has led to deforestation in some regions. For example, in the Central Highlands, large areas of forest were cleared for coffee farms. As a result, some farmers are now experimenting with shade-grown coffee, which is better for biodiversity.
+Notes: VN coffee ↑↑ since 1990s b/c govt support / VN = 2nd largest (after Brazil) / expansion → deforestation e.g. Central Highlands / → shade-grown coffee = better for biodiversity
+notes:
+- Symbols: ↑↑ (sharp rise), b/c, =, →, e.g.
+## practice
+Q: In notes, which is the best way to write 'increased dramatically'?
+O: increased in a dramatic way | *↑↑ | +
+T: Note-taking · symbols
+H: Double arrow = sharp increase
+EV: [K]Coffee production [A]has increased dramatically [K]in Vietnam
+K: K=topic ;; A=sharp increase
+C: Which is fastest and clear?
+TS: Symbols
+W: ↑↑ quickly shows a sharp increase.
+M: '+' is unclear; full words are too slow.
+F: **↑↑**
+TR: + || unclear meaning
+WR: too slow | | unclear
+Q: Why did coffee production rise, according to the lecture?
+O: lower prices | *government support | Brazilian investment
+T: Note-taking · reason
+H: 'because of' -> b/c
+EV: [K]Coffee production has increased dramatically … [X]largely because of [A]government support for farmers.
+K: K=result ;; X=cause signal ;; A=reason
+C: What follows 'because of'?
+TS: Cause notes
+W: Government support caused the increase.
+M: Brazil is mentioned as a comparison, not a cause.
+F: **Government support**.
+TR: Brazilian investment || Brazil is only compared
+WR: not mentioned | | Brazil is a comparison
+Q: Vietnam is the ___ largest producer.
+O: first | *second | third
+T: Note-taking · numbers
+H: 'second-largest … after Brazil'
+EV: [K]Today, Vietnam is [A]the second-largest producer [K]in the world, after Brazil.
+K: K=Vietnam ;; A=rank
+C: Which rank?
+TS: Ordinal numbers
+W: Vietnam is second, after Brazil.
+M: Brazil is first.
+F: **Second** largest.
+TR: first || Brazil is first
+WR: Brazil is first | | not said
+Q: Which note correctly shows 'rapid expansion has led to deforestation'?
+O: deforestation → expansion | *expansion → deforestation | expansion = deforestation
+T: Note-taking · cause arrows
+H: Arrow points from cause to effect
+EV: [A]rapid expansion [X]has led to [K]deforestation
+K: A=cause ;; X=led to ;; K=effect
+C: Which came first?
+TS: Cause–effect direction
+W: Expansion caused deforestation: expansion → deforestation.
+M: Reversing the arrow changes the meaning.
+F: **expansion → deforestation**
+TR: deforestation → expansion || arrow reversed
+WR: reversed | | = means 'same', not 'causes'
+Q: Why is shade-grown coffee mentioned?
+O: It is cheaper. | *It is better for biodiversity. | It grows faster.
+T: Note-taking · final answer
+H: 'which is better for …'
+EV: [K]some farmers are now experimenting with shade-grown coffee, [A]which is better for biodiversity.
+K: K=shade-grown ;; A=benefit
+C: What benefit is given?
+TS: Detail
+W: It is better for biodiversity.
+M: Cost and speed are not mentioned.
+F: Better for **biodiversity**.
+TR: cheaper || not said
+WR: not said | | not said
+=== L23
+## learn
+#### 🎯 The big idea
+At Band 7+, questions rarely use the speaker's words. They **paraphrase the whole idea**: different words, **different grammar**, sometimes the **opposite form** (*not common* = *rare*). You must listen for **meaning**, not matching words.
+
+#### 🇮🇩 Penjelasan singkat
+Soal level tinggi mengubah seluruh kalimat: kata kerja menjadi kata benda, aktif menjadi pasif, kalimat positif menjadi negatif. Contoh: 'Sales fell' → 'There was a decline in sales'. Dengarkan maknanya, bukan kata yang sama.
+
+#### 🧩 Why it matters in the test
+- Multiple-choice options often repeat the speaker's words but with the wrong meaning.
+- The correct option uses **none** of the recording's words.
+
+#### 🪜 Step by step
+1. **Turn each option into a simple idea** in your own words.
+2. **Expect grammar changes**: verb ↔ noun, active ↔ passive.
+3. **Watch for negatives**: *not easy* = *difficult*; *hardly any* = *very few*.
+4. **Avoid word matches**: if an option repeats exact words, check meaning twice.
+5. **Choose the meaning match**.
+
+#### 📋 Useful language and patterns
+| Recording | Question paraphrase |
+| --- | --- |
+| *Prices went up sharply.* | *There was a steep rise in cost.* |
+| *Not many people came.* | *Attendance was low.* |
+| *They decided to postpone it.* | *It was delayed.* |
+| *It's far from ideal.* | *It is unsatisfactory.* |
+| *Hardly anyone noticed.* | *It went almost unnoticed.* |
+
+#### ⚡ Life hacks
+- **Hack:** Same words in an option = possible trap.
+- **Hack:** 'far from', 'hardly', 'by no means' mean NOT.
+- **Hack:** Noun forms: *decide → decision, grow → growth*.
+- **Hack:** Practise saying one sentence three different ways.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Choosing the option with matching words | Check meaning |
+| Missing a negative like 'hardly' | Learn negative expressions |
+| Missing passive paraphrases | Expect grammar changes |
+| Ignoring 'far from' | far from = not |
+
+#### ✅ Quick checklist
+- I paraphrased each option first.
+- I noticed negatives.
+- I didn't trust word matches.
+
+#### 🚀 Going further
+Take five sentences from a lecture transcript and rewrite each with a noun form and a passive form.
+## model
+title: A researcher discusses a public library project
+text:
+Researcher: When the new library opened, hardly anyone used the digital section, which surprised us. The equipment was far from ideal; several computers kept crashing. The council eventually decided to postpone the second phase of the project until the problems were solved. Interestingly, though, visitor numbers for the children's area grew steadily throughout the year.
+notes:
+- hardly anyone = very few; far from ideal = poor; decided to postpone = delayed; grew steadily = steady growth.
+## practice
+Q: What does the researcher say about the digital section?
+O: It was very popular. | *Very few people used it. | It was closed.
+T: Complex paraphrase · negative
+H: hardly anyone = almost nobody
+EV: [A]hardly anyone used [K]the digital section
+K: A=negative expression ;; K=place
+C: Is 'hardly anyone' positive or negative?
+TS: Negative paraphrase
+W: Hardly anyone means very few people.
+M: Closed is not said.
+F: **Very few people used it**.
+TR: It was very popular || 'hardly' means almost none
+WR: the opposite | | not said
+Q: How does the researcher describe the equipment?
+O: *unsatisfactory | ideal | brand new
+T: Complex paraphrase · far from
+H: far from ideal = not good
+EV: [K]The equipment was [A]far from ideal; [K]several computers kept crashing.
+K: K=equipment ;; A=far from ideal = poor
+C: Does 'far from ideal' mean ideal?
+TS: Negative expression
+W: Far from ideal means unsatisfactory.
+M: 'Ideal' repeats the word but reverses the meaning.
+F: **Unsatisfactory**.
+TR: ideal, because the word matches || far from = not
+WR: | word match trap | not said
+Q: What happened to the second phase?
+O: It was cancelled. | *It was delayed. | It was finished early.
+T: Complex paraphrase · verb change
+H: postpone = delay
+EV: [K]The council eventually [A]decided to postpone [K]the second phase
+K: K=council ;; A=postpone = delay
+C: Does postpone mean cancel?
+TS: Synonym and passive
+W: Postpone means delay.
+M: Cancel means stop completely.
+F: It was **delayed**.
+TR: cancelled || postpone ≠ cancel
+WR: postpone is not cancel | | the opposite
+Q: What does the researcher say about the children's area?
+O: *Visitor numbers increased steadily. | It was the most popular section. | Numbers fell at the end of the year.
+T: Complex paraphrase · verb to noun
+H: grew steadily = steady increase
+EV: [X]Interestingly, though, [K]visitor numbers for the children's area [A]grew steadily throughout the year.
+K: X=contrast ;; K=children's area ;; A=steady growth
+C: What happened to the numbers?
+TS: Paraphrase of trend
+W: Numbers grew steadily, which means increased steadily.
+M: 'Most popular' is not stated.
+F: Visitor numbers **increased steadily**.
+TR: most popular || not stated
+WR: | not stated | the opposite
+Q: Which word in the recording means the same as 'surprised us' in this question: 'The low use of the digital section was ___'?
+O: expected | *unexpected | well known
+T: Complex paraphrase · adjective
+H: surprised us = unexpected
+EV: [K]hardly anyone used the digital section, [A]which surprised us.
+K: K=low use ;; A=surprised = unexpected
+C: If something surprises you, did you expect it?
+TS: Word form paraphrase
+W: Something that surprises you is unexpected.
+M: Expected is the opposite.
+F: **Unexpected**.
+TR: expected || the opposite
+WR: the opposite | | not said
+=== L24
+## learn
+#### 🎯 The big idea
+Academic talks use **numbers with approximation and trends**: *roughly a third, just under 40%, a twofold increase, peaked at*. You need to catch **the exact number and the qualifier** that changes it.
+
+#### 🇮🇩 Penjelasan singkat
+Dalam kuliah, angka sering disertai kata perkiraan (roughly, approximately, just under, well over) atau perubahan (doubled, halved, fell by). Dengarkan angka dan kata di sekitarnya, karena 'just under 40%' berbeda dengan '40%'.
+
+#### 🧩 Why it matters in the test
+- Multiple-choice options often differ only by the qualifier.
+- Fractions and percentages are paraphrased: *a quarter = 25%*.
+
+#### 🪜 Step by step
+1. **Read numbers in the options** and say them in your head.
+2. **Listen for the qualifier**: *just, roughly, nearly, over, under*.
+3. **Convert fractions**: half = 50%, a third ≈ 33%, a quarter = 25%.
+4. **Track the change**: doubled = ×2, halved = ÷2, *by* vs *to*.
+5. **Check units**: per cent vs percentage points; thousands vs millions.
+
+#### 📋 Useful language and patterns
+| Phrase | Meaning |
+| --- | --- |
+| *just under / just over 40%* | 38–39% / 41–42% |
+| *roughly / approximately* | about |
+| *nearly half* | a bit less than 50% |
+| *a twofold increase* | doubled |
+| *fell by 10%* vs *fell to 10%* | amount vs final level |
+| *the vast majority* | about 80%+ |
+
+#### ⚡ Life hacks
+- **Hack:** 'by' = how much it changed; 'to' = where it ended.
+- **Hack:** 'Twofold' = double; 'threefold' = triple.
+- **Hack:** 'the vast majority' ≈ most; 'a minority' < 50%.
+- **Hack:** Write numbers as digits immediately while listening.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Ignoring 'just under' | Qualifiers change the answer |
+| Confusing 'by' and 'to' | Amount vs end point |
+| Thirteen/thirty confusion | Listen to stress: thirTEEN vs THIRty |
+| Wrong unit (million/billion) | Check the unit |
+
+#### ✅ Quick checklist
+- I noted qualifiers with each number.
+- I converted fractions.
+- I checked by vs to.
+
+#### 🚀 Going further
+Find a news report with statistics and rewrite every number using a different expression (*45% → just under half*).
+## model
+title: A talk on smartphone use among teenagers
+text:
+Speaker: Our survey covered just over two thousand teenagers. Roughly a third said they spent more than five hours a day on their phones. Between 2015 and 2023, average daily screen time rose by ninety minutes, to just under four hours. Interestingly, the vast majority, around eighty-five per cent, said they would like to use their phones less. However, only a small minority had actually tried an app to limit their use.
+notes:
+- just over 2,000; roughly a third ≈ 33%; rose by 90 minutes to just under 4 hours; vast majority ≈ 85%; small minority.
+## practice
+Q: How many teenagers took part in the survey?
+O: just under 2,000 | *just over 2,000 | exactly 2,000
+T: Numbers · qualifier
+H: just over = a little more than
+EV: [K]Our survey covered [A]just over two thousand [K]teenagers.
+K: K=survey ;; A=qualifier + number
+C: Over or under?
+TS: Approximation
+W: The speaker says just over two thousand.
+M: Under and exactly ignore the qualifier.
+F: **Just over 2,000**.
+TR: exactly 2,000 || qualifier matters
+WR: wrong qualifier | | ignores 'just over'
+Q: What proportion spent more than five hours a day on phones?
+O: about 25% | *about 33% | about 50%
+T: Numbers · fractions
+H: a third ≈ 33%
+EV: [A]Roughly a third [K]said they spent more than five hours a day
+K: A=fraction ;; K=group
+C: What is a third as a percentage?
+TS: Fraction conversion
+W: A third is about 33%.
+M: A quarter = 25%, a half = 50%.
+F: About **33%**.
+TR: 25% || that's a quarter
+WR: a quarter | | a half
+Q: By how much did daily screen time rise?
+O: to four hours | *by ninety minutes | by four hours
+T: Numbers · by vs to
+H: by = amount of change
+EV: [K]average daily screen time [A]rose by ninety minutes, [D]to just under four hours.
+K: K=topic ;; A=by = amount ;; D=to = final level
+C: Which number is the change, which is the final level?
+TS: by / to
+W: It rose by ninety minutes.
+M: Four hours is the end level, and it was 'just under'.
+F: Rose **by ninety minutes**.
+TR: by four hours || that's the end level
+WR: that's the end level | | mixes 'by' and the final level
+Q: What did 'the vast majority' want?
+O: *to use their phones less | to buy new phones | to try an app
+T: Numbers · majority
+H: vast majority ≈ 85% here
+EV: [A]the vast majority, around eighty-five per cent, [K]said they would like to use their phones less.
+K: A=majority ;; K=wish
+C: What did most teenagers say?
+TS: Majority phrases
+W: Most wanted to use their phones less.
+M: Only a small minority tried an app.
+F: To **use their phones less**.
+TR: try an app || only a small minority did
+WR: | not mentioned | a minority did this
+Q: How many had tried an app to limit use?
+O: most of them | about half | *only a few
+T: Numbers · minority
+H: small minority = few
+EV: [X]However, [A]only a small minority [K]had actually tried an app
+K: X=contrast ;; A=few ;; K=action
+C: What does 'small minority' mean?
+TS: Quantity paraphrase
+W: A small minority means only a few.
+M: The majority wanted to use phones less, but few acted.
+F: **Only a few**.
+TR: most of them || confuses the two groups
+WR: confuses with the majority | not said |

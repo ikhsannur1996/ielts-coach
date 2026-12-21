@@ -1,0 +1,284 @@
+=== T110
+## rules
+#### Rule 1: Inverted conditionals drop if and invert the auxiliary
+- *Were I in charge, I would …* = If I were in charge
+- *Had we known, we would have acted.* = If we had known
+- *Should you need help, call me.* = If you need help (formal, less likely)
+
+#### Rule 2: Negatives: put not after the subject
+- *Had it not been for the rain, …* / *Were it not for …* (never *Hadn't it been*)
+
+#### Rule 3: Were it not for / Had it not been for = without
+- *Were it not for tourism, the island would be poor.* / *Had it not been for her help, I would have failed.*
+
+#### Rule 4: But for + noun = without
+- *But for the bridge, the town would be isolated.*
+
+#### Rule 5: Implied conditionals
+- otherwise, or (else), with, without, supposing, assuming, given, in the event of
+- *Without government support, many farms would close.* / *Leave now; otherwise, you'll miss it.*
+
+#### Rule 6: Mixed conditionals
+- Past condition, present result: *If I had studied medicine, I would be a doctor now.*
+- Present condition, past result: *If she were more careful, she wouldn't have made that mistake.*
+## tables
+| Normal | Inverted / implied |
+| --- | --- |
+| If I were you, … | Were I you, … |
+| If they had known, … | Had they known, … |
+| If you should need … | Should you need … |
+| If it were not for … | Were it not for … / But for … |
+| If it had not been for … | Had it not been for … |
+| If we do not act, … | Without action, … / Otherwise, … |
+## examples
+- **Were it not for** foreign investment, the economy would shrink. (economy)
+- **Had governments acted** earlier, the damage would have been smaller. (environment)
+- **Should** demand **increase**, prices will rise further. (charts)
+- **But for** vaccines, millions more would die each year. (health)
+- **Without** clean water, the village could not survive. (environment)
+- Cities must invest in transport; **otherwise**, congestion will worsen. (cities)
+- **Had it not been for** her teacher, she would never have studied abroad. (education)
+- If I **had taken** that job, I **would be living** in Singapore now. (mixed)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| Hadn't it been for … | Had it **not** been for … | not after the subject. |
+| Were I knew … | **Had I known** … | Past condition: had. |
+| Should you will need … | Should you **need** … | Base verb. |
+| But for the rain, we would go. (past) | But for the rain, we **would have gone**. | Match the time. |
+| If I had studied, I would pass now. | … I **would be passing / would have passed** … | Check mixed time. |
+| Were it not the bridge, … | Were it not **for** the bridge, … | for is needed. |
+## ielts
+#### Writing Task 2
+- Inverted conditionals add a high-band structure: *Were governments to tax fuel more heavily, people would drive less.* / *Had cities planned better, traffic would not be so bad.*
+
+#### Speaking Part 3
+- *Without technology, most jobs today wouldn't exist.*
+
+#### Tip
+- *Should you have any questions, please contact me.* is a perfect formal sentence for General Training letters.
+## questions
+sc | ___ I known about the test, I would have studied. | If | Were | *Had | Should | Past condition: Had I known.
+sc | ___ it not for the internet, remote work would be impossible. | Had | *Were | Should | If | Present: Were it not for.
+sc | ___ you need any help, please contact reception. | If you would | *Should | Had | Were | Formal: Should you need.
+sc | ___ the doctors, he would have died. | Without of | *But for | Unless | Had it not | But for + noun.
+sc | Had it ___ for the storm, the flight would have left on time. | not was | *not been | been not | not be | Had it not been for.
+sc | Book now; ___, there may be no seats. | unless | *otherwise | without | but for | otherwise = if not.
+sc | If she had accepted the offer, she ___ in London now. | would have lived | *would be living | will live | had lived | Mixed: past condition, present result.
+we | {A:Hadn't} {B:it} been for {C:the rain}, {D:we'd have won}. | A | Had it not been for.
+we | {A:Were} {B:I} {C:knew} the answer, {D:I'd tell you}. | C | Were I to know / If I knew.
+we | {A:Should} {B:you will need} {C:more} {D:information}, call us. | B | Should you need.
+we | {A:Were it not} {B:the} {C:support of donors}, {D:the charity would close}. | B | Were it not for the support.
+we | {A:Had} {B:they} {C:leave} earlier, {D:they would have caught the train}. | C | Had they left.
+we | {A:But for} {B:his help}, {C:I would} {D:fail} the exam last year. | D | would have failed.
+we | {A:If} {B:I} {C:had studied} medicine, {D:I would have been} a doctor now. | D | Mixed: past condition, present result: I would be a doctor now.
+=== T111
+## rules
+#### Rule 1: Ellipsis: leave out words that are clear from context
+- *Some students passed and some (students) didn't (pass).* / *I wanted to go, but I couldn't (go).*
+
+#### Rule 2: Keep the auxiliary or to
+- *Have you finished? – Yes, I have.* / *I didn't want to, but I had to.*
+
+#### Rule 3: Substitution with so and not
+- *Will prices fall? – I think so. / I hope not. / I'm afraid not.* (verbs: think, hope, suppose, expect, believe, be afraid)
+
+#### Rule 4: do so / do the same
+- *The government promised to cut taxes, but it has not yet done so.*
+
+#### Rule 5: one / ones for countable nouns
+- *The old bridge was replaced by a new one.* / *These policies are better than the previous ones.*
+- Not for uncountable nouns: *I prefer white rice to brown (rice)*, not *brown one*.
+
+#### Rule 6: that of / those of in comparisons
+- *The population of Jakarta is larger than that of Surabaya.* / *Prices in Bali are higher than those in Lombok.*
+## tables
+| Device | Replaces | Example |
+| --- | --- | --- |
+| auxiliary | verb phrase | *Few people recycle, but they should.* |
+| so / not | clause | *I believe so. / I hope not.* |
+| do so | action | *Many planned to vote, but few did so.* |
+| one / ones | countable noun | *a cheaper one* |
+| that of / those of | noun in a comparison | *the GDP of Japan exceeds that of Korea* |
+## examples
+- The rate of unemployment in Spain was higher than **that of** Germany. (charts)
+- Exports from China rose, as did **those from** India. (charts)
+- Some cities have banned cars, and others plan to **do so**. (cities)
+- Will robots replace teachers? **I doubt it.** / **I hope not.** (Part 3)
+- The old system was slow; the new **one** is much faster. (technology)
+- Many people want to quit smoking but **can't**. (health)
+- Women earned less than men in 2000 but **didn't** by 2020. (charts)
+- *Do you think it will rain?* – **I think so.** (speaking)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| The population of Tokyo is larger than Osaka. | … larger than **that of** Osaka. | Compare population with population. |
+| Prices in Bali are higher than Lombok. | … than **those in** Lombok. | Plural: those. |
+| I think it. / I hope it. | I think **so**. / I hope **so**. | Use so. |
+| I don't hope so. | I hope **not**. | Negative of hope: hope not. |
+| a brown one rice | brown rice | one is not used for uncountables. |
+| They promised to do it, but didn't do so it. | … but didn't **do so**. | do so replaces the action. |
+## ielts
+#### Writing Task 1
+- *that of* and *those of* are essential for accurate comparison: *The figure for Japan was double that of Korea.*
+
+#### Writing Task 2
+- Ellipsis and substitution avoid repetition and improve cohesion: *Some argue that … ; others do not.*
+
+#### Speaking
+- *I think so*, *I'm afraid not*, *I suppose so* are natural short answers before you extend.
+## questions
+sc | The GDP of France is higher than ___ Spain. | Spain's GDP of | *that of | those of | it of | Singular noun compared: that of.
+sc | Rents in London are higher than ___ in Manchester. | that | *those | these | them | Plural: those.
+sc | Will the price go down? – I hope ___. | it | *so | yes | that | Substitution: so.
+sc | Will it rain? – I hope ___. | not so | *not | no | don't | Negative: hope not.
+sc | My old phone broke, so I bought a new ___. | it | *one | ones | thing it | Countable noun: one.
+sc | Many people promised to donate, but few actually ___. | did it so | *did so | do so it | did | do so replaces the action. (did alone is also possible, but did so is best here.)
+sc | Some students passed the test and some ___. | didn't pass it the test | *didn't | weren't | not | Ellipsis: didn't.
+we | {A:The} {B:population} of Paris is smaller {C:than} {D:London}. | D | than that of London.
+we | {A:Prices} in Japan are {B:higher} {C:than} {D:that in Vietnam}. | D | those in Vietnam.
+we | Will he come? – {A:I} {B:don't} {C:think} {D:it}. | D | I don't think so.
+we | {A:I} {B:prefer} green tea {C:to} {D:the black one tea}. | D | black tea.
+we | {A:He} {B:promised} to call, {C:but} he {D:didn't do so it}. | D | didn't do so.
+we | Will they win? – {A:I} {B:don't} {C:hope} {D:so}. | B | I hope not.
+we | {A:Some} {B:people} recycle, {C:but} {D:most don't recycle it}. | D | most don't.
+=== T112
+## rules
+#### Rule 1: Nominalisation turns verbs and adjectives into nouns
+- *The government decided … → The government's decision …* / *Prices rose sharply → a sharp rise in prices*
+
+#### Rule 2: Pre-modifiers pack information before the noun
+- *a rapid rise*, *a government-funded scheme*, *long-term health risks*, *low-income families*
+
+#### Rule 3: Post-modifiers follow the noun
+- prepositional phrases: *the effect of social media on teenagers*
+- participle phrases: *the measures introduced in 2015*
+- relative clauses: *the people who live in rural areas*
+
+#### Rule 4: Common nominalisation patterns
+- increase → an increase in; reduce → a reduction in; fail → failure to; able → ability to; important → the importance of; develop → the development of
+
+#### Rule 5: Do not over-pack
+- Too many nouns in a row is hard to read: *government school building programme funding cuts* → *cuts to funding for the government's programme to build schools*
+
+#### Rule 6: Keep verbs strong
+- Nominalisation needs a good verb: *led to*, *resulted in*, *contributed to*, *was caused by*
+## tables
+| Verb or adjective sentence | Nominalised (academic) |
+| --- | --- |
+| *Prices rose sharply.* | *There was a sharp rise in prices.* |
+| *Cities grew, so pollution increased.* | *Urban growth led to an increase in pollution.* |
+| *People can't afford homes.* | *the unaffordability of housing* |
+| *The government failed to act.* | *the government's failure to act* |
+| *If people use more energy …* | *Higher energy consumption …* |
+## examples
+- **The rapid expansion of cities** has led to **a shortage of affordable housing**. (cities)
+- **A reduction in meat consumption** would benefit the environment. (environment)
+- **The government's failure to invest** in rail caused congestion. (cities)
+- **The increasing use of smartphones among children** worries parents. (technology)
+- **Rising sea levels** pose **a serious threat to coastal communities**. (environment)
+- **The introduction of a sugar tax** resulted in **a fall in obesity rates**. (health)
+- **Access to high-quality education** is a basic right. (education)
+- **The decline in manufacturing jobs** has affected many towns. (work)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| an increase of prices | an increase **in** prices | increase/rise/fall in. |
+| the reduce of pollution | the **reduction** of / in pollution | Noun form. |
+| the importance to educate | the importance **of educating** | importance of + -ing. |
+| the develop of technology | the **development** of technology | Noun form. |
+| a rapid increasing | a rapid **increase** | Noun, not -ing. |
+| government school building programme funding cuts | cuts to funding for the government's school building programme | Over-packed. |
+## ielts
+#### Writing Task 2 (Lexical resource + grammar)
+- Nominalisation is a key feature of band 7–9 academic style. Aim for a mix: some nominalised sentences, some clear verb sentences.
+- Model: *The widespread use of private cars has led to a significant deterioration in urban air quality.*
+
+#### Writing Task 1
+- *There was a sharp rise in …*, *a gradual decline in …*, *a peak of …*
+## questions
+sc | There was a dramatic ___ prices in 2022. | increase of | *increase in | increasing in | increase to | rise/increase in.
+sc | The ___ of renewable energy is vital. | develop | *development | developing of | developed | Noun form.
+sc | Many experts stress ___ early education. | the importance to | *the importance of | importance in | the important of | the importance of.
+sc | ___ in car use would cut emissions. | A reduce | *A reduction | Reducing of | A reductive | Noun form: reduction.
+sc | The government's ___ to act angered voters. | fail | *failure | failing of | failed | failure to.
+sc | ___ led to a shortage of water. | Cities grew fast | *The rapid growth of cities | The city rapid grow | Growing rapid cities of | Nominalised subject.
+sc | Online learning gives students greater ___ to study at their own pace. | able | *ability | abled | ably | ability to.
+we | {A:There} was {B:a sharp increase} {C:of} {D:sales}. | C | in.
+we | {A:The} {B:develop} of {C:tourism} {D:created jobs}. | B | development.
+we | {A:The} {B:importance} {C:to protect} {D:forests} is clear. | C | of protecting.
+we | {A:A} {B:rapid} {C:increasing} {D:in prices} worried buyers. | C | increase.
+we | {A:The} government's {B:fail} {C:to invest} {D:caused problems}. | B | failure.
+we | {A:The} {B:reduce} of {C:plastic use} {D:is necessary}. | B | reduction.
+we | {A:Urban} {B:growth} {C:has lead} {D:to congestion}. | C | has led.
+=== T113
+## rules
+#### Rule 1: A participle clause can replace a full clause
+- *Feeling tired, she went home.* (= Because she felt tired)
+- *Built in 1920, the bridge needs repair.* (= which was built)
+
+#### Rule 2: Perfect participle for earlier actions
+- *Having finished the report, he sent it.* / *Having been warned, they left.*
+
+#### Rule 3: The subject of the participle must be the subject of the main clause
+- Wrong (dangling): *Walking home, the rain started.* Right: *Walking home, I got caught in the rain.*
+
+#### Rule 4: Absolute clauses have their own subject
+- *The work (being) finished, we went home.* / *Weather permitting, the event will be outdoors.* / *All things considered, the plan is sound.*
+
+#### Rule 5: With + noun + participle
+- *With prices rising, many families are struggling.* / *With the factory closed, the town lost jobs.*
+
+#### Rule 6: Fixed expressions
+- *generally speaking, judging by, considering, given, taking everything into account, broadly speaking*
+## tables
+| Type | Example | Meaning |
+| --- | --- | --- |
+| -ing (active) | *Living in a city, I see traffic daily.* | Because I live |
+| -ed (passive) | *Located in Bali, the hotel is popular.* | Because it is located |
+| Having + V3 | *Having studied the data, they concluded …* | After they had studied |
+| Absolute | *The rain having stopped, we left.* | When the rain had stopped |
+| With + noun + -ing | *With costs rising, …* | Because costs are rising |
+| Fixed | *All things considered, …* | Overall |
+## examples
+- **Having analysed** the data, the researchers reached a clear conclusion. (research)
+- **Located** near the coast, the town depends on tourism. (maps)
+- **With unemployment rising**, many graduates move abroad. (work)
+- **All things considered**, the benefits outweigh the costs. (opinion)
+- **Weather permitting**, the festival will be held outdoors. (speaking)
+- **Faced with** rising costs, many schools have cut staff. (education)
+- **Generally speaking**, older people use less technology. (technology)
+- **The decision having been made**, the work began. (work)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| Walking to school, the bus passed me. | Walking to school, **I** saw the bus pass. | Dangling participle. |
+| Built in 1900, we visited the castle. | We visited the castle, **which was built** in 1900. | Subject mismatch. |
+| Having finish the test, … | Having **finished** … | Past participle. |
+| Located in Bali, tourists love the hotel. | Located in Bali, **the hotel** is loved by tourists. | Subject must be the hotel. |
+| With prices rise, … | With prices **rising**, … | with + noun + -ing. |
+| Considered everything, … | **All things considered**, … | Fixed phrase. |
+## ielts
+#### Writing Task 1
+- *Located in the north, the factory was replaced by flats.* / *Having peaked in 2010, sales fell steadily.*
+
+#### Writing Task 2
+- *Given the scale of the problem, …*, *All things considered, …*, *With populations ageing, …* are concise, high-band openings.
+
+#### Tip
+- Always check: who is doing the action in the participle? That must be the subject after the comma.
+## questions
+sc | ___ the data, the team published a report. | Having analyse | *Having analysed | Analysed | To analysing | Earlier action: having + V3.
+sc | ___ in 1890, the library is a historic building. | Building | *Built | Having building | It built | Passive meaning: built.
+sc | ___ prices rising, many families are struggling. | Because | *With | By | As | with + noun + -ing.
+sc | ___, the benefits outweigh the costs. | Considered everything | *All things considered | Considering all things are | All considering | Fixed phrase.
+sc | Walking along the beach, ___. | the sunset was beautiful | *we watched the sunset | the sun set | it was beautiful sunset | The subject must be the walkers.
+sc | ___ permitting, we will go hiking. | Weathers | *Weather | The weather is | Weather is | Absolute clause.
+sc | ___ by the government, the scheme helped farmers. | Funding | *Funded | Having funding | Fund | Passive participle.
+we | {A:Driving} to work, {B:the} {C:traffic} {D:was terrible}. | B | The subject must be the driver: I found the traffic terrible.
+we | {A:Having} {B:finish} {C:the essay}, {D:she relaxed}. | B | finished.
+we | {A:With} {B:costs} {C:rise}, {D:shops are closing}. | C | rising.
+we | {A:Located} near the station, {B:commuters} {C:love} {D:the café}. | B | The subject must be the café.
+we | {A:Considered} {B:everything}, {C:the plan} {D:is good}. | A | All things considered.
+we | {A:Built} in 1920, {B:the} {C:bridge} {D:need} repair. | D | needs.
+we | {A:Having} {B:been} {C:warn}, {D:they left early}. | C | warned.

@@ -1,0 +1,498 @@
+=== L17
+## learn
+#### 🎯 The big idea
+Part 3 is a **discussion between two or three speakers**, usually students and a tutor. Answers depend on **who says what** and whether the others **agree, disagree or change their minds**. The first idea you hear is often rejected.
+
+#### 🇮🇩 Penjelasan singkat
+Di Part 3, beberapa orang berdiskusi. Perhatikan siapa yang berbicara dan apakah yang lain setuju. Sering satu orang mengusulkan sesuatu, lalu orang lain menolak atau mengubahnya. Jawaban yang benar adalah keputusan akhir, bukan ide pertama.
+
+#### 🧩 Why it matters in the test
+- Part 3 is where most Band 6 candidates lose marks in Listening.
+- Distractors come from **suggestions that are later rejected**.
+
+#### 🪜 Step by step
+1. **Read the names** in the questions and note each speaker's role (tutor, student).
+2. **Predict**: questions often ask what the tutor *recommends* or what the students *decide*.
+3. **Listen for reactions**: *Yes, good idea* vs *Hmm, I'm not sure*.
+4. **Wait for the final decision** before you write.
+5. **Match the voice**: the tutor usually sounds older and leads the discussion.
+
+#### 📋 Useful language and patterns
+| Function | What you hear |
+| --- | --- |
+| Agree | *Absolutely. / That's exactly what I thought. / Good point.* |
+| Partly agree | *I see what you mean, but … / Up to a point.* |
+| Disagree | *I'm not so sure. / I don't think that'll work.* |
+| Change mind | *Actually, on second thoughts … / You've convinced me.* |
+| Decide | *So we'll go with … / Let's settle on …* |
+
+#### ⚡ Life hacks
+- **Hack:** First suggestion + 'but' or 'however' -> probably NOT the answer.
+- **Hack:** 'On second thoughts' signals a change: write the new idea.
+- **Hack:** Tutor's advice often starts *I'd suggest … / You might want to …*.
+- **Hack:** Write the initial of the speaker next to each note (M = Maya, T = Tom).
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Writing the first idea | Wait for agreement |
+| Confusing speakers | Note voices and names early |
+| Missing a quick 'Yes, fine' | Listen for short agreements |
+| Ignoring the tutor | The tutor's advice is often tested |
+
+#### ✅ Quick checklist
+- I know who each speaker is.
+- I waited for the final decision.
+- I noticed agreement and disagreement words.
+
+#### 🚀 Going further
+While listening to a podcast with two hosts, note each time one host disagrees with the other. This trains your ear for reactions.
+## model
+title: Students plan a survey with their tutor
+text:
+Tutor: So, Anna and Ben, how are you planning to collect data for your project on campus food?
+Anna: We thought about an online questionnaire, sent to all students.
+Tutor: That could work, but response rates for online surveys here are usually very low.
+Ben: What about interviews in the canteen? We'd get more detail.
+Anna: Hmm, I'm not sure. They'd take ages, and we'd only reach a few people.
+Tutor: Why not combine them? A short paper questionnaire handed out at lunchtime, plus five or six interviews.
+Ben: That makes sense. And the paper version is quick to fill in.
+Anna: OK, you've convinced me. Let's go with that.
+notes:
+- Rejected: online questionnaire (low response), interviews only (too slow). Final: paper questionnaire + a few interviews.
+## practice
+Q: What method do the students finally choose?
+O: an online questionnaire | interviews only | *a paper questionnaire and some interviews
+T: Part 3 · final decision
+H: Wait for 'Let's go with that'
+EV: [D]an online questionnaire [X]That could work, but … [A]A short paper questionnaire handed out at lunchtime, plus five or six interviews. [K]Let's go with that.
+K: D=rejected idea ;; X=rejection signal ;; A=tutor's combined idea ;; K=final agreement
+C: What is agreed at the end?
+TS: Final decision
+W: Anna says 'Let's go with that' after the tutor's combined idea.
+M: The online questionnaire was the first idea and was rejected.
+F: A **paper questionnaire plus some interviews**.
+TR: an online questionnaire || the first idea was rejected
+WR: rejected: low response rates | rejected: too slow |
+Q: Why does the tutor have doubts about the online questionnaire?
+O: It is too expensive. | *Few students reply to them. | It takes too long to write.
+T: Part 3 · reason
+H: 'response rates … very low' = few replies
+EV: [X]That could work, but [A]response rates for online surveys here are usually very low.
+K: X=but ;; A=low response
+C: What follows 'but'?
+TS: Paraphrase of reason
+W: Low response rates means few students reply.
+M: Cost and writing time are never mentioned.
+F: **Few students reply**.
+TR: It takes too long || that was about interviews
+WR: cost is not mentioned | | time is the problem with interviews
+Q: What is Anna's opinion of interviews only?
+O: *They would be too slow and reach few people. | They would give too little detail. | They would be easy to organise.
+T: Part 3 · speaker opinion
+H: Anna = 'Hmm, I'm not sure'
+EV: [K]Anna: Hmm, I'm not sure. [A]They'd take ages, and we'd only reach a few people.
+K: K=Anna's doubt ;; A=reasons
+C: Who doubts the interviews, and why?
+TS: Tracking speakers
+W: Anna says interviews would take ages and reach few people.
+M: Ben, not Anna, says interviews give more detail.
+F: **Too slow and reach few people**.
+TR: too little detail || Ben said they give MORE detail
+WR: | Ben says they give more detail | she says they would take ages
+Q: Who first suggests combining the methods?
+O: Anna | Ben | *the tutor
+T: Part 3 · who says what
+H: 'Why not combine them?' -> whose voice?
+EV: [A]Tutor: Why not combine them?
+K: A=tutor's suggestion
+C: Who says 'Why not …'?
+TS: Speaker identification
+W: The tutor suggests combining them.
+M: Ben and Anna agree afterwards.
+F: **The tutor**.
+TR: Ben || he agrees after
+WR: she agrees at the end | he agrees after the tutor |
+Q: Which phrase shows Anna changes her mind?
+O: Hmm, I'm not sure. | *OK, you've convinced me. | That could work, but …
+T: Part 3 · change of mind
+H: 'convinced me' = now agrees
+EV: [A]Anna: OK, you've convinced me. [K]Let's go with that.
+K: A=change of mind ;; K=decision
+C: Which phrase shows new agreement?
+TS: Attitude phrases
+W: 'You've convinced me' shows she now agrees.
+M: 'I'm not sure' was her earlier doubt.
+F: **OK, you've convinced me.**
+TR: Hmm, I'm not sure || that is doubt
+WR: doubt | | the tutor's rejection
+=== L18
+## learn
+#### 🎯 The big idea
+Some Part 3 questions ask **what both speakers agree on**, or **what one speaker thinks**. You must notice **full agreement**, **partial agreement** (*yes, but*) and **concession** (*I admit …, however …*). Both speakers must agree for an 'agree' answer.
+
+#### 🇮🇩 Penjelasan singkat
+Pertanyaan seperti 'What do the students agree about?' hanya benar jika keduanya setuju. 'Yes, but…' berarti setuju sebagian. 'I admit … however …' berarti mengakui sesuatu tetapi tetap pada pendapat lain. Dengarkan reaksi orang kedua.
+
+#### 🧩 Why it matters in the test
+- Questions with *both* / *agree* are designed with tempting half-agreements.
+- Matching opinions to speakers is common in Parts 3 and 4.
+
+#### 🪜 Step by step
+1. **Underline** *both, agree, disagree, opinion* in the question.
+2. **Hear speaker A's view**.
+3. **Listen to B's reaction**: full yes, partly, or no?
+4. Only choose an option when **both** support it.
+5. Watch for **concession**: the first part is admitted, the second is the real view.
+
+#### 📋 Useful language and patterns
+| Type | Phrases |
+| --- | --- |
+| Full agreement | *Exactly. / I couldn't agree more. / Same here.* |
+| Partial | *Yes, to some extent, but … / True, although …* |
+| Concession | *I admit …, but … / Granted, …, however …* |
+| Disagreement | *I see it differently. / That's not how I see it.* |
+| Doubt | *I'm not convinced. / I have my doubts.* |
+
+#### ⚡ Life hacks
+- **Hack:** 'True, although …' = the speaker leans towards the second idea.
+- **Hack:** 'Granted' admits a point; the real opinion comes next.
+- **Hack:** An 'agree' answer needs two yeses; one 'yes, but' is not enough.
+- **Hack:** Short agreements ('Definitely', 'Same here') are easy to miss.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| One speaker's opinion as 'both agree' | Check the second reaction |
+| Missing 'but' after 'yes' | Listen to the whole reply |
+| Treating concession as agreement | The point after *but* matters |
+| Ignoring sarcasm/tone | Listen to tone as well as words |
+
+#### ✅ Quick checklist
+- I heard both reactions.
+- I noticed every 'but' and 'although'.
+- I chose only fully shared views.
+
+#### 🚀 Going further
+Make a list of 10 partial-agreement phrases and listen for them in a discussion podcast. Mark each as full, partial or no agreement.
+## model
+title: Two students review a lecture series
+text:
+Leo: I thought the guest lectures were really useful overall.
+Sara: Definitely. The one on climate data was the best, in my view.
+Leo: Granted, it was clear, but I found the economics one more relevant to our assignment.
+Sara: True, although the economics speaker went far too fast.
+Leo: I couldn't agree more. I missed half the graphs.
+Sara: And the handouts were helpful.
+Leo: I'm not convinced. They were just copies of the slides.
+notes:
+- Both agree: lectures useful; economics speaker too fast. Disagree: best lecture, handouts.
+## practice
+Q: What do both students agree about?
+O: The climate lecture was the best. | *The economics speaker spoke too fast. | The handouts were helpful.
+T: Agreement · both speakers
+H: Two yeses = agreement
+EV: [K]Sara: the economics speaker went far too fast. [A]Leo: I couldn't agree more.
+K: K=Sara's view ;; A=Leo fully agrees
+C: Which point gets two yeses?
+TS: Full agreement
+W: Sara says he was too fast and Leo agrees completely.
+M: The climate lecture and handouts were not shared views.
+F: **The economics speaker spoke too fast**.
+TR: climate lecture best || only Sara thinks so
+WR: Leo prefers economics | | Leo is not convinced
+Q: What is Leo's view of the climate lecture?
+O: It was the most useful. | *It was clear but less relevant. | It was too fast.
+T: Agreement · concession
+H: 'Granted … but' = admit, then real view
+EV: [D]Granted, it was clear, [X]but [A]I found the economics one more relevant to our assignment.
+K: D=concession ;; X=but ;; A=real view
+C: What does Leo admit, and what does he really think?
+TS: Concession
+W: He admits it was clear, but prefers economics for relevance.
+M: 'Too fast' is about the economics lecture.
+F: **Clear but less relevant**.
+TR: the most useful || that's Sara's view
+WR: that's Sara's view | | that's the economics speaker
+Q: What does Leo think of the handouts?
+O: They were helpful. | *They only copied the slides. | They were missing graphs.
+T: Agreement · disagreement
+H: 'I'm not convinced' = disagree
+EV: [K]Sara: And the handouts were helpful. [X]Leo: I'm not convinced. [A]They were just copies of the slides.
+K: K=Sara's view ;; X=doubt ;; A=reason
+C: Does Leo agree with Sara here?
+TS: Disagreement
+W: He thinks they only copied the slides.
+M: Missing graphs refers to the lecture, not the handouts.
+F: They **only copied the slides**.
+TR: helpful || Sara's view
+WR: Sara's view | | he missed graphs in the lecture
+Q: How does Sara react to 'the economics one was more relevant'?
+O: She fully agrees. | *She partly accepts but criticises the speaker. | She says the climate lecture was more relevant.
+T: Agreement · partial
+H: 'True, although …' = partial
+EV: [A]Sara: True, [X]although [D]the economics speaker went far too fast.
+K: A=accepts ;; X=although ;; D=criticism
+C: Is 'True, although' full agreement?
+TS: Partial agreement
+W: She accepts the point but adds a criticism.
+M: Full agreement would have no 'although'.
+F: **Partly accepts, but criticises the speaker**.
+TR: fully agrees || 'although' adds a reservation
+WR: 'although' adds a reservation | | she does not mention relevance of climate
+Q: Overall, what do both students think of the lecture series?
+O: *It was useful. | It was disappointing. | It was too long.
+T: Agreement · overall view
+H: 'useful overall' + 'Definitely'
+EV: [A]Leo: I thought the guest lectures were really useful overall. [K]Sara: Definitely.
+K: A=view ;; K=full agreement
+C: Which short word shows agreement?
+TS: Short agreement
+W: Sara says 'Definitely', agreeing they were useful.
+M: Disappointing and long are never said.
+F: **It was useful**.
+TR: missing the short 'Definitely' || short words matter
+WR: | not mentioned | not mentioned
+=== L19
+## learn
+#### 🎯 The big idea
+Flow charts and process completion follow **a sequence** explained in the recording. The speaker uses **sequence markers** (*first, once, after that*) and **cause–effect language** (*this causes, as a result*). The gaps follow the order of the talk.
+
+#### 🇮🇩 Penjelasan singkat
+Diagram alur menunjukkan langkah-langkah proses. Pembicara memakai kata urutan (first, next, once this is done) dan kata sebab-akibat (so, which means, as a result). Baca seluruh diagram dulu agar tahu langkah mana yang hilang.
+
+#### 🧩 Why it matters in the test
+- Common in Parts 2 and 4 (how something is made, a scientific process).
+- Missing one step makes you lose your place for the next gaps.
+
+#### 🪜 Step by step
+1. **Read the whole flow chart** before listening; note the start and end.
+2. **Predict word types** for each gap.
+3. **Listen for sequence markers** to know which step you are on.
+4. **Use the arrows** as your map; if you miss a gap, jump to the next marker.
+5. **Check word limits** and spelling.
+
+#### 📋 Useful language and patterns
+| Function | What you hear |
+| --- | --- |
+| First step | *To begin with / The first stage is …* |
+| Next | *Once this is done / Following that / The next step involves …* |
+| Simultaneous | *Meanwhile / At the same time* |
+| Cause → effect | *This causes … / As a result … / which leads to …* |
+| Final | *Finally / The last stage / At the end of the process* |
+
+#### ⚡ Life hacks
+- **Hack:** 'Once …' tells you the previous step is finished -> move your finger to the next box.
+- **Hack:** Passive verbs are common: *the mixture is heated*.
+- **Hack:** If you miss a gap, listen for the next box's keyword and don't panic.
+- **Hack:** Cause–effect answers are often nouns (*pressure, temperature*).
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Not reading the chart first | Read all boxes in 30 seconds |
+| Losing place | Follow sequence markers |
+| Writing the cause for the effect | Check the arrow direction |
+| Too many words | Respect the limit |
+
+#### ✅ Quick checklist
+- I read the chart first.
+- I tracked sequence markers.
+- Every answer fits its box grammatically.
+
+#### 🚀 Going further
+Watch a short 'how it's made' video and draw a five-box flow chart of the process while listening.
+## model
+title: How recycled paper is made
+text:
+Lecturer: Let me take you through how recycled paper is produced. To begin with, used paper is collected and sorted by grade. Once it has been sorted, it's taken to a mill, where it's mixed with water to create a pulp. Following that, the pulp is screened to remove plastic and staples. The next step involves de-inking: air bubbles are pumped through the pulp, and the ink sticks to them and rises to the surface. As a result, the pulp becomes much cleaner. Finally, the clean pulp is pressed and dried on heated rollers to form new sheets.
+notes:
+- Flow: collected and sorted → mixed with water (pulp) → screened (plastic, staples) → de-inking (air bubbles) → pressed and dried (heated rollers).
+## practice
+Q: Collected paper is first sorted by ___.
+O: colour | *grade | size
+T: Flow chart · first step
+H: 'To begin with' = first box
+EV: [X]To begin with, [K]used paper is collected and [A]sorted by grade.
+K: X=first marker ;; K=collected ;; A=sorted by grade
+C: What is it sorted by?
+TS: Sequence marker
+W: Paper is sorted by grade.
+M: Colour and size are not mentioned.
+F: Sorted by **grade**.
+TR: colour, a common guess || the speaker says grade
+WR: not mentioned | | not mentioned
+Q: At the mill, paper is mixed with ___ to make pulp.
+O: *water | chemicals | ink
+T: Flow chart · step 2
+H: 'Once it has been sorted' = next box
+EV: [X]Once it has been sorted, [K]it's taken to a mill, where it's [A]mixed with water [K]to create a pulp.
+K: X=next marker ;; K=mill, pulp ;; A=water
+C: What is it mixed with?
+TS: Passive process
+W: It is mixed with water.
+M: Ink is removed later; chemicals are not mentioned.
+F: Mixed with **water**.
+TR: ink || ink is removed later
+WR: | not mentioned | removed later
+Q: Screening removes plastic and ___.
+O: ink | *staples | water
+T: Flow chart · step 3
+H: 'Following that' = next box
+EV: [X]Following that, [K]the pulp is screened to remove [A]plastic and staples.
+K: X=next ;; K=screened ;; A=plastic and staples
+C: What two things are removed?
+TS: Listing within a step
+W: Screening removes plastic and staples.
+M: Ink is removed in the de-inking step.
+F: Plastic and **staples**.
+TR: ink || that's the next step
+WR: next step | | water is added, not removed
+Q: In de-inking, the ink sticks to ___.
+O: heated rollers | *air bubbles | the screen
+T: Flow chart · cause and effect
+H: 'air bubbles are pumped … the ink sticks to them'
+EV: [K]The next step involves de-inking: [A]air bubbles are pumped through the pulp, [K]and the ink sticks to them
+K: K=de-inking ;; A=air bubbles
+C: What does 'them' refer to?
+TS: Reference in a process
+W: The ink sticks to the air bubbles.
+M: Heated rollers are in the final step.
+F: Ink sticks to **air bubbles**.
+TR: heated rollers || final step
+WR: final step | | screen is in the previous step
+Q: What is the result of de-inking?
+O: The pulp becomes thicker. | *The pulp becomes cleaner. | The paper becomes darker.
+T: Flow chart · result
+H: 'As a result' = effect
+EV: [X]As a result, [A]the pulp becomes much cleaner.
+K: X=result marker ;; A=cleaner
+C: What follows 'As a result'?
+TS: Cause–effect
+W: The pulp becomes much cleaner.
+M: Thicker and darker are not mentioned.
+F: The pulp becomes **cleaner**.
+TR: darker || ink is removed, so cleaner
+WR: not mentioned | | the opposite
+=== L20
+## learn
+#### 🎯 The big idea
+Parts 3 and 4 use **academic vocabulary**: words like *significant, approach, factor, evidence, assess*. They often come in **collocations** (*carry out research, a significant increase*). Knowing these words by sound lets you follow lectures and catch paraphrases.
+
+#### 🇮🇩 Penjelasan singkat
+Kuliah dan diskusi akademik memakai kata yang jarang dipakai sehari-hari. Pelajari kata akademik umum dan pasangan katanya (kolokasi). Latih juga pengucapan dan tekanan suku katanya, karena di audio kata itu sering terdengar berbeda dari tulisannya.
+
+#### 🧩 Why it matters in the test
+- Part 4 is a lecture with no break; unknown words make you lose the thread.
+- Questions paraphrase academic words (*evidence → proof*, *assess → evaluate*).
+
+#### 🪜 Step by step
+1. **Learn word families**: *analyse, analysis, analytical*.
+2. **Learn stress**: *anALysis* vs *ANalyse*.
+3. **Learn collocations**: *conduct a study, draw a conclusion, play a role*.
+4. **Practise recognising** them in short lecture clips.
+5. **Add new ones** to Words → My words.
+
+#### 📋 Useful language and patterns
+| Word | Collocation | Paraphrase in questions |
+| --- | --- | --- |
+| *research* | *carry out / conduct research* | *study, investigate* |
+| *significant* | *a significant increase* | *large, important* |
+| *factor* | *a key factor* | *reason, cause* |
+| *evidence* | *strong evidence* | *proof, data* |
+| *approach* | *a new approach to* | *method, way* |
+| *impact* | *have an impact on* | *effect, influence* |
+
+#### ⚡ Life hacks
+- **Hack:** Learn the stressed syllable; that is what you hear most clearly.
+- **Hack:** Signalling words like *crucially, notably* come before important answers.
+- **Hack:** Use Words with the 'academic' filter to drill these daily.
+- **Hack:** Collocations help you predict the next word in a gap.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Not recognising a word you can read | Practise listening, not just reading |
+| Wrong word form in a gap | Check: noun or verb? |
+| Missing a paraphrase | Know 1–2 synonyms per word |
+| *make research* | *do / carry out research* |
+
+#### ✅ Quick checklist
+- I know the stress of each new word.
+- I know at least one collocation.
+- I know one synonym.
+
+#### 🚀 Going further
+Every day, listen to one 5-minute academic talk and note three academic collocations you hear.
+## model
+title: A lecture on urban green spaces
+text:
+Lecturer: Today I'll look at the impact of green spaces on urban health. A number of researchers have carried out studies in this area, and there is now strong evidence that access to parks has a significant effect on mental well-being. One key factor appears to be distance: people who live within three hundred metres of a park use it far more often. However, a new approach suggests that quality matters as much as quantity. Crucially, small, well-maintained parks may play a greater role than large but neglected ones.
+notes:
+- Collocations: have an impact on, carry out studies, strong evidence, significant effect, key factor, a new approach, play a role.
+## practice
+Q: According to the lecture, what is there 'strong evidence' for?
+O: Large parks are always better. | *Parks affect mental well-being. | People dislike small parks.
+T: Academic vocabulary · evidence
+H: evidence that … -> the finding
+EV: [K]there is now strong evidence that [A]access to parks has a significant effect on mental well-being.
+K: K=strong evidence ;; A=finding
+C: What follows 'evidence that'?
+TS: Academic collocation
+W: The evidence shows parks affect mental well-being.
+M: The lecture says small parks may matter more, not that large parks are better.
+F: Parks **affect mental well-being**.
+TR: large parks are better || the lecture suggests the opposite
+WR: the opposite is suggested | | not said
+Q: What is described as 'one key factor'?
+O: *distance to a park | the size of a park | the age of residents
+T: Academic vocabulary · factor
+H: key factor = an important reason
+EV: [A]One key factor appears to be distance: [K]people who live within three hundred metres of a park use it far more often.
+K: A=key factor = distance ;; K=explanation
+C: Which word follows 'key factor appears to be'?
+TS: Collocation key factor
+W: Distance is the key factor.
+M: Size comes later in the quality point.
+F: **Distance** to a park.
+TR: size || that is about quality vs quantity
+WR: | size is a different point | not mentioned
+Q: Which word is closest in meaning to 'approach' here?
+O: arrival | *way of thinking | distance
+T: Academic vocabulary · meaning in context
+H: a new approach = a new method / way of looking
+EV: [A]a new approach [K]suggests that quality matters as much as quantity.
+K: A=approach ;; K=what it suggests
+C: Can an 'arrival' suggest something?
+TS: Meaning in context
+W: Here approach means a way of thinking or method.
+M: Approach can mean 'come near', but not in this sentence.
+F: **way of thinking / method**
+TR: arrival || different meaning of approach
+WR: wrong meaning here | | not related
+Q: Complete the collocation from the lecture: 'researchers have ___ studies'.
+O: made | *carried out | done up
+T: Academic vocabulary · collocation
+H: carry out / conduct + research/studies
+EV: [K]A number of researchers have [A]carried out studies [K]in this area
+K: K=researchers ;; A=carried out studies
+C: Which verb collocates with 'studies'?
+TS: Verb + noun collocation
+W: We carry out studies.
+M: 'Make studies' and 'done up' are not natural.
+F: **carried out** studies
+TR: made || not a natural collocation
+WR: not a natural collocation | | wrong phrasal verb
+Q: What does the lecturer suggest about small parks?
+O: They are less useful than large ones. | *If well-maintained, they may matter more than large neglected ones. | They are too far away.
+T: Academic vocabulary · signal word
+H: 'Crucially' signals the main point
+EV: [X]Crucially, [A]small, well-maintained parks may play a greater role [D]than large but neglected ones.
+K: X=signal ;; A=main point ;; D=comparison
+C: What comes after 'Crucially'?
+TS: Signal words
+W: Well-maintained small parks may matter more than large neglected ones.
+M: The first option is the opposite.
+F: Small well-maintained parks **may play a greater role**.
+TR: less useful || the opposite
+WR: the opposite | | distance is a different point

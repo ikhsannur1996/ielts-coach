@@ -1,0 +1,427 @@
+=== T27
+## rules
+#### Rule 1: Cardinal and ordinal numbers
+- one, two, three … / first (1st), second (2nd), third (3rd), fourth (4th), twenty-first (21st)
+
+#### Rule 2: Big numbers
+- *3,500* = three thousand five hundred. *2.5 million* = two point five million. No -s: *five hundred people*, *two million dollars*.
+- Use *hundreds of / thousands of / millions of* only without a number before them.
+
+#### Rule 3: Years
+- *1998* = nineteen ninety-eight; *2005* = two thousand and five; *2021* = twenty twenty-one. *in the 1990s* (no apostrophe needed).
+
+#### Rule 4: Dates
+- Write *15 May 2024* or *May 15, 2024*. Say *the fifteenth of May* or *May the fifteenth*.
+- Prepositions: *in* 2024 / *in* May / *on* 15 May / *on* Monday.
+
+#### Rule 5: Times
+- *7:15* = seven fifteen / a quarter past seven. *7:45* = a quarter to eight. *at* 7 p.m.
+
+#### Rule 6: Numbers as adjectives are singular
+- *a five-year plan*, *a two-hour exam*, *a 10-kilometre walk*
+## tables
+| Write | Say |
+| --- | --- |
+| 13 / 30 | thir-TEEN / THIR-ty (stress helps you hear the difference) |
+| 0.5% | zero point five per cent |
+| 1/4, 3/4 | a quarter, three quarters |
+| 2010–2020 | from twenty ten to twenty twenty |
+| 1st March | the first of March |
+| £4.50 | four pounds fifty |
+## examples
+- The population reached **2.5 million** in 2010. (charts)
+- **Thousands of** people visit the museum every year. (travel)
+- The test is on **Friday, 3 June**. (listening)
+- Sales fell by **a quarter** between 2015 and 2020. (charts)
+- It was a **three-day** conference. (work)
+- The library opens **at 8:30** and closes at **a quarter to nine** in the evening. (listening)
+- The number of cars doubled **in the 1990s**. (charts)
+- **Two thirds** of students live at home. (charts)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| three millions people | three **million** people | No -s after a number. |
+| a five-years plan | a five-**year** plan | Number adjectives are singular. |
+| in 15 May | **on** 15 May | Dates: on. |
+| at 2020 | **in** 2020 | Years: in. |
+| thousands of 5 people | 5,000 people | Use the number alone. |
+| the 1990's | the **1990s** | No apostrophe is needed. |
+| two third | two **thirds** | Plural fraction. |
+## ielts
+#### Listening Part 1
+- Dates, prices and phone numbers are common answers. Learn how double numbers are said (*double five* = 55) and practise 13 vs 30.
+
+#### Writing Task 1
+- Mix numbers with words: *just over a third*, *nearly doubled*, *a threefold increase*.
+
+#### Tip
+- Write numbers in figures in Listening answers: *15* is quicker and safer than *fifteen*.
+## questions
+sc | The city has a population of about ___. | three millions | *three million | three million of | three millions of | No -s after a number.
+sc | The exam is ___ 12 June. | in | at | *on | by | Dates use on.
+sc | It is a ___ course. | four-weeks | *four-week | four week's | fourth-week | Number adjectives are singular.
+sc | Prices rose sharply ___ 2008. | on | at | *in | by the | Years use in.
+sc | ___ of the students passed. | Two third | *Two thirds | Second thirds | Two thirdes | Plural fraction: two thirds.
+sc | ___ tourists visit Bali every year. | Millions | *Millions of | Million of | Million | Without a number: millions of.
+sc | The meeting starts ___ half past nine. | on | in | *at | by the | Clock times use at.
+we | {A:About} {B:five hundreds} {C:people} {D:attended}. | B | No -s: five hundred.
+we | {A:It was} {B:a two-hours} {C:flight} {D:to Singapore}. | B | a two-hour flight.
+we | {A:The} {B:festival} {C:takes place} {D:in 17 August}. | D | on 17 August.
+we | {A:Car sales} {B:rose} {C:at} {D:2019}. | C | in 2019.
+we | {A:Three quarter} {B:of the} {C:land} {D:is forest}. | A | Three quarters.
+we | {A:The number} {B:of users} {C:reached} {D:ten millions}. | D | ten million.
+we | {A:Thousands} {B:of} {C:tourist} {D:visit} the temple every year. | C | Plural after thousands of: tourists.
+=== T29
+## rules
+#### Rule 1: Every sentence starts with a capital letter and ends with a full stop
+- *Many students live at home. They save money.*
+
+#### Rule 2: Capitals for names
+- People, places, countries, nationalities and languages: *Indonesia, Indonesian, English, Jakarta, the Nile*
+- Days, months, holidays: *Monday, March, Ramadan* (not seasons: *summer*)
+- Organisations and titles: *the World Bank, Dr Smith, President Widodo*
+
+#### Rule 3: The pronoun I is always a capital
+- *My friend and I went.*
+
+#### Rule 4: Do not join two sentences with a comma
+- Wrong: *Prices rose, sales fell.* Right: *Prices rose. Sales fell.* / *Prices rose, but sales fell.*
+
+#### Rule 5: Capitals in titles
+- Capitalise the main words: *The Impact of Social Media on Teenagers*
+
+#### Rule 6: No capitals in the middle of a sentence for ordinary words
+- *the government*, *the university*, *the internet* (when not a name)
+## tables
+| Capital | Example | Small letter |
+| --- | --- | --- |
+| Countries, nationalities | *Japan, Japanese* | *a country, a nationality* |
+| Days, months | *Friday, July* | *summer, winter* |
+| Named institutions | *the University of Indonesia* | *the university* |
+| Languages, subjects as languages | *English, Arabic* | *mathematics, history* |
+| Titles before names | *Professor Lee* | *a professor* |
+## examples
+- **Indonesia** is the largest country in **South-East Asia**. (geography)
+- The survey was carried out in **January** and **July**. (charts)
+- **My** brother and **I** study **English** online. (speaking)
+- The **World Health Organization** published new guidelines. (health)
+- Many students learn **Japanese** or **Korean**. (education)
+- The new rules start on **Monday**. They affect all workers. (work)
+- In **summer**, energy use rises sharply. (charts)
+- The **Eiffel Tower** attracts millions of visitors. (travel)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| i think that … | **I** think that … | I is always capital. |
+| in indonesia | in **Indonesia** | Countries take capitals. |
+| on monday | on **Monday** | Days take capitals. |
+| in Summer | in **summer** | Seasons are small letters. |
+| The Government should act. | The **government** should act. | Not a name here. |
+| Sales rose, profits fell. | Sales rose. Profits fell. / Sales rose, but profits fell. | Comma splice. |
+| people speak indonesian | people speak **Indonesian** | Languages take capitals. |
+## ielts
+#### Listening and Reading
+- Capital letters in answers are usually accepted either way, but spelling must be correct. Copy names exactly as heard or shown.
+
+#### Writing
+- Examiners notice missing full stops and run-on sentences: they lower Grammatical Range and Accuracy.
+- Check the first word of every sentence and every place name before you finish.
+
+#### Tip
+- Read your essay once only for full stops and capitals. It takes one minute.
+## questions
+sc | Many tourists visit ___ every year. | bali | *Bali | BALI | the bali | Place names take capitals.
+sc | The survey was done in ___. | *July | july | the july | JULY month | Months take capitals.
+sc | My sister and ___ like reading. | i | me | *I | myself i | I is always capital.
+sc | Energy use is highest in ___. | Winter | *winter | the Winter | WINTER | Seasons are not capitalised.
+sc | The ___ should invest more in schools. | Government | *government | GOVERNMENT | Government's | An ordinary noun here.
+sc | Prices rose sharply ___ sales fell. | , | *. Meanwhile, | . meanwhile | meanwhile | Two sentences: a full stop, then a capital letter.
+sc | Most people in Brazil speak ___. | portuguese | *Portuguese | the portuguese | Portugueses | Languages take capitals.
+we | {A:Last} {B:year} we visited {C:thailand} {D:and Vietnam}. | C | Countries: Thailand.
+we | {A:The} {B:meeting} is {C:on} {D:friday}. | D | Days: Friday.
+we | {A:my} {B:hometown} {C:is} {D:very small}. | A | The first word of a sentence: My.
+we | {A:In} {B:Spring}, {C:many flowers} {D:bloom}. | B | Seasons: spring.
+we | {A:Students} {B:in} {C:japan} {D:wear uniforms}. | C | Japan.
+we | {A:The} {B:University} {C:has} {D:a new library}. | B | Not a name: the university.
+we | {A:Many} {B:people} {C:speak} {D:english} at work. | D | Languages: English.
+=== T34
+## rules
+#### Rule 1: Past simple for finished time
+- Use it with a time that is over: *yesterday, last year, in 2010, ago, when I was a child*
+- *The factory closed in 2015.*
+
+#### Rule 2: Present perfect for unfinished time or no time given
+- *I have visited Japan twice.* (in my life) / *Sales have risen this year.* (the year is not over)
+
+#### Rule 3: Present perfect for past actions with a result now
+- *I've lost my phone.* (I don't have it now)
+
+#### Rule 4: for and since
+- for + a period (*for ten years*), since + a starting point (*since 2015*)
+- *She has worked here since 2018.* / *She worked here for two years.* (she left)
+
+#### Rule 5: Signal words
+- Present perfect: just, already, yet, ever, never, recently, so far, up to now
+- Past simple: yesterday, ago, last, in + past year, when
+
+#### Rule 6: Writing Task 1
+- If the graph ends in the past, use the past simple: *In 2010, sales rose to 50%.*
+## tables
+| Past simple | Present perfect |
+| --- | --- |
+| *I went to Bali last year.* | *I have been to Bali twice.* |
+| *He lived here for 5 years.* (not now) | *He has lived here for 5 years.* (still) |
+| *Did you see the news yesterday?* | *Have you seen the news?* |
+| finished time: ago, in 2010 | unfinished: this year, so far, since |
+## examples
+- The number of smartphone users **has grown** rapidly since 2010. (technology)
+- In 2005, the government **built** a new airport. (cities)
+- I **have never seen** such a big crowd. (speaking)
+- Unemployment **fell** sharply between 2012 and 2016. (charts)
+- Many species **have disappeared** in the last century. (environment)
+- I **started** learning English when I **was** nine. (speaking)
+- So far, the project **has cost** two million dollars. (work)
+- Ten years **ago**, few people **shopped** online. (technology)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| I have visited Bali last year. | I **visited** Bali last year. | last year = finished time. |
+| I live here since 2015. | I **have lived** here since 2015. | since + unfinished period. |
+| Did you ever try durian? | **Have** you ever **tried** durian? | ever = life experience. |
+| He has died in 2001. | He **died** in 2001. | in 2001 = finished time. |
+| I have finished my essay yesterday. | I **finished** my essay yesterday. | yesterday = past simple. |
+| for 2010 | **since** 2010 | since + starting point. |
+## ielts
+#### Writing Task 1
+- Past dates only: past simple. Data to now or a prediction: present perfect or future forms.
+
+#### Writing Task 2
+- Present perfect for recent changes: *Technology has transformed the way we work.*
+
+#### Speaking
+- *Have you ever …?* answered with the present perfect, then the story in past simple: *Yes, I have. I went there in 2019 and …*
+## questions
+sc | The population of the city ___ since 2000. | doubled | *has doubled | was doubling | doubles | since + period to now: present perfect.
+sc | Car sales ___ by 20% in 2015. | have fallen | *fell | has fallen | have fell | Finished time: past simple.
+sc | ___ you ever ___ to another country? | Did / travel | *Have / travelled | Have / travel | Do / travelled | ever = life experience.
+sc | I ___ my keys. I can't open the door. | lost | *have lost | have lose | was lost | Result now: present perfect.
+sc | She ___ in Surabaya for three years, then moved to Jakarta. | has lived | *lived | has been living | lives | The situation ended: past simple.
+sc | We have known each other ___ 2012. | for | *since | from | ago | since + starting point.
+sc | The company ___ its first product ten years ago. | has launched | *launched | has launch | launches | ago = past simple.
+we | {A:I} {B:have visited} {C:Bandung} {D:last month}. | B | last month = finished: visited.
+we | {A:She} {B:works} {C:here} {D:since 2019}. | B | since 2019: has worked.
+we | {A:In 2010}, {B:the number} {C:has reached} {D:a peak}. | C | Finished time: reached.
+we | {A:We} {B:have lived} {C:here} {D:for 2015}. | D | since 2015.
+we | {A:Did} {B:you} {C:ever} {D:eat} sushi? | A | Life experience: Have you ever eaten.
+we | {A:The museum} {B:has opened} {C:in} {D:1998}. | B | in 1998: opened.
+we | {A:So far}, {B:the team} {C:won} {D:three games}. | C | so far: has won.
+=== T37
+## rules
+#### Rule 1: Form: had been + -ing
+- *She had been working for hours.* / *They hadn't been sleeping well.*
+
+#### Rule 2: Use for an activity that continued up to a moment in the past
+- *When I arrived, they had been waiting for an hour.*
+
+#### Rule 3: Use to explain a past result or situation
+- *The ground was wet because it had been raining.* / *He was tired because he had been studying all night.*
+
+#### Rule 4: Duration with for / since
+- *By 2010, the company had been operating for 50 years.*
+
+#### Rule 5: Stative verbs use the past perfect simple
+- *They had known each other for years.* not *had been knowing*
+
+#### Rule 6: Past perfect simple vs continuous
+- Simple = completed result or number: *She had written three essays.*
+- Continuous = the activity and its length: *She had been writing all morning.*
+## tables
+| Tense | Focus | Example |
+| --- | --- | --- |
+| Past perfect continuous | activity before a past moment | *They had been waiting for an hour.* |
+| Past perfect simple | completed action or result | *They had finished the report.* |
+| Past continuous | activity at a past moment | *They were waiting at 9.* |
+| Present perfect continuous | activity up to now | *They have been waiting for an hour.* |
+## examples
+- Prices **had been rising** for months before the government acted. (economy)
+- The farmers were worried because it **hadn't been raining** for weeks. (environment)
+- By 2020, the factory **had been polluting** the river for decades. (environment)
+- I was exhausted because I **had been revising** all day. (speaking)
+- The company **had been losing** money before it closed. (work)
+- Researchers **had been studying** the disease for ten years when they found a cure. (health)
+- When the bus finally came, we **had been standing** in the rain. (speaking)
+- They **had known** each other since school. (stative verb)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| She had been knowing him for years. | She **had known** him for years. | know is stative. |
+| They have been waiting when I arrived. | They **had been** waiting when I arrived. | Before a past moment. |
+| He had been wrote all day. | He had been **writing** all day. | been + -ing. |
+| I was tired because I had been work. | … I had been **working**. | -ing form needed. |
+| She had been writing three emails. | She **had written** three emails. | A number of completed things: simple. |
+## ielts
+#### Writing Task 2
+- Useful for background: *Before the law changed, many companies had been ignoring safety rules.*
+
+#### Speaking Part 2
+- Stories: *I had been looking forward to the trip for months, so when it was cancelled I was really disappointed.*
+
+#### Tip
+- You do not need this tense often in Task 1. Use it only when one past period comes before another.
+## questions
+sc | When the doctor arrived, the patient ___ for two hours. | has been waiting | *had been waiting | was waited | had waiting | Activity up to a past moment.
+sc | The streets were flooded because it ___ all night. | rained | *had been raining | has been raining | had raining | Explains a past situation.
+sc | They ___ each other for ten years before they married. | had been knowing | *had known | have been knowing | knew been | know is stative.
+sc | By 2019, the shop ___ for 40 years. | has been operating | *had been operating | had operate | was been operating | Duration before a past point.
+sc | She was tired because she ___ all day. | had been work | had been worked | *had been working | has been working | had been + -ing.
+sc | By noon, he ___ five reports. | had been writing | *had written | has been writing | had wrote | A completed number: past perfect simple.
+sc | Prices ___ for months before the crisis. | have been rising | *had been rising | had risen been | were been rising | Activity before a past event.
+we | {A:When I} {B:arrived}, they {C:have been waiting} {D:for an hour}. | C | Past moment: had been waiting.
+we | {A:He} {B:had been} {C:study} {D:all night}. | C | had been studying.
+we | {A:We} {B:had been knowing} {C:the owner} {D:for years}. | B | Stative: had known.
+we | {A:The ground} {B:was} wet because {C:it had} {D:been rain}. | D | had been raining.
+we | {A:By 2010}, {B:the company} {C:has been} {D:growing for years}. | C | Past point: had been.
+we | {A:She} {B:had been writing} {C:four} {D:essays} by lunchtime. | B | A number of completed things: had written.
+we | {A:They} {B:were} {C:tired} because they {D:had been walk} for hours. | D | had been walking.
+=== T39
+## rules
+#### Rule 1: Future continuous: will be + -ing
+- An action in progress at a future time: *This time tomorrow I will be flying to London.*
+
+#### Rule 2: Future continuous for planned or expected events
+- *I'll be seeing her at the meeting anyway.*
+- Polite questions about plans: *Will you be using the car tonight?*
+
+#### Rule 3: Future perfect: will have + past participle
+- An action completed before a future time: *By 2030, the city will have built a new metro.*
+
+#### Rule 4: by and by the time
+- *By 2050* = at or before 2050. *By the time you arrive, I will have left.* (present simple after by the time)
+
+#### Rule 5: Future perfect continuous (C1)
+- Duration up to a future point: *By June, I will have been studying English for ten years.*
+
+#### Rule 6: Predictions in Writing Task 1
+- *It is predicted that the number will have doubled by 2040.* / *Sales are expected to reach …*
+## tables
+| Tense | Form | Example |
+| --- | --- | --- |
+| Future continuous | will be + -ing | *At 9 tomorrow I'll be taking my test.* |
+| Future perfect | will have + V3 | *By 2040, the population will have reached 300 million.* |
+| Future perfect continuous | will have been + -ing | *By May, I'll have been working here for a year.* |
+| Time clause | by the time + present | *By the time it ends, …* |
+## examples
+- By 2050, the world population **will have reached** nearly 10 billion. (charts)
+- This time next year, I **will be studying** in Australia. (speaking)
+- By the end of the decade, most cars **will have become** electric. (technology)
+- The number of elderly people **will have doubled** by 2040. (charts)
+- At 8 p.m., the team **will be presenting** the results. (work)
+- **Will** you **be using** the meeting room this afternoon? (work)
+- By the time the bridge opens, the city **will have spent** $2 billion. (cities)
+- By June, I **will have been learning** English for twelve years. (speaking)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| By 2030, the city will build a metro. (completed) | By 2030, the city **will have built** a metro. | Completion before a future time. |
+| By the time you will arrive, … | By the time you **arrive**, … | Present simple after by the time. |
+| This time tomorrow I will fly. | … I **will be flying**. | Action in progress. |
+| will have reach | will have **reached** | Past participle. |
+| will be study | will be **studying** | -ing form. |
+| until 2030 the figure will have doubled | **by** 2030 the figure will have doubled | by = at or before. |
+## ielts
+#### Writing Task 1: future data
+- *By 2040, the proportion of older people will have risen to 25%.* / *Coal use is projected to have fallen below 10% by 2030.*
+
+#### Speaking Part 1 and 3
+- *In ten years, I think I'll be working in a big company.* / *By then, robots will have replaced many jobs.*
+
+#### Tip
+- Look for *by + future time* in a question or chart: it usually needs the future perfect.
+## questions
+sc | By 2040, the number of electric cars ___. | will double | *will have doubled | will be doubled | would doubling | Completed by a future time.
+sc | This time next week, I ___ on a beach in Bali. | will lie | *will be lying | will have lain | am lie | Action in progress at a future time.
+sc | By the time you ___, we will have finished dinner. | will arrive | *arrive | arrived | will have arrived | Present simple after by the time.
+sc | ___ you ___ the projector this afternoon? | Will / use | *Will / be using | Are / will use | Will / have use | Polite question about plans.
+sc | By June, she ___ here for ten years. | will work | *will have been working | will be work | has been working | Duration up to a future point.
+sc | The government says the new hospital ___ by 2027. | will complete | *will have been completed | will be complete | will completing | Passive completion by a future time.
+sc | At 10 a.m. tomorrow, the students ___ their exam. | will have taken | *will be taking | will take be | are take | In progress at that time.
+we | {A:By 2030}, {B:most homes} {C:will have install} {D:solar panels}. | C | will have installed.
+we | {A:By the time} {B:the film} {C:will end}, {D:it will be late}. | C | Present simple: ends.
+we | {A:This time} tomorrow, {B:I} {C:will fly} {D:to Tokyo}. | C | In progress: will be flying.
+we | {A:Until 2050}, {B:the population} {C:will have} {D:doubled}. | A | By 2050.
+we | {A:At 9}, {B:we} {C:will be} {D:discuss the results}. | D | will be discussing.
+we | {A:By next year}, {B:I} {C:will have been} {D:live here for a decade}. | D | will have been living.
+we | {A:The figures} {B:predict} that coal use {C:will fallen} {D:by 2035}. | C | will have fallen.
+=== T43
+## rules
+#### Rule 1: each and every + singular noun and verb
+- *Each student has a locker.* / *Every city has its problems.*
+- each = individual items, often a small number; every = all members of a group, often large.
+
+#### Rule 2: all + plural noun or uncountable noun
+- *All students need practice.* / *All information is private.*
+
+#### Rule 3: both, either, neither for two things
+- *Both options are good.* (plural verb) / *Either answer is fine.* / *Neither answer is correct.* (singular noun)
+- *both … and*, *either … or*, *neither … nor*
+
+#### Rule 4: of-forms
+- *each of the students*, *all of the students*, *both of them*, *neither of the plans*, *none of the answers*
+- each of / neither of / none of + plural noun, verb usually singular in formal English.
+
+#### Rule 5: none
+- *None of the students was late.* (formal) / *None of the money was lost.*
+
+#### Rule 6: Do not use a negative verb with neither or none
+- *Neither answer is correct.* not *Neither answer isn't correct.*
+## tables
+| Word | Noun | Verb | Example |
+| --- | --- | --- | --- |
+| each / every | singular | singular | *Every country has …* |
+| all | plural / uncountable | plural / singular | *All cities have …* |
+| both | plural | plural | *Both graphs show …* |
+| either / neither | singular | singular | *Neither graph shows …* |
+| each of / neither of / none of | plural noun | singular (formal) | *None of the figures is …* |
+## examples
+- **Each country has** its own education system. (education)
+- **Both charts show** an upward trend. (charts)
+- **Neither option is** perfect. (opinion)
+- **All children need** a safe place to play. (cities)
+- **None of the cities recorded** a fall in population. (charts)
+- **Every student receives** feedback. (education)
+- You can take **either route**: both are quick. (maps)
+- **Each of the three countries** spent more on health. (charts)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| Every students have a laptop. | Every **student has** a laptop. | every + singular. |
+| Both of graph show … | Both **graphs** show … | both + plural. |
+| Neither answers are correct. | Neither **answer is** correct. | neither + singular. |
+| Neither of them didn't come. | Neither of them **came**. | No double negative. |
+| All of student passed. | All **the students** / All **of the students** passed. | all + plural with the. |
+| Each of the countries have … | Each of the countries **has** … | Formal: singular verb. |
+| either … nor | **either … or** / **neither … nor** | Fixed pairs. |
+## ielts
+#### Writing Task 1
+- Compare two charts: *Both graphs show …*, *Neither country exceeded 50%.*, *Each of the four regions …*
+
+#### Writing Task 2
+- *Both sides of the argument have merit.* / *Neither approach is ideal on its own.*
+
+#### Speaking
+- *I like both, but if I had to choose …*
+## questions
+sc | ___ student must bring an ID card. | All | Both | *Every | Few | every + singular noun.
+sc | ___ graphs show a sharp rise after 2010. | Either | Neither | Each | *Both | Two graphs, plural: both.
+sc | Neither of the plans ___ realistic. | are | *is | were not | aren't | Formal: neither of + singular verb.
+sc | ___ of the three cities recorded a fall. | Both | Either | *None | Neither | More than two: none.
+sc | You can pay by ___ cash or card. | neither | both | *either | each | either … or.
+sc | Each of the countries ___ its own rules. | have | *has | having | are having | each of + singular verb.
+sc | ___ information on this website is free. | Every | Each | *All | Both | Uncountable noun: all.
+we | {A:Every} {B:students} {C:has} {D:a locker}. | B | every + singular: student.
+we | {A:Both} {B:of} {C:graph} {D:show growth}. | C | Both of the graphs.
+we | {A:Neither} {B:answers} {C:is} {D:correct}. | B | neither + singular: answer.
+we | {A:Neither} of them {B:didn't} {C:come} {D:to class}. | B | No double negative: came.
+we | {A:You can} {B:choose} {C:either tea} {D:nor coffee}. | D | either … or coffee.
+we | {A:None} {B:of the} {C:two options} {D:is perfect}. | A | Two things: Neither.
+we | {A:Each} {B:of the} {C:students} {D:have} a mentor. | D | each of + singular: has.

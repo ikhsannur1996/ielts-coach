@@ -1,0 +1,70 @@
+## bar
+Q: The chart below shows the percentage of households in five countries that owned a car in 2000 and 2020.
+D: bar|Households owning a car, 2000 and 2020|%|Indonesia,Vietnam,Brazil,Germany,USA|2000=5,1,40,80,90|2020=12,6,55,78,91
+M: The bar chart compares the proportion of households that had a car in Indonesia, Vietnam, Brazil, Germany and the USA in 2000 and 2020.
+Overall, car ownership was far higher in Germany and the USA than in the other three countries in both years. However, the biggest increases over the period were seen in the developing economies, while the figures for the two richest countries hardly changed.
+In 2000, nine out of ten American households owned a car, slightly more than the 80% recorded in Germany. Twenty years later, the US figure had risen by just one percentage point to 91%, whereas the German figure had fallen marginally to 78%.
+Ownership was much lower elsewhere. In Brazil, it climbed from 40% to 55%, the largest rise in percentage points. Indonesia's figure more than doubled, from 5% to 12%, and in Vietnam, where only 1% of households had a car in 2000, the proportion increased sixfold to 6%.
+## bar
+Q: The chart below shows the number of international students (in thousands) enrolled at universities in four countries in 2010, 2015 and 2020.
+D: bar|International university students|thousands|Australia,Canada,Japan,Malaysia|2010=270,95,140,45|2015=300,170,150,90|2020=460,320,230,110
+M: The bar chart illustrates how many international students were studying at universities in Australia, Canada, Japan and Malaysia in 2010, 2015 and 2020.
+Overall, the number of international students grew in all four countries throughout the period. Australia had the most international students in every year, while Canada recorded the fastest growth.
+Australia started with 270,000 international students in 2010. This figure rose modestly to 300,000 in 2015 before jumping to 460,000 in 2020. Canada's numbers increased even more dramatically, more than tripling from 95,000 to 320,000 over the ten years, so that it had already overtaken Japan by 2015.
+Japan showed steadier growth, from 140,000 to 150,000 in the first five years and then to 230,000 in 2020. Malaysia had the smallest number of international students throughout, but its total still rose from 45,000 to 90,000 by 2015 and reached 110,000 in 2020.
+## bar
+Q: The chart below shows the average number of hours per week that men and women in one country spent on four types of unpaid work in 2022.
+D: bar|Hours per week spent on unpaid work, 2022|hours|Cooking,Cleaning,Childcare,Shopping|Men=4,3,5,2|Women=9,7,11,3
+M: The bar chart compares the average time that men and women in one country spent each week on cooking, cleaning, childcare and shopping in 2022.
+Overall, women spent more time than men on every type of unpaid work. The gap was widest for childcare and narrowest for shopping.
+Childcare took up the most time for both sexes. Women spent 11 hours a week looking after children, more than twice the 5 hours spent by men. A similar pattern can be seen for cooking, at 9 hours for women compared with 4 for men, and for cleaning, where women spent 7 hours and men only 3.
+Shopping was the least time-consuming activity. Women spent 3 hours a week on it and men 2, so the difference was just one hour. In total, women did 30 hours of unpaid work per week, compared with 14 hours for men.
+## bar
+Q: The chart below shows the main reasons why people in one city used public libraries in 2005 and 2025.
+D: bar|Main reason for using public libraries|% of library users|Borrowing books,Using computers,Studying,Events and classes,Other|2005=62,18,10,4,6|2025=30,15,28,20,7
+M: The bar chart shows the percentage of library users in one city who gave each of five main reasons for visiting public libraries in 2005 and 2025.
+Overall, borrowing books was the most common reason in both years, but its share fell sharply. At the same time, studying and attending events became far more important reasons for using libraries.
+In 2005, almost two thirds of users (62%) visited mainly to borrow books. By 2025, this figure had more than halved to 30%. Using computers also became slightly less common as a main reason, dropping from 18% to 15%, probably because more people had computers at home.
+By contrast, the proportion of people who went to libraries mainly to study nearly tripled, from 10% to 28%. Events and classes saw the most dramatic growth, rising fivefold from just 4% to 20%. Other reasons accounted for a small and stable share, at 6% and 7%.
+## bar
+Q: The chart below shows the amount of plastic waste produced per person per year in six countries in 2021.
+D: bar|Plastic waste per person, 2021|kg|USA,UK,South Korea,Germany,China,India|Plastic waste=130,99,88,81,51,10
+M: The bar chart compares the quantity of plastic waste generated per person in six countries in 2021.
+Overall, people in the USA produced by far the most plastic waste, while India had the lowest figure. In general, the richer countries produced much more plastic waste per person than China and India.
+The average American produced 130 kilograms of plastic waste in 2021, around a third more than the average person in the UK, at 99 kilograms. South Korea and Germany had similar figures, at 88 and 81 kilograms respectively.
+The figures for the two Asian giants were considerably lower. The average person in China produced 51 kilograms, less than half of the US figure. India stood out with just 10 kilograms per person, which means that an American produced thirteen times as much plastic waste as an Indian.
+## line
+Q: The graph below shows the average price of a one-bedroom flat to rent in three cities between 2010 and 2025.
+D: line|Average monthly rent for a one-bedroom flat|US$|2010,2015,2020,2025|Singapore=1800,2100,1900,2900|Jakarta=500,650,600,800|Kuala Lumpur=450,500,480,600
+M: The line graph shows changes in the average monthly cost of renting a one-bedroom flat in Singapore, Jakarta and Kuala Lumpur from 2010 to 2025.
+Overall, rents rose in all three cities over the period, with a temporary fall in 2020. Singapore was by far the most expensive city throughout, and it also saw the largest increase.
+In 2010, a one-bedroom flat in Singapore cost about $1,800 a month. The price climbed to $2,100 in 2015, dipped to $1,900 in 2020 and then rose steeply to $2,900 in 2025, an increase of around 60% over the whole period.
+Rents in Jakarta and Kuala Lumpur were much lower and followed a similar pattern. Jakarta's average rent went up from $500 to $650 between 2010 and 2015, fell slightly to $600 and finished at $800. Kuala Lumpur started at $450, just below Jakarta, and grew more slowly, reaching $600 by 2025.
+## line
+Q: The graph below shows the percentage of adults in one country who used three different social media platforms between 2012 and 2024.
+D: line|Adults using each platform|%|2012,2015,2018,2021,2024|Platform A=55,68,70,62,50|Platform B=5,20,35,45,48|Platform C=0,2,10,30,52
+M: The line graph illustrates the proportion of adults in one country who used three social media platforms, A, B and C, from 2012 to 2024.
+Overall, Platform A was the most popular for most of the period, but it lost users after 2018. Platforms B and C grew steadily, and by 2024 Platform C had become the most widely used.
+In 2012, more than half of adults (55%) used Platform A. Its popularity rose to a peak of 70% in 2018, after which it declined to 62% in 2021 and 50% in 2024. Platform B started from a very low base of 5% but grew consistently, reaching 45% in 2021 and levelling off at 48% three years later.
+Platform C did not exist in 2012 and had very few users until 2015. It then grew rapidly, from 10% in 2018 to 30% in 2021 and 52% in 2024, which meant that it overtook Platform A.
+## line
+Q: The graph below shows the average daily water consumption per person in three cities from 1990 to 2020.
+D: line|Average water use per person per day|litres|1990,2000,2010,2020|City X=320,300,260,210|City Y=150,170,190,200|City Z=90,110,140,180
+M: The line graph compares how much water each person used per day, on average, in three cities between 1990 and 2020.
+Overall, water use per person fell steadily in City X but rose in Cities Y and Z. As a result, the large differences between the three cities had become much smaller by the end of the period.
+In 1990, residents of City X used 320 litres of water a day, more than twice as much as those in City Y and over three times as much as those in City Z. Consumption in City X then declined every decade, to 300 litres in 2000, 260 litres in 2010 and 210 litres in 2020.
+By contrast, water use in City Y increased gradually, from 150 to 200 litres. City Z saw the fastest growth, with consumption doubling from 90 litres to 180 litres. By 2020, all three cities used between 180 and 210 litres per person per day.
+## line
+Q: The graph below shows the number of visitors (in millions) to three types of attractions in one country between 2000 and 2020.
+D: line|Visitors to attractions|millions|2000,2005,2010,2015,2020|Museums=12,14,18,22,9|Theme parks=20,22,21,19,8|National parks=8,10,13,18,15
+M: The line graph shows how many people visited museums, theme parks and national parks in one country over a twenty-year period from 2000.
+Overall, visits to museums and national parks increased for most of the period, while theme parks became less popular after 2005. All three types of attraction saw a fall in 2020, but national parks were affected the least.
+Theme parks were the most visited attraction at the start of the period, with 20 million visitors in 2000, rising to 22 million in 2005. After that, numbers declined slowly to 19 million in 2015 and then dropped sharply to 8 million in 2020.
+Museums attracted 12 million visitors in 2000, and this figure grew steadily to 22 million in 2015, making them the most popular attraction that year. National parks also grew, from 8 million to 18 million. In 2020, museum visits fell to 9 million, whereas national parks still welcomed 15 million visitors.
+## line
+Q: The graph below shows the percentage of electricity produced from renewable sources in four countries between 2000 and 2025.
+D: line|Electricity from renewable sources|%|2000,2005,2010,2015,2020,2025|Denmark=17,28,33,56,78,85|Spain=16,18,32,35,44,56|Indonesia=12,11,12,11,18,22|Australia=8,8,9,14,25,39
+M: The line graph compares the share of electricity generated from renewable sources in Denmark, Spain, Indonesia and Australia from 2000 to 2025.
+Overall, the proportion of renewable electricity grew in all four countries, but at very different speeds. Denmark made by far the most progress, while Indonesia changed the least.
+Denmark and Spain began with similar figures of around 16–17%. Denmark's share then rose rapidly, passing 50% in 2015 and reaching 85% in 2025. Spain's figure doubled to 32% by 2010, grew more slowly over the next five years and then climbed to 56% by the end of the period.
+Indonesia's renewable share stayed almost unchanged at between 11% and 12% until 2015, before rising to 22% in 2025. Australia had the lowest figure at first, at 8%, and changed little until 2010. After that, however, it increased quickly, overtaking Indonesia in 2015 and reaching 39% in 2025.

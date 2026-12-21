@@ -1,0 +1,642 @@
+=== T92
+## rules
+#### Rule 1: English sentences need a subject, even an empty one
+- Indonesian can say *Penting untuk belajar*, but English needs *It is important to study.*
+
+#### Rule 2: It as an empty subject
+- Weather, time, distance: *It is raining.* / *It is 5 p.m.* / *It is 10 km to the airport.*
+- With an adjective + to-infinitive or that-clause: *It is difficult to find a job.* / *It is clear that prices are rising.*
+- It takes/costs: *It takes two hours to get there.*
+
+#### Rule 3: There is / there are to say that something exists
+- *There is a problem.* / *There are many reasons.*
+- The verb agrees with the noun after it: *There is a car*, *There are cars*, *There is a lot of traffic.*
+
+#### Rule 4: Do not use have for existence
+- *There are many parks in Bogor.* not *Bogor have many parks* (this is fine only as possession: *Bogor has many parks*) and never *In Bogor have many parks*.
+
+#### Rule 5: It vs there
+- *It is a problem* (it refers to something) vs *There is a problem* (a problem exists).
+
+#### Rule 6: Tenses with there
+- *There was / There were / There has been / There will be / There seems to be*
+## tables
+| Use | Pattern | Example |
+| --- | --- | --- |
+| Something exists | There is/are + noun | *There are three main causes.* |
+| Opinion or fact | It is + adj + to / that | *It is essential that governments act.* |
+| Time needed | It takes + time + to | *It takes 40 minutes to write Task 2.* |
+| Change in Task 1 | There was/has been + noun | *There was a sharp rise in sales.* |
+| Weather, time | It + be | *It was hot in July.* |
+## examples
+- **There was a sharp increase** in online sales in 2020. (charts)
+- **It is widely accepted that** smoking causes cancer. (health)
+- **There are several reasons** why people move to cities. (cities)
+- **It takes** about two hours **to** fly from Jakarta to Bali. (travel)
+- **There has been a decline** in the number of farmers. (charts)
+- **It is difficult to** predict future trends. (opinion)
+- **There seems to be** a link between sleep and memory. (health)
+- **It is worth** noting that the data are from 2015. (charts)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| Is important to save money. | **It is** important to save money. | Empty subject it. |
+| In Jakarta have many malls. | **There are** many malls in Jakarta. | Existence: there are. |
+| There is many problems. | There **are** many problems. | Agreement with problems. |
+| It has a park near my house. | **There is** a park near my house. | Existence: there is. |
+| It was a big increase in sales. | **There was** a big increase in sales. | Something happened: there was. |
+| Is raining. | **It** is raining. | Weather: it. |
+## ielts
+#### Writing Task 1
+- *There was a slight fall …*, *There were 500 visitors in May.* Mix with verb sentences to vary structure.
+
+#### Writing Task 2
+- *It is often argued that …*, *It is essential to …*, *There is no doubt that …*
+
+#### Speaking
+- Part 1: *There are lots of street-food stalls near my home.*
+## questions
+sc | ___ important to protect endangered species. | Is | *It is | There is | That is | Empty subject: it.
+sc | ___ many reasons for this trend. | It is | It has | *There are | There is | Existence + plural: there are.
+sc | ___ a sharp fall in unemployment in 2012. | It was | *There was | It had | There were | Something happened: there was.
+sc | ___ about three hours to drive to Bandung. | There takes | *It takes | It needs | Is takes | Time needed: it takes.
+sc | ___ a lot of traffic in the city centre. | There are | It is | *There is | It has | Uncountable: there is.
+sc | ___ clear that the policy has failed. | There is | *It is | Is | This | It is + adjective + that.
+sc | In my village ___ only one school. | have | it has | *there is | there are | Existence: there is.
+we | {A:Is} {B:necessary} {C:to} {D:reduce waste}. | A | It is necessary.
+we | {A:In} {B:Bali} {C:have} {D:many temples}. | C | There are many temples in Bali.
+we | {A:There} {B:is} {C:several} {D:problems}. | B | There are.
+we | {A:It} {B:was} {C:a} {D:large increase} in prices. | A | There was a large increase.
+we | {A:It} {B:has} {C:a big park} {D:near my house}. | B | There is a big park.
+we | {A:There} {B:have been} {C:a decline} {D:in sales}. | B | There has been.
+we | {A:Takes} {B:time} {C:to} {D:learn a language}. | A | It takes time.
+=== T95
+## rules
+#### Rule 1: -ever words mean "any … at all" or "it doesn't matter which/who/where …"
+- whatever, whoever, whichever, wherever, whenever, however
+
+#### Rule 2: As subjects or objects inside the sentence
+- *Whoever wins will get a scholarship.* / *Take whatever you need.*
+
+#### Rule 3: As "no matter" clauses
+- *Whatever you decide, I'll support you.* = *No matter what you decide, …*
+- *However hard I try, I can't remember.* (however + adjective/adverb)
+
+#### Rule 4: wherever / whenever
+- *You can sit wherever you like.* / *Call me whenever you need help.*
+
+#### Rule 5: No will in the -ever clause for the future
+- *Whatever happens, …* not *whatever will happen*
+
+#### Rule 6: however (contrast) vs however (no matter how)
+- *However, prices fell.* (linking word, comma) / *However expensive it is, people buy it.* (no matter how)
+## tables
+| Word | Meaning | Example |
+| --- | --- | --- |
+| whatever | any thing / no matter what | *Whatever the reason, the trend is clear.* |
+| whoever | any person / no matter who | *Whoever is elected faces a hard job.* |
+| whichever | any one of a set | *Choose whichever option suits you.* |
+| wherever | any place | *Wherever you go, prices are rising.* |
+| whenever | any time / every time | *Whenever it rains, the roads flood.* |
+| however + adj | no matter how | *However good a plan is, it needs money.* |
+## examples
+- **Whatever the cause**, the rise in obesity is worrying. (health)
+- **Whoever** becomes mayor must deal with traffic. (cities)
+- **Wherever** you travel, English is useful. (travel)
+- **However much** money is spent, the problem will not disappear. (opinion)
+- Students can study **whenever** they want with online courses. (education)
+- Choose **whichever** topic interests you most. (speaking)
+- **Whatever** governments do, individuals must also act. (environment)
+- **However difficult** the test is, preparation helps. (education)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| Whatever will happen, I'll stay. | Whatever **happens**, … | Present for the future. |
+| However I try hard, I fail. | **However hard** I try, … | however + adjective/adverb first. |
+| Who ever wins … | **Whoever** wins … | One word. |
+| No matter what you do it, … | No matter what you do, … | No extra object. |
+| Wherever you are go, … | Wherever you **go**, … | Normal verb form. |
+| Whatever the reason is be, … | Whatever the reason (is), … | Optional be, no double verb. |
+## ielts
+#### Writing Task 2
+- Concessive openings show range: *Whatever the benefits of tourism, it can damage local culture.* / *However advanced technology becomes, teachers will remain essential.*
+
+#### Speaking Part 3
+- *Whoever is responsible, the government should fix it.*
+
+#### Tip
+- Keep the clause short and follow it with a clear main clause and a comma.
+## questions
+sc | ___ you decide, your family will support you. | However | *Whatever | Whoever | Whichever of | No matter what: whatever.
+sc | ___ wins the election will face many problems. | Who ever | Whatever | *Whoever | Whomever | Subject = any person: whoever.
+sc | ___ hard he works, he never gets a promotion. | Whatever | *However | Whenever | Although | No matter how + adverb: however hard.
+sc | You can sit ___ you like. | whatever | *wherever | whoever | however | Any place: wherever.
+sc | ___ happens, don't give up. | Whatever will | *Whatever | Whenever will | However | Present for the future: Whatever happens.
+sc | ___ it rains, the streets flood. | Whatever | *Whenever | Wherever | Whoever | Every time: whenever.
+sc | Pick ___ of the two options is cheaper. | whatever | *whichever | whoever | wherever | One of a set: whichever.
+we | {A:Whatever} {B:will} {C:happen}, {D:keep calm}. | B | Whatever happens.
+we | {A:However} {B:I try} {C:hard}, {D:I fail}. | B | However hard I try.
+we | {A:Who ever} {B:breaks} {C:the rule} {D:will pay a fine}. | A | Whoever.
+we | {A:Wherever} you {B:are go}, {C:take} {D:your passport}. | B | Wherever you go.
+we | {A:Whichever} {B:the reason}, {C:the result} {D:is clear}. | A | Whatever the reason.
+we | {A:You} can {B:call} me {C:whatever} {D:you need help}. | C | Any time: whenever.
+we | {A:However} {B:expensive is it}, {C:people} {D:buy it}. | B | However expensive it is.
+=== T102
+## rules
+#### Rule 1: Processes use the present simple passive
+- *The leaves are picked by hand.* / *The water is then heated.*
+- Use active when there is no agent action: *The mixture cools for an hour.*
+
+#### Rule 2: Sequence words
+- First, To begin with, Next, Then, After that, Once …, After …ing, Subsequently, Finally, At the final stage
+- *Once the beans are dried, they are roasted.*
+
+#### Rule 3: Maps describe change with past passive and present perfect passive
+- *A car park was built to the north.* / *The trees have been replaced by houses.*
+
+#### Rule 4: Location language
+- in the north / south-east of, to the west of, next to, opposite, between, along, across from, in the centre
+
+#### Rule 5: Change verbs for maps
+- was built / constructed / added / extended / expanded / converted into / replaced by / demolished / removed / relocated
+
+#### Rule 6: Overview first
+- Process: *Overall, there are seven stages, beginning with … and ending with …*. Map: *Overall, the town became more urban, with …*
+## tables
+| Task | Tense | Example |
+| --- | --- | --- |
+| Process | present passive | *The clay is shaped into bricks.* |
+| Process (natural) | present active | *The water evaporates.* |
+| Map (past to past) | past passive | *The farm was converted into a park.* |
+| Map (past to now) | present perfect passive | *A new road has been built.* |
+| Map (future plan) | will be + V3 | *The hall will be extended.* |
+## examples
+- **First**, the raw materials **are collected** and **sorted**. (process)
+- **Once** the clay **has been shaped**, it **is fired** in a kiln. (process)
+- **Finally**, the bottles **are labelled** and **delivered** to shops. (process)
+- The forest in the north **was cleared** to make way for housing. (map)
+- A new bridge **has been built** across the river. (map)
+- The old factory **was converted into** a museum. (map)
+- **To the east of** the school, a car park **was added**. (map)
+- The library **will be relocated** next to the station. (map plan)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| The leaves picked by hand. | The leaves **are** picked by hand. | Passive needs be. |
+| The water is boil. | The water is **boiled**. | Past participle. |
+| A school was build. | A school was **built**. | Irregular participle. |
+| The trees were cut and replace by houses. | … and **replaced** … | Parallel participles. |
+| The park was disappeared. | The park **disappeared**. / The park **was removed**. | disappear has no passive. |
+| In the north of the town (outside it) | **To the north of** the town | Outside the area. |
+## ielts
+#### Writing Task 1 processes
+- Write 4 paragraphs: introduction (paraphrase), overview (number of stages, start and end), two body paragraphs splitting the stages.
+- Avoid *Firstly … Secondly …* for every step; vary with *once*, *after being*, *following this*.
+
+#### Writing Task 1 maps
+- Compare the two maps in the overview: *The area became more developed, with residential housing replacing farmland.*
+## questions
+sc | After the grapes ___, they are crushed. | harvest | *are harvested | are harvesting | harvested are | Process: present passive.
+sc | ___ the clay has dried, it is placed in an oven. | Firstly | *Once | Then that | Finally, | Once = after (a time link).
+sc | Between 1990 and 2010, a new hospital ___ in the south. | is built | *was built | has build | built | Past map: past passive.
+sc | Since 2000, the farmland ___ by houses. | was replaced | *has been replaced | is replaced | replaced | Past to now: present perfect passive.
+sc | The old warehouse ___ into flats. | converted | *was converted | was convert | has converted | Passive: was converted.
+sc | A car park was built ___ the shopping centre, outside it to the west. | in the west of | *to the west of | west to | at west of | Outside: to the west of.
+sc | The steam ___ and turns back into water. | is cooled | *cools | is cooling by | cooled is | Natural process: active.
+we | {A:First}, the fruit {B:washed} {C:and} {D:peeled}. | B | is washed.
+we | {A:The bricks} {B:are} {C:then} {D:fire} in a kiln. | D | fired.
+we | {A:A} {B:new school} {C:was build} {D:in 2005}. | C | was built.
+we | {A:The} {B:forest} {C:was} {D:disappeared}. | C | disappeared (no passive), or was cleared.
+we | {A:Since 2010}, {B:many trees} {C:were} {D:cut down}. | C | have been.
+we | {A:Once} {B:the} {C:milk is heat}, {D:it is cooled}. | C | is heated.
+we | {A:A} {B:road} {C:has been} {D:build} across the park. | D | built.
+=== T104
+## rules
+#### Rule 1: Narrating: past simple for main events, past continuous for background
+- *I was walking home when it started to rain.*
+
+#### Rule 2: Past perfect for earlier events
+- *I had never seen the sea before that trip.*
+
+#### Rule 3: used to / would for past habits
+- *When I was a child, I used to visit my grandparents every weekend. We would play in the rice fields.* (would only for actions)
+
+#### Rule 4: Describing: adjectives, relative clauses, comparatives
+- *It's a small café that serves the best coffee I've ever had.* / *It's much quieter than the city.*
+
+#### Rule 5: Speculating: modals and hedges
+- *In the future, people might work only three days a week.* / *It's likely that …* / *I'd imagine that …*
+
+#### Rule 6: Hypothetical: second and third conditional
+- *If I could live anywhere, I'd choose Yogyakarta.* / *If I hadn't gone, I wouldn't have met her.*
+## tables
+| Job | Grammar | Example |
+| --- | --- | --- |
+| Tell a story (Part 2) | past simple + continuous + perfect | *We had just arrived when the storm began.* |
+| Past habits | used to / would | *I used to walk to school.* |
+| Describe a place or person | relative clauses, adjectives | *someone who always makes me laugh* |
+| Compare (Part 3) | comparatives | *Life is far more convenient now.* |
+| Predict (Part 3) | will / might / be likely to | *Cities will probably get bigger.* |
+| Imagine | second conditional | *If I had more time, I'd learn Japanese.* |
+## examples
+- **I was studying** in my room **when** my friend **called**. (Part 2)
+- **I had never travelled** alone **before**, so I was nervous. (Part 2)
+- My grandfather **used to tell** us stories every night. (Part 2)
+- It's **a place where** you can forget about your problems. (Part 2)
+- Young people today are **much more** independent **than** before. (Part 3)
+- **I'd imagine** that most jobs **will be** done online. (Part 3)
+- **If I could change** one thing about my city, I**'d improve** public transport. (Part 1)
+- **If I hadn't moved** to Jakarta, I **wouldn't have found** this job. (Part 2)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| Yesterday I go to the beach. | Yesterday I **went** … | Past time: past simple. |
+| When I was child, I use to … | When I was **a** child, I **used to** … | Article; past form. |
+| I am used to play football. (past habit) | I **used to play** football. | used to + base verb for habits. |
+| It is a place which I like it. | It is a place **which I like**. | No extra object. |
+| In the future, people will can … | … people **will be able to** … | Two modals. |
+| If I have money, I would buy … | If I **had** money, I would buy … | Second conditional. |
+## ielts
+#### Speaking Part 2
+- Plan the story on the timeline: background (past continuous), events (past simple), earlier events (past perfect), feelings (adjectives), reflection (*Looking back, …*).
+
+#### Speaking Part 3
+- Compare past and present, then speculate about the future. Hedging shows a band 7+ range: *It's hard to say, but I suspect …*
+
+#### Tip
+- Accuracy of past forms is the most common Speaking grammar problem for Indonesian speakers. Practise telling one story a day aloud.
+## questions
+sc | I ___ dinner when the lights went out. | had | *was having | have had | am having | Background action: past continuous.
+sc | When I was a child, I ___ to the river every afternoon. | use to go | *used to go | was used to go | am used to going | Past habit: used to + verb.
+sc | I ___ such a beautiful place before. | never saw | *had never seen | have never see | was never seeing | Earlier than the past story: past perfect.
+sc | In the future, people ___ more from home. | will can work | *will probably work | probably will working | are probably work | Prediction: will probably.
+sc | If I ___ more free time, I'd learn to play the guitar. | have | *had | would have | will have | Second conditional.
+sc | It's a restaurant ___ my family goes every Sunday. | which | *where | what | who | A place: where.
+sc | If I ___ that bus, I would have been late. | missed | didn't take | *hadn't taken | wouldn't take | Third conditional.
+we | {A:Last year} {B:I} {C:visit} {D:Lombok}. | C | visited.
+we | {A:When} {B:I was child}, {C:I} {D:used to fish}. | B | I was a child.
+we | {A:I} {B:was} {C:walk} {D:home} when it rained. | C | was walking.
+we | {A:It is} a park {B:which} {C:I love it} {D:very much}. | C | which I love.
+we | {A:If} I {B:have} {C:a car}, I {D:would drive to work}. | B | had.
+we | {A:People} {B:will} {C:can} {D:travel to Mars}. | C | will be able to.
+we | {A:I} {B:had never} {C:saw} {D:snow} before that trip. | C | had never seen.
+=== T105
+## rules
+#### Rule 1: Subject–verb agreement (-s for he/she/it)
+- *The government spends …* / *Each student has …* / *The number of cars has …*
+
+#### Rule 2: Articles
+- Use *a/an* for one countable thing; *the* for a specific or unique thing; no article for general plural or uncountable: *Education is important.* / *Children need love.*
+
+#### Rule 3: Plurals and countability
+- *many people, much information, some advice, research, equipment, furniture* (no -s)
+
+#### Rule 4: Tense consistency
+- Task 1 past data → past simple throughout. Do not drop -ed: *increased, reached*.
+
+#### Rule 5: Missing be and missing subjects
+- *The city is crowded.* / *It is important to …*
+
+#### Rule 6: Word forms and common confusions
+- *economy/economic/economical, success/successful/succeed, effect/affect, the more … the more*, *although … (no but)*, *because of + noun / because + clause*
+## tables
+| No. | Error | Correct |
+| --- | --- | --- |
+| 1 | People is | People **are** |
+| 2 | Informations | information |
+| 3 | Although …, but … | Although …, … |
+| 4 | Is important to | **It is** important to |
+| 5 | The prices rise in 2010 | rose |
+| 6 | discuss about | discuss |
+| 7 | According to me | In my opinion |
+| 8 | more better | better |
+| 9 | a lot of advantage | a lot of advantage**s** |
+| 10 | Nowadays, people is … | people **are** |
+| 11 | make people to work | make people **work** |
+| 12 | the economic is weak | the **economy** is weak |
+| 13 | It can be affect | It can **affect** |
+| 14 | In the other hand | **On** the other hand |
+| 15 | The government should to act | should **act** |
+| 16 | very fast increase | very **rapid** increase |
+| 17 | I am agree | I agree |
+| 18 | Sales was | Sales **were** |
+| 19 | since 3 years | **for** 3 years |
+| 20 | children's are | children **are** |
+## examples
+- **People are** becoming more aware of climate change. (environment)
+- Students need **information** and **advice**. (education)
+- **Although** cars are convenient, they cause pollution. (environment)
+- **It is** essential **to** invest in education. (opinion)
+- Car sales **rose** sharply in 2010. (charts)
+- Many experts **discuss** this issue. (opinion)
+- Online learning is **better** than many people think. (education)
+- The government should **act** quickly. (opinion)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| Although it is cheap, but few people buy it. | Although it is cheap, few people buy it. | One linking word only. |
+| The government should to build more schools. | The government should **build** … | Modal + base verb. |
+| I am agree with this statement. | I **agree** with … | agree is a verb. |
+| There are many advantage. | There are many **advantages**. | Plural noun. |
+| This can be affect children. | This can **affect** children. | affect is the verb. |
+| It makes people to feel happy. | It makes people **feel** happy. | make + object + base verb. |
+| The economic in Indonesia is growing. | The **economy** … | Noun form. |
+## ielts
+#### Writing (both tasks)
+- These 20 errors appear again and again in Indonesian learners' essays. Each one is small, but many of them hold Grammatical Range and Accuracy at band 5 or 6.
+- Make a personal checklist from this table and check your essay in the last 3 minutes.
+
+#### Speaking
+- The most common spoken errors are missing -s, missing past forms, and *I am agree*. Slow down slightly to fix them.
+## questions
+sc | Nowadays, people ___ more time online. | spends | *spend | is spending | spending | People is plural.
+sc | Although the course is expensive, ___ many students join it. | but | *(no word) | however | so | No but after although: Although …, many students join it.
+sc | The teacher gave me some useful ___. | advices | *advice | an advice | advice's | advice is uncountable.
+sc | I ___ with the idea that homework is useful. | am agree | *agree | am agreed | agreeing | agree is a verb.
+sc | The government should ___ more hospitals. | to build | *build | building | builds | Modal + base verb.
+sc | Smoking can ___ your health. | effect | *affect | be affect | effects | affect is the verb.
+sc | Social media makes people ___ lonely. | to feel | *feel | feeling | felt to | make + object + base verb.
+we | {A:Although} the city is {B:beautiful}, {C:but} it is {D:expensive}. | C | Delete but.
+we | {A:Many} {B:people} {C:is} {D:worried about jobs}. | C | people are.
+we | {A:Students} need {B:more} {C:informations} {D:about courses}. | C | information.
+we | {A:I} {B:am} {C:agree} {D:with this view}. | B | I agree.
+we | {A:The} {B:economic} of {C:the country} {D:grew}. | B | economy.
+we | {A:In} 2010, car {B:sales} {C:increase} {D:by 10%}. | C | increased.
+we | {A:In the} {B:other hand}, {C:cars} {D:are convenient}. | A | On the other hand.
+=== T125
+## rules
+#### Rule 1: Some verbs take a direct object with no preposition
+- discuss, enter, reach, affect, approach, attend, answer, marry, resemble, contact, lack, emphasise, mention, influence, obey, join, accompany
+- *We discussed the problem.* not *discussed about*
+
+#### Rule 2: The noun form often has a preposition, the verb does not
+- *a discussion about* vs *discuss*; *an effect on* vs *affect*; *an emphasis on* vs *emphasise*; *an influence on* vs *influence*; *a lack of* vs *lack*; *an answer to* vs *answer*
+
+#### Rule 3: Indonesian translation causes extra prepositions
+- *membahas tentang* → *discuss*; *menghubungi ke* → *contact*; *menikah dengan* → *marry* (but *get married to*)
+
+#### Rule 4: Exceptions with a different meaning
+- *enter into an agreement* (formal: begin), *reach out to someone* (offer help)
+## tables
+| Verb (no preposition) | Noun (+ preposition) |
+| --- | --- |
+| discuss the issue | a discussion about the issue |
+| affect health | an effect on health |
+| emphasise the need | an emphasis on the need |
+| influence young people | an influence on young people |
+| lack money | a lack of money |
+| answer the question | an answer to the question |
+| contact the office | contact with the office |
+| attend a class | attendance at a class |
+## examples
+- This essay will **discuss** the advantages of remote work. (essay)
+- Air pollution **affects** millions of people. (environment)
+- The number of visitors **reached** a peak in July. (charts)
+- Many schools **lack** qualified teachers. (education)
+- Social media **influences** how teenagers see themselves. (technology)
+- Please **contact** the office for details. (listening)
+- Over 500 people **attended** the conference. (work)
+- The report **emphasises** the need for more funding. (opinion)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| discuss about the problem | **discuss** the problem | No preposition. |
+| It affects to children. | It **affects** children. | No preposition. |
+| reach to a peak | **reach** a peak | No preposition. |
+| They lack of money. | They **lack** money. / They have **a lack of** money. | Verb vs noun. |
+| contact with the manager | **contact** the manager | Verb: no preposition. |
+| He married with her. | He **married** her. / He got married **to** her. | No with. |
+| enter into the room | **enter** the room | No preposition. |
+## ielts
+#### Writing Task 1
+- *Sales reached a peak of 500*, never *reached to a peak*.
+
+#### Writing Task 2
+- *This essay will discuss …* and *… affects society* are in nearly every essay. Get them right every time.
+
+#### Tip
+- If you know the noun has a preposition (*an effect on*), check you did not copy it onto the verb.
+## questions
+sc | This essay will ___ both views. | discuss about | *discuss | discuss on | discussion | discuss takes a direct object.
+sc | Unemployment ___ a peak of 12% in 2009. | reached to | *reached | reached at | reach on | reach takes a direct object.
+sc | Lack of sleep can ___ concentration. | affect to | *affect | effect on | affect on | affect takes a direct object.
+sc | Many rural schools ___ basic equipment. | lack of | *lack | are lack | lacking of | lack (verb) takes a direct object.
+sc | Please ___ us if you have any questions. | contact with | *contact | contact to | contact for | contact takes a direct object.
+sc | Advertising has a strong influence ___ children. | to | of | *on | at | The noun influence + on.
+sc | More than 2,000 students ___ the lecture. | attended to | *attended | attended at | attended in | attend takes a direct object.
+we | {A:This} essay will {B:discuss} {C:about} {D:the causes}. | C | Delete about.
+we | {A:Pollution} {B:affects} {C:to} {D:everyone}. | C | Delete to.
+we | {A:Sales} {B:reached} {C:to} {D:a peak} in May. | C | Delete to.
+we | {A:Many} {B:villages} {C:lack} {D:of clean water}. | D | lack clean water.
+we | {A:You} can {B:contact} {C:with} {D:the office}. | C | Delete with.
+we | {A:She} {B:married} {C:with} {D:a doctor}. | C | married a doctor.
+we | {A:Visitors} {B:entered} {C:into} {D:the museum}. | C | Delete into.
+=== T126
+## rules
+#### Rule 1: like vs as
+- like + noun = similar to: *He works like a robot.* (he is not a robot)
+- as + noun = in the role of: *She works as a nurse.* (she is a nurse)
+- as + clause: *As I said, …* / *Do as I do.* (formal: not *like I said*)
+
+#### Rule 2: alike = similar (after a verb or noun)
+- *The two brothers look alike.* / *Teachers and students alike enjoyed it.* (not *alike* before a noun)
+
+#### Rule 3: so vs such
+- so + adjective/adverb: *so expensive*; such + (a) + adjective + noun: *such an expensive city*
+
+#### Rule 4: other / another
+- another + singular noun; other + plural noun
+
+#### Rule 5: almost vs most
+- almost = nearly (adverb): *almost all students*, *almost every day*
+- most = the majority: *most students* (not *most of students*; *most of the students* is fine)
+
+#### Rule 6: Other common pairs
+- *each other / one another*, *also / too / as well*, *especially / specially*
+## tables
+| Pair | Rule | Example |
+| --- | --- | --- |
+| like / as | similar to / in the role of | *like a teacher / as a teacher* |
+| alike | similar (no noun after) | *They look alike.* |
+| so / such | adj / (a) adj + noun | *so big / such a big city* |
+| almost / most | nearly / majority | *almost all people / most people* |
+| other / another | plural / singular | *other cities / another city* |
+## examples
+- **Most people** now shop online at least once a month. (technology)
+- **Almost all** countries saw growth in 2019. (charts)
+- He worked **as** a volunteer for two years. (speaking)
+- Cities **like** Jakarta and Manila face similar problems. (cities)
+- Parents and teachers **alike** support the plan. (education)
+- It was **such a** successful project that it expanded. (work)
+- Prices are **so** high that many families struggle. (cities)
+- Japan and Korea **alike** have ageing populations. (charts)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| Most of people | **Most people** / Most **of the** people | most of needs the. |
+| Almost people agree. | **Almost all** people / **Most** people agree. | almost + all/every. |
+| She works like a teacher. (she is one) | She works **as** a teacher. | Role: as. |
+| They are alike students. | They are **similar** students. | No noun after alike. |
+| so a big problem | **such** a big problem | such + a + adj + noun. |
+| Like I said, … (essay) | **As** I said, … | as + clause in formal English. |
+| another people | **other** people | other + plural. |
+## ielts
+#### Writing
+- *Most*, *almost all*, *the majority of* are essential in Task 1 overviews. *Most of people* is a very common error.
+
+#### Speaking
+- *I worked as a waiter* (job) vs *I felt like a tourist in my own city* (similar).
+
+#### Tip
+- Before every *most of*, check that *the*, *my*, *these* or a pronoun follows.
+## questions
+sc | ___ students prefer online classes. | Most of | *Most | Almost | The most of | Most + plural noun.
+sc | ___ all countries signed the agreement. | Most | *Almost | Mostly | The most | almost + all.
+sc | She works ___ an engineer in Surabaya. | like | *as | alike | such as | Her job: as.
+sc | The twins look ___. | like | as | *alike | likely | After a verb, no noun: alike.
+sc | It was ___ a hot day that we stayed inside. | so | *such | so a | very | such + a + adjective + noun.
+sc | Cities ___ Bangkok and Jakarta have heavy traffic. | as | *like | alike | such | Examples / similar to: like.
+sc | ___ I mentioned earlier, costs are rising. | Like | *As | Alike | Such as | as + clause (formal).
+we | {A:Most of} {B:people} {C:use} {D:smartphones}. | A | Most people.
+we | {A:Almost} {B:students} {C:passed} {D:the test}. | A | Almost all students.
+we | {A:He} {B:works} {C:like} {D:a doctor} at the hospital. | C | as a doctor.
+we | {A:They} {B:are} {C:alike} {D:cities}. | C | similar cities.
+we | {A:It} {B:is} {C:so} {D:a popular place}. | C | such a popular place.
+we | {A:Like} {B:I said}, {C:the plan} {D:is risky}. | A | As I said.
+we | {A:Many} {B:another} {C:countries} {D:agreed}. | B | other countries.
+=== T127
+## rules
+#### Rule 1: Here to is a preposition, so the verb after it takes -ing
+- *I look forward to hearing from you.* not *to hear*
+
+#### Rule 2: Common phrases with to + -ing
+- look forward to, be used to, get used to, object to, be committed to, be dedicated to, contribute to, in addition to, when it comes to, with a view to, be opposed to, prefer A to B, adjust to, devote time to
+
+#### Rule 3: be/get used to + -ing vs used to + base verb
+- *I am used to waking up early.* (it is normal for me) / *I used to wake up early.* (past habit, not now)
+
+#### Rule 4: Test: can a noun follow?
+- If you can say *look forward to the holiday*, then to is a preposition → *look forward to going*.
+
+#### Rule 5: Also with nouns and pronouns
+- *I object to people smoking here.* / *She contributed to the project's success.*
+## tables
+| Phrase | Example |
+| --- | --- |
+| look forward to | *I look forward to meeting you.* |
+| be / get used to | *I'm used to living alone.* |
+| object to | *Residents object to building a new airport.* |
+| be committed to | *The city is committed to reducing waste.* |
+| contribute to | *Cars contribute to raising pollution.* |
+| in addition to | *In addition to saving money, cycling is healthy.* |
+| when it comes to | *When it comes to learning, practice matters.* |
+## examples
+- I **look forward to hearing** from you soon. (letters)
+- Many workers have **got used to working** from home. (work)
+- Residents **object to paying** higher taxes. (cities)
+- The government **is committed to reducing** emissions. (environment)
+- **In addition to improving** health, exercise reduces stress. (health)
+- **When it comes to choosing** a university, cost matters. (education)
+- I **used to play** badminton every day. (past habit)
+- Students must **adjust to living** away from home. (education)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| I look forward to hear from you. | … to **hearing** … | to is a preposition. |
+| I am used to wake up early. | I am used to **waking** up early. | be used to + -ing. |
+| I used to living in Bogor. | I used to **live** in Bogor. | Past habit: base verb. |
+| They object to pay more. | They object to **paying** more. | to + -ing. |
+| committed to reduce | committed to **reducing** | to + -ing. |
+| In addition to save money, … | In addition to **saving** money, … | to + -ing. |
+## ielts
+#### Writing Task 2
+- *Governments must be committed to improving …*, *In addition to reducing costs, …*, *Many people object to …* are strong, accurate structures.
+
+#### Speaking
+- *I'm used to studying late*; *I'm looking forward to travelling to Japan next year.*
+
+#### General Training letters
+- End with *I look forward to hearing from you.*
+## questions
+sc | I look forward to ___ you at the conference. | meet | *meeting | met | be meeting | to is a preposition: -ing.
+sc | After a month, she got used to ___ on the left. | drive | *driving | drove | be drive | get used to + -ing.
+sc | When I was young, I used to ___ to school. | walking | *walk | walked | be walk | Past habit: used to + base verb.
+sc | Local people object to ___ their land. | lose | *losing | lost | be lose | object to + -ing.
+sc | The company is committed to ___ its carbon footprint. | reduce | *reducing | reduced | be reduce | committed to + -ing.
+sc | ___ improving health, cycling saves money. | In addition | *In addition to | Addition to | Besides of | In addition to + -ing.
+sc | When it comes to ___ a job, experience matters. | find | *finding | found | be found | when it comes to + -ing.
+we | {A:I} {B:look forward} {C:to see} {D:you soon}. | C | to seeing.
+we | {A:She} {B:is used} {C:to work} {D:at night}. | C | to working.
+we | {A:I} {B:used to} {C:living} {D:in Medan}. | C | used to live.
+we | {A:Many} people {B:object} {C:to build} {D:new roads}. | C | to building.
+we | {A:In addition} {B:to save} {C:energy}, {D:it cuts costs}. | B | to saving.
+we | {A:The city} {B:is committed} {C:to plant} {D:more trees}. | C | to planting.
+we | {A:Students} must {B:adjust} {C:to live} {D:independently}. | C | to living.
+=== T128
+## rules
+#### Rule 1: Extra prepositions after some words
+- *Where are you at?* → *Where are you?* / *inside of the box* → *inside the box* / *outside of the city* → *outside the city* (formal) / *enter into the room* → *enter the room* / *off of* → *off*
+
+#### Rule 2: Extra prepositions after verbs with direct objects
+- *discuss about, mention about, emphasise on, reach to, attend to (a class), approach to (a person)* → no preposition
+
+#### Rule 3: Missing prepositions after some verbs and adjectives
+- *listen to music*, *wait for the bus*, *depend on*, *pay for the meal*, *apologise for*, *responsible for*, *interested in*, *good at*, *afraid of*, *aware of*
+
+#### Rule 4: Missing prepositions with time and places
+- *at night*, *on Monday*, *in the morning*, *arrive at/in*, *go to school*
+
+#### Rule 5: Check verbs + objects in Task 2
+- *This can lead to problems* (not *lead problems*), *It contributes to pollution*, *We should focus on …*
+## tables
+| Extra (wrong) | Correct | Missing (wrong) | Correct |
+| --- | --- | --- | --- |
+| discuss about | discuss | listen music | listen **to** music |
+| inside of | inside | wait the bus | wait **for** the bus |
+| enter into the room | enter the room | depend the weather | depend **on** the weather |
+| mention about | mention | focus the problem | focus **on** the problem |
+| reach to | reach | pay the meal | pay **for** the meal |
+| emphasise on | emphasise | lead problems | lead **to** problems |
+## examples
+- Many students **listen to** podcasts to improve their English. (education)
+- The plan **depends on** government funding. (opinion)
+- Too much screen time can **lead to** sleep problems. (health)
+- Visitors should **wait for** the guide at the gate. (listening)
+- The report **mentions** three main causes. (charts)
+- Children should **focus on** their studies. (education)
+- Many people are **unaware of** the risks. (health)
+- The city is **responsible for** waste collection. (cities)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| Where do you live at? | Where do you live? | Extra at. |
+| The cat is inside of the box. | … **inside** the box. | Extra of. |
+| I am waiting the bus. | I am waiting **for** the bus. | Missing for. |
+| It depends the situation. | It depends **on** the situation. | Missing on. |
+| The essay mentions about … | The essay **mentions** … | Extra about. |
+| This leads many problems. | This leads **to** many problems. | Missing to. |
+| We should focus the economy. | We should focus **on** the economy. | Missing on. |
+## ielts
+#### Writing Task 2
+- *lead to*, *contribute to*, *focus on*, *depend on*, *result in* are used in most essays: learn them as chunks.
+
+#### Speaking
+- *It depends on …* is a great opening in Part 3, but say the *on*!
+
+#### Tip
+- Make two lists: verbs that need a preposition and verbs that never take one. Review both every week.
+## questions
+sc | Too much sugar can lead ___ health problems. | (no word) | *to | for | in | lead to.
+sc | The answer depends ___ the situation. | of | *on | to | (no word) | depend on.
+sc | We waited ___ the bus for 30 minutes. | (no word) | *for | to | at | wait for.
+sc | The report ___ several solutions. | mentions about | *mentions | mentions of | mentions on | mention takes a direct object.
+sc | Where are you going ___? | at | to | *(no word) | in | Where are you going? (no preposition).
+sc | Governments should focus ___ education. | at | *on | to | (no word) | focus on.
+sc | The keys are ___ the drawer. | inside of | *inside | inside to | into of | inside (no of).
+we | {A:The} {B:essay} {C:discusses about} {D:two views}. | C | discusses.
+we | {A:We} {B:are} {C:waiting} {D:the train}. | C | waiting for.
+we | {A:Success} {B:depends} {C:hard work} {D:and luck}. | B | depends on.
+we | {A:Where} {B:do} {C:you} {D:work at}? | D | Where do you work?
+we | {A:Pollution} {B:can} {C:lead} {D:serious diseases}. | C | lead to.
+we | {A:She} {B:listens} {C:music} {D:every night}. | B | listens to.
+we | {A:The} {B:city} {C:is responsible} {D:of} waste collection. | D | responsible for.

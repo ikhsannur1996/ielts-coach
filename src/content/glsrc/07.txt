@@ -1,0 +1,280 @@
+=== T106
+## rules
+#### Rule 1: Negative and restrictive words at the start cause inversion
+- Never, Rarely, Seldom, Hardly ever, Little, Not once, Under no circumstances, In no way, On no account, Nowhere
+- *Never have I seen such poverty.* (auxiliary + subject + main verb)
+
+#### Rule 2: Use do / does / did when there is no auxiliary
+- *Rarely does the government admit mistakes.* / *Little did they know …*
+
+#### Rule 3: Not only … but (also)
+- *Not only does tourism create jobs, but it also protects heritage.*
+
+#### Rule 4: Time sequence patterns
+- *Hardly / Scarcely had we arrived when it began to rain.* / *No sooner had the law passed than prices rose.*
+
+#### Rule 5: Only + time/condition
+- *Only then did I understand.* / *Only by investing in education can we reduce poverty.* / *Only when … did …* (inversion in the main clause)
+
+#### Rule 6: Register
+- Inversion is formal and emphatic. One accurate example in a Task 2 essay is plenty.
+## tables
+| Opening | Pattern | Example |
+| --- | --- | --- |
+| Never / Rarely / Seldom | + aux + S + V | *Seldom do cities plan for heat.* |
+| Not only | aux + S + V, but … also | *Not only is it cheap, but it is also fast.* |
+| Hardly / Scarcely | had + S + V3 + when | *Hardly had it opened when …* |
+| No sooner | had + S + V3 + than | *No sooner had they left than …* |
+| Only by / Only when | … + aux + S + V | *Only by cooperating can nations succeed.* |
+| Little | did + S + V | *Little did we realise …* |
+| Under no circumstances | should/must + S + V | *Under no circumstances should children …* |
+## examples
+- **Never before have** so many people lived in cities. (cities)
+- **Not only does** exercise improve health, **but** it **also** boosts mood. (health)
+- **Only by** reducing emissions **can** we slow climate change. (environment)
+- **Rarely do** governments consider the long-term costs. (opinion)
+- **No sooner had** the factory opened **than** complaints began. (environment)
+- **Little did** the inventors **realise** how the internet would change the world. (technology)
+- **Under no circumstances should** students share exam answers. (education)
+- **Seldom has** a policy been so popular. (opinion)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| Never I have seen … | Never **have I seen** … | Inversion. |
+| Rarely governments admit … | Rarely **do governments admit** … | do-support. |
+| Not only it is cheap but … | Not only **is it** cheap, but … | Inversion after not only. |
+| No sooner had we left when … | No sooner had we left **than** … | No sooner … than. |
+| Hardly we had arrived when … | Hardly **had we** arrived when … | Inversion. |
+| Only by this way we can … | Only **in** this way **can we** … | Inversion in the main clause. |
+| Little they knew … | Little **did they know** … | did + base verb. |
+## ielts
+#### Writing Task 2
+- Use one inversion for emphasis in the introduction or conclusion: *Not only does … but it also …*. Make sure it is perfectly accurate; a wrong inversion lowers accuracy.
+
+#### Reading
+- Inversion often marks the writer's strong view (useful for Yes/No/Not Given).
+
+#### Speaking Part 3
+- Spoken inversion sounds formal; *Never have I …* works for emphasis, but use it sparingly.
+## questions
+sc | Never ___ such a rapid rise in house prices. | we have seen | *have we seen | we saw | did we seen | Never + auxiliary + subject.
+sc | Not only ___ cheaper, but it is also faster. | it is | *is it | it was | does it | Not only + be + subject.
+sc | Rarely ___ the true cost of pollution. | governments consider | *do governments consider | governments do consider | consider governments | do-support.
+sc | No sooner had the shop opened ___ it was full. | when | *than | then | that | No sooner … than.
+sc | Only by working together ___ this problem. | we can solve | *can we solve | we solve | solving can we | Inversion in the main clause.
+sc | Little ___ that the decision would change their lives. | they knew | *did they know | they did know | knew they | Little + did + subject + base verb.
+sc | Hardly ___ the meeting started when the power failed. | the meeting had | *had | was | did | Hardly + had + subject + V3: Hardly had the meeting started.
+we | {A:Seldom} {B:people} {C:realise} {D:how much water they use}. | B | Seldom do people realise.
+we | {A:Not only} {B:it reduces} costs, {C:but it} {D:also saves time}. | B | Not only does it reduce.
+we | {A:Never} {B:I have} {C:felt} {D:so proud}. | B | Never have I felt.
+we | {A:No sooner} had we {B:arrived} {C:when} {D:the rain started}. | C | than.
+we | {A:Only} when prices rose {B:people} {C:started} {D:to save}. | B | did people start.
+we | {A:Under} no circumstances {B:students} {C:should} {D:leave early}. | B | should students leave.
+we | {A:Little} {B:did} {C:they} {D:knew} about the risks. | D | did they know.
+=== T107
+## rules
+#### Rule 1: It-cleft: It is/was + focus + that/who + rest
+- *It was the price that surprised everyone.* (focus = the price)
+- *It is young people who suffer most.* (who for people)
+
+#### Rule 2: Wh-cleft (pseudo-cleft): What + clause + is/was + focus
+- *What surprised everyone was the price.* / *What we need is more investment.*
+
+#### Rule 3: Focus on actions with do
+- *What the government did was (to) raise taxes.* / *What you should do is practise every day.*
+
+#### Rule 4: Other cleft openings
+- *The reason (why) … is that …* / *The thing that … is …* / *All (that) we need is …* / *The place where … is …*
+
+#### Rule 5: Agreement
+- The verb agrees with the focus: *What we need is more teachers* is common; formal: *What we need are more teachers.* Both are accepted.
+
+#### Rule 6: Why use them
+- Clefts show contrast and emphasis: *It is not cost but convenience that matters most.*
+## tables
+| Type | Pattern | Example |
+| --- | --- | --- |
+| It-cleft | It is X that … | *It is education that changes lives.* |
+| It-cleft (time) | It was in 2010 that … | *It was in 2010 that sales peaked.* |
+| What-cleft | What … is X | *What matters is the result.* |
+| Action focus | What … did was + verb | *What they did was cut prices.* |
+| Reason | The reason … is that … | *The reason people move is that cities offer jobs.* |
+| All | All … is X | *All you need is a laptop.* |
+## examples
+- **It is** governments, not individuals, **that** must lead on climate change. (environment)
+- **What** many people forget **is** that exercise also helps the mind. (health)
+- **It was** in 2008 **that** the market collapsed. (charts)
+- **The reason** many graduates go abroad **is that** salaries are higher. (work)
+- **What** the city **did was** build a new metro line. (cities)
+- **It is** not the cost **but** the time **that** puts people off. (opinion)
+- **All** students **need is** clear feedback. (education)
+- **What** makes this policy effective **is** its simplicity. (opinion)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| It is the teachers which help. | It is the teachers **who** help. | People: who/that. |
+| What I need it is time. | What I need **is** time. | No extra it. |
+| The reason is because … | The reason is **that** … | reason … is that. |
+| What they did was they cut prices. | What they did was **(to) cut** prices. | Base verb or to-infinitive. |
+| It was in 2010 when sales peaked. | It was in 2010 **that** … | It-cleft uses that. |
+| What is important is the price is low. | What is important is **that** the price is low. | Clause needs that. |
+## ielts
+#### Writing Task 2
+- Clefts give strong, clear arguments: *What is needed is a long-term plan.* / *It is for this reason that I disagree.*
+
+#### Speaking Part 3
+- *What I really like about my city is the food.* / *The reason I chose this course is that …*
+
+#### Tip
+- Never write *The reason is because*. It is one of the most common band 6 errors.
+## questions
+sc | It was the cost ___ shocked most people. | what | *that | it | who | It-cleft: It was X that.
+sc | ___ we need is better public transport. | That | It | *What | Which | What-cleft.
+sc | The reason people move to cities is ___ there are more jobs. | because | *that | why | which | The reason … is that.
+sc | What the company did was ___ its prices. | it lowered | *lower | lowering it | they lowered | Action focus: was + (to) + base verb.
+sc | It was in 1990 ___ the first website appeared. | when | which | *that | where | It-cleft uses that.
+sc | It is older people ___ benefit most from the scheme. | which | *who | what | whom | People: who.
+sc | ___ makes this city special is its history. | That | It | *What | Which it | What-cleft subject.
+we | {A:What} {B:I need} {C:it is} {D:more time}. | C | What I need is more time.
+we | {A:The reason} I left {B:is} {C:because} {D:the pay was low}. | C | is that.
+we | {A:It} was {B:the students} {C:which} {D:organised it}. | C | who.
+we | {A:It was} in 2015 {B:when} {C:the law} {D:changed}. | B | that.
+we | {A:What} they did {B:was} {C:they} {D:raised taxes}. | C | was (to) raise taxes.
+we | {A:What} is {B:clear} {C:is} {D:prices are rising}. | D | is that prices are rising.
+we | {A:All} {B:we need} {C:are} {D:a simple plan}. | C | is a simple plan.
+=== T108
+## rules
+#### Rule 1: Given before new
+- Start sentences with known information and end with new information: *A new law was passed in 2019. This law banned plastic bags.*
+
+#### Rule 2: End-weight: put long, heavy phrases at the end
+- *It is surprising that so many people still smoke.* is better than *That so many people still smoke is surprising.*
+- *The study found three causes: … (long list)* at the end.
+
+#### Rule 3: Use extraposition with it
+- *It is clear/essential/likely that …* / *It is difficult to predict …*
+
+#### Rule 4: Use the passive to control the order
+- *Plastic bags were banned by the new law.* keeps *plastic bags* (the topic) first.
+
+#### Rule 5: Fronting for linking
+- *This trend, however, may not continue.* / *Of these factors, cost is the most important.*
+
+#### Rule 6: Avoid very long subjects
+- Heavy subject: *The fact that the number of people who … has risen is …* → *It is a fact that more people …*
+## tables
+| Technique | Before | After |
+| --- | --- | --- |
+| Extraposition | *To learn grammar well is difficult.* | *It is difficult to learn grammar well.* |
+| Passive for topic | *A storm destroyed the bridge.* | *The bridge was destroyed by a storm.* |
+| Given → new | *Pollution has many causes. Cars are one cause.* | *Pollution has many causes, one of which is cars.* |
+| End-weight | *A list of 5 causes was given.* | *The report gave five causes: …* |
+| Fronted link | *Cost is the most important factor.* | *Of these factors, cost is the most important.* |
+## examples
+- **It is widely accepted that** sleep affects learning. (health)
+- **Of the four countries**, Japan spent the most. (charts)
+- The tax was introduced in 2015. **This tax** reduced sugar consumption. (health)
+- **It is difficult to** predict how AI will change work. (technology)
+- The old bridge **was replaced** by a modern one. (maps)
+- **What** made the project successful **was** local support. (opinion)
+- **This development**, **however**, has a cost. (opinion)
+- The study identified three main risks: **poor diet, lack of exercise and stress**. (health)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| That technology changes so fast is a problem for older people. | It is a problem for older people **that technology changes so fast**. | End-weight. |
+| To find affordable housing in cities is hard. | **It is hard to** find affordable housing … | Extraposition. |
+| Is clear that … | **It is** clear that … | Subject needed. |
+| A new metro the city built. | The city built a new metro. / A new metro **was built**. | Normal order or passive. |
+| Many causes has pollution. | Pollution has many causes. | Keep subject first. |
+## ielts
+#### Writing (Coherence and cohesion + grammar)
+- Good information flow is part of band 7–9 cohesion. Start each sentence with what the reader already knows (*This trend*, *These figures*) and end with the new point.
+
+#### Writing Task 1
+- *Of the five categories, transport accounted for the largest share.*
+
+#### Tip
+- If your sentence starts with a very long subject, try *It is … that* or the passive.
+## questions
+sc | ___ that many young people cannot afford a home. | That is clear | *It is clear | Clear is | Is clear | Extraposition with it.
+sc | ___ the three options, the train is the cheapest. | From | *Of | In | By | Fronted link: Of the three options.
+sc | The bridge ___ in 1990 by a famous engineer. | designed | *was designed | has designed | was design | Passive keeps the topic first.
+sc | It is difficult ___ how prices will change. | predicting | *to predict | that predict | predict | It is + adjective + to-infinitive.
+sc | A tax on sugar was introduced. ___ reduced consumption by 10%. | It tax | *This tax | Which tax | That it | Given information first: This tax.
+sc | The survey found ___. | that three problems were found | *three main problems: cost, distance and time | problems three | cost, distance and time problems three | Long information at the end.
+sc | ___ to learn a language in three months. | That is hard | *It is hard | Hard it is | Is hard | Extraposition.
+we | {A:Is} {B:essential} {C:that} {D:governments act}. | A | It is essential.
+we | {A:To} {B:find} a cheap flat {C:in Jakarta} {D:it is difficult}. | D | It is difficult to find a cheap flat in Jakarta.
+we | {A:From} {B:the four countries}, {C:Japan} {D:spent the most}. | A | Of the four countries.
+we | {A:The} {B:new} {C:road} {D:built} in 2018. | D | was built.
+we | {A:Many} {B:causes} {C:has} {D:air pollution}. | C | Air pollution has many causes.
+we | {A:It is} {B:clear} {C:what} {D:prices will rise}. | C | that.
+we | {A:This trend}, {B:however}, {C:may not} {D:continues}. | D | continue.
+=== T109
+## rules
+#### Rule 1: The subjunctive uses the base verb for all persons
+- After demand, insist, recommend, suggest, propose, request, require, urge + that: *They insisted that he be present.* / *The report recommends that each city invest more.*
+
+#### Rule 2: Negative: not + base verb
+- *It is vital that the data not be shared.* (no do)
+
+#### Rule 3: After adjectives of importance
+- essential, vital, crucial, important, necessary, imperative + that: *It is essential that every child have access to education.*
+
+#### Rule 4: British alternative with should
+- *They recommended that the plan should be delayed.* (also correct)
+
+#### Rule 5: Fixed subjunctives
+- *If I were you*, *be that as it may*, *so be it*, *come what may*, *God bless*, *as it were*
+
+#### Rule 6: Do not use the subjunctive with ordinary meanings of suggest/insist
+- *He insisted that he was innocent.* (claim, not demand) → normal tense
+## tables
+| Trigger | Example (subjunctive) | Alternative |
+| --- | --- | --- |
+| recommend that | *… that each school hire a nurse* | *… that each school should hire a nurse* |
+| insist that | *… that the work be finished* | *… should be finished* |
+| It is essential that | *… that everyone take part* | *… should take part* |
+| demand that | *… that he not leave* | *… should not leave* |
+| were (hypothetical) | *If I were rich, …* | *If I was rich* (informal) |
+## examples
+- Experts **recommend that** every adult **exercise** for 30 minutes a day. (health)
+- **It is essential that** governments **be** transparent. (opinion)
+- The committee **proposed that** the tax **be** reduced. (economy)
+- **It is vital that** students **not rely** only on memorising. (education)
+- Residents **demanded that** the factory **close**. (environment)
+- The law **requires that** every car **have** a safety check. (cities)
+- **If** I **were** the minister, I would invest in rail. (speaking)
+- **Be that as it may**, the plan still has benefits. (opinion)
+## mistakes
+| Wrong | Correct | Why |
+| --- | --- | --- |
+| They recommend that he takes a break. | … that he **take** a break. | Base verb (or should take). |
+| It is vital that she doesn't leave. | … that she **not leave**. | not + base verb. |
+| The rule requires that each user is registered. | … that each user **be** registered. | be for all persons. |
+| If I was you, … (formal) | If I **were** you, … | Formal hypothetical. |
+| He insisted that he be innocent. (claim) | He insisted that he **was** innocent. | Not a demand. |
+| suggest him to go | suggest **that he go** / suggest **(his) going** | Pattern of suggest. |
+## ielts
+#### Writing Task 2
+- Recommendations sound precise and formal: *I would recommend that the government invest in …*, *It is imperative that action be taken now.*
+- The *should* version is equally correct and safer if you are unsure.
+
+#### Tip
+- *suggest someone to do* is a common error. Use *suggest that someone (should) do* or *suggest doing*.
+## questions
+sc | The doctor recommended that he ___ less sugar. | eats | *eat | eating | to eat | Subjunctive: base verb.
+sc | It is essential that every child ___ vaccinated. | is | *be | being | will be | be for all persons.
+sc | The board insisted that the report ___ published. | not was | *not be | doesn't be | won't | Negative: not be.
+sc | If I ___ in charge, I would change the rules. | am | *were | be | will be | Formal hypothetical: were.
+sc | The teacher suggested ___ the essay again. | me to write | *that I write | me write | to me writing | suggest that + subject + base verb.
+sc | The witness insisted that she ___ at home that night. | be | *was | were | being | Claim, not demand: normal past tense.
+sc | It is vital that the information ___ private. | stays | *remain | remaining | will remain | Subjunctive base verb.
+we | {A:Experts} {B:recommend} {C:that} {D:each worker takes} regular breaks. | D | each worker take.
+we | {A:It is} {B:crucial} {C:that} {D:he doesn't miss} the deadline. | D | he not miss.
+we | {A:The law} {B:requires} that {C:every driver} {D:is insured}. | D | be insured.
+we | {A:They} {B:suggested} {C:him} {D:to apply} again. | C | suggested that he apply.
+we | {A:If} {B:I} {C:was} {D:the president}, I'd act now. (formal) | C | were.
+we | {A:The committee} {B:proposed} that {C:the fee} {D:is reduced}. | D | be reduced.
+we | {A:She} {B:demanded} that {C:the manager} {D:apologises}. | D | apologise.

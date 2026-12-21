@@ -1,0 +1,597 @@
+=== L33
+## learn
+#### 🎯 The big idea
+**Short-answer** and **sentence completion** questions ask you to write words you hear, inside a strict **word limit**. The question paraphrases the speaker, so you listen for **meaning**, then write the **exact words** you hear, spelled correctly.
+
+#### 🇮🇩 Penjelasan singkat
+Soal short-answer berbentuk pertanyaan (What…? Where…? How many…?). Soal sentence completion berupa kalimat yang harus dilengkapi. Kalimat di soal biasanya parafrase, tetapi jawaban yang ditulis adalah kata yang benar-benar diucapkan. Perhatikan batas kata, misalnya NO MORE THAN TWO WORDS AND/OR A NUMBER.
+
+#### 🧩 Why it matters in the test
+- Appear in every part, often in Part 2 and Part 4.
+- Answers come **in order**.
+- Breaking the word limit, a wrong plural or a spelling mistake = **zero** for that question.
+
+#### 🪜 Step by step
+1. Read the **instruction**: how many words? Is a number allowed?
+2. Underline the **question word** (what, where, how many) or the words around the gap.
+3. **Predict** the answer type: a place, a number, a plural noun, a verb.
+4. Listen for a **paraphrase** of the question, then catch the words that follow.
+5. Check the sentence is **grammatical** with your answer in it.
+
+#### 📋 Useful language and patterns
+| Instruction | Allowed | Not allowed |
+| --- | --- | --- |
+| ONE WORD ONLY | *museum* | *the museum* |
+| NO MORE THAN TWO WORDS | *city centre* | *the city centre* |
+| ONE WORD AND/OR A NUMBER | *15 minutes*, *bus* | *fifteen-minute bus* |
+| NO MORE THAN THREE WORDS | *a local hospital* | *the new local hospital* |
+
+#### ⚡ Life hacks
+- **Hack:** Hyphenated words count as **one** word (*part-time*). Numbers written as figures count as one word.
+- **Hack:** 'How long' → listen for a **duration**; 'How often' → a **frequency** (*twice a week*).
+- **Hack:** If the gap follows 'a', the answer is singular and starts with a consonant sound.
+- **Hack:** Don't repeat words already in the sentence. If the sentence says *in the ___*, write only the noun.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Writing an article that the gap already has | Read the words before the gap |
+| Writing the first word you hear | Wait: speakers often correct themselves |
+| Missing the -s plural | Listen for the final /s/ /z/ sound |
+| Too many words | Count before you move on |
+
+#### ✅ Quick checklist
+- I know the word limit for this set.
+- My answer makes the sentence grammatical.
+- I checked spelling and plurals.
+
+#### 🚀 Going further
+After a practice test, rewrite each question as the speaker said it. Collect the paraphrase pairs (e.g. *cost* → *fee*, *begin* → *kick off*) in a notebook.
+## model
+title: A talk about a community garden
+text:
+Welcome, everyone. The garden opened in 2019 on land that used to be a car park. Most of the work is done by volunteers, and we now have around sixty regular helpers. If you'd like to join, you'll need to attend a short safety session, which runs on the first Saturday of every month. The tools are kept in the green shed near the main gate, so please return them there when you finish. One thing people often ask about is the pond. It was dug by local schoolchildren, and it now attracts frogs and dragonflies. Finally, everything we grow is shared: half goes to volunteers and the other half to the food bank in the town centre.
+notes:
+- Short answers: 'What was the site before?' → car park. 'Where are the tools kept?' → (green) shed.
+- Sentence completion: 'New volunteers must attend a ___ session' → safety.
+## practice
+Q: What was the garden site used for before 2019? (NO MORE THAN TWO WORDS)
+O: *car park | garden | school
+T: Short answer · paraphrase 'used to be'
+H: 'before' = 'used to be'
+EV: The garden opened in 2019 on land that [A]used to be a car park.
+W: 'Used to be' gives the earlier use: a car park.
+F: It was a car park.
+WR: | the garden is what it is now | schoolchildren dug the pond only
+Q: New volunteers must attend a ___ session. (ONE WORD ONLY)
+O: monthly | *safety | short
+T: Sentence completion · word limit
+H: Only one word, and the noun phrase is '___ session'
+EV: you'll need to attend [D]a short [A]safety session, which runs on the first Saturday of every month.
+W: The type of session is 'safety'. 'Short' and 'monthly' describe it but don't fit the meaning asked.
+F: New volunteers must attend a safety session.
+WR: monthly is a paraphrase of 'every month', not the type | | 'short session' is grammatical but the key information is 'safety'
+Q: Where are the tools kept? (NO MORE THAN THREE WORDS)
+O: near the gate | *green shed | food bank
+T: Short answer · location
+H: Listen for 'kept'
+EV: The tools are [A]kept in the green shed [D]near the main gate
+W: The tools are in the green shed; the gate only tells you where the shed is.
+F: They are kept in the green shed.
+WR: this describes the shed's location, not where the tools are | | the food bank receives food
+Q: The pond was created by ___. (NO MORE THAN TWO WORDS)
+O: volunteers | *schoolchildren | local people
+T: Sentence completion · passive paraphrase
+H: 'created by' = 'dug by'
+EV: It [A]was dug by local schoolchildren
+W: 'Dug by local schoolchildren' = created by schoolchildren. 'Local schoolchildren' is also two words.
+F: The pond was created by (local) schoolchildren.
+WR: volunteers do most work, but not the pond | | too general
+Q: Half of the produce goes to a ___ in the town centre. (NO MORE THAN TWO WORDS)
+O: market | *food bank | school
+T: Sentence completion · two-word noun
+H: 'the other half' = half of the produce
+EV: the other half to [A]the food bank in the town centre
+W: The other half goes to the food bank: two words, within the limit.
+F: Half goes to a food bank in the town centre.
+WR: never mentioned | | schoolchildren are linked to the pond
+
+=== L34
+## learn
+#### 🎯 The big idea
+In **listening summary completion**, a paragraph summarises part of a talk. You fill the gaps with words from the recording or from a **box** of options. The summary follows the talk **in order** but uses **different words**.
+
+#### 🇮🇩 Penjelasan singkat
+Ringkasan biasanya muncul di Part 3 dan Part 4. Bacalah ringkasan sebelum audio dimulai, pahami alurnya, dan tebak jenis kata untuk setiap celah. Kalau ada kotak pilihan, jawabannya hampir selalu sinonim dari kata yang diucapkan, bukan kata yang sama.
+
+#### 🧩 Why it matters in the test
+- Tests whether you can follow **ideas**, not only single facts.
+- With a box, there are **more options than gaps**, and some are distractors mentioned in the talk.
+- The summary can skip details, so don't panic if you miss one sentence.
+
+#### 🪜 Step by step
+1. Read the **title** and the whole summary quickly.
+2. Mark each gap: **noun, verb, adjective, number**.
+3. With a box, group the options by **word type**.
+4. Listen for the **sentence before** each gap as a signpost.
+5. After the recording, read the summary again: it must make sense.
+
+#### 📋 Useful language and patterns
+| Speaker says | Summary says |
+| --- | --- |
+| *it went up dramatically* | *a significant increase* |
+| *nobody expected this* | *the result was surprising* |
+| *it's far cheaper* | *the cost is lower* |
+| *we couldn't find enough people* | *a shortage of participants* |
+
+#### ⚡ Life hacks
+- **Hack:** The summary often turns **verbs into nouns** (*increased* → *an increase*).
+- **Hack:** A box option that you **hear word for word** is often the trap.
+- **Hack:** Use the grammar: *a/an* + singular, *many* + plural, *much* + uncountable.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Losing your place | Follow each sentence of the summary as a checkpoint |
+| Picking a box word because you heard it | Check it has the same meaning |
+| Wrong word form | Adjective vs noun: check the gap grammar |
+
+#### ✅ Quick checklist
+- I predicted the word type for every gap.
+- My summary reads as correct English.
+- I did not leave any gap empty.
+
+#### 🚀 Going further
+Write your own one-paragraph summary of a short podcast, using different words from the speaker. This is exactly what the examiners did.
+## model
+title: Lecture extract: urban heat
+text:
+Cities are usually several degrees warmer than the surrounding countryside. This is known as the urban heat island effect. The main cause is that concrete and asphalt absorb heat during the day and release it slowly at night. A lack of trees makes the problem worse, because trees cool the air through shade and evaporation. Some cities have tried painting roofs white, which reflects sunlight, and early results suggest indoor temperatures can fall by up to two degrees. However, the most effective long-term solution seems to be increasing green space, although it is also the most expensive.
+notes:
+- Summary: Cities are warmer because building materials ___ heat (absorb). Painting roofs white ___ sunlight (reflects). Green space is effective but ___ (costly/expensive).
+## practice
+Q: Summary: Cities are warmer because hard surfaces store heat and ___ it at night. (box: absorb / release / reflect)
+O: absorb | *release | reflect
+T: Summary · word box · verb
+H: 'at night' → what happens at night?
+EV: concrete and asphalt [D]absorb heat during the day and [A]release it slowly at night
+W: At night the materials release the heat.
+F: They store heat and release it at night.
+WR: absorbing happens during the day | | reflect is about white roofs
+Q: Summary: The shortage of ___ also increases temperatures. (ONE WORD)
+O: concrete | *trees | roofs
+T: Summary · noun · paraphrase
+H: 'shortage of' = 'lack of'
+EV: [A]A lack of trees makes the problem worse
+W: A lack of trees = a shortage of trees.
+F: The shortage of trees also increases temperatures.
+WR: concrete causes heat, it is not in short supply | | roofs are a solution
+Q: Summary: White roofs work because they ___ sunlight. (box: reflect / absorb / block)
+O: absorb | block | *reflect
+T: Summary · word box · verb
+H: Listen for the verb after 'which'
+EV: painting roofs white, [A]which reflects sunlight
+W: The speaker says 'reflects'.
+F: White roofs reflect sunlight.
+WR: this is what dark surfaces do | block is a different meaning |
+Q: Summary: Early studies show white roofs can reduce indoor temperatures by up to ___ degrees.
+O: *two | three | several
+T: Summary · number
+H: 'up to' + number
+EV: indoor temperatures can fall by [A]up to two degrees
+W: The figure given is two.
+F: by up to two degrees
+WR: | not mentioned | 'several degrees' is the city vs countryside difference
+Q: Summary: More green space is the best long-term solution but also the most ___. (ONE WORD)
+O: effective | *expensive | popular
+T: Summary · adjective · contrast
+H: 'but' signals a contrast → a disadvantage
+EV: the most effective long-term solution seems to be increasing green space, although it is also [A]the most expensive
+W: 'although' introduces the disadvantage: expensive.
+F: the most expensive
+WR: this is the advantage, already in the sentence | | popularity is not mentioned
+
+=== L35
+## learn
+#### 🎯 The big idea
+**Diagram labelling** in Listening shows a machine, a building layout, a piece of equipment or a natural process. You label parts with words from a **box** (A–H) or by writing words. The speaker describes **where** each part is and **what it does**.
+
+#### 🇮🇩 Penjelasan singkat
+Soal ini mirip map labelling, tetapi objeknya bisa berupa alat, mesin, atau proses alam. Sebelum audio dimulai, pelajari gambar: bentuk, bagian atas dan bawah, panah, dan label yang sudah ada. Kata-kata posisi dan fungsi sangat penting.
+
+#### 🧩 Why it matters in the test
+- Usually in **Part 2** or **Part 4**, with 3–6 questions.
+- Uses **technical words** you may not know: the meaning comes from position and function.
+- Labels are usually given **in order** of the description.
+
+#### 🪜 Step by step
+1. Find the **starting point** (a labelled part or an arrow).
+2. Say the positions to yourself: *top, bottom, left, inside, attached to*.
+3. Predict what each blank part **does** from its shape.
+4. Listen for **position + function** together.
+5. Move your pen along the diagram as the speaker moves.
+
+#### 📋 Useful language and patterns
+| Position | Function |
+| --- | --- |
+| *at the base of*, *on top of* | *it controls the flow of…* |
+| *attached to*, *connected to* | *it prevents… from…* |
+| *just inside*, *running along* | *this is where… is stored* |
+| *the curved part*, *the narrow end* | *it pushes… upwards* |
+
+#### ⚡ Life hacks
+- **Hack:** If a label is unfamiliar, write the **letter** for its position, then check the meaning later.
+- **Hack:** 'Which is' / 'which helps' after a part name usually gives the **function** you need.
+- **Hack:** In a box task, cross out labels already used.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Confusing left and right | Use the diagram's own landmarks |
+| Waiting for a word you know | Follow the position description |
+| Losing the order | Labels follow the speaker's route |
+
+#### ✅ Quick checklist
+- I know where the description starts.
+- I followed position words, not only names.
+- I checked spelling for written labels.
+
+#### 🚀 Going further
+Describe a simple object at home (a kettle, a bicycle pump) aloud using *at the top, attached to, which allows*. This builds the language you need to recognise.
+## model
+title: How a solar water heater works
+text:
+Let's look at the diagram. The flat panel on the roof is called the collector. Inside it, there are thin black pipes, which absorb heat from the sun. Cold water enters the collector at the bottom, through the inlet pipe. As it warms up, it rises and leaves through the outlet at the top. From there it flows into the storage tank, which is placed higher than the collector. The tank is covered with a thick layer of insulation, so the water stays hot overnight. At the very bottom of the tank there is a small valve, which is used to drain the system for cleaning.
+notes:
+- Parts in order: collector → black pipes → inlet (bottom) → outlet (top) → storage tank → insulation → drain valve.
+## practice
+Q: What absorbs heat inside the collector?
+O: the insulation | *black pipes | the tank
+T: Diagram · function
+H: 'which absorb heat'
+EV: Inside it, there are [A]thin black pipes, which absorb heat from the sun.
+W: The black pipes absorb the sun's heat.
+F: thin black pipes
+WR: insulation keeps heat in the tank | | the tank stores water
+Q: Where does cold water enter the collector?
+O: at the top | *at the bottom | at the side
+T: Diagram · position
+H: Listen for 'enters' + position
+EV: Cold water [A]enters the collector at the bottom, through the inlet pipe.
+W: The inlet is at the bottom.
+F: at the bottom (the inlet)
+WR: the top is the outlet | | not mentioned
+Q: Why does warm water leave at the top?
+O: a pump pushes it | *it rises as it warms | the tank pulls it
+T: Diagram · process
+H: 'As it warms up, it rises'
+EV: [A]As it warms up, it rises and leaves through the outlet at the top.
+W: Warm water rises naturally.
+F: Because warm water rises.
+WR: no pump is mentioned | | not mentioned
+Q: What keeps the water hot overnight?
+O: the collector | *insulation | the valve
+T: Diagram · function
+H: 'so the water stays hot overnight'
+EV: The tank is covered with [A]a thick layer of insulation, so the water stays hot overnight.
+W: Insulation keeps the heat in.
+F: a thick layer of insulation
+WR: the collector only works with sun | | the valve is for draining
+Q: What is the valve at the bottom of the tank for?
+O: filling the tank | *draining the system | controlling temperature
+T: Diagram · function
+H: 'which is used to'
+EV: a small valve, [A]which is used to drain the system for cleaning
+W: It is used to drain the system.
+F: draining the system for cleaning
+WR: water enters through the inlet | | not mentioned
+
+=== L36
+## learn
+#### 🎯 The big idea
+**Part 1** is always a conversation about an **everyday situation**: booking, enrolling, renting, applying, reporting a problem. The same situations and vocabulary come up again and again. If you know them, you can predict most answers.
+
+#### 🇮🇩 Penjelasan singkat
+Part 1 adalah percakapan sehari-hari, biasanya mengisi formulir atau catatan. Situasinya sering berulang: menyewa rumah, mendaftar kursus, memesan hotel atau tur, mencari pekerjaan, asuransi, dan barang hilang. Pelajari kosakata dan jenis informasi yang biasa ditanyakan di setiap situasi.
+
+#### 🧩 Why it matters in the test
+- Part 1 is the **easiest 10 marks**: aim for 9–10.
+- Answers are mostly **names, numbers, dates, addresses, prices** and simple nouns.
+- Spelling of names and streets is often **spelled out letter by letter**.
+
+#### 🪜 Step by step
+1. Read the form heading: **what is the situation?**
+2. Predict for each gap: a number? a day? a noun?
+3. Listen for **corrections** ('no, sorry, it's the 15th').
+4. Write numbers as **figures** and check the currency or unit.
+5. Use the 30 seconds at the end to check spelling and plurals.
+
+#### 📋 Useful language and patterns
+| Situation | Typical gaps and vocabulary |
+| --- | --- |
+| Accommodation | *rent per week/month, deposit, bills included, furnished, landlord, lease* |
+| Course enrolment | *start date, level, tuition fee, materials, timetable, qualifications* |
+| Bookings (hotel, tour, restaurant) | *number of guests, check-in, vegetarian, pick-up point, discount* |
+| Jobs | *position, hours, shift, experience, references, interview day* |
+| Lost property / insurance | *description, colour, brand, where lost, policy number, claim* |
+| Clubs and leisure | *membership, annual fee, equipment hire, beginners' class* |
+
+#### ⚡ Life hacks
+- **Hack:** Learn the alphabet sounds that Indonesian learners confuse: **A/E/I**, **G/J**, **B/V**, **M/N**.
+- **Hack:** 'Double' = two letters: *double S*, *double 7*.
+- **Hack:** Dates: write *15 March* or *March 15*; both are correct.
+- **Hack:** Prices: if the form already shows £, write only the number.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Writing the first number you hear | Wait for the confirmation |
+| Spelling a street name by guessing | Write each letter as it is spelled |
+| Forgetting units | Check the form: per week, per person, minutes |
+
+#### ✅ Quick checklist
+- I know the situation and the type of each answer.
+- I wrote numbers as figures.
+- I checked every spelled name letter by letter.
+
+#### 🚀 Going further
+Make a one-page sheet for each situation with ten key words. Read it the night before the test.
+## model
+title: Renting a room
+text:
+Agent: Good morning, Oakfield Lettings.
+Caller: Hi, I'm calling about the room on Hanley Road.
+Agent: Yes, that's a double room in a shared house. The rent is 140 pounds a week.
+Caller: Does that include bills?
+Agent: It includes water and internet, but electricity is extra. We'd also need a deposit of four weeks' rent.
+Caller: OK. Is it furnished?
+Agent: Yes, fully furnished. Could I take your name?
+Caller: It's Maria Gonzalez. That's G-O-N-Z-A-L-E-Z.
+Agent: And when would you like to view it?
+Caller: Thursday afternoon, if possible. Oh, sorry, I've got a class then. Friday morning?
+Agent: Friday at ten is fine.
+notes:
+- Typical gaps: weekly rent (140), what's not included (electricity), deposit (four weeks' rent / 560), surname spelling, viewing day (Friday, after a correction).
+## practice
+Q: Weekly rent: £___
+O: 114 | *140 | 410
+T: Form · number
+H: Teens vs -ty: forty /ˈfɔːti/
+EV: The rent is [A]140 pounds a week.
+W: One hundred and forty = 140.
+F: £140
+WR: this is 'one hundred and fourteen' | | the digits in a different order
+Q: Bills: ___ is not included.
+O: water | internet | *electricity
+T: Form · distractor list
+H: 'but … extra' = not included
+EV: It includes [D]water and internet, [A]but electricity is extra.
+W: Electricity is extra, so it is not included.
+F: Electricity is not included.
+WR: water is included | internet is included |
+Q: Deposit: ___ weeks' rent
+O: two | *four | fourteen
+T: Form · number
+H: 'deposit of …'
+EV: We'd also need [A]a deposit of four weeks' rent.
+W: The deposit is four weeks' rent.
+F: four
+WR: not mentioned | | confusion with 140
+Q: Surname spelling:
+O: Gonsalez | *Gonzalez | Gonzales
+T: Form · spelling
+H: Write each letter as you hear it
+EV: That's [A]G-O-N-Z-A-L-E-Z.
+W: The letters are G-O-N-Z-A-L-E-Z.
+F: Gonzalez
+WR: S instead of Z in the middle | | S instead of Z at the end
+Q: Viewing day:
+O: Thursday | *Friday | Monday
+T: Form · correction
+H: Listen for 'sorry' after the first answer
+EV: [D]Thursday afternoon, if possible. Oh, sorry, I've got a class then. [A]Friday morning?
+W: She changes her mind to Friday.
+F: Friday
+WR: she corrects herself | | not mentioned
+
+=== L37
+## learn
+#### 🎯 The big idea
+**Part 2** is a **monologue** in a social setting (a guided tour, a radio talk, a welcome talk at a facility). **Part 3** is a **discussion** between two or three people in an education or training setting (students and a tutor planning an assignment). Each has typical topics, language and traps.
+
+#### 🇮🇩 Penjelasan singkat
+Part 2: satu pembicara, misalnya pemandu wisata, petugas fasilitas umum, atau penyiar radio. Soal sering berupa map, multiple choice, dan matching. Part 3: diskusi mahasiswa dan dosen tentang tugas, penelitian, atau presentasi. Di Part 3 kamu harus mendengarkan siapa yang setuju, tidak setuju, atau berubah pikiran.
+
+#### 🧩 Why it matters in the test
+- Part 2: facts, places and plans (opening times, facilities, changes to a programme).
+- Part 3: **opinions and agreement**. The answer is often the idea both speakers **agree** on at the end.
+- These parts have the most **distractors**.
+
+#### 🪜 Step by step
+1. Part 2: read the questions and imagine the place (a museum, a sports centre).
+2. Part 3: note the **speakers' names** and roles.
+3. Listen for **contrast words**: *but, actually, although, I'm not sure about that*.
+4. In Part 3, wait until the speakers **reach a decision**.
+5. Answers still come in order.
+
+#### 📋 Useful language and patterns
+| Part 2 settings | Part 3 settings |
+| --- | --- |
+| Museums, parks, heritage sites | Assignments and essays |
+| Sports and leisure centres | Research projects and surveys |
+| Volunteering and charities | Presentations and seminars |
+| Local radio: events, changes | Tutor feedback, work placements |
+| Signals of agreement | Signals of disagreement |
+| *That makes sense.* *Good point.* | *I'm not so sure.* *That might be tricky.* |
+| *Let's go with that.* | *Actually, I'd rather…* |
+
+#### ⚡ Life hacks
+- **Hack:** In Part 3, the **first idea** mentioned is often rejected.
+- **Hack:** 'Which TWO…' questions: count each idea and tick only those **chosen**, not only mentioned.
+- **Hack:** In Part 2, changes ('this year, for the first time…') are often tested.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Choosing an option because it was mentioned | Check whether it was accepted |
+| Mixing up speakers | Note who says what |
+| Losing the place in a long talk | Use the question stems as checkpoints |
+
+#### ✅ Quick checklist
+- I know the setting and the speakers.
+- I waited for the final decision.
+- I checked 'mentioned' vs 'chosen'.
+
+#### 🚀 Going further
+Listen to university podcasts where students discuss projects. Note every phrase used to agree, disagree and change one's mind.
+## model
+title: Planning a presentation
+text:
+Tutor: So, have you decided on the topic for your presentation?
+Lena: We thought about plastic waste in the ocean, but lots of groups are doing that.
+Sam: Yes, so now we're thinking about food waste in the university canteen.
+Tutor: That's more original. How will you collect data?
+Sam: I suggested an online questionnaire.
+Lena: I'm not sure. People don't always answer honestly about waste. I'd rather weigh the leftover food for a week.
+Sam: That's a good point. It would give us real figures. Let's do that.
+Tutor: Good. And remember, the presentation should be no longer than fifteen minutes.
+notes:
+- Topic: first idea (plastic) rejected → food waste in the canteen. Method: questionnaire rejected → weighing leftover food. Time limit: 15 minutes.
+## practice
+Q: What topic do the students choose?
+O: plastic in the ocean | *food waste in the canteen | recycling at home
+T: Part 3 · rejected first idea
+H: The first idea is often rejected
+EV: We thought about [D]plastic waste in the ocean, but lots of groups are doing that. … now we're thinking about [A]food waste in the university canteen.
+W: They move away from plastic because it is too common.
+F: food waste in the canteen
+WR: rejected because many groups chose it | | never mentioned
+Q: Why does the tutor like the topic?
+O: it is easy | *it is original | it is popular
+T: Part 3 · paraphrase
+H: 'more original'
+EV: Tutor: [A]That's more original.
+W: The tutor says it is more original.
+F: Because it is more original.
+WR: not mentioned | | popularity was the reason to avoid plastic
+Q: How will they collect data?
+O: an online questionnaire | *weighing leftover food | interviewing staff
+T: Part 3 · agreement after disagreement
+H: Wait for 'Let's do that'
+EV: I suggested [D]an online questionnaire. … I'd rather [A]weigh the leftover food for a week. … That's a good point. … Let's do that.
+W: Sam agrees with Lena's idea of weighing food.
+F: by weighing leftover food
+WR: suggested, then rejected | | not mentioned
+Q: What is Lena's concern about questionnaires?
+O: they take too long | *people may not be honest | they are expensive
+T: Part 3 · opinion
+H: 'I'm not sure' introduces her reason
+EV: I'm not sure. [A]People don't always answer honestly about waste.
+W: She worries that answers will not be honest.
+F: People might not answer honestly.
+WR: not mentioned | | not mentioned
+Q: What is the maximum length of the presentation?
+O: ten minutes | *fifteen minutes | fifty minutes
+T: Part 3 · number
+H: 'no longer than' = maximum
+EV: the presentation should be [A]no longer than fifteen minutes
+W: Maximum = fifteen minutes.
+F: 15 minutes
+WR: not mentioned | | -teen vs -ty
+
+=== L38
+## learn
+#### 🎯 The big idea
+**Part 4** is a **lecture** on an academic subject. The topics come from a small group of fields again and again: **biology and animals, environment, history and archaeology, psychology, business, technology and design**. Knowing the core vocabulary of each field makes the lecture much easier to follow.
+
+#### 🇮🇩 Penjelasan singkat
+Part 4 adalah kuliah tanpa jeda, biasanya dengan soal note completion. Topiknya sering tentang hewan, lingkungan, sejarah, psikologi, bisnis, dan teknologi. Kamu tidak perlu ahli, tetapi perlu mengenal kosakata dasar setiap bidang dan struktur kuliah (pengantar, poin utama, contoh, kesimpulan).
+
+#### 🧩 Why it matters in the test
+- **10 questions, no break** in the middle.
+- Mostly **note completion**, with **one word only** in many recent tests.
+- The lecturer uses **signposts** to move between sections.
+
+#### 🪜 Step by step
+1. Read the note headings: they are the lecture's **structure**.
+2. For each heading, guess two or three likely words.
+3. Listen for **signposts**: *Let's turn to… Another factor… To sum up…*
+4. Write **one word** exactly as said; nouns are most common.
+5. If you miss one, jump to the next heading; don't lose the rest.
+
+#### 📋 Useful language and patterns
+| Field | Core words |
+| --- | --- |
+| Animals and biology | *habitat, species, predator, prey, migrate, breed, adapt, extinct* |
+| Environment | *emissions, renewable, drought, erosion, biodiversity, pollution, sustainable* |
+| History and archaeology | *settlement, tool, pottery, trade route, excavation, ancient, empire* |
+| Psychology | *behaviour, memory, motivation, experiment, participants, stimulus* |
+| Business | *consumer, brand, profit, competitor, marketing, supply chain* |
+| Technology and design | *prototype, device, efficiency, material, innovation, component* |
+
+#### ⚡ Life hacks
+- **Hack:** One-word gaps are usually **nouns**. If the gap follows *the*, it is definitely a noun.
+- **Hack:** Lecturers **repeat or define** key terms ('which we call…'). That is often the answer.
+- **Hack:** Watch spelling of common academic words: *environment, government, behaviour, temperature*.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Writing two words when the limit is one | Choose the key noun |
+| Spelling academic words wrong | Learn the 50 most common |
+| Getting lost after a missed gap | Follow the headings |
+
+#### ✅ Quick checklist
+- I read every heading before the lecture started.
+- I know the main field and its key words.
+- Every answer is one word and spelled correctly.
+
+#### 🚀 Going further
+Each week, watch a 10-minute lecture in one field (biology, history, business…) and write notes under headings. Collect 20 field words per lecture.
+## model
+title: Lecture: the honeybee and farming
+text:
+Today I want to look at the role of the honeybee in agriculture. Around a third of the food we eat depends on pollination, and bees are the most important pollinators. Let's start with the threats bees face. The first is the loss of habitat, as wild flowers disappear from farmland. The second is chemicals, particularly pesticides, which can damage a bee's ability to find its way back to the hive. Now let's turn to solutions. Some farmers are planting strips of wild flowers along the edges of their fields. Others are reducing chemical use at certain times of day, when bees are less active. To sum up, protecting bees is not only an environmental issue; it is an economic one.
+notes:
+- Note headings: Importance (pollination, a third of food) → Threats (habitat, pesticides) → Solutions (flower strips, timing of chemical use) → Conclusion (economic issue).
+## practice
+Q: About a third of our food depends on ___ (ONE WORD)
+O: bees | *pollination | farmers
+T: Note completion · noun
+H: 'depends on' + noun
+EV: Around a third of the food we eat [A]depends on pollination
+W: The noun after 'depends on' is pollination.
+F: pollination
+WR: bees are the pollinators, but the word used is pollination | | not mentioned
+Q: Threat 1: loss of ___ (ONE WORD)
+O: hives | *habitat | flowers
+T: Note completion · field vocabulary
+H: 'loss of' + noun
+EV: The first is [A]the loss of habitat, as wild flowers disappear
+W: The threat is loss of habitat.
+F: habitat
+WR: not mentioned | | flowers are the example, the term is habitat
+Q: Threat 2: ___ affect a bee's navigation (ONE WORD)
+O: chemicals | *pesticides | flowers
+T: Note completion · most specific word
+H: 'particularly' gives the precise word
+EV: The second is chemicals, [A]particularly pesticides, which can damage a bee's ability to find its way back
+W: The specific answer is pesticides.
+F: pesticides
+WR: too general; the lecturer narrows it to pesticides | | flowers help bees
+Q: Solution: planting ___ of wild flowers (ONE WORD)
+O: fields | *strips | edges
+T: Note completion · noun
+H: 'planting ___ of wild flowers'
+EV: Some farmers are [A]planting strips of wild flowers along the edges of their fields.
+W: They plant strips.
+F: strips
+WR: fields is where they are | | edges is where the strips go
+Q: Conclusion: protecting bees is also an ___ issue (ONE WORD)
+O: environmental | *economic | agricultural
+T: Note completion · contrast
+H: 'not only… ; it is…' → the second idea
+EV: protecting bees is [D]not only an environmental issue; [A]it is an economic one.
+W: The new point is that it is economic.
+F: economic
+WR: 'not only' marks the expected idea; the gap 'also' needs the new one | | not mentioned

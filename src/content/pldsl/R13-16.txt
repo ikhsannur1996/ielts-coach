@@ -1,0 +1,494 @@
+=== R13
+## learn
+#### 🎯 The big idea
+In summary completion, a short summary rewrites **one part** of the passage. Each gap must fit **both the grammar of the sentence and the meaning of the text**. Sometimes you copy words from the passage; sometimes you choose from a **word box** of paraphrased options.
+
+#### 🇮🇩 Penjelasan singkat
+Ringkasan biasanya hanya mencakup satu bagian teks dan urutannya mengikuti teks. Tentukan dulu jenis kata yang dibutuhkan (kata benda, kata kerja, kata sifat). Kalau ada kotak kata, jawabannya biasanya sinonim, bukan kata yang sama persis dengan teks.
+
+#### 🧩 Why it matters in the test
+- Usually 4–7 questions in one block.
+- Without a box: answers are **exact words** from the text, within the word limit.
+- With a box: the right word is often a **paraphrase**, and there are extra distractors.
+
+#### 🪜 Step by step
+1. **Read the summary title** and first sentence to find which paragraph(s) it covers.
+2. **Predict the word type** for each gap: noun, verb, adjective, number.
+3. **Scan** for the start of the summary's content in the text.
+4. **Match meaning**, then check grammar (singular/plural, verb form, a/an).
+5. With a box, **cross out** options that are the wrong word type first.
+
+#### 📋 Useful language and patterns
+| Gap clue | Word type needed |
+| --- | --- |
+| *a ___ increase* | adjective |
+| *the ___ of the project* | noun |
+| *scientists ___ that* | verb (past or present) |
+| *more ___ than before* | adjective / adverb |
+| *an ___* | word starting with a vowel sound |
+
+#### ⚡ Life hacks
+- **Hack:** Gap after 'a' / 'an' -> singular noun or adjective, and the sound must match.
+- **Hack:** Box options in the same word class as the gap: only two or three are real candidates.
+- **Hack:** Answers follow text order -> once you find gap 1, gap 2 is just after it.
+- **Hack:** Without a box, copy spelling exactly; a wrong plural -s costs the mark.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Choosing a word that 'looks familiar' | Check it means the same as the text |
+| Wrong word type | Predict noun/verb/adjective first |
+| Too many words | Obey NO MORE THAN TWO WORDS |
+| Changing word form when copying | Copy the exact form |
+
+#### ✅ Quick checklist
+- I know which paragraph the summary covers.
+- Each gap is grammatically correct.
+- My answers obey the word limit.
+
+#### 🚀 Going further
+After the test, read your completed summary aloud. If it sounds like natural English and matches the text, your answers are probably right.
+## model
+title: Urban Beekeeping
+text:
+Beekeeping has become surprisingly popular in large cities over the past fifteen years. In London alone, the number of registered hives has more than doubled since 2010. Supporters argue that city bees benefit from the wide variety of flowers found in parks and private gardens, which often provide a richer diet than farmland planted with a single crop.
+However, some ecologists are concerned. They point out that honeybees compete with wild bees for the same limited supply of nectar. When too many hives are placed in one area, wild species may struggle to find enough food. As a result, several conservation groups now recommend planting more flowers rather than simply adding more hives.
+notes:
+- Summary covers both paragraphs, in order.
+- The box (in practice) offers paraphrases like food, rivals, varied.
+## practice
+Q: Complete: City bees may have a more ___ diet than bees on farms. (word box: varied / limited / expensive)
+O: limited | *varied | expensive
+T: Summary · word box · adjective
+H: Gap after 'more' -> adjective; 'richer diet … wide variety' -> varied
+EV: [K]city bees benefit from [A]the wide variety of flowers [P]which often provide a richer diet than farmland planted with a single crop.
+K: K=city bees diet ;; A=wide variety = varied ;; P=farmland single crop = less varied
+C: Why is the city diet better?
+TS: Paraphrase in box
+W: A wide variety of flowers gives a varied diet.
+M: Limited describes farms, not cities; expensive is never mentioned.
+F: City bees may have a more **varied** diet.
+TR: limited, because it appears near 'limited supply' || wide variety = varied
+WR: this describes the competition, not the diet | | cost is not mentioned
+Q: Complete (ONE WORD from the text): In London, registered hives have more than ___ since 2010.
+O: tripled | *doubled | increased
+T: Summary · no box · exact word
+H: Copy the exact word from the text
+EV: [K]In London alone, the number of registered hives [A]has more than doubled [K]since 2010.
+K: K=London since 2010 ;; A=more than doubled
+C: What word follows 'more than' in the text?
+TS: Exact copy
+W: The text says more than doubled.
+M: Increased is true in meaning but the phrase 'more than increased' is not grammatical or exact.
+F: Hives have more than **doubled**.
+TR: increased, because it is a general synonym || copy the exact word
+WR: tripled is a different number | | 'more than increased' is not correct English
+Q: Complete: Ecologists say honeybees are ___ of wild bees for nectar. (word box: rivals / friends / sources)
+O: friends | sources | *rivals
+T: Summary · word box · noun
+H: 'compete with' -> rivals
+EV: [K]They point out that honeybees [A]compete with wild bees [K]for the same limited supply of nectar.
+K: K=honeybees and wild bees ;; A=compete with = rivals
+C: What is the relationship between the two kinds of bee?
+TS: Verb in text, noun in summary
+W: To compete with someone makes you their rival.
+M: Friends is the opposite; sources does not fit the meaning.
+F: Honeybees are **rivals** of wild bees.
+TR: friends, because they are both bees || compete = rivals
+WR: compete is the opposite of friends | bees are not a source of nectar |
+Q: Complete (NO MORE THAN TWO WORDS): Too many hives can mean wild species cannot find enough ___.
+O: *food | nectar supply | flowers
+T: Summary · grammar fit
+H: Copy the exact noun after 'enough'
+EV: [K]When too many hives are placed in one area, wild species may struggle to find [A]enough food.
+K: K=too many hives ;; A=enough food
+C: What do wild species struggle to find?
+TS: Exact noun
+W: The text says enough food.
+M: Nectar supply is a phrase built by the reader, not the text after 'enough'.
+F: They cannot find enough **food**.
+TR: nectar supply, because nectar is food || copy what follows 'enough'
+WR: | this is not the phrase in the text | flowers are what to plant, not what is missing
+Q: Complete: Conservation groups recommend ___ more flowers instead of adding hives. (word box: planting / selling / removing)
+O: selling | *planting | removing
+T: Summary · word box · verb form
+H: 'recommend + -ing'; text: 'recommend planting more flowers'
+EV: [K]several conservation groups now recommend [A]planting more flowers [D]rather than simply adding more hives.
+K: K=conservation groups ;; A=planting more flowers ;; D=rather than adding hives
+C: What is the recommended action?
+TS: Gerund after recommend
+W: Groups recommend planting more flowers.
+M: Removing is not mentioned; selling has no link to the text.
+F: They recommend **planting** more flowers.
+TR: removing, because hives are reduced || the text says planting
+WR: selling is not mentioned | | the text talks about planting flowers, not removing them
+=== R14
+## learn
+#### 🎯 The big idea
+Multiple choice in Reading tests **precise understanding**. Often **every option is mentioned** in the passage, but only one **answers the question exactly**. Your job is to eliminate options that are false, not stated, or true but irrelevant.
+
+#### 🇮🇩 Penjelasan singkat
+Baca pertanyaannya dulu dengan teliti, lalu cari bagian teks yang menjawabnya. Banyak pilihan yang benar menurut teks tetapi tidak menjawab pertanyaan. Coret pilihan yang salah satu per satu, jangan langsung memilih kata yang mirip.
+
+#### 🧩 Why it matters in the test
+- Questions can be about a detail, the writer's opinion, or the purpose of a paragraph.
+- Distractors often use **the exact words** of the text with changed meaning.
+
+#### 🪜 Step by step
+1. **Read the question stem only** first and underline what it asks (*why, main reason, the writer suggests*).
+2. **Locate** the paragraph with keywords from the stem.
+3. **Answer in your own words** before reading the options.
+4. **Eliminate**: false, not stated, true but not the answer.
+5. **Choose** the option that matches your own answer in meaning.
+
+#### 📋 Useful language and patterns
+| Distractor type | Example |
+| --- | --- |
+| True but irrelevant | The fact is in the text, but answers another question |
+| Word match trap | Same words, different meaning |
+| Too extreme | *always, completely, the only* |
+| Half right | First part true, second part false |
+| Reversed cause | Cause and effect swapped |
+
+#### ⚡ Life hacks
+- **Hack:** Answer the question in your head first -> the options can't trick you as easily.
+- **Hack:** Option repeats text words exactly -> be suspicious, check meaning.
+- **Hack:** 'The main purpose of paragraph X' -> look at its first and last sentence.
+- **Hack:** One option is extreme ('always', 'only') -> usually wrong unless the text is just as strong.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Choosing a true fact that doesn't answer | Re-read the question stem |
+| Reading options before the text | Predict an answer first |
+| Ignoring 'NOT' in the stem | Circle negatives |
+| Half-checking an option | Every part must be correct |
+
+#### ✅ Quick checklist
+- I underlined what the question asks.
+- I eliminated at least two options with a reason.
+- Every part of my chosen option matches the text.
+
+#### 🚀 Going further
+For each wrong option you eliminate, say why in three words (*not stated*, *too extreme*, *wrong cause*). This habit makes your choices faster and more accurate.
+## model
+title: The Four-Day Week
+text:
+In 2022, a group of seventy British companies took part in a six-month trial of a four-day working week. Employees received the same salary but worked roughly eighty percent of their usual hours. The organisers' main aim was to find out whether productivity could be maintained with less time at work.
+At the end of the trial, most firms reported that output had stayed the same or slightly improved. Staff also took fewer sick days. A few companies, particularly in hospitality, found the schedule difficult because customers expected service every day.
+Researchers caution that the trial was voluntary, so the companies involved may have been especially well suited to the idea. More studies are needed before the results can be applied to the whole economy.
+notes:
+- Each option in practice is checked against the exact sentence.
+## practice
+Q: What was the main aim of the trial?
+O: to reduce staff salaries | *to see if productivity stayed the same | to reduce sick days
+T: Multiple choice · purpose
+H: 'main aim' -> look for 'aim' in the text
+EV: [K]The organisers' main aim [A]was to find out whether productivity could be maintained [K]with less time at work.
+K: K=main aim ;; A=productivity maintained
+C: What did the organisers want to find out?
+TS: Stated aim
+W: The main aim was to see if productivity could be maintained.
+M: Fewer sick days was a result, not the aim; salaries stayed the same.
+F: The aim was to see whether **productivity could be maintained**.
+TR: to reduce sick days, because it is in the text || a result is not an aim
+WR: salaries stayed the same | | this was a result, not the aim
+Q: What did most companies find?
+O: Output fell slightly. | *Output stayed the same or rose. | Output doubled.
+T: Multiple choice · detail
+H: 'most firms reported' -> the result sentence
+EV: [K]most firms reported [A]that output had stayed the same or slightly improved.
+K: K=most firms ;; A=stayed the same or slightly improved
+C: What happened to output?
+TS: Paraphrase of result
+W: Output stayed the same or slightly improved, which means stayed the same or rose.
+M: Doubled is too extreme; fell is the opposite.
+F: Output **stayed the same or rose slightly**.
+TR: Output doubled || 'slightly improved' is small
+WR: the text says it stayed the same or improved | | doubled is far too strong
+Q: Why did some hospitality firms find the schedule hard?
+O: Staff took more sick days. | Salaries were too high. | *Customers wanted service every day.
+T: Multiple choice · reason
+H: 'difficult because' -> reason follows 'because'
+EV: [K]A few companies, particularly in hospitality, found the schedule difficult [X]because [A]customers expected service every day.
+K: K=hospitality difficult ;; X=because ;; A=customers expected service every day
+C: What reason follows 'because'?
+TS: Cause after because
+W: They found it hard because customers expected service every day.
+M: Staff actually took fewer sick days; salaries are not linked to this problem.
+F: Customers **expected service every day**.
+TR: Staff took more sick days || the text says fewer
+WR: the text says fewer sick days | salary is not the reason |
+Q: Why do researchers say more studies are needed?
+O: *The companies chose to join, so they may not be typical. | The trial was too short to measure output. | Most companies stopped the trial early.
+T: Multiple choice · writer's caution
+H: 'caution … voluntary' -> companies may be special
+EV: [K]Researchers caution [A]that the trial was voluntary, so the companies involved may have been especially well suited [K]to the idea.
+K: K=researchers caution ;; A=voluntary, especially well suited
+C: What is the problem with a voluntary trial?
+TS: Limitation of evidence
+W: Because the trial was voluntary, the firms may not represent all companies.
+M: Length and stopping early are never given as reasons.
+F: The companies **chose to join**, so they may not be typical.
+TR: The trial was too short || the reason given is 'voluntary'
+WR: | length is not the reason given | nothing says firms stopped early
+Q: Which statement is TRUE about pay during the trial?
+O: Pay was cut by twenty percent. | *Pay did not change. | Pay rose for most staff.
+T: Multiple choice · number trap
+H: 'eighty percent' refers to hours, not pay
+EV: [A]Employees received the same salary [D]but worked roughly eighty percent of their usual hours.
+K: A=same salary ;; D=eighty percent of hours
+C: Was the eighty percent about pay or hours?
+TS: Number linked to the wrong noun
+W: Salary was the same; only hours were reduced.
+M: The 20% cut was to hours, not pay.
+F: Pay **did not change**.
+TR: Pay was cut by twenty percent || the 80% is hours
+WR: 80% describes hours, not pay | | no pay rise is mentioned
+=== R15
+## learn
+#### 🎯 The big idea
+**Skimming** means reading fast for the **general idea**; **scanning** means searching for a **specific word, name or number**. Strong readers use both in a fixed routine so they finish each passage in about **20 minutes**.
+
+#### 🇮🇩 Penjelasan singkat
+Skimming: baca cepat judul, kalimat pertama tiap paragraf, dan kata kunci untuk memahami isi umum. Scanning: cari kata tertentu (nama, angka, tanggal) tanpa membaca semuanya. Gunakan keduanya dengan urutan yang sama setiap kali agar waktu cukup.
+
+#### 🧩 Why it matters in the test
+- 60 minutes for 3 passages and 40 questions: there is **no time to read every word slowly**.
+- Many low scores come from running out of time, not from poor English.
+
+#### 🪜 Step by step
+1. **2 minutes:** skim the title, the first sentence of each paragraph and any names or numbers. Make a mini-map (P1 = history, P2 = problem…).
+2. **1 minute:** read the questions, underline keywords, especially names and numbers.
+3. **15 minutes:** for each question, scan for the keyword, then read 2–3 sentences carefully.
+4. **2 minutes:** transfer and check spelling and word limits.
+5. If a question takes over **90 seconds**, guess, mark it and move on.
+
+#### 📋 Useful language and patterns
+| Task | Skim or scan? |
+| --- | --- |
+| Matching headings | Skim each paragraph |
+| Find a date or name | Scan |
+| TFNG with a number | Scan, then read closely |
+| Writer's main purpose | Skim the whole text |
+| Sentence completion | Scan for keyword, then read |
+
+#### ⚡ Life hacks
+- **Hack:** Names, numbers and capital letters are easiest to scan -> use them first.
+- **Hack:** Write the paragraph letter next to each question when you find it.
+- **Hack:** Your mini-map saves time on every later question.
+- **Hack:** Never leave a blank: there is no penalty for a wrong answer.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Reading every word of passage 1 | Skim first, read closely only near answers |
+| Spending 30 minutes on passage 1 | Watch the clock: 20 minutes each |
+| Scanning for a word that is paraphrased | Scan for names/numbers, or synonyms |
+| Leaving blanks | Always guess |
+
+#### ✅ Quick checklist
+- I made a mini-map in 2 minutes.
+- I used names and numbers to locate answers.
+- I finished in about 20 minutes.
+
+#### 🚀 Going further
+Time yourself on one passage each day for a week. Note the minutes at the end of each step until your routine feels automatic.
+## model
+title: The History of Paper Money
+text:
+A. The first paper money appeared in China during the Tang dynasty, around the 7th century. Merchants used paper receipts to avoid carrying heavy strings of coins over long distances.
+B. By the 11th century, the Song government had taken control of printing, issuing official notes called jiaozi. This was the first paper currency backed by a state.
+C. In Europe, paper money arrived much later. In 1661, the Stockholms Banco in Sweden became the first European bank to print banknotes. Unfortunately, it printed too many, and the bank collapsed within a few years.
+D. Today, many countries are moving away from cash altogether. In Sweden, fewer than ten percent of purchases are now paid for with notes and coins.
+notes:
+- Mini-map: A = origin, B = state control, C = Europe, D = today.
+## practice
+Q: Which paragraph would you skim to find the heading 'A failure in Europe'?
+O: A | B | *C | D
+T: Skim · paragraph main idea
+H: Skim first and last sentences: 'collapsed' = failure
+EV: [K]In Europe, paper money arrived much later. [A]Unfortunately, it printed too many, and the bank collapsed within a few years.
+K: K=Europe ;; A=collapsed = failure
+C: Which paragraph mentions both Europe and a problem?
+TS: Skimming for main idea
+W: Paragraph C is about Europe and ends with the bank collapsing.
+M: D also mentions Sweden, but it is about today and is not a failure.
+F: Paragraph **C** describes a European failure.
+TR: D, because Sweden appears || D is about today, not failure
+WR: A is about China | B is about China | | D is about today
+Q: Scan: in which year did the first European bank print banknotes?
+O: 1601 | *1661 | 1166
+T: Scan · number
+H: Scan for 'European bank' or a four-digit year
+EV: [A]In 1661, [K]the Stockholms Banco in Sweden became the first European bank to print banknotes.
+K: A=1661 ;; K=first European bank
+C: What year is next to 'first European bank'?
+TS: Scanning numbers
+W: The year is 1661.
+M: Check digits carefully; similar numbers are common distractors.
+F: The year is **1661**.
+TR: 1601 || read each digit
+WR: digits are different | | the digits are in the wrong order
+Q: Scan: what were the official Song notes called?
+O: *jiaozi | Tang notes | banco
+T: Scan · name
+H: Italic or unusual words are easy to scan
+EV: [K]the Song government had taken control of printing, [A]issuing official notes called jiaozi.
+K: K=Song government ;; A=called jiaozi
+C: Which word follows 'called'?
+TS: Scanning a name
+W: They were called jiaozi.
+M: Tang is the earlier dynasty; banco is part of a Swedish bank's name.
+F: They were called **jiaozi**.
+TR: Tang notes || Tang is the earlier dynasty
+WR: | Tang is the dynasty in A | banco is the Swedish bank
+Q: Why did merchants first use paper receipts?
+O: The government ordered them to. | *Coins were heavy to carry far. | Paper was cheaper than metal.
+T: Scan then read closely
+H: Locate 'merchants' (paragraph A), then read the full sentence
+EV: [K]Merchants used paper receipts [A]to avoid carrying heavy strings of coins over long distances.
+K: K=merchants ;; A=avoid carrying heavy coins
+C: What did the receipts help merchants avoid?
+TS: Detail after locating
+W: They wanted to avoid carrying heavy coins over long distances.
+M: Government control came later (B); cost of paper is not mentioned.
+F: Coins were **heavy to carry over long distances**.
+TR: The government ordered them || that is paragraph B, later
+WR: government control comes later in B | | cost is not mentioned
+Q: About what share of purchases in Sweden today use cash?
+O: around half | *under ten percent | exactly ten percent
+T: Scan · number with qualifier
+H: 'fewer than ten percent' = under ten percent
+EV: [K]In Sweden, [A]fewer than ten percent [K]of purchases are now paid for with notes and coins.
+K: K=Sweden purchases ;; A=fewer than ten percent
+C: Is it exactly ten or less than ten?
+TS: Qualifier with numbers
+W: Fewer than ten percent means under ten.
+M: Exactly ten ignores 'fewer than'.
+F: **Under ten percent** of purchases use cash.
+TR: exactly ten percent || 'fewer than' changes the number
+WR: no figure near half appears | | 'fewer than' means less than ten
+=== R16
+## learn
+#### 🎯 The big idea
+Writers avoid repeating words by using **reference words**: *it, they, this, these, such, the former, the latter, one*. To understand a passage, you must know **exactly what each one points back to**. Many answers depend on this.
+
+#### 🇮🇩 Penjelasan singkat
+Kata seperti it, they, this, these dan such menggantikan kata atau ide sebelumnya. Cari ke belakang: kata benda mana yang cocok dari segi jumlah (tunggal/jamak) dan makna? 'This' sering merujuk ke seluruh ide di kalimat sebelumnya, bukan hanya satu kata.
+
+#### 🧩 Why it matters in the test
+- TFNG and multiple-choice answers often sit in a sentence that begins *This means…* or *They found…*.
+- Mistaking the referent leads to the wrong answer even when you found the right place.
+
+#### 🪜 Step by step
+1. When you see a reference word, **stop and look back** one or two sentences.
+2. **Check number**: *it/this* = singular; *they/these* = plural.
+3. **Check meaning**: replace the reference word with your guess and reread.
+4. For *this/such*, ask: **a single noun or the whole previous idea?**
+5. For *the former / the latter*: former = first of two, latter = second of two.
+
+#### 📋 Useful language and patterns
+| Reference word | Usually refers to |
+| --- | --- |
+| *it / its* | a singular noun or a whole situation |
+| *they / them / their* | a plural noun or a group |
+| *this / that* | the previous idea or noun |
+| *these / those* | plural nouns just mentioned |
+| *such (a)* | a type of thing described before |
+| *the former / the latter* | first / second of two items |
+
+#### ⚡ Life hacks
+- **Hack:** Replace the pronoun with your answer and read the sentence -> if it sounds odd, your referent is wrong.
+- **Hack:** 'This + noun' (this change, this problem) tells you the referent's category.
+- **Hack:** The nearest noun is not always correct; meaning decides.
+- **Hack:** Draw an arrow on your question paper from the pronoun to its referent.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Choosing the nearest noun | Check number and meaning |
+| Treating 'this' as one word only | It often sums up the whole idea |
+| Mixing up former/latter | Former = first, latter = second |
+| Ignoring 'they' for organisations | Companies, governments can be 'they' |
+
+#### ✅ Quick checklist
+- I traced each important pronoun back.
+- Number and meaning both fit.
+- I re-read the sentence with the referent inserted.
+
+#### 🚀 Going further
+In any article, highlight every *this* and *these* and write above each one what it refers to. Five minutes a day makes this automatic.
+## model
+title: Sleep and Memory
+text:
+Scientists have long known that sleep helps the brain store new information. In a recent study, volunteers learned a list of words in the evening. Half of them then slept normally, while the others stayed awake all night. The next morning, the first group remembered far more words. This suggests that sleep plays an active role in fixing memories.
+Researchers also compared two types of sleep: deep sleep and dream sleep. The former appeared to help with facts, while the latter seemed more important for skills such as playing an instrument. Such findings may change how students prepare for exams. Instead of studying all night, they might do better to sleep.
+notes:
+- Track: This (whole result), The former (deep sleep), The latter (dream sleep), Such findings, they (students).
+## practice
+Q: In 'This suggests that sleep plays an active role', what does 'This' refer to?
+O: the list of words | *the result that sleepers remembered more | the volunteers who stayed awake
+T: Reference · this = whole idea
+H: 'This suggests' -> a result or finding, not a single object
+EV: [K]The next morning, [A]the first group remembered far more words. [P]This suggests that sleep plays an active role.
+K: K=next morning ;; A=sleepers remembered more ;; P=This suggests
+C: What could 'suggest' something about sleep?
+TS: This = previous idea
+W: The finding that the sleeping group remembered more suggests sleep's role.
+M: A list of words cannot suggest anything; it is the result that does.
+F: 'This' = **the result that sleepers remembered more words**.
+TR: the list of words, the nearest noun || a whole idea can be 'this'
+WR: a list cannot suggest a conclusion | | the awake group is only part of the comparison
+Q: What does 'The former' refer to?
+O: *deep sleep | dream sleep | facts
+T: Reference · former / latter
+H: Former = first of two items just listed
+EV: [K]two types of sleep: [A]deep sleep [D]and dream sleep. [P]The former appeared to help with facts
+K: K=two types ;; A=deep sleep (first) ;; D=dream sleep (second) ;; P=The former
+C: Which was mentioned first?
+TS: Former = first
+W: Deep sleep was mentioned first, so it is the former.
+M: Dream sleep is the latter.
+F: The former = **deep sleep**.
+TR: dream sleep, because it is nearer || former = first
+WR: | dream sleep is the latter | facts is what it helps with
+Q: Which type of sleep seemed to help with playing an instrument?
+O: deep sleep | *dream sleep | both equally
+T: Reference · the latter
+H: 'the latter … skills such as playing an instrument'
+EV: [X]while [A]the latter [K]seemed more important for skills such as playing an instrument.
+K: X=while (contrast) ;; A=the latter = dream sleep ;; K=skills, instrument
+C: What does 'the latter' refer to?
+TS: Latter = second
+W: The latter is dream sleep, which helped with skills.
+M: Deep sleep helped with facts instead.
+F: **Dream sleep** helped with skills.
+TR: deep sleep || deep sleep = the former, facts
+WR: deep sleep helped with facts | | the text contrasts them
+Q: In 'Such findings may change…', what are 'such findings'?
+O: the words volunteers learned | *the results about sleep and memory | exam results of students
+T: Reference · such
+H: 'Such + noun' sums up the type of thing just described
+EV: [K]The former appeared to help with facts, while the latter seemed more important for skills. [A]Such findings may change how students prepare for exams.
+K: K=sleep results ;; A=Such findings
+C: What has the passage been describing as findings?
+TS: Such = this kind of
+W: Such findings means the research results about sleep and memory.
+M: Students' exam results are not described in the passage.
+F: Such findings = **results about sleep and memory**.
+TR: exam results, because 'exams' follows || such points back
+WR: the words are study materials | | no exam results are given
+Q: In the last sentence, who does 'they' refer to?
+O: researchers | volunteers | *students
+T: Reference · they
+H: Look back one sentence for a plural group
+EV: [A]how students prepare for exams. [P]Instead of studying all night, they might do better to sleep.
+K: A=students ;; P=they
+C: Who studies for exams?
+TS: Plural pronoun
+W: 'They' are the students preparing for exams.
+M: Replace: 'students might do better to sleep' makes sense.
+F: They = **students**.
+TR: researchers || researchers don't prepare for exams
+WR: researchers are not studying for exams | the volunteers are in the earlier study |

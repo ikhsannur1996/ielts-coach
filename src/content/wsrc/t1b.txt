@@ -1,0 +1,70 @@
+## pie
+Q: The pie charts below show how the average household budget in one country was spent in 1980 and 2020.
+D: pie|Household spending|%|Food,Housing,Transport,Leisure,Other|1980=38,22,10,8,22|2020=17,33,15,18,17
+M: The pie charts compare the proportion of an average household's budget that was spent on five categories in one country in 1980 and 2020.
+Overall, food was the largest expense in 1980, but by 2020 it had been replaced by housing. Spending on transport and leisure also took up a larger share of the budget over the period.
+In 1980, food accounted for 38% of household spending, followed by housing and other items at 22% each. Transport and leisure made up only small shares, at 10% and 8% respectively.
+Forty years later, the picture had changed considerably. The share spent on housing rose to a third of the budget, while the proportion spent on food fell by more than half to 17%. Leisure spending more than doubled to 18%, and transport increased to 15%. Other items made up 17% of the total, five percentage points less than in 1980.
+## pie
+Q: The pie charts below show the sources of energy used to generate electricity in one country in 2005 and 2025.
+D: pie|Electricity generation by source|%|Coal,Gas,Hydro,Solar and wind,Nuclear|2005=55,25,12,2,6|2025=20,30,14,30,6
+M: The pie charts illustrate the proportion of electricity produced from five sources in one country in 2005 and 2025.
+Overall, the country became much less dependent on coal over the twenty years, while solar and wind power grew dramatically. The shares of hydro and nuclear power changed very little.
+In 2005, coal was the dominant source, producing over half (55%) of the country's electricity. Gas generated a quarter, and hydroelectric power 12%. Nuclear energy accounted for 6%, and solar and wind power produced only 2%.
+By 2025, coal's share had fallen to just 20%. Solar and wind, on the other hand, had increased fifteenfold to 30%, the same proportion as gas, which had grown by five percentage points. Hydro rose slightly to 14%, while nuclear remained unchanged at 6%.
+## pie
+Q: The pie charts below show the main reasons given by students at one university for choosing their course, by age group, in 2024.
+D: pie|Main reason for choosing a course|%|Career prospects,Interest in the subject,Family advice,Location of the university,Other|Students aged 18–21=40,25,20,10,5|Students aged 30+=30,50,3,12,5
+M: The pie charts compare the main reasons why younger students, aged 18 to 21, and older students, aged over 30, chose their university course in 2024.
+Overall, career prospects were the most important factor for younger students, whereas older students were most influenced by their interest in the subject. Family advice was much more important for the younger group.
+Among students aged 18 to 21, 40% said they chose their course mainly because of career prospects, and a quarter chose it out of interest in the subject. A fifth of this group followed their family's advice, and 10% made their choice because of the university's location.
+For students over 30, the pattern was quite different. Half of them chose their course because they were interested in the subject, and 30% were mainly motivated by career prospects. Only 3% relied on family advice, while location was slightly more important than for younger students, at 12%. In both groups, 5% gave other reasons.
+## pie
+Q: The pie charts below show how people in one city travelled to work in 2000 and 2025.
+D: pie|Main way of travelling to work|%|Car,Bus,Train,Bicycle,Walking|2000=58,20,10,4,8|2025=35,18,25,12,10
+M: The pie charts show the proportion of commuters in one city who used five different ways of getting to work in 2000 and 2025.
+Overall, the car remained the most common way to travel to work, but its share fell considerably. Rail and cycling became much more popular over the period.
+In 2000, well over half of commuters (58%) drove to work. Buses were the second most popular option, used by a fifth of workers, while trains accounted for 10%. Only 8% walked to work, and just 4% cycled.
+By 2025, the share of car commuters had dropped to 35%. In contrast, the proportion travelling by train rose two and a half times to 25%, making it the second most common way to get to work. Cycling tripled to 12%, and walking increased slightly to 10%. The share using buses fell a little to 18%.
+## pie
+Q: The pie charts below show the age structure of the population of one country in 1970, 2020 and a projection for 2070.
+D: pie|Population by age group|%|0–14,15–64,65+|1970=42,54,4|2020=26,67,7|2070 (projected)=16,62,22
+M: The pie charts illustrate the proportion of the population of one country in three age groups in 1970 and 2020, with a forecast for 2070.
+Overall, the population has been ageing and is expected to continue doing so. The share of children has fallen steadily, while the proportion of people aged 65 and over is predicted to rise sharply.
+In 1970, children aged 0 to 14 made up 42% of the population, and only 4% of people were 65 or older. The working-age group, from 15 to 64, accounted for just over half.
+By 2020, the share of children had dropped to around a quarter, and the working-age population had grown to two thirds. The elderly share had risen to 7%. By 2070, children are expected to make up only 16% of the population, while the over-65s are projected to reach 22%, more than five times their 1970 share. The working-age group is predicted to fall slightly to 62%.
+## table
+Q: The table below shows the number of smartphone users, average daily use and average monthly data use in five countries in 2024.
+D: table|Smartphone use in five countries, 2024||Users (millions),Daily use (hours),Monthly data (GB)|China=1100,3.5,18|India=750,3.8,24|USA=280,4.2,15|Indonesia=200,5.1,16|Brazil=150,5.0,12
+M: The table compares the number of smartphone users, the average time spent on phones each day and the average monthly data use in China, India, the USA, Indonesia and Brazil in 2024.
+Overall, China had by far the most smartphone users, but people in Indonesia and Brazil spent the most time on their phones. Indian users consumed the most data.
+China had 1.1 billion smartphone users, around 350 million more than India, with 750 million. The other three countries had far fewer users, ranging from 280 million in the USA to 150 million in Brazil.
+In terms of time, Indonesians spent an average of 5.1 hours a day on their phones, closely followed by Brazilians at 5 hours. Users in China spent the least time, at 3.5 hours. As for data, Indian users consumed 24 GB per month on average, compared with 18 GB in China and between 12 and 16 GB in the remaining countries.
+## table
+Q: The table below shows the percentage of the population with access to the internet in four regions in 2005, 2015 and 2025.
+D: table|Internet access by region|%|2005,2015,2025|Europe=46,75,91|Americas=36,60,87|Asia-Pacific=9,38,72|Africa=2,20,43
+M: The table shows the proportion of people with internet access in Europe, the Americas, the Asia-Pacific region and Africa in 2005, 2015 and 2025.
+Overall, internet access increased substantially in all four regions over the twenty years. Europe had the highest rate throughout, while Africa had the lowest, although the gap between the regions narrowed.
+In 2005, just under half of Europeans (46%) had internet access, compared with around a third of people in the Americas. By 2025, these figures had risen to 91% and 87% respectively, meaning that almost everyone in both regions was online.
+The most striking growth took place in the Asia-Pacific region, where access rose from only 9% to 72%, an eightfold increase. Africa started from an even lower base of 2%. By 2015, a fifth of Africans had internet access, and this figure more than doubled to 43% by 2025, but it remained far below the rates in the other regions.
+## table
+Q: The table below shows information about four museums in one city in 2024: the number of visitors, the entrance fee and visitor satisfaction.
+D: table|Four city museums, 2024||Visitors (thousands),Entrance fee ($),Satisfaction (%)|History Museum=850,0,88|Science Centre=620,15,92|Art Gallery=410,12,79|Maritime Museum=140,8,81
+M: The table compares four museums in one city in 2024 in terms of visitor numbers, entrance fees and the percentage of visitors who were satisfied.
+Overall, the free History Museum attracted the most visitors, while the Science Centre was the most expensive but also had the most satisfied visitors. The Maritime Museum was the least visited.
+The History Museum, which charged no entrance fee, received 850,000 visitors, considerably more than the Science Centre, with 620,000. The Art Gallery had 410,000 visitors, whereas the Maritime Museum attracted only 140,000, about a sixth of the History Museum's total.
+Fees ranged from nothing at the History Museum to $15 at the Science Centre, with the Art Gallery and Maritime Museum charging $12 and $8. Despite having the highest fee, the Science Centre had the highest satisfaction rate, at 92%, followed by the History Museum at 88%. The Art Gallery had the lowest score, at 79%.
+## table
+Q: The table below shows the average annual salary and the percentage of graduates in employment six months after graduation for five university subjects in one country.
+D: table|Graduate outcomes by subject||Employed after 6 months (%),Average starting salary ($)|Medicine=98,52000|Engineering=91,45000|Computer science=88,48000|Business=82,38000|Arts=67,28000
+M: The table provides information about the employment rate six months after graduation and the average starting salary for graduates of five subjects in one country.
+Overall, medicine graduates had the best outcomes on both measures, while arts graduates had the worst. In general, subjects with higher employment rates also offered higher salaries.
+Almost all medicine graduates (98%) had a job within six months, and they earned an average starting salary of $52,000. Engineering and computer science graduates also did well, with employment rates of around 90%. Interestingly, computer science graduates earned more than engineers, at $48,000 compared with $45,000, even though slightly fewer of them were employed.
+Business graduates had an employment rate of 82% and an average salary of $38,000. Arts graduates were least likely to have found work, with only two thirds employed, and their average starting salary of $28,000 was just over half that of medicine graduates.
+## table
+Q: The table below shows the amount of waste (in millions of tonnes) produced and recycled in four countries in 2010 and 2025.
+D: table|Waste produced and recycled|million tonnes|Produced 2010,Recycled 2010,Produced 2025,Recycled 2025|Country A=30,9,34,17|Country B=22,2,30,6|Country C=15,6,14,9|Country D=8,1,12,2
+M: The table compares how much waste was produced and how much was recycled in four countries in 2010 and 2025.
+Overall, three of the four countries produced more waste in 2025 than in 2010, and all four recycled more. Country A produced and recycled the most waste in both years, while Country C was the only one to reduce its total waste.
+Country A produced 30 million tonnes of waste in 2010 and 34 million in 2025. Its recycling almost doubled over the period, from 9 to 17 million tonnes, which meant that it recycled half of its waste by 2025. Country C was also successful: its waste fell slightly from 15 to 14 million tonnes, while recycling rose from 6 to 9 million tonnes.
+In Countries B and D, recycling rates remained low. Country B's waste increased from 22 to 30 million tonnes, but it recycled only 6 million in 2025. Country D produced the least waste, though its total grew by half to 12 million tonnes, of which just 2 million were recycled.

@@ -1,0 +1,752 @@
+=== W33
+## learn
+#### 🎯 The big idea
+A **bar chart** compares amounts across categories, sometimes over two or more years. Your job is to **select** the key features (largest, smallest, biggest changes) and **compare**, not to describe every bar.
+
+#### 🇮🇩 Penjelasan singkat
+Bar chart membandingkan jumlah antar kategori. Jangan menjelaskan semua batang satu per satu. Tulis overview tentang pola utama, lalu kelompokkan kategori yang mirip di setiap paragraf body. Gunakan bahasa perbandingan seperti "higher than", "twice as many", dan "whereas".
+
+#### 🧩 Why it matters in the test
+- One of the most common Task 1 types.
+- Static bar charts (one year) need **comparison language**; bar charts over time also need **trend language**.
+- Examiners reward **grouping** and an overview with no numbers.
+
+#### 🪜 Step by step
+1. Identify: **categories**, **units**, **time** (one year or several?).
+2. Find 2 key features for the overview (highest/lowest, overall trend).
+3. Group the categories: e.g. *rich countries* vs *developing countries*.
+4. Body 1: the first group with figures. Body 2: the second group.
+5. Check every figure and unit.
+
+#### 📋 Useful language and patterns
+| Purpose | Language |
+| --- | --- |
+| Highest / lowest | *the highest figure was…, … recorded the lowest…* |
+| Comparing two | *X was twice as high as Y; X was slightly lower than Y* |
+| Contrast | *whereas, while, in contrast* |
+| Change across years | *rose from… to…, fell by… percentage points* |
+| Similarity | *X and Y had similar figures, at… and… respectively* |
+
+#### ⚡ Life hacks
+- **Hack:** Percentages change in **percentage points**: from 20% to 30% is a rise of **10 percentage points**.
+- **Hack:** Use *respectively* to give two figures in one sentence.
+- **Hack:** Your overview starts with *Overall,* and contains **no numbers**.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Describing bars left to right | Group similar categories |
+| No overview | Write 'Overall, …' as paragraph 2 |
+| Giving opinions or reasons | Report only what the chart shows |
+
+#### ✅ Quick checklist
+- My overview has two key features and no numbers.
+- I grouped the categories.
+- I used comparison language at least three times.
+
+#### 🚀 Going further
+Practise with the five bar charts in the Writing question bank, then compare yours with the Band 8 models.
+## model
+title: Car ownership in five countries (overview + body 1)
+text:
+Overall, car ownership was far higher in Germany and the USA than in the other three countries in both years. However, the biggest increases were seen in the developing economies, while the figures for the two richest countries hardly changed.
+
+In 2000, nine out of ten American households owned a car, slightly more than the 80% recorded in Germany. Twenty years later, the US figure had risen by just one percentage point to 91%, whereas the German figure had fallen marginally to 78%.
+notes:
+- Overview: two features, no numbers. Body: the two rich countries grouped, compared with 'slightly more than' and 'whereas', change in percentage points.
+## task
+Write the overview and one body paragraph (100–120 words) for the bar chart 'International university students' in the Writing question bank (Task 1 · Bar chart, question 2).
+## practice
+Q: What should the overview of a bar chart contain?
+O: every figure in the chart | *the two or three main features, without numbers | your opinion about the data
+T: Overview
+H: Overview = big picture
+W: An overview summarises the main features; numbers belong in the body.
+F: Overall, X was the highest in every year, while Y grew the fastest.
+WR: listing all figures is not an overview | | opinions are never part of Task 1
+Q: A figure rises from 20% to 30%. Which is accurate?
+O: it rose by 10% | *it rose by 10 percentage points | it tripled
+T: Precise data language
+H: Difference between two percentages = percentage points
+W: 30 − 20 = 10 percentage points (a 50% relative increase).
+F: The figure rose by ten percentage points.
+WR: 10% would mean 22% | | tripled would be 60%
+Q: Which sentence groups data best?
+O: France was 40. Spain was 42. Italy was 41. | *France, Spain and Italy had similar figures, at around 40. | France was 40 and Spain was 42 and Italy was 41.
+T: Grouping
+H: Group similar categories
+W: Grouping shows the examiner you can select and summarise.
+F: France, Spain and Italy had similar figures, at around 40.
+WR: list-like | | list-like with repeated 'and'
+Q: Which is correct comparison language?
+O: X was more high than Y | *X was twice as high as Y | X was double higher than Y
+T: Comparatives
+H: twice as + adjective + as
+W: 'twice as high as' is the correct pattern.
+F: X was twice as high as Y.
+WR: 'more high' is incorrect | | incorrect structure
+Q: Where should you explain why the figures changed?
+O: in the overview | in a conclusion | *nowhere: only report the data
+T: Task Achievement
+H: Task 1 = report, not explain
+W: Unless the chart shows reasons, you must not add them.
+F: Only report what the chart shows.
+WR: the overview summarises, it does not explain | Task 1 does not need a conclusion with reasons |
+
+=== W34
+## learn
+#### 🎯 The big idea
+**Pie charts** show **proportions of a whole** (percentages that add up to 100). **Tables** show many exact numbers in rows and columns. Both need you to **select** a few important figures and compare them, because there is too much data to report.
+
+#### 🇮🇩 Penjelasan singkat
+Pie chart menunjukkan bagian dari keseluruhan, jadi gunakan bahasa proporsi: "accounted for", "made up", "a quarter", "just over half". Tabel berisi banyak angka, jadi pilih angka tertinggi, terendah, dan yang paling menarik. Jangan menyalin semua angka.
+
+#### 🧩 Why it matters in the test
+- Two pies (two years) = compare **each category** across the years.
+- Tables are the easiest to **over-describe**: selection is everything.
+- Proportion language shows Lexical Resource.
+
+#### 🪜 Step by step
+1. Pie: find the **largest** slice in each chart and the **biggest changes**.
+2. Table: read across rows and down columns, circle the extremes.
+3. Overview: the largest category and the main change (no numbers).
+4. Body: group categories that rose vs fell, or high vs low.
+5. Use fractions for variety: *a quarter, a third, nearly half*.
+
+#### 📋 Useful language and patterns
+| Proportion | Fraction language |
+| --- | --- |
+| 25% | *a quarter* |
+| 33% | *a third* |
+| 48% | *nearly half* |
+| 52% | *just over half* |
+| 75% | *three quarters* |
+| Verbs | *accounted for, made up, represented, comprised* |
+| Table | *the highest figure in the table, by contrast, followed by* |
+
+#### ⚡ Life hacks
+- **Hack:** Two pie charts? Organise body paragraphs by **categories that grew** and **categories that shrank**.
+- **Hack:** For tables, choose **3–5 numbers per paragraph**; more looks like copying.
+- **Hack:** 'The proportion of X' takes a singular verb: *The proportion… was*.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| 'The percent of' | 'The percentage / proportion of' |
+| Copying every cell of a table | Select extremes and patterns |
+| Describing each pie separately | Compare the same slice across pies |
+
+#### ✅ Quick checklist
+- I used at least two proportion verbs.
+- I used fractions as well as percentages.
+- I selected, not copied.
+
+#### 🚀 Going further
+Rewrite five percentages as fractions or phrases (*just under a fifth*). Use them in your next pie chart answer.
+## model
+title: Household spending, 1980 and 2020 (body paragraph)
+text:
+In 1980, food accounted for 38% of household spending, followed by housing and other items at 22% each. Forty years later, the share spent on housing had risen to a third of the budget, while the proportion spent on food had fallen by more than half to 17%. Leisure spending more than doubled to 18%, overtaking transport, which rose to 15%.
+notes:
+- Same category compared across years; fractions (a third), proportion verbs (accounted for), change language (more than doubled).
+## task
+Write a full answer (at least 150 words) to the pie chart task 'Electricity generation by source' (Writing question bank · Pie chart, question 2). Use at least two fractions and two proportion verbs.
+## practice
+Q: 26% is best described as…
+O: just over a third | *just over a quarter | about half
+T: Proportion language
+H: 25% = a quarter
+W: 26% is just over a quarter.
+F: just over a quarter
+WR: a third is 33% | | half is 50%
+Q: Which verb fits: 'Food ___ 38% of spending.'
+O: was accounting | *accounted for | consisted
+T: Proportion verbs
+H: accounted for + percentage
+W: 'accounted for' is the standard collocation.
+F: Food accounted for 38% of spending.
+WR: wrong tense form | | 'consisted of' needs 'of' and a different meaning
+Q: With two pie charts (two years), the best body organisation is…
+O: one paragraph per pie | *categories that rose vs categories that fell | the order of the slices
+T: Organisation
+H: Compare across years
+W: Grouping by change lets you compare the same category over time.
+F: Body 1: categories that grew. Body 2: categories that shrank.
+WR: this separates the comparison | | random order
+Q: For a large table, you should…
+O: report every number | *select the highest, lowest and most notable figures | only give the overview
+T: Selection
+H: Select key features
+W: Selecting key data is the core of Task Achievement.
+F: Select 3–5 key figures per paragraph.
+WR: copying the table lowers your band | | you need supporting figures
+Q: Which is correct?
+O: The percent of students were high. | *The proportion of students was high. | The percentage of students were high.
+T: Grammar · agreement
+H: The proportion/percentage … was
+W: 'The proportion of…' is singular.
+F: The proportion of students was high.
+WR: 'percent' is not a noun here and the verb is wrong | | verb should be singular
+
+=== W35
+## learn
+#### 🎯 The big idea
+**Mixed charts** give you two visuals (e.g. a line graph and a pie chart, or a table and a bar chart). You must report the key features of **both** and, if possible, **link** them. You still have only 20 minutes and about 170 words, so selection matters even more.
+
+#### 🇮🇩 Penjelasan singkat
+Mixed chart terdiri dari dua grafik. Kamu harus membahas keduanya, tetapi tidak semua detail. Overview sebaiknya berisi satu poin utama dari setiap grafik. Lalu buat satu paragraf body untuk setiap grafik. Kalau ada hubungan antara keduanya, sebutkan.
+
+#### 🧩 Why it matters in the test
+- Missing one chart = Task Achievement limited to about **Band 5**.
+- Examiners like a sentence that **connects** the two charts.
+- Introduction should mention both visuals.
+
+#### 🪜 Step by step
+1. Introduction: paraphrase **both** charts in one or two sentences.
+2. Overview: **one key feature from each** chart.
+3. Body 1: chart 1. Body 2: chart 2.
+4. Add one **linking** sentence if the charts are related.
+5. Aim for 170–190 words.
+
+#### 📋 Useful language and patterns
+| Purpose | Language |
+| --- | --- |
+| Introducing both | *The line graph shows…, while the pie chart illustrates…* |
+| Overview of both | *Overall, … rose steadily, and … was the largest category.* |
+| Linking | *This growth is reflected in…, Of this total, …* |
+| Switching | *Turning to the pie chart, …* |
+
+#### ⚡ Life hacks
+- **Hack:** *Turning to the [second chart]* is a clean way to start body 2.
+- **Hack:** Give each chart about **the same space**.
+- **Hack:** If a table and a chart share a year, link them: *In 2025, when…, …*
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Describing only one chart in detail | Balance both |
+| Separate overviews in two places | One overview paragraph covering both |
+| Writing 250 words | Select; 170–190 is enough |
+
+#### ✅ Quick checklist
+- Both charts are in my introduction and overview.
+- Each chart has its own body paragraph.
+- I linked them where possible.
+
+#### 🚀 Going further
+Do the five 'Two charts' questions in the bank. Underline your linking sentence in each.
+## model
+title: Teenagers online (introduction + overview)
+text:
+The line graph shows how much time teenagers in one country spent online each day between 2010 and 2025, while the table breaks down how they spent this time in 2025.
+
+Overall, the time teenagers spent online increased dramatically over the period, and in 2025 most of it was spent on social media and videos.
+notes:
+- Both visuals introduced with 'while'; overview gives one feature from each.
+## task
+Write a full answer (at least 150 words) to 'Tourists per month and purpose of visit' (Writing question bank · Two charts, question 1). Include one sentence that links the two charts.
+## practice
+Q: What must the overview of a mixed-chart task include?
+O: the main feature of the first chart only | *a key feature from each chart | a conclusion with your opinion
+T: Overview · mixed
+H: Both charts
+W: Each visual needs to be summarised.
+F: Overall, X rose sharply, and Y was the largest category.
+WR: ignoring a chart limits Task Achievement | | no opinions in Task 1
+Q: Which phrase starts the second body paragraph well?
+O: Secondly, | *Turning to the pie chart, | In conclusion,
+T: Cohesion
+H: Signal the switch
+W: 'Turning to…' clearly moves to the second visual.
+F: Turning to the pie chart, …
+WR: 'Secondly' is vague | | not a body paragraph
+Q: How many words is sensible for a mixed-chart answer?
+O: 120–140 | *170–190 | 250+
+T: Length
+H: At least 150, but time is limited
+W: 170–190 gives enough room without wasting time.
+F: About 170–190 words.
+WR: under the minimum | | too long for 20 minutes
+Q: Which sentence links two charts?
+O: The pie chart has five parts. | *Of these visitors, almost half came for a beach holiday. | Tourism is important for islands.
+T: Linking
+H: Connects data from both
+W: 'Of these visitors' refers back to the bar chart totals.
+F: Of these visitors, almost half came for a beach holiday.
+WR: no link | | opinion, not data
+Q: Your two charts are a line graph and a table. Which organisation is best?
+O: one long paragraph | *intro, overview, body for the graph, body for the table | intro and conclusion only
+T: Organisation
+H: Four paragraphs
+W: A clear four-paragraph structure helps Coherence.
+F: Intro → Overview → Graph → Table
+WR: poor paragraphing | | no detail
+
+=== W36
+## learn
+#### 🎯 The big idea
+A **map** task shows a place at two times (or a plan for the future). You describe **what changed**, using **passive** verbs and **location** language. The overview states the **overall transformation**.
+
+#### 🇮🇩 Penjelasan singkat
+Soal peta menunjukkan perubahan suatu tempat dari waktu ke waktu. Gunakan kalimat pasif (was built, has been replaced) dan kata lokasi (to the north of, next to). Overview berisi gambaran umum perubahan, misalnya kota menjadi lebih modern dan area hijau berkurang.
+
+#### 🧩 Why it matters in the test
+- Grammar focus: **passive** + correct **tense** (past, present perfect, future for plans).
+- Organisation: by **area** (north/south) or by **type of change** (removed, added, unchanged).
+- Easy to lose marks by guessing **reasons** for changes.
+
+#### 🪜 Step by step
+1. Compare the two maps: what was **removed**, **added**, **changed**, **unchanged**?
+2. Decide the tense: past maps → past simple; past to now → present perfect; plans → *will be* / *is planned to be*.
+3. Overview: 2 big changes (e.g. more developed, less green space).
+4. Body 1: one area or type of change. Body 2: the rest.
+5. Mention what stayed the same.
+
+#### 📋 Useful language and patterns
+| Change | Passive language |
+| --- | --- |
+| New | *was built / constructed / added / erected* |
+| Removed | *was demolished / knocked down / cleared* |
+| Changed | *was converted into / replaced by / extended / relocated* |
+| Same | *remained unchanged / was retained* |
+| Location | *to the north of, adjacent to, opposite, in the south-east corner* |
+
+#### ⚡ Life hacks
+- **Hack:** 'Make way for' is a high-band phrase: *Houses were demolished to make way for a car park.*
+- **Hack:** Choose **one tense system** and keep it.
+- **Hack:** Use **compass directions** unless the map has none; then use *left/right of*.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Active voice: 'they built a school' | Passive: 'a school was built' |
+| Wrong tense for plans | will be / is to be |
+| Giving reasons ('because people needed…') | Describe only |
+
+#### ✅ Quick checklist
+- I used at least four different passive verbs.
+- My tense is consistent.
+- I mentioned what remained the same.
+
+#### 🚀 Going further
+Look at an old and a new satellite image of your neighbourhood and write five passive sentences about the changes.
+## model
+title: A town centre, 1990 and today (body paragraph)
+text:
+The most significant change is that the main road through the centre has been closed to traffic and replaced by a bypass to the north. The former market square has been converted into a park with a fountain, and the post office has become a café. On the east side, the cinema was demolished to make way for a multi-storey car park, while the houses to the south have remained unchanged.
+notes:
+- Present perfect passive (has been converted), 'to make way for', location (to the north, on the east side), unchanged feature.
+## task
+Write a full answer (at least 150 words) to 'A village, 1980 and today' (Writing question bank · Map, question 5). Use at least five passive verbs and three location phrases.
+## practice
+Q: Which sentence is best for a map task?
+O: They built a hospital in the north. | *A hospital was built in the north. | The hospital was building in the north.
+T: Passive
+H: Focus on the change, not who did it
+W: The passive is standard because the agent is unknown.
+F: A hospital was built in the north.
+WR: active voice with unknown 'they' | | wrong form
+Q: The map shows a plan for 2030. Which tense?
+O: has been built | was built | *will be built
+T: Tense
+H: Future plans
+W: Plans need the future passive.
+F: A new library will be built.
+WR: present perfect is for past-to-now | past is for completed changes |
+Q: Which phrase means a building was removed to create space for something new?
+O: was converted into | *was demolished to make way for | was relocated
+T: Vocabulary
+H: Removed + new use
+W: 'demolished to make way for' shows both actions.
+F: The cinema was demolished to make way for a car park.
+WR: converted = changed use, not removed | | relocated = moved
+Q: What belongs in a map overview?
+O: the exact position of every building | *the overall transformation, e.g. more urban, fewer trees | reasons for the changes
+T: Overview · map
+H: Big picture
+W: The overview summarises the general change.
+F: Overall, the area became more urban, with fewer green spaces.
+WR: detail belongs in body paragraphs | | reasons are not shown
+Q: Which is a good way to organise body paragraphs?
+O: alphabetically | *by area (north/south) or by type of change | by your favourite changes
+T: Organisation
+H: Logical grouping
+W: Area or type of change are both logical.
+F: Body 1: the north. Body 2: the south.
+WR: not logical | | not objective
+
+=== W37
+## learn
+#### 🎯 The big idea
+A **process diagram** shows how something is **made** (man-made process) or how something **happens** in nature (natural cycle). You describe every stage **in order**, using the **passive** and **sequencing** language. The overview states the **number of stages** and the **start and end**.
+
+#### 🇮🇩 Penjelasan singkat
+Diagram proses menunjukkan tahap-tahap pembuatan sesuatu atau siklus alam. Jelaskan semua tahap secara berurutan. Untuk proses buatan manusia, gunakan kalimat pasif (is collected, is heated). Untuk siklus alam, sering memakai kalimat aktif (the salmon swim). Overview menyebutkan jumlah tahap serta awal dan akhir proses.
+
+#### 🧩 Why it matters in the test
+- No numbers to compare, so the examiner looks at **sequencing**, **passive accuracy** and **completeness**.
+- Every stage must be included; you can group small stages.
+- Natural cycles are often **circular**: say so in the overview.
+
+#### 🪜 Step by step
+1. Count the stages; find the **first** and **last**.
+2. Man-made or natural? (passive vs active)
+3. Overview: *There are X stages, beginning with… and ending with…*
+4. Body 1: first half of the stages. Body 2: second half.
+5. Turn diagram labels into full sentences, adding *where/when/how*.
+
+#### 📋 Useful language and patterns
+| Function | Language |
+| --- | --- |
+| Sequence | *First, Initially, Next, After that, Subsequently, Finally* |
+| Time clauses | *Once the beans have been dried, they are…* |
+| Purpose | *in order to remove impurities* |
+| Location | *in a large vat, on a conveyor belt* |
+| Cycle | *the cycle then begins again* |
+
+#### ⚡ Life hacks
+- **Hack:** Use **'Once + present perfect passive'** at least once: *Once the glass has been crushed, it is…*
+- **Hack:** Add a relative clause to avoid list-like writing: *…a furnace, where it is melted.*
+- **Hack:** Don't copy labels word for word; change the form (*washing* → *are washed*).
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Missing stages | Tick each stage as you write it |
+| Repeating 'then' | Vary sequencers and time clauses |
+| Active voice in man-made processes | Passive: 'is heated' |
+
+#### ✅ Quick checklist
+- I included every stage.
+- I used at least three different sequencers and one 'once' clause.
+- My overview gives the number of stages and the start and end.
+
+#### 🚀 Going further
+Do the five process questions in the bank. Count your passive verbs: aim for six or more.
+## model
+title: Recycling glass bottles (body paragraph)
+text:
+First, used bottles are collected from homes and bottle banks and transported to a recycling plant, where the glass is sorted according to its colour. Labels and lids are then removed, and the glass is washed before being crushed into small pieces known as cullet. Once the cullet has been mixed with sand, it is melted in a furnace at 1,500°C.
+notes:
+- Passive throughout, relative clause (where), 'before being + past participle', 'Once … has been …'.
+## task
+Write a full answer (at least 150 words) to 'Hydroelectric power' (Writing question bank · Process diagram, question 5). Use at least six passive verbs and one 'once' clause.
+## practice
+Q: What should the overview of a process diagram include?
+O: every stage in detail | *the number of stages and how the process starts and ends | why the process is useful
+T: Overview · process
+H: Big picture
+W: Stages + start + end is the standard overview.
+F: Overall, there are seven stages, beginning with… and ending with…
+WR: detail belongs in the body | | no opinions or reasons
+Q: Which sentence is correct for a man-made process?
+O: The workers heat the glass. | *The glass is heated to 1,500°C. | The glass heats at 1,500°C.
+T: Passive
+H: Focus on the material
+W: Passive is standard for man-made processes.
+F: The glass is heated to 1,500°C.
+WR: active with an unnecessary agent | | wrong meaning
+Q: Complete: '___ the beans have been dried, they are sorted.'
+O: While | *Once | Before
+T: Time clauses
+H: After completion → once
+W: 'Once' shows the first stage is complete.
+F: Once the beans have been dried, they are sorted.
+WR: 'while' = at the same time | | wrong order
+Q: The diagram shows the life cycle of a frog. Which voice is usual?
+O: *mostly active: the eggs hatch, the tadpoles grow | mostly passive: the eggs are hatched | it doesn't matter
+T: Natural process
+H: Natural cycles happen by themselves
+W: In natural cycles the subject does the action.
+F: The eggs hatch into tadpoles.
+WR: | unnatural for natural processes | accuracy matters
+Q: How can you avoid repeating 'then'?
+O: use 'and then' | *use different sequencers and 'once' / 'after being' clauses | write fewer stages
+T: Cohesion
+H: Range of linking
+W: A range of sequencing devices improves Coherence and Grammar.
+F: Subsequently…, Once…, After being…, Finally…
+WR: still repetitive | | stages cannot be skipped
+
+=== W38
+## learn
+#### 🎯 The big idea
+**Opinion essays** (*To what extent do you agree or disagree?*) are the most common Task 2 type. You need a **clear position** from the introduction to the conclusion, and every body paragraph must **support** it. You can agree, disagree or partly agree, as long as you are **consistent**.
+
+#### 🇮🇩 Penjelasan singkat
+Opini adalah tipe Task 2 yang paling sering muncul. Tentukan posisi yang jelas sejak awal (setuju, tidak setuju, atau setuju sebagian) dan pertahankan sampai kesimpulan. Setiap paragraf body harus berisi satu alasan utama, penjelasan, dan contoh yang mendukung posisi itu.
+
+#### 🧩 Why it matters in the test
+- Task Response above Band 6 needs a position that is **clear throughout**.
+- 'Partly agree' is fine **only if** you explain which part you agree with.
+- Two well-developed reasons beat four short ones.
+
+#### 🪜 Step by step
+1. Underline the **exact claim**: what must you agree or disagree with?
+2. Decide your position in **one sentence**.
+3. Plan two reasons (PEEL: Point, Explanation, Example, Link).
+4. Introduction: paraphrase + position. Conclusion: restate position.
+5. Optional: a short concession (*Admittedly…, however…*) inside a body paragraph.
+
+#### 📋 Useful language and patterns
+| Position | Language |
+| --- | --- |
+| Agree | *I firmly believe that…, I strongly agree that…* |
+| Disagree | *I completely disagree with this view because…* |
+| Partly agree | *While I accept that…, I do not believe that…* |
+| Concession | *Admittedly, …; however, …* |
+| Example | *For instance, in Indonesia, …* |
+
+#### ⚡ Life hacks
+- **Hack:** Write your position in the **last sentence of the introduction**, so the examiner finds it fast.
+- **Hack:** Use the same key phrase in the conclusion, paraphrased.
+- **Hack:** Avoid 'In my opinion, I think' (repetition).
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Discussing both sides with no position | State your view and keep it |
+| Changing position in the conclusion | Check intro and conclusion match |
+| Answering a different question | Underline the exact claim |
+
+#### ✅ Quick checklist
+- My position is in the introduction and conclusion.
+- Each body paragraph has one main point, explained and exemplified.
+- My examples are specific.
+
+#### 🚀 Going further
+Open Band 6–9 examples → Opinion, and compare how the position is expressed at each band.
+## model
+title: Free university education (introduction)
+text:
+University education is increasingly seen as essential for a successful career, and some argue that it should therefore be free for all students. While I accept that removing fees would widen access, I believe that a system of targeted support for low-income students would be fairer and more affordable.
+notes:
+- Paraphrase, then a 'partly agree' position that clearly says which part is accepted and what is preferred.
+## task
+Write a full essay (at least 250 words) for any Opinion question in the Essay bank. Underline your position in the introduction and the conclusion.
+## practice
+Q: Where should your position appear?
+O: only in the conclusion | *in the introduction and the conclusion, supported in the body | nowhere: stay neutral
+T: Task Response
+H: Clear throughout
+W: The position must be clear from start to end.
+F: State it in the introduction, support it, restate it.
+WR: too late | | neutral essays score lower in opinion tasks
+Q: Which is a clear 'partly agree' position?
+O: There are good and bad points. | *While free tuition widens access, I believe targeted grants are fairer. | Some people agree and some disagree.
+T: Position
+H: Say which part you accept
+W: It shows exactly what you accept and what you prefer.
+F: While I accept X, I believe Y.
+WR: no position | | describes others, not you
+Q: What does PEEL stand for?
+O: Plan, Explain, Edit, Learn | *Point, Explanation, Example, Link | Position, Evidence, Essay, Length
+T: Paragraph structure
+H: Body paragraph pattern
+W: PEEL builds a developed paragraph.
+F: Point → Explanation → Example → Link
+WR: not a paragraph model | | not correct
+Q: Which concession is correctly formed?
+O: Admittedly, free education is expensive, however it is fair. | *Admittedly, free education is expensive; however, it benefits society. | Although free education is expensive, but it is fair.
+T: Grammar · concession
+H: Semicolon before 'however'
+W: 'however' joins two clauses with a semicolon or a full stop.
+F: Admittedly, X; however, Y.
+WR: comma splice | | 'although … but' is incorrect
+Q: Which is the best example?
+O: For example, many things happen. | *For example, in Indonesia many talented students leave school because they cannot pay university fees. | For example, education is important.
+T: Development
+H: Specific and relevant
+W: Specific examples develop the idea.
+F: For example, in Indonesia…
+WR: too vague | | not an example
+
+=== W39
+## learn
+#### 🎯 The big idea
+Two Task 2 types are easy to answer wrongly. **Positive or negative development** asks for a **judgement** of a trend (*Is this a positive or negative development?*). **Direct questions** ask one or two **open questions** (*Why is this happening? What can be done?*). In both, you must answer **exactly** what is asked.
+
+#### 🇮🇩 Penjelasan singkat
+Soal positive/negative meminta penilaian: apakah perubahan ini lebih baik atau lebih buruk? Kamu boleh membahas kedua sisi, tetapi harus menyimpulkan dengan jelas. Soal direct question berisi satu atau dua pertanyaan langsung. Jawab setiap pertanyaan secara langsung, dengan porsi yang seimbang.
+
+#### 🧩 Why it matters in the test
+- Positive/negative: discussing both sides **without a verdict** limits Task Response.
+- Direct questions: missing one question limits Task Response to about **Band 5**.
+- These types appear more often in recent tests.
+
+#### 🪜 Step by step
+1. Positive/negative: decide **mainly positive** or **mainly negative**.
+2. Body 1: the side you accept less (concession). Body 2: your main side, more developed.
+3. Direct questions: write **one body paragraph per question**.
+4. Start each body paragraph with a **direct answer** to its question.
+5. Conclusion: repeat your verdict or both answers briefly.
+
+#### 📋 Useful language and patterns
+| Type | Language |
+| --- | --- |
+| Verdict | *On balance, I believe this is a largely positive development.* |
+| Concession | *Although this trend has some benefits, …* |
+| Direct answer (why) | *The main reason for this is…* |
+| Direct answer (what can be done) | *One effective measure would be to…* |
+| Direct answer (is it a good idea) | *In my view, this is a sensible approach because…* |
+
+#### ⚡ Life hacks
+- **Hack:** Copy the question's key words into your topic sentences, paraphrased, so the examiner sees you answered it.
+- **Hack:** For 'positive or negative', use *on balance* in the introduction and conclusion.
+- **Hack:** Two questions = two paragraphs of similar length.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Writing advantages/disadvantages with no verdict | Say which side is stronger |
+| Answering one of two questions | One paragraph per question |
+| A vague topic sentence | Answer the question in sentence 1 |
+
+#### ✅ Quick checklist
+- I gave a clear verdict (positive/negative types).
+- Every question has its own paragraph.
+- Each topic sentence directly answers its question.
+
+#### 🚀 Going further
+Open Band 6–9 examples → Positive/negative and Two-part. Notice how the Band 9 versions answer in the first sentence of each paragraph.
+## model
+title: Food delivery apps (introduction)
+text:
+Food delivery apps have become extremely popular, and many people now order meals rather than cook at home. Although this trend offers convenience and supports jobs, I believe that, on balance, it is a negative development because of its effects on health, household budgets and the environment.
+notes:
+- Verdict with 'on balance', concession first, three reasons previewed.
+## task
+Write a full essay (at least 250 words) for a 'Positive/negative' or 'Two-part' question from the Essay bank. Begin each body paragraph with a sentence that directly answers the question.
+## practice
+Q: 'Is this a positive or negative development?' What must your essay do?
+O: list advantages and disadvantages only | *give a clear overall judgement | describe the trend in detail
+T: Task Response
+H: Judgement required
+W: You must say whether it is mainly positive or negative.
+F: On balance, this is a negative development.
+WR: no verdict | | description is not enough
+Q: The question has two parts (Why? What can be done?). How many body paragraphs?
+O: one | *two: one for each question | four
+T: Organisation
+H: One paragraph per question
+W: This guarantees both parts are answered.
+F: Body 1: why. Body 2: what can be done.
+WR: one paragraph risks missing a part | | unnecessary
+Q: Which topic sentence answers 'Why do people move to cities?' directly?
+O: Cities are big. | *The main reason people move to cities is better job opportunities. | There are many things to say about cities.
+T: Topic sentences
+H: Answer in sentence 1
+W: It directly answers 'why'.
+F: The main reason … is …
+WR: not an answer | | vague
+Q: Which phrase gives a balanced verdict?
+O: It is good and bad. | *On balance, the benefits outweigh the drawbacks. | Everyone has their own view.
+T: Language
+H: on balance
+W: 'On balance' signals a weighed judgement.
+F: On balance, …
+WR: no verdict | | avoids the question
+Q: In a positive/negative essay, where is the concession best placed?
+O: in the conclusion | *in the first body paragraph, before your main side | nowhere
+T: Organisation
+H: Concession first, main side second
+W: Ending with your main side makes the position stronger.
+F: Body 1: concession. Body 2: main argument.
+WR: conclusions should not introduce new points | | a concession shows balance
+=== W40
+## learn
+#### 🎯 The big idea
+Task 2 questions come from a small number of **topic areas**. If you have **ideas and vocabulary ready** for each area, you can plan in five minutes. The most common areas are **education, technology, environment, health, crime and law, work, cities and transport, globalisation and culture, government spending, media**.
+
+#### 🇮🇩 Penjelasan singkat
+Soal Task 2 berasal dari beberapa topik yang sering berulang. Siapkan dua atau tiga ide utama dan kosakata kunci untuk setiap topik. Dengan begitu kamu tidak kehabisan ide saat ujian dan bisa memakai kosakata yang lebih tepat.
+
+#### 🧩 Why it matters in the test
+- Lack of ideas = short, repetitive paragraphs (Task Response and Lexical Resource fall).
+- **Topic collocations** raise Lexical Resource quickly.
+- Ideas can be reused across many questions.
+
+#### 🪜 Step by step
+1. Identify the topic area of the question.
+2. Recall two ideas **for** and two **against** from your bank.
+3. Choose the two that best fit **your position**.
+4. Add one specific example (a country, a study, a personal case).
+5. Use 2–3 topic collocations naturally.
+
+#### 📋 Useful language and patterns
+| Topic | Key ideas | Collocations |
+| --- | --- | --- |
+| Education | access, cost, skills for work, online learning | *tuition fees, academic achievement, lifelong learning* |
+| Technology | productivity, isolation, privacy, jobs | *digital divide, screen time, automation* |
+| Environment | emissions, waste, individual vs government action | *carbon footprint, renewable energy, single-use plastic* |
+| Health | diet, exercise, public healthcare cost | *sedentary lifestyle, preventive care, obesity rates* |
+| Crime | punishment vs rehabilitation, youth crime | *reoffending rates, deterrent, community service* |
+| Work | remote work, work-life balance, job security | *flexible hours, burnout, career prospects* |
+| Cities and transport | congestion, housing, public transport | *urban sprawl, traffic congestion, affordable housing* |
+| Globalisation and culture | trade, tourism, loss of traditions | *cultural identity, multinational companies* |
+| Government spending | arts vs health, space, infrastructure | *public funds, allocate resources* |
+| Media | news, advertising, social media | *misinformation, consumer behaviour* |
+
+#### ⚡ Life hacks
+- **Hack:** Many ideas are **cost, health, environment, jobs, education, safety**. One of these fits almost any question.
+- **Hack:** Prepare **one Indonesian example** per topic (e.g. Jakarta's MRT for transport).
+- **Hack:** Learn collocations in **pairs** (*tackle + problem*, *raise + awareness*).
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| Memorised paragraphs that don't fit | Adapt ideas to the exact question |
+| Vague examples | Name a place, group or study |
+| Informal words (*kids, stuff*) | Use *children, things / items* |
+
+#### ✅ Quick checklist
+- I identified the topic area.
+- I chose two ideas that support my position.
+- I used three topic collocations.
+
+#### 🚀 Going further
+Open the Essay bank, filter one topic, and read every 'Model plan'. Copy the ideas into your own topic notebook.
+## model
+title: Idea bank in action (question: Should governments spend more on public transport than on roads?)
+text:
+Topic area: cities and transport. Position: agree. Idea 1 (environment): public transport cuts carbon emissions per passenger; example: Jakarta's MRT. Idea 2 (cost and congestion): new roads quickly fill with cars (induced demand), while trains move more people using less space. Collocations: traffic congestion, carbon emissions, urban sprawl.
+notes:
+- Topic area recognised, two ideas from the bank adapted to the question, a specific example, three collocations.
+## task
+Choose three questions from different topics in the Essay bank. For each, write a 5-minute plan: position, two ideas, one specific example, three collocations.
+## practice
+Q: 'Some people think prison is the best punishment for criminals.' Which topic area?
+O: government spending | *crime and law | education
+T: Topic recognition
+H: punishment, criminals
+W: This is crime and law.
+F: crime and law
+WR: not the focus | | not the focus
+Q: Which collocation fits environment essays?
+O: do pollution | *reduce carbon emissions | make the climate
+T: Collocations
+H: reduce + emissions
+W: 'reduce carbon emissions' is natural.
+F: reduce carbon emissions
+WR: 'do' does not collocate with pollution | | not natural |
+Q: Which example is the most effective?
+O: Many countries have problems. | *Singapore's congestion charge reduced city-centre traffic. | Everyone knows traffic is bad.
+T: Examples
+H: Specific
+W: Named, specific examples support ideas better.
+F: Singapore's congestion charge reduced traffic.
+WR: vague | | not evidence
+Q: Which word is appropriately formal?
+O: kids | stuff | *children
+T: Register
+H: Academic style
+W: Task 2 needs a formal register.
+F: children
+WR: informal | informal |
+Q: You prepared a paragraph on technology, but the question is about technology in schools. What should you do?
+O: write the paragraph exactly | *adapt the idea so it answers the question about schools | skip technology
+T: Task Response
+H: Answer the exact question
+W: Memorised text that doesn't fit lowers Task Response.
+F: Adapt your idea to schools.
+WR: off-topic risk | | the topic is required

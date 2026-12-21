@@ -1,0 +1,499 @@
+=== W21
+## learn
+#### 🎯 The big idea
+Band 7 Lexical Resource needs **less common vocabulary used accurately**, **natural collocations**, and **little repetition**. It is not about rare words; it is about the **right word in the right combination**.
+
+#### 🇮🇩 Penjelasan singkat
+Kosakata Band 7 bukan kata yang aneh, tetapi kata yang tepat dan pasangan kata yang alami (kolokasi). Contoh: 'pose a threat', 'a growing concern', 'have a detrimental effect on'. Hindari mengulang kata yang sama; gunakan sinonim dan bentuk kata yang berbeda.
+
+#### 🧩 Why it matters in the test
+- LR is 25% of your Writing score.
+- Band 7: 'uses less common lexical items with some awareness of style and collocation'.
+
+#### 🪜 Step by step
+1. **Learn topic collocations** (environment, education, technology, health).
+2. **Replace basic words**: *big problem → serious/pressing issue*; *bad effect → detrimental impact*.
+3. **Vary word forms**: *economy, economic, economically*.
+4. **Avoid repetition**: prepare 3 synonyms for the topic noun.
+5. **Check accuracy**: a wrong 'advanced' word is worse than a correct simple one.
+
+#### 📋 Useful language and patterns
+| Basic | Band 7 collocation |
+| --- | --- |
+| *big problem* | *a pressing issue / a serious concern* |
+| *bad effect* | *a detrimental impact on* |
+| *very important* | *essential / vital / of paramount importance* |
+| *more and more* | *increasingly / a growing number of* |
+| *solve a problem* | *tackle / address an issue* |
+| *give a chance* | *provide an opportunity* |
+
+#### ⚡ Life hacks
+- **Hack:** Learn words in pairs: verb + noun (*tackle unemployment*), adjective + noun (*heavy traffic*).
+- **Hack:** Use Words → topic sets to drill collocations daily.
+- **Hack:** Don't use a word you are not sure about in the exam.
+- **Hack:** One precise word beats three vague ones.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *make a crime* | *commit a crime* |
+| *do a mistake* | *make a mistake* |
+| *strong rain* | *heavy rain* |
+| Over-formal words in wrong context | Match the style |
+
+#### ✅ Quick checklist
+- I used at least 5 topic collocations.
+- No key noun repeated more than 3 times.
+- Every 'advanced' word is used correctly.
+
+#### 🚀 Going further
+For each of 8 common topics, collect 10 collocations from model essays. Review them in Words flashcards.
+## model
+title: Before and After: Lexical Upgrade
+text:
+Before: Pollution is a big problem in many cities. It has a bad effect on people's health. The government should solve this problem because it is very important.
+After: Air pollution has become a pressing issue in many major cities, and it has a detrimental impact on public health. Governments should take urgent action to tackle this problem, as the well-being of citizens is of paramount importance.
+notes:
+- Upgrades: big problem → pressing issue; bad effect → detrimental impact; solve → tackle; very important → of paramount importance; people's health → public health.
+## task
+Upgrade the vocabulary in this paragraph (keep the meaning): 'Many young people use phones a lot. This is bad for their eyes and sleep. Parents should do something about this problem because it is very important for children.'
+## practice
+Q: Choose the natural collocation.
+O: make a crime | *commit a crime | do a crime
+T: Lexical · collocation
+H: commit + crime / offence
+EV: [A]commit [K]a crime
+K: A=verb ;; K=noun
+C: Which verb goes with crime?
+TS: Verb–noun collocation
+W: We commit a crime.
+M: Make and do are wrong with crime.
+F: **commit** a crime
+TR: make || wrong collocation
+WR: wrong collocation | | wrong collocation
+Q: Upgrade 'a bad effect on health'.
+O: a very bad effect on health | *a detrimental impact on health | a badly effect on health
+T: Lexical · less common item
+H: detrimental impact
+EV: [A]a detrimental impact [K]on health
+K: A=upgraded phrase ;; K=preposition
+C: Which is precise and natural?
+TS: Upgrading vocabulary
+W: 'Detrimental impact' is precise and formal.
+M: 'Very bad' is basic; 'badly effect' is wrong.
+F: a **detrimental impact** on health
+TR: very bad effect || still basic
+WR: still basic | | grammatically wrong
+Q: Which verb best fits 'Governments should ___ unemployment'?
+O: solve up | *tackle | make
+T: Lexical · verb choice
+H: tackle / address + problem
+EV: [K]Governments should [A]tackle [K]unemployment.
+K: K=subject and object ;; A=collocating verb
+C: Which verb collocates with problems?
+TS: Verb collocation
+W: Tackle collocates with problems like unemployment.
+M: 'Solve up' is incorrect; 'make' is wrong.
+F: **tackle** unemployment
+TR: make || wrong collocation
+WR: not a phrasal verb | | wrong collocation
+Q: Choose the best adjective: '___ rain caused flooding.'
+O: Strong | *Heavy | Big
+T: Lexical · adjective collocation
+H: heavy rain
+EV: [A]Heavy [K]rain caused flooding.
+K: A=adjective ;; K=noun
+C: Which adjective goes with rain?
+TS: Adjective–noun collocation
+W: We say heavy rain.
+M: Strong is used for wind, not rain.
+F: **Heavy** rain
+TR: Strong || strong wind, heavy rain
+WR: strong wind, not strong rain | | unnatural
+Q: How can you avoid repeating 'children' five times?
+O: write 'children' anyway | *use 'young people', 'the younger generation', 'pupils' where suitable | use 'they' for everything
+T: Lexical · synonyms
+H: Prepare a synonym set
+EV: [A]young people / the younger generation / pupils
+K: A=synonyms
+C: Which option adds variety correctly?
+TS: Avoiding repetition
+W: Use suitable synonyms in context.
+M: Using 'they' everywhere makes reference unclear.
+F: **young people, the younger generation, pupils**
+TR: they for everything || unclear
+WR: repetitive | | unclear reference
+=== W22
+## learn
+#### 🎯 The big idea
+Band 7 Grammatical Range needs **a variety of complex structures** used with **frequent error-free sentences**: relative clauses, conditionals, passive, participle clauses, and noun clauses. Range without accuracy does not work; aim for both.
+
+#### 🇮🇩 Penjelasan singkat
+Untuk Band 7, gunakan berbagai struktur kompleks: klausa relatif (which, who), kondisional (If … would), pasif, klausa partisip (Having…, -ing), dan klausa kata benda (What is clear is that…). Tetapi pastikan banyak kalimat yang benar tanpa kesalahan.
+
+#### 🧩 Why it matters in the test
+- Band 6: 'a mix of simple and complex sentence forms … some errors'.
+- Band 7: 'a variety of complex structures … frequent error-free sentences'.
+
+#### 🪜 Step by step
+1. **Plan 1–2 complex structures per paragraph**.
+2. **Use conditionals** for solutions: *If governments invested …, … would …*.
+3. **Use relative clauses** to add detail: *…, which means that …*.
+4. **Use participle clauses** to be concise: *Faced with rising costs, many families …*.
+5. **Proofread** each complex sentence twice.
+
+#### 📋 Useful language and patterns
+| Structure | Example |
+| --- | --- |
+| Second conditional | *If cities banned cars, air quality would improve.* |
+| Non-defining relative | *Public transport, which is cheaper, …* |
+| Participle clause | *Having lost their jobs, many workers …* |
+| Passive | *It is widely believed that …* |
+| Noun clause | *What concerns many parents is …* |
+| Inversion (careful) | *Not only does it save money, but it also …* |
+
+#### ⚡ Life hacks
+- **Hack:** ', which' at the end of a sentence comments on the whole idea -> easy complex sentence.
+- **Hack:** 'It is widely believed that' = easy passive opener.
+- **Hack:** Use structures you are sure about; one error-free complex sentence beats three broken ones.
+- **Hack:** Mix lengths: a short sentence after two long ones adds clarity.
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *If they will invest* | *If they invest / invested* |
+| *which it is* | *which is* |
+| Dangling participle (*Walking home, the rain started*) | *While I was walking home, …* |
+| Run-on sentences | Use full stops or conjunctions |
+
+#### ✅ Quick checklist
+- I used at least 3 different complex structures.
+- No conditional or relative clause errors.
+- Most sentences are error-free.
+
+#### 🚀 Going further
+Rewrite a Band 6 paragraph by adding one conditional, one relative clause and one participle clause.
+## model
+title: Grammatical Range in a Body Paragraph
+text:
+It is widely believed that technology has improved education. Online platforms, which are often free, allow students in remote areas to access high-quality materials. Having gained these resources, many learners can now study subjects that their local schools do not offer. If governments provided reliable internet in rural regions, this benefit would reach even more students. What remains a challenge, however, is ensuring that pupils stay motivated without a teacher present.
+notes:
+- Passive opener, non-defining relative, participle clause, defining relative, second conditional, noun clause.
+## task
+Write a body paragraph (100–120 words) on 'Should public transport be free?' using at least: one conditional, one relative clause, one participle clause and one passive.
+## practice
+Q: Choose the correct conditional.
+O: If governments will invest in transport, traffic would fall. | *If governments invested in transport, traffic would fall. | If governments invest in transport, traffic would falls.
+T: Grammar range · second conditional
+H: If + past, would + base
+EV: [A]If governments invested [K]in transport, [A]traffic would fall.
+K: A=conditional parts ;; K=content
+C: Which tenses go together in the second conditional?
+TS: Conditionals
+W: Second conditional: If + past simple, would + base verb.
+M: 'will' is not used in the if-clause; 'would falls' is wrong.
+F: If governments **invested** …, traffic **would fall**.
+TR: If … will || no will in if-clause
+WR: no 'will' in the if-clause | | would + base verb
+Q: Choose the correct relative clause.
+O: Public transport, which it is cheap, … | *Public transport, which is cheap, … | Public transport, that is cheap, …
+T: Grammar range · non-defining relative
+H: which replaces the subject; no 'that' after a comma
+EV: [K]Public transport, [A]which is cheap, …
+K: K=noun ;; A=non-defining clause
+C: Does 'which' need another subject?
+TS: Relative clauses
+W: 'which' is the subject; no extra 'it'. Use 'which' after a comma.
+M: 'that' cannot follow a comma in non-defining clauses.
+F: …, **which is** cheap, …
+TR: which it is || double subject
+WR: double subject | | no 'that' after a comma
+Q: Choose the correct participle clause.
+O: *Faced with rising costs, many families now use public transport. | Faced with rising costs, public transport is used by families. | Facing with rising costs, many families use public transport.
+T: Grammar range · participle clause
+H: The subject after the comma must do/receive the participle
+EV: [A]Faced with rising costs, [K]many families [K]now use public transport.
+K: A=participle ;; K=subject who faced costs
+C: Who faced rising costs?
+TS: Participle clauses
+W: Families faced rising costs, and they are the subject.
+M: Option 2 suggests public transport faced the costs; option 3 uses the wrong form.
+F: **Faced with rising costs, many families …**
+TR: option 2 || dangling participle
+WR: | dangling participle | wrong form
+Q: Which is a noun clause?
+O: Many parents worry. | *What concerns many parents is screen time. | Parents, who worry, …
+T: Grammar range · noun clause
+H: What + clause as subject
+EV: [A]What concerns many parents [K]is screen time.
+K: A=noun clause subject ;; K=verb + complement
+C: Which sentence uses a clause as the subject?
+TS: Noun clauses
+W: 'What concerns many parents' is a clause acting as a noun.
+M: The first is simple; the third is a relative clause.
+F: **What concerns many parents** is …
+TR: relative clause || different structure
+WR: simple sentence | | relative clause
+Q: Choose the correct passive opener.
+O: It widely believed that … | *It is widely believed that … | It is widely believe that …
+T: Grammar range · passive
+H: It is + past participle + that
+EV: [A]It is widely believed [K]that technology has improved education.
+K: A=passive ;; K=that-clause
+C: What form is needed after 'is'?
+TS: Impersonal passive
+W: 'It is widely believed that' is correct.
+M: Missing 'is' or wrong participle.
+F: **It is widely believed that** …
+TR: believe || needs past participle
+WR: missing 'is' | | needs 'believed'
+=== W23
+## learn
+#### 🎯 The big idea
+Band 7 Task Response means **supporting ideas with relevant examples and explaining why they matter**. A good example is **specific** (a place, a group, a realistic situation) and is followed by a sentence that **connects it to your argument**.
+
+#### 🇮🇩 Penjelasan singkat
+Contoh harus spesifik dan relevan, lalu jelaskan mengapa contoh itu mendukung pendapatmu. Contoh bisa dari negara, kota, penelitian umum, atau situasi realistis. Jangan membuat statistik palsu yang terlalu detail; contoh umum yang masuk akal sudah cukup.
+
+#### 🧩 Why it matters in the test
+- Band 7: 'extends and supports main ideas'.
+- Examples without explanation look like padding.
+
+#### 🪜 Step by step
+1. **Make a claim** (point).
+2. **Give a specific example**: *In Singapore, for instance, …*
+3. **Explain the link**: *This shows that …*
+4. **Avoid over-generalising**: *some, many, often* rather than *all, always*.
+5. **Keep it relevant**: the example must prove the point, not just the topic.
+
+#### 📋 Useful language and patterns
+| Function | Phrase |
+| --- | --- |
+| Introduce example | *For instance, … / A case in point is … / This can be seen in …* |
+| Hypothetical | *Imagine a student who … / If a worker …* |
+| Explain | *This shows that … / This demonstrates how …* |
+| Hedging | *tends to, often, in many cases* |
+| General evidence | *Research suggests that … / It has been reported that …* |
+
+#### ⚡ Life hacks
+- **Hack:** Examples from Indonesia are perfect: specific and easy to explain.
+- **Hack:** A hypothetical person example is fine: *a young graduate in Jakarta …*.
+- **Hack:** Always follow an example with 'This shows that…'.
+- **Hack:** Avoid invented precise statistics (*87.3% of people*).
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| *For example, many people do this.* | Name a place/group/situation |
+| No explanation after the example | Add *This shows that …* |
+| Irrelevant example | Check it proves the point |
+| Over-generalising (*everyone*) | Hedge |
+
+#### ✅ Quick checklist
+- Each body paragraph has a specific example.
+- Each example is explained.
+- Claims are hedged appropriately.
+
+#### 🚀 Going further
+Build a personal bank of 10 versatile examples (e.g. Singapore's public transport, Finland's education) with one sentence each.
+## model
+title: Example and Explanation
+text:
+Point: Investing in public transport can significantly reduce traffic congestion.
+Example: A case in point is Singapore, where an extensive and affordable metro network, combined with high car ownership costs, means that most commuters travel by train or bus.
+Explanation: This shows that when public transport is both convenient and cheaper than driving, people are willing to leave their cars at home, which directly eases pressure on the roads.
+notes:
+- Specific place, realistic detail, explanation linking back to the point.
+## task
+Write one body paragraph (100–120 words) with a specific example and an explanation for: 'Learning a foreign language at primary school is more effective than learning it at secondary school.'
+## practice
+Q: Which is the strongest example?
+O: For example, many people use public transport. | *For instance, in Singapore, affordable metro lines mean most commuters take the train. | For example, transport is very important.
+T: Evidence · specificity
+H: Specific place + detail
+EV: [A]For instance, in Singapore, [K]affordable metro lines mean most commuters take the train.
+K: A=specific place ;; K=detail
+C: Which is concrete?
+TS: Specific examples
+W: It names a place and a specific situation.
+M: The others are vague.
+F: **in Singapore, affordable metro lines …**
+TR: many people || vague
+WR: vague | | not an example
+Q: What should come after an example?
+O: a new topic | *an explanation of how it supports the point | another unrelated example
+T: Evidence · explanation
+H: This shows that …
+EV: [A]This shows that [K]when public transport is convenient and cheaper, people leave their cars at home.
+K: A=explanation signal ;; K=link to point
+C: How does the reader know why the example matters?
+TS: Explaining evidence
+W: An explanation links the example to the point.
+M: New topics or unrelated examples weaken coherence.
+F: **An explanation** (This shows that …)
+TR: another example || explain first
+WR: | | unrelated
+Q: Which sentence is hedged appropriately?
+O: All teenagers are addicted to phones. | *Many teenagers tend to spend several hours a day on their phones. | Every teenager uses phones always.
+T: Evidence · hedging
+H: many, tend to, often
+EV: [A]Many teenagers tend to [K]spend several hours a day on their phones.
+K: A=hedging ;; K=claim
+C: Which avoids an overgeneralisation?
+TS: Hedging
+W: 'Many … tend to' avoids an absolute claim.
+M: 'All' and 'every … always' are overgeneralised.
+F: **Many teenagers tend to …**
+TR: All teenagers || overgeneralised
+WR: overgeneralised | | overgeneralised
+Q: Which statistic is safest in an IELTS essay?
+O: Exactly 87.3% of Indonesians use WhatsApp daily. | *Research suggests that a large majority of people use messaging apps daily. | Everyone in the world uses phones.
+T: Evidence · realistic support
+H: General evidence > invented precise numbers
+EV: [A]Research suggests that [K]a large majority of people use messaging apps daily.
+K: A=general evidence ;; K=claim
+C: Which is believable without a source?
+TS: Credible evidence
+W: General research claims are believable without fake precision.
+M: Invented precise figures can look unreliable.
+F: **Research suggests that a large majority …**
+TR: precise figure || looks invented
+WR: invented precision | | overgeneralised
+Q: Is this example relevant? Point: 'Uniforms reduce bullying.' Example: 'Uniforms in my school were blue.'
+O: Yes, it is about uniforms. | *No, it doesn't show anything about bullying. | Yes, because it is specific.
+T: Evidence · relevance
+H: The example must prove the point
+EV: [K]Uniforms reduce bullying. [D]Uniforms in my school were blue.
+K: K=point ;; D=irrelevant detail
+C: Does the colour prove less bullying?
+TS: Relevance
+W: The example is about uniforms but proves nothing about bullying.
+M: Specific is not enough; it must support the point.
+F: **No, it is not relevant**.
+TR: specific is enough || must also be relevant
+WR: topic match is not enough | | relevance matters
+=== W24
+## learn
+#### 🎯 The big idea
+A strong conclusion **restates your position clearly** and **summarises your main reasons** in new words. It adds **no new ideas**. Two or three sentences, 30–50 words, are enough.
+
+#### 🇮🇩 Penjelasan singkat
+Kesimpulan menegaskan kembali posisimu dan merangkum alasan utama dengan kata yang berbeda. Jangan menambahkan ide baru atau contoh baru. Kesimpulan yang hilang atau tidak jelas bisa menurunkan nilai Task Response dan Coherence.
+
+#### 🧩 Why it matters in the test
+- No conclusion = lower Coherence and Cohesion.
+- A conclusion that changes position confuses the examiner.
+
+#### 🪜 Step by step
+1. **Signal**: *In conclusion, / To conclude, / Overall,*.
+2. **Restate your position** (paraphrase the intro).
+3. **Summarise the two main reasons** briefly.
+4. **Optional**: a final recommendation or prediction (related, not new).
+5. **Check** it matches your introduction.
+
+#### 📋 Useful language and patterns
+| Function | Phrase |
+| --- | --- |
+| Signal | *In conclusion, / To sum up, / Overall,* |
+| Restate | *I firmly believe that … / it is clear that …* |
+| Summarise | *because … and … / given … and …* |
+| Concession | *Although …, I believe …* |
+| Recommendation | *Therefore, governments should …* |
+
+#### ⚡ Life hacks
+- **Hack:** Copy your plan's position and reasons, then paraphrase them.
+- **Hack:** Leave 3–4 minutes for the conclusion; never skip it.
+- **Hack:** 'Although X, Y' shows balance in one sentence.
+- **Hack:** Don't start with 'In conclusion, I think that in my opinion' (redundant).
+
+#### ❌ Common mistakes
+| Mistake | Fix |
+| --- | --- |
+| New argument in the conclusion | Only summarise |
+| Copying the introduction word for word | Paraphrase |
+| Changing your opinion | Keep it consistent |
+| No conclusion | Always write one |
+
+#### ✅ Quick checklist
+- Position restated clearly.
+- Main reasons summarised.
+- No new ideas.
+
+#### 🚀 Going further
+Rewrite the conclusions of three old essays using the formula: signal + position + two reasons (+ recommendation).
+## model
+title: Strong Conclusions
+text:
+Question: Some people think university education should be free. To what extent do you agree?
+Introduction: … I strongly agree that university education should be free, as it promotes equality and benefits the economy.
+Conclusion: In conclusion, I firmly believe that higher education should be free for all students. Removing tuition fees would give talented young people from poor families equal opportunities and would provide the country with a more skilled workforce.
+notes:
+- Signal + restated position + two summarised reasons, paraphrased from the intro. No new ideas.
+## task
+Write a conclusion (40–50 words) for an essay where your position is: 'Children should not have smartphones until age 14, because phones harm concentration and expose children to online risks.'
+## practice
+Q: What should a conclusion contain?
+O: a new argument | *your position and a summary of main reasons | a detailed example
+T: Conclusion · content
+H: Restate + summarise
+EV: [A]I firmly believe that … [K]Removing tuition fees would give … and would provide …
+K: A=position ;; K=summary of reasons
+C: What does the model conclusion do?
+TS: Conclusion content
+W: It restates the position and summarises reasons.
+M: New arguments and detailed examples belong in body paragraphs.
+F: **Position + summary of reasons**.
+TR: a new argument || no new ideas
+WR: no new ideas | | examples belong in the body
+Q: Which conclusion is best?
+O: In conclusion, another benefit is lower crime. | *In conclusion, I firmly believe that free university education would promote equality and strengthen the economy. | In conclusion, this is a difficult question with no answer.
+T: Conclusion · choose best
+H: Clear position, summarised reasons
+EV: [A]I firmly believe that [K]free university education would promote equality and strengthen the economy.
+K: A=position ;; K=reasons
+C: Which keeps the same position and adds nothing new?
+TS: Effective conclusion
+W: It restates the position and summarises reasons.
+M: The first adds a new idea; the third has no position.
+F: **In conclusion, I firmly believe …**
+TR: no answer || position needed
+WR: new idea | | no position
+Q: What's wrong? Intro: 'I agree.' Conclusion: 'In conclusion, I disagree.'
+O: Nothing. | *The position is inconsistent. | The conclusion is too short.
+T: Conclusion · consistency
+H: Same position throughout
+EV: [K]Intro: I agree. [D]Conclusion: I disagree.
+K: K=intro ;; D=contradiction
+C: Do the intro and conclusion match?
+TS: Consistent position
+W: The position changes, which confuses the reader.
+M: Consistency is essential for TR.
+F: The position is **inconsistent**.
+TR: too short || length isn't the issue
+WR: it's a serious problem | | length is not the issue
+Q: Which is a good concession in a conclusion?
+O: *Although online learning has some advantages, I believe classroom learning is more effective. | Online learning is good and bad. | I don't know which is better.
+T: Conclusion · concession
+H: Although X, Y (your view)
+EV: [D]Although online learning has some advantages, [A]I believe classroom learning is more effective.
+K: D=other side ;; A=position
+C: Which shows balance and a clear view?
+TS: Balanced conclusion
+W: It acknowledges the other side but keeps a clear position.
+M: The others have no clear view.
+F: **Although …, I believe …**
+TR: good and bad || no position
+WR: | no position | no position
+Q: Choose the least redundant opening.
+O: In conclusion, I think that in my opinion … | *In conclusion, I believe that … | To sum up in conclusion, …
+T: Conclusion · concise signal
+H: One signal, one opinion phrase
+EV: [A]In conclusion, I believe that …
+K: A=concise opener
+C: Which avoids repeating the same idea?
+TS: Conciseness
+W: One signal and one opinion phrase is enough.
+M: 'I think that in my opinion' and 'To sum up in conclusion' are redundant.
+F: **In conclusion, I believe that …**
+TR: I think that in my opinion || redundant
+WR: redundant | | redundant
