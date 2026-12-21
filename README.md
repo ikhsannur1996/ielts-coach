@@ -15,6 +15,7 @@ It runs as a single-page web app (`site/index.html`) that loads its content from
   - A Writing bank: 144 Task 2 essays, 35 Task 1 items, and band 6, 7, 8 and 9 examples.
   - A Speaking bank: 40 Part 1 topics and 99 cue cards with model answers.
   - Live examiner, shadowing, a Weakness map, My progress, a weekly plan and a glossary.
+- **Real-test mode**: computer-test screen with a question navigator, flags, highlights and notes, text size and colour settings, full screen; real timing (Listening heard once plus 2 or 10 minutes to check or transfer, one 60-minute timer for Reading and for Writing, Speaking questions spoken only with a 2-minute cut-off); strict marking (spelling and word limits); Computer or Paper format; an exam-day run (Listening → Reading → Writing with no results in between); a result summary page.
 - **Claude marking**: scores Writing and Speaking by IELTS criteria. This works when the app runs inside claude.ai, through `window.claude`.
 
 ## Folder layout
@@ -44,5 +45,5 @@ Outside claude.ai, every feature that needs Claude (marking, generated texts) an
 
 ## Notes
 
-- The build sources are not complete. Stages v4 and v6–v8 are missing. So treat `site/index.html` as the source of truth, and make new changes as a new stage.
+- The build sources are not complete. Stages v4 and v6–v8 are missing. So treat `site/index.html` as the source of truth, and make new changes as a new stage: write `src/build/vNN.js`, then run `python3 src/build/apply_stage.py src/build/vNN.js`.
 - All questions and texts are original material written in IELTS format. None of it is copied from real past papers.
