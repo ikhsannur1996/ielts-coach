@@ -16,6 +16,7 @@ It runs as a single-page web app (`site/index.html`) that loads its content from
   - A Speaking bank: 40 Part 1 topics and 99 cue cards with model answers.
   - Live examiner, shadowing, a Weakness map, My progress, a weekly plan and a glossary.
 - **Real-test mode**: computer-test screen with a question navigator, flags, highlights and notes, text size and colour settings, full screen; real timing (Listening heard once plus 2 or 10 minutes to check or transfer, one 60-minute timer for Reading and for Writing, Speaking questions spoken only with a 2-minute cut-off); strict marking (spelling and word limits); Computer or Paper format; an exam-day run (Listening → Reading → Writing with no results in between); a result summary page.
+- **One explanation card everywhere**: section, your answer, sentence map, word signals, why the other options are wrong, rule card and details. It is drawn by `xcard()` (`src/build/v23.js`) for quizzes, tests, path lessons, Words, and Writing and Speaking corrections.
 - **Claude marking**: scores Writing and Speaking by IELTS criteria. This works when the app runs inside claude.ai, through `window.claude`.
 
 ## Folder layout
