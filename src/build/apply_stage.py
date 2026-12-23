@@ -19,6 +19,8 @@ t = t.replace(BOOT, stage.rstrip() + "\n\n" + BOOT)
 ROUTES = {  # new routes per stage: (after, insert)
     "trf:vTrf,": "progress:vProgress,",
     "prtest:vPronTest,": "trf:vTrf,",
+    "learn:vLearn,": "home:vHome,",
+    "examhub:vExamhub,": "trf:vTrf,",
 }
 for ins, after in ROUTES.items():
     if ins not in t:
