@@ -20,9 +20,15 @@ progress persists on that device/browser.
 
 ## 2. Deploy steps (Cloudflare Pages)
 
+> **Branch note:** the 2.0 / Cloudflare changes currently live on the branch
+> `claude/project-thread-wsnutd` (pull request #1), **not** on `main`. Before you
+> deploy, either **merge PR #1 into `main`**, or in step 2 set Cloudflare's
+> **Production branch** to `claude/project-thread-wsnutd`. If you deploy from
+> `main` without doing either, you'll get the old version without standalone mode.
+
 1. Push this repo to GitHub (already done: `ikhsannur1996/ielts-coach`).
 2. In Cloudflare dashboard → **Workers & Pages** → **Create** → **Pages** →
-   **Connect to Git** → pick the repo.
+   **Connect to Git** → pick the repo. Set the production branch (see branch note).
 3. Build settings:
    - **Framework preset:** None
    - **Build command:** *(leave empty)*
@@ -39,8 +45,19 @@ must stay secret). To enable them, deploy the small Worker in
 
 1. Create a Worker, paste `worker-ai.js`.
 2. Add a secret: `ANTHROPIC_API_KEY` = your Anthropic API key.
-3. Note the Worker URL (e.g. `https://ielts-ai.<you>.workers.dev`).
-4. In the deployed site, set the endpoint. Easiest: add this one line in
+3. **Protect it from abuse** (the Worker spends your API credit, so a public URL
+   that anyone can call would let strangers run up your bill):
+   - Set the env var `ALLOWED_ORIGIN` to your deployed site, e.g.
+     `https://ielts-2.pages.dev` (comma-separate several). The Worker then rejects
+     requests from any other origin, and browsers block other sites from calling
+     it. **This is required** — if you leave it unset it defaults to open.
+   - Optionally set `MAX_PROMPT_CHARS` (default 8000) to cap request size.
+   - Turn on a **Rate limiting rule** for the Worker in the Cloudflare dashboard
+     (and/or put it behind **Cloudflare Access**). An origin check stops casual
+     browser abuse, but only rate limiting / Access stops a determined caller
+     using `curl`, because a browser app can't hold a real secret.
+4. Note the Worker URL (e.g. `https://ielts-ai.<you>.workers.dev`).
+5. In the deployed site, set the endpoint. Easiest: add this one line in
    `site/index.html` just before `</head>`:
    ```html
    <script>window.IELTS_AI_ENDPOINT="https://ielts-ai.<you>.workers.dev";</script>
