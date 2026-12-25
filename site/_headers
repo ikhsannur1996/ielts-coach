@@ -1,0 +1,11 @@
+# Cloudflare Pages headers for IELTS 2.0 (static deploy)
+/index.html
+  Cache-Control: no-cache
+/words.js
+  Cache-Control: no-cache
+/words.css
+  Cache-Control: no-cache
+/content/*
+  Cache-Control: public, max-age=86400
+/audio/*
+  Cache-Control: public, max-age=604800

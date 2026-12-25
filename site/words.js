@@ -4883,7 +4883,10 @@ var bootTimer=setTimeout(function(){if(!loaded){loaded=true;render();}},10000);
 var bootTries=0;
 function migrate(d){var copy=JSON.parse(JSON.stringify(d));Object.keys(DEFAULT).forEach(function(k){if(copy[k]==null)copy[k]=JSON.parse(JSON.stringify(DEFAULT[k]));});return copy;}
 function boot(){
- if(!window.claude||!window.claude.use){if(++bootTries<25){setTimeout(boot,200);return;}loaded=true;clearTimeout(bootTimer);render();return;}
+ if(!window.claude||!window.claude.use){
+  var inFrame=true;try{inFrame=window.top!==window.self;}catch(e){inFrame=true;}
+  if(window.__ic2LocalDB&&(!inFrame||bootTries>=25)){db=window.__ic2LocalDB("ic2w");who={u:null,id:null,owner:true};try{if(window.IELTS_AI_ENDPOINT&&window.__ic2RawHttp)sample=wrapSample(window.__ic2RawHttp(window.IELTS_AI_ENDPOINT));}catch(e){}startState();return;}
+  if(++bootTries<25){setTimeout(boot,200);return;}loaded=true;clearTimeout(bootTimer);render();return;}
  window.claude.use("sample").then(function(s){sample=s?wrapSample(s):null;},function(){});
  window.claude.use("db").then(function(d){
   db=d;if(!db){loaded=true;clearTimeout(bootTimer);render();return;}
