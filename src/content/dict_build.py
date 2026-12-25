@@ -28,6 +28,31 @@ import nltk
 nltk.data.path.insert(0, NLTK)
 from nltk.corpus import wordnet as wn
 from wordfreq import top_n_list, zipf_frequency
+import cmudict
+CMU = cmudict.dict()
+
+# ARPAbet -> IPA (for generating pronunciation of every word from CMUdict)
+ARPA_IPA = {"AA":"ɑ","AE":"æ","AH":"ʌ","AO":"ɔ","AW":"aʊ","AY":"aɪ","B":"b","CH":"tʃ",
+ "D":"d","DH":"ð","EH":"ɛ","ER":"ɝ","EY":"eɪ","F":"f","G":"ɡ","HH":"h","IH":"ɪ","IY":"i",
+ "JH":"dʒ","K":"k","L":"l","M":"m","N":"n","NG":"ŋ","OW":"oʊ","OY":"ɔɪ","P":"p","R":"ɹ",
+ "S":"s","SH":"ʃ","T":"t","TH":"θ","UH":"ʊ","UW":"u","V":"v","W":"w","Y":"j","Z":"z","ZH":"ʒ"}
+_PH = re.compile(r"^([A-Z]+)([0-2]?)$")
+def arpa_to_ipa(phones):
+    s = ""
+    for ph in phones:
+        m = _PH.match(ph)
+        if not m: continue
+        base, stress = m.group(1), m.group(2)
+        ipa = ARPA_IPA.get(base, "")
+        if base == "AH" and stress == "0": ipa = "ə"
+        elif base == "ER" and stress == "0": ipa = "ɚ"
+        if stress == "1": s += "ˈ"
+        elif stress == "2": s += "ˌ"
+        s += ipa
+    return "/" + s + "/" if s else ""
+def ipa_of(word):
+    p = CMU.get(word.lower())
+    return arpa_to_ipa(p[0]) if p else ""
 
 POS = {"n": "noun", "v": "verb", "a": "adjective", "s": "adjective", "r": "adverb"}
 LV = ["A1", "A2", "B1", "B2", "C1", "C2"]
@@ -112,6 +137,8 @@ TOK = re.compile(r"[A-Za-z][A-Za-z'-]*[A-Za-z]")
 for p in (glob.glob(os.path.join(ROOT, "content", "**", "*.json"), recursive=True)
           + glob.glob(os.path.join(ROOT, "content", "**", "*.md"), recursive=True)
           + [os.path.join(ROOT, "index.html"), os.path.join(ROOT, "words.js")]):
+    if os.path.basename(p) == "dictionary.json":
+        continue   # don't re-ingest our own output (would grow each run)
     try:
         for m in TOK.findall(open(p, encoding="utf-8", errors="ignore").read()):
             w = clean(m)
@@ -172,10 +199,18 @@ for surf in app_tokens:
     if surf != lemma and lemma in entries:
         alias[surf] = lemma
 
-# make sure every entry has a level
+# make sure every entry has a level, and an IPA where CMUdict has one
+ipa_added = 0
 for e in entries.values():
     if not e.get("lv"):
         e["lv"] = level_of(e["w"].lower())
+    if not e.get("ipa"):
+        ip = ipa_of(e["w"])
+        if ip:
+            e["ipa"] = ip
+            ipa_added += 1
+with_ipa = sum(1 for e in entries.values() if e.get("ipa"))
+print("IPA: %d added from CMUdict, %d of %d entries now have IPA" % (ipa_added, with_ipa, len(entries)))
 
 # level histogram
 hist = {}
