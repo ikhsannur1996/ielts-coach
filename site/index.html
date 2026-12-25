@@ -4506,7 +4506,7 @@ var PRE={c:{},p:{}};
   return f0.apply(window,arguments);};})();
 function preGet(u){return fetch(u).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});}
 /* 2. background preloading while the learner reads: core files first, then the next lessons */
-var PRE_CORE=["content/grammar.json","content/paths.json","content/placement.json","content/structure.json","content/pw.json","content/models.json","content/speaking.json","content/essays.json","content/bands.json","content/exam-l1.json","content/exam-r1.json","content/exam-extra.json","content/p3.json","content/diag.json","content/mock-writing.json","content/bank/index.json"];
+var PRE_CORE=["content/grammar.json","content/paths.json","content/placement.json","content/structure.json","content/pw.json","content/models.json","content/speaking.json","content/essays.json","content/bands.json","content/exam-l1.json","content/exam-r1.json","content/exam-extra.json","content/p3.json","content/diag.json","content/mock-writing.json"];
 function preIdle(fn){(window.requestIdleCallback||function(f){return setTimeout(f,400);})(fn,{timeout:3000});}
 function preQueue(list){var i=0;(function step(){if(i>=list.length)return;var u=list[i++];if(PRE.c[u]!=null){step();return;}preIdle(function(){fetch(u).then(function(){},function(){}).then(function(){setTimeout(step,120);});});})();}
 function preNextLessons(){try{if(!PTH.d)return;var l=[];["L","R","W","S"].forEach(function(k){var nx=pthNext(k);if(nx){l.push(nx.n>32?"content/pl5/"+k+".json":"content/pl/"+k+nx.n+".json");if(nx.n<32)l.push("content/pl/"+k+(nx.n+1)+".json");}});
