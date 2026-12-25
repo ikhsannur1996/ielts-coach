@@ -151,6 +151,204 @@ Q: Where should the photos go?
 * in the appendix
 E: "Put them in the appendix, not in the main text."
 
+P: Librarian: Good afternoon, Riverside Library. How can I help? Caller: Hi, I'd like to register for a library card. Librarian: Of course. May I have your full name? Caller: It's Sarah Collins — C-O-L-L-I-N-S. Librarian: Thank you. We'll need proof of address, such as a utility bill from the last three months. Caller: I have a phone bill from last week. Librarian: That's fine. The card itself is free, but a replacement costs two pounds if you lose it. You can borrow up to eight books for three weeks each. Caller: Can I reserve books online? Librarian: Yes, once your card is active, which takes about a day.
+Q: How is the caller's surname spelled?
+- COLINS
+* COLLINS
+- COLLYNS
+E: She spells it C-O-L-L-I-N-S.
+Q: How much does a replacement card cost?
+* £2
+- Free
+- £3
+E: "a replacement costs two pounds"; the card itself is free.
+Q: How many books can she borrow at once?
+- six
+* eight
+- three
+E: "up to eight books"; three is the number of weeks.
+Q: How long until she can reserve books online?
+- immediately
+* about a day
+- three weeks
+E: "once your card is active, which takes about a day".
+
+P: Welcome to the Greenfield Community Centre. Let me quickly explain what we offer. On the ground floor you'll find the main hall, which can be hired for parties and meetings. The kitchen next to it is only for people who have booked the hall. Upstairs there are two smaller rooms: the art room and a quiet study room, which is open until nine every evening. Please note that the car park at the front is for staff only; visitors should use the free public car park behind the building. Our café serves hot lunches from twelve until two, but it's closed on Mondays. If you'd like to become a member, membership is fifteen pounds a year and gives you a discount on all room bookings.
+Q: Who can use the kitchen?
+- anyone
+* people who have booked the hall
+- members only
+E: "only for people who have booked the hall".
+Q: Until what time is the study room open?
+- until two
+* until nine in the evening
+- until twelve
+E: "open until nine every evening".
+Q: Where should visitors park?
+- at the front
+* in the public car park behind the building
+- in the staff car park
+E: The front car park is staff only; visitors use the public one behind.
+Q: On which day is the café closed?
+* Monday
+- Sunday
+- Saturday
+E: "it's closed on Mondays".
+
+P: Tutor: So, Maya and Tom, how's your research project on recycling going? Maya: Quite well. We've finished the survey — we asked 150 students about their recycling habits. Tom: Originally we planned to ask 200, but we ran out of time. Tutor: 150 is still a good sample. What did you find? Maya: The biggest surprise was that most students want to recycle but say there aren't enough bins on campus. Tom: Right, nearly 70% mentioned that. Tutor: Interesting. And what do you recommend? Maya: We think the university should put recycling bins in every building, especially the library. Tutor: Good. Just make sure you include some photos of the current bins as evidence. Tom: We've already taken those. Tutor: Excellent. I'd suggest you submit a draft by next Friday so I can give feedback.
+Q: How many students did they survey?
+- 200
+* 150
+- 70
+E: "we asked 150 students"; they had planned 200 but ran out of time.
+Q: What was the main problem students mentioned?
+- recycling is too expensive
+* there aren't enough bins on campus
+- they don't know how to recycle
+E: "there aren't enough bins on campus", mentioned by nearly 70%.
+Q: What does the tutor ask them to include as evidence?
+* photos of the current bins
+- a longer survey
+- interviews with staff
+E: "include some photos of the current bins as evidence".
+Q: When should they submit a draft?
+- next Monday
+* next Friday
+- immediately
+E: "submit a draft by next Friday".
+
+P: Today I'll talk about honey bees and why they matter so much to agriculture. A single honey bee colony can contain up to sixty thousand bees, but only one queen. The workers, all female, do almost everything: collecting nectar, making honey and caring for the young. What makes bees so valuable is pollination. As they move from flower to flower, they transfer pollen, which allows plants to produce fruit and seeds. In fact, about a third of the food we eat depends on insect pollination. Unfortunately, bee numbers have fallen in recent decades, mainly because of pesticides and the loss of wild flowers. One simple way the public can help is by planting flowers that bloom at different times of the year, so bees always have food.
+Q: How many bees can one colony contain?
+- up to 16,000
+* up to 60,000
+- exactly one
+E: "up to sixty thousand bees"; there is only one queen.
+Q: What is said about worker bees?
+* they are all female
+- they are all male
+- they do only one job
+E: "The workers, all female, do almost everything".
+Q: Roughly how much of our food depends on insect pollination?
+- all of it
+* about a third
+- none of it
+E: "about a third of the food we eat depends on insect pollination".
+Q: What is given as a main cause of falling bee numbers?
+- too much honey
+* pesticides and loss of wild flowers
+- cold weather
+E: "mainly because of pesticides and the loss of wild flowers".
+
+P: Receptionist: Good evening, Bayview Hotel. Guest: Hello, I'd like to book a room for next weekend. Receptionist: Certainly. For how many nights? Guest: Two nights, Friday and Saturday. Receptionist: And how many guests? Guest: Two adults and one child. Receptionist: We have a family room at ninety pounds per night, including breakfast. Guest: That sounds good. Does the hotel have parking? Receptionist: Yes, there's free parking for guests, but you'll need to tell us your car registration at check-in. Guest: No problem. One more thing — what time is check-out? Receptionist: Check-out is at eleven, but you can leave your bags with us until the evening if you like.
+Q: How many nights does the guest want to stay?
+- one
+* two
+- three
+E: "Two nights, Friday and Saturday".
+Q: How much is the family room per night?
+- £19
+* £90
+- £90 per person
+E: "ninety pounds per night, including breakfast".
+Q: What must the guest provide for parking?
+* their car registration
+- a parking fee
+- a photo
+E: "you'll need to tell us your car registration"; parking is free.
+Q: What time is check-out?
+- nine
+* eleven
+- in the evening
+E: "Check-out is at eleven"; bags can be left until the evening.
+
+P: And now some information about this year's Riverside Food Festival. The festival runs from the fifth to the seventh of July in Central Park. Entry is completely free, although some cooking workshops cost five pounds and must be booked in advance. There will be over forty food stalls this year, offering dishes from around the world. The main stage will host live music each evening from six o'clock. Please remember that the festival is a cash-free event, so bring a card or your phone to pay. Finally, as parking near the park is very limited, we strongly recommend using public transport — the number 12 bus stops right outside the main gate.
+Q: Where is the festival held?
+- by the riverside
+* in Central Park
+- on the main stage
+E: "in Central Park".
+Q: What costs five pounds?
+- entry
+* the cooking workshops
+- the food stalls
+E: "some cooking workshops cost five pounds"; entry is free.
+Q: How can visitors pay?
+- cash only
+* by card or phone
+- entry is free, so no payment
+E: "a cash-free event, so bring a card or your phone".
+Q: How does the announcer recommend getting there?
+- by car
+* by public transport
+- on foot
+E: "we strongly recommend using public transport".
+
+P: Lily: We need to decide how to split the presentation on renewable energy. James: Sure. There are three parts — solar, wind and hydro. Lily: I'd like to do solar, since I read a lot about it. James: Fine, I'll take wind. But who does hydro? Lily: Maybe we ask Priya to join us? Her group dropped out. James: Good idea. I'll message her tonight. Lily: We should also decide on the length. The tutor said ten minutes maximum. James: So about three minutes each, plus time for questions. Lily: Agreed. And let's use the same slide design so it looks consistent. James: Definitely. I'll create a template and share it with everyone by Wednesday.
+Q: Which part will Lily present?
+* solar
+- wind
+- hydro
+E: "I'd like to do solar".
+Q: Why do they decide to ask Priya to join?
+- she is the tutor
+* her group dropped out
+- she is an expert on hydro
+E: "Her group dropped out".
+Q: What is the maximum length of the presentation?
+- three minutes
+* ten minutes
+- thirty minutes
+E: "ten minutes maximum"; about three minutes each.
+Q: What will James prepare by Wednesday?
+* a slide template
+- the questions
+- the hydro section
+E: "I'll create a template and share it ... by Wednesday".
+
+P: In this lecture I want to look at why sleep is so important for students. Most adults need between seven and nine hours of sleep a night, yet surveys show that many university students get fewer than six. During deep sleep, the brain organises and stores what we learned during the day, so losing sleep before an exam is one of the worst things you can do. Lack of sleep also weakens the immune system, which is why tired students catch colds more often. There are some simple habits that help. First, go to bed and wake up at the same time every day, even at weekends. Second, avoid screens for an hour before bed, because the blue light they produce makes it harder to fall asleep. Finally, try not to drink coffee after the early afternoon.
+Q: How many hours of sleep do most adults need?
+- fewer than six
+* seven to nine
+- about five
+E: "between seven and nine hours".
+Q: What does the brain do during deep sleep?
+* organises and stores what we learned
+- produces blue light
+- strengthens the muscles
+E: "the brain organises and stores what we learned".
+Q: Why is screen use before bed a problem?
+- it is boring
+* the blue light makes it harder to fall asleep
+- it wakes up other people
+E: "the blue light they produce makes it harder to fall asleep".
+Q: What advice is given about coffee?
+- drink more of it
+* avoid it after the early afternoon
+- drink it just before bed
+E: "try not to drink coffee after the early afternoon".
+
+P: Advisor: Hello, Adult Learning Centre. Student: Hi, I'm interested in the evening photography course. Advisor: Great choice. It runs for eight weeks, every Tuesday from seven to nine. Student: How much does it cost? Advisor: The full course is one hundred and twenty pounds, but students and over-sixties pay ninety. Student: I'm a student, so ninety. Do I need my own camera? Advisor: Ideally yes, but we have a few cameras you can borrow for free during class. Student: Perfect. When does it start? Advisor: The next course begins on the twelfth of March. I'd recommend booking soon, as only three places are left.
+Q: On which day are the classes held?
+- Thursday
+* Tuesday
+- Wednesday
+E: "every Tuesday from seven to nine".
+Q: How much will the student pay?
+- £120
+* £90
+- nothing
+E: Students pay ninety pounds; the full price is £120.
+Q: What is said about cameras?
+- students must buy one
+* a few can be borrowed for free in class
+- the centre sells them
+E: "we have a few cameras you can borrow for free during class".
+Q: Why does the advisor suggest booking soon?
+- the price will rise
+* only three places are left
+- the course starts tomorrow
+E: "only three places are left".
+
 ## R | Reading
 
 ### overview | Test format
@@ -275,6 +473,249 @@ Q: What happened to traffic congestion in Copenhagen?
 * It decreased.
 - It stayed the same.
 E: "traffic congestion has actually decreased".
+
+P: Chocolate comes from the beans of the cacao tree, which grows in tropical regions near the equator. The ancient Maya and Aztec peoples of Central America were the first to use cacao, but they did not eat it as a sweet. Instead, they ground the beans into a bitter drink flavoured with spices, and the beans were so valuable that they were sometimes used as money. When Spanish explorers brought cacao to Europe in the sixteenth century, sugar was added, and the drink quickly became popular among the wealthy. Solid chocolate, the kind we eat today, was not invented until the nineteenth century, when new machines could grind the beans more finely and mix in extra cocoa butter. Today, most of the world's cacao is grown not in the Americas but in West Africa, with Ivory Coast alone producing around 40 per cent of the global supply.
+Q: TRUE, FALSE or NOT GIVEN? The Maya and Aztec drank chocolate as a sweet dessert.
+- TRUE
+* FALSE
+- NOT GIVEN
+E: "they did not eat it as a sweet ... a bitter drink".
+Q: TRUE, FALSE or NOT GIVEN? Cacao beans were once used as a form of money.
+* TRUE
+- FALSE
+- NOT GIVEN
+E: "the beans were so valuable that they were sometimes used as money".
+Q: TRUE, FALSE or NOT GIVEN? Spanish explorers preferred their chocolate without sugar.
+- TRUE
+- FALSE
+* NOT GIVEN
+E: The text says sugar was added in Europe but not what the explorers preferred.
+Q: When was solid chocolate first made?
+- in the 16th century
+* in the 19th century
+- in ancient times
+E: "Solid chocolate ... was not invented until the nineteenth century".
+Q: Which country produces the most cacao today?
+- Spain
+* Ivory Coast
+- Mexico
+E: "Ivory Coast alone producing around 40 per cent".
+
+P: Different animals sleep in remarkably different ways. Giraffes, for example, need very little sleep — often less than two hours a day — and can even doze while standing up. Bats, at the other extreme, may sleep for up to twenty hours. Dolphins face an unusual problem: because they must come to the surface to breathe, they cannot fall completely unconscious. Their solution is to let only half of the brain sleep at a time, while the other half stays awake to control breathing and watch for danger. Many migrating birds also sleep in short bursts while flying. Scientists are still unsure exactly why sleep evolved, but most agree that it plays an important role in memory and in repairing the body.
+Q: TRUE, FALSE or NOT GIVEN? Giraffes sleep more than most other animals.
+- TRUE
+* FALSE
+- NOT GIVEN
+E: Giraffes "need very little sleep — often less than two hours".
+Q: How do dolphins solve the problem of needing to breathe while sleeping?
+- they stop breathing
+* they let only half the brain sleep at a time
+- they sleep on land
+E: "let only half of the brain sleep at a time".
+Q: TRUE, FALSE or NOT GIVEN? Some birds can sleep while they are flying.
+* TRUE
+- FALSE
+- NOT GIVEN
+E: "migrating birds also sleep in short bursts while flying".
+Q: TRUE, FALSE or NOT GIVEN? Scientists fully understand why sleep first evolved.
+- TRUE
+* FALSE
+- NOT GIVEN
+E: "Scientists are still unsure exactly why sleep evolved".
+Q: According to the passage, what is sleep believed to help with?
+- growing taller
+* memory and repairing the body
+- breathing underwater
+E: "an important role in memory and in repairing the body".
+
+P: As cities grow larger, planners are paying more attention to parks and other green spaces. Research suggests that access to nature brings clear benefits. People who live near parks tend to exercise more, and studies have linked green spaces to lower levels of stress. Trees also cool the air, which is increasingly important as summers become hotter, and they help to reduce flooding by absorbing rainwater. However, creating green spaces in crowded cities is not easy. Land is expensive, and parks must compete with housing and offices. Some cities have found creative solutions, such as planting gardens on rooftops or turning old railway lines into walking trails. Experts argue that even small green areas, if there are enough of them, can make a big difference to the health of a city's residents.
+Q: TRUE, FALSE or NOT GIVEN? People who live close to parks tend to do more exercise.
+* TRUE
+- FALSE
+- NOT GIVEN
+E: "People who live near parks tend to exercise more".
+Q: According to the passage, how do trees help with flooding?
+- by blocking rivers
+* by absorbing rainwater
+- by cooling the air
+E: "reduce flooding by absorbing rainwater".
+Q: TRUE, FALSE or NOT GIVEN? Building parks in cities is usually cheap and simple.
+- TRUE
+* FALSE
+- NOT GIVEN
+E: "creating green spaces in crowded cities is not easy. Land is expensive".
+Q: What creative solution is mentioned?
+* turning old railway lines into walking trails
+- banning cars from cities
+- building taller offices
+E: "turning old railway lines into walking trails".
+Q: TRUE, FALSE or NOT GIVEN? Experts say only very large parks are worthwhile.
+- TRUE
+* FALSE
+- NOT GIVEN
+E: "even small green areas ... can make a big difference".
+
+P: Before the fifteenth century, books in Europe were copied by hand, usually by monks. This made them extremely slow to produce and so expensive that only the rich and the church could afford them. Around 1440, a German craftsman named Johannes Gutenberg developed a printing press that used movable metal letters. These letters could be arranged to form a page, used to print many copies, and then rearranged for the next page. The effect was enormous. Within fifty years, printing presses had spread across Europe, and millions of books had been produced. Because books became cheaper, far more people learned to read, and new ideas spread much more quickly than before. Many historians regard Gutenberg's invention as one of the most important events in human history.
+Q: TRUE, FALSE or NOT GIVEN? Before Gutenberg, most European books were copied by hand.
+* TRUE
+- FALSE
+- NOT GIVEN
+E: "books in Europe were copied by hand, usually by monks".
+Q: What was special about Gutenberg's press?
+- it used paper for the first time
+* it used movable metal letters
+- it was operated by monks
+E: "a printing press that used movable metal letters".
+Q: TRUE, FALSE or NOT GIVEN? Gutenberg became very wealthy from his invention.
+- TRUE
+- FALSE
+* NOT GIVEN
+E: The passage does not mention Gutenberg's wealth.
+Q: According to the passage, what happened because books became cheaper?
+* more people learned to read
+- fewer people went to church
+- monks stopped working
+E: "far more people learned to read".
+Q: How quickly did printing spread across Europe?
+- over several centuries
+* within about fifty years
+- it never spread widely
+E: "Within fifty years, printing presses had spread across Europe".
+
+P: Coffee is one of the most popular drinks in the world, but its origins are surprisingly mysterious. According to a well-known legend, a goat herder in Ethiopia noticed that his goats became lively after eating the red berries of a certain bush. Whether or not this story is true, we know that coffee was being grown in Yemen by the fifteenth century, where it was drunk by people who wanted to stay awake during long religious ceremonies. From there, coffee spread to the rest of the Middle East and then to Europe, where the first coffee houses opened in the seventeenth century. These became lively places for conversation and business. Today coffee is grown in more than fifty countries, and for many of them it is an important export.
+Q: TRUE, FALSE or NOT GIVEN? The legend about the goats has been proved to be true.
+- TRUE
+- FALSE
+* NOT GIVEN
+E: "Whether or not this story is true" — it is not confirmed.
+Q: Why did people in Yemen drink coffee?
+- to help them sleep
+* to stay awake during long ceremonies
+- because water was unsafe
+E: "to stay awake during long religious ceremonies".
+Q: When did the first coffee houses open in Europe?
+- in the 15th century
+* in the 17th century
+- in ancient times
+E: "the first coffee houses opened in the seventeenth century".
+Q: TRUE, FALSE or NOT GIVEN? Coffee is now grown in more than fifty countries.
+* TRUE
+- FALSE
+- NOT GIVEN
+E: "coffee is grown in more than fifty countries".
+Q: What is said about European coffee houses?
+* they became places for conversation and business
+- they were only for the rich
+- they closed quickly
+E: "lively places for conversation and business".
+
+P: Every year, millions of tonnes of plastic end up in the world's oceans. Much of it comes from waste that is dropped on land and then carried to the sea by rivers. Because plastic does not break down easily, it can remain in the environment for hundreds of years. Larger pieces are dangerous to sea animals, which may become trapped in them or swallow them by mistake. Perhaps more worrying are tiny fragments known as microplastics, which are now found even in fish that people eat. Scientists are testing several solutions, from giant floating barriers that collect rubbish at sea to new types of plastic that break down more quickly. However, most experts agree that the best approach is simply to produce and throw away less plastic in the first place.
+Q: According to the passage, how does much ocean plastic reach the sea?
+- it is dumped directly by ships
+* it is carried from land by rivers
+- it forms naturally in the water
+E: "carried to the sea by rivers".
+Q: TRUE, FALSE or NOT GIVEN? Plastic breaks down quickly in the ocean.
+- TRUE
+* FALSE
+- NOT GIVEN
+E: "plastic does not break down easily ... hundreds of years".
+Q: Why are microplastics described as worrying?
+* they are found in fish that people eat
+- they are very large
+- they float on the surface
+E: "found even in fish that people eat".
+Q: TRUE, FALSE or NOT GIVEN? Scientists have already solved the problem of ocean plastic.
+- TRUE
+* FALSE
+- NOT GIVEN
+E: They are "testing several solutions"; no solution is final.
+Q: What do most experts say is the best approach?
+- cleaning the oceans with barriers
+* producing and throwing away less plastic
+- catching fewer fish
+E: "the best approach is simply to produce and throw away less plastic".
+
+P: Learning to play a musical instrument is often seen as simply an enjoyable hobby, but research suggests it may bring wider benefits. Studies of children who learn music have found that they often do better in subjects such as mathematics. One possible reason is that reading music and keeping time involve the same parts of the brain used for counting and patterns. Playing in a group also teaches important social skills, as musicians must listen carefully to one another and cooperate. These benefits are not limited to the young. Recent research indicates that older adults who take up an instrument can improve their memory and concentration. Of course, learning music takes patience and regular practice, and progress can be slow at first. Yet many people find that the sense of achievement makes the effort worthwhile.
+Q: TRUE, FALSE or NOT GIVEN? Children who learn music often perform better in mathematics.
+* TRUE
+- FALSE
+- NOT GIVEN
+E: "they often do better in subjects such as mathematics".
+Q: What reason is suggested for this link?
+* music and maths use the same parts of the brain
+- musical children study for longer
+- maths teachers also teach music
+E: "the same parts of the brain used for counting and patterns".
+Q: TRUE, FALSE or NOT GIVEN? Only children can gain benefits from learning music.
+- TRUE
+* FALSE
+- NOT GIVEN
+E: "These benefits are not limited to the young ... older adults".
+Q: According to the passage, what can older adults improve by playing an instrument?
+- their eyesight
+* their memory and concentration
+- their income
+E: "improve their memory and concentration".
+Q: TRUE, FALSE or NOT GIVEN? Learning music usually produces fast results.
+- TRUE
+* FALSE
+- NOT GIVEN
+E: "progress can be slow at first".
+
+P: Electric cars are often presented as the answer to pollution from transport, and their numbers are rising quickly. Unlike petrol cars, they produce no exhaust fumes, which helps to clean the air in busy cities. They are also cheaper to run, since electricity usually costs less than fuel and the motors need less maintenance. However, electric cars are not completely free of problems. Making their batteries requires rare metals, and mining these can damage the environment. In addition, an electric car is only truly clean if the electricity used to charge it comes from renewable sources rather than from burning coal. Many governments now offer financial support to encourage drivers to switch, and as battery technology improves, experts expect electric cars to become cheaper and more common over the next decade.
+Q: According to the passage, what is one advantage of electric cars in cities?
+- they are faster
+* they produce no exhaust fumes
+- they never need charging
+E: "they produce no exhaust fumes, which helps to clean the air".
+Q: TRUE, FALSE or NOT GIVEN? Electric cars are generally cheaper to run than petrol cars.
+* TRUE
+- FALSE
+- NOT GIVEN
+E: "also cheaper to run, since electricity usually costs less".
+Q: What problem is mentioned about batteries?
+* mining the metals for them can harm the environment
+- they cannot be recycled
+- they are too light
+E: "mining these can damage the environment".
+Q: TRUE, FALSE or NOT GIVEN? An electric car is always clean no matter how its electricity is produced.
+- TRUE
+* FALSE
+- NOT GIVEN
+E: It is clean "only ... if the electricity ... comes from renewable sources".
+Q: TRUE, FALSE or NOT GIVEN? Some governments give money to encourage people to buy electric cars.
+* TRUE
+- FALSE
+- NOT GIVEN
+E: "governments now offer financial support to encourage drivers to switch".
+
+P: The Great Barrier Reef, off the north-east coast of Australia, is the largest coral reef system on Earth. Stretching over two thousand kilometres, it is so big that it can be seen from space. The reef is home to thousands of species, including fish, turtles and sharks, and it attracts millions of tourists every year. Corals themselves are tiny animals that live in huge colonies and build hard skeletons, which over time form the reef. Unfortunately, the reef is under serious threat. When the sea becomes too warm, corals lose the colourful algae that live inside them and turn white, a process called bleaching. If the warm conditions continue, the corals may die. Scientists warn that protecting the reef will require urgent action to reduce the pollution and rising temperatures that cause bleaching.
+Q: TRUE, FALSE or NOT GIVEN? The Great Barrier Reef can be seen from space.
+* TRUE
+- FALSE
+- NOT GIVEN
+E: "it can be seen from space".
+Q: What are corals, according to the passage?
+- a type of plant
+* tiny animals that live in colonies
+- coloured rocks
+E: "tiny animals that live in huge colonies".
+Q: What causes coral bleaching?
+- too many tourists
+* the sea becoming too warm
+- sharks eating the coral
+E: "When the sea becomes too warm, corals lose the colourful algae ... turn white".
+Q: TRUE, FALSE or NOT GIVEN? Bleached coral is already dead.
+- TRUE
+* FALSE
+- NOT GIVEN
+E: "If the warm conditions continue, the corals may die" — bleaching comes first.
+Q: What do scientists say is needed to protect the reef?
+* urgent action to reduce pollution and rising temperatures
+- more tourists
+- larger fish
+E: "urgent action to reduce the pollution and rising temperatures".
 
 ## W | Writing
 
@@ -411,6 +852,21 @@ M: Many people argue that university education should be provided free of charge
 W: Task 2 · Many people move from the countryside to big cities. What problems does this cause, and what can be done? Write one body paragraph about the problems.
 M: The main problem caused by rural-urban migration is overcrowding in cities. As more people arrive in places like Jakarta, the demand for housing rises faster than new homes can be built, which pushes up rents and forces many families into poor-quality accommodation. In addition, the larger population puts pressure on public transport and roads, leading to severe traffic congestion. As a result, the quality of life for city residents often declines.
 
+W: Task 1 · The table below shows the number of visitors, in millions, to four Indonesian tourist destinations in 2019: Bali (6.3), Yogyakarta (3.1), Lombok (2.4) and Komodo (0.4). Write the introduction and overview.
+M: The table compares how many visitors, in millions, travelled to four tourist destinations in Indonesia in 2019. Overall, Bali was by far the most popular destination, attracting more tourists than the other three combined, while Komodo received the fewest visitors.
+
+W: Task 1 · The line graph shows the average monthly rainfall in a city, which rose from 50 mm in January to a peak of 300 mm in July before falling back to 80 mm in December. Write the overview.
+M: Overall, rainfall in the city followed a clear seasonal pattern, increasing steadily during the first half of the year to reach a peak in the middle of the year, before declining again towards December.
+
+W: Task 2 · Some people believe that children should start learning a foreign language at primary school rather than at secondary school. Do you agree or disagree? Write the introduction.
+M: It is sometimes argued that foreign-language teaching should begin in primary school instead of waiting until secondary school. I strongly agree with this view, because young children tend to learn languages more easily and gain confidence that will benefit them throughout their education.
+
+W: Task 2 · In many countries, people are working longer hours and have less free time. What are the causes of this, and what effects does it have? Write one body paragraph about the causes.
+M: There are several reasons why people are working longer hours today. The most important is the rising cost of living, which forces many employees to take on extra work simply to pay for housing and daily expenses. In addition, modern technology such as smartphones and email means that work can follow people home, so the line between working time and free time has become increasingly blurred.
+
+W: Task 2 · Some people think governments should spend money on public libraries, while others believe this money is better spent on improving internet access. Discuss both views and give your own opinion. Write the introduction.
+M: People disagree about whether public money should be invested in libraries or in improving access to the internet. While some regard libraries as outdated, I believe both are valuable, and in this essay I will explain why libraries still play a role that the internet cannot fully replace.
+
 ## S | Speaking
 
 ### overview | Test format
@@ -537,3 +993,15 @@ M: Technology has transformed learning enormously. Nowadays, students can watch 
 
 C: Part 3 · Should governments spend more money on public transport or on roads?
 M: Personally, I believe public transport should be the priority. Building more roads usually just encourages more people to drive, so traffic gets worse again. If governments invested in reliable trains and buses, fewer people would need cars, which would also reduce air pollution. A good example is the MRT in Jakarta, which has become very popular.
+
+C: Part 1 · Do you like cooking?
+M: To be honest, I'm not a great cook, but I do enjoy it when I have the time. I usually make simple dishes like fried rice or noodles. I'd love to learn how to cook proper Indonesian food one day, especially rendang.
+
+C: Part 2 · Describe a useful website you often use. You should say: what it is, how you found it, what you use it for, and explain why it is useful.
+M: I'd like to talk about a language-learning website that I use almost every day. I first found it when a classmate recommended it before our English exam. I mainly use it to practise vocabulary and listening, and it sends me a short reminder each evening. It's useful because I can study in small pieces of free time, for example while I'm on the bus, and it keeps track of my progress so I can see how much I've improved.
+
+C: Part 3 · Do you think people rely too much on their phones?
+M: Yes, I'd say many people, including me, are a little too dependent on their phones. We use them for almost everything — directions, payments, communication — so it feels hard to manage without one. The main downside is that people spend less time talking face to face. That said, phones also make life much more convenient, so it's really about finding a balance.
+
+C: Part 3 · How important is it for people to have hobbies?
+M: I think hobbies are very important for a balanced life. They give people a way to relax and reduce stress after work or study. Hobbies can also help people make friends who share the same interests. For example, someone who plays football every weekend not only stays healthy but also builds a strong social network.
