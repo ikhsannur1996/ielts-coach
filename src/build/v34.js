@@ -1,6 +1,6 @@
 /* ---------- v34: Dictionary — Known/Learning marks + CEFR level & status filters ---------- */
 /* supersedes the v33 Dictionary view functions (same route `dictionary`). */
-DQ.lvl="";DQ.stat="";
+DQ.lvl="";DQ.stat="";DQ.lim=200;
 function dicStatVal(w){return (S.dicStat||{})[(w||"").toLowerCase()]||0;}  /* 0 none, 2 known. Learning = word is in My words (inBank). */
 function dicSetStat(w,v){S.dicStat=S.dicStat||{};var k=(w||"").toLowerCase();if(dicStatVal(w)===v)delete S.dicStat[k];else S.dicStat[k]=v;save();}
 function dicStatCounts(){var k=0,m=S.dicStat||{};for(var w in m){if(m[w]===2)k++;}return {k:k,l:(S.wordBank||[]).length};}
@@ -41,6 +41,7 @@ function dicBindRes(D){
   var parts=el.getAttribute("data-dstat").split("|"),v=+parts[0],w=parts.slice(1).join("|");
   dicSetStat(w,v);dicRenderRes(D);dicUpdateCounts();
  });
+ on("dicMore",function(){DQ.lim=(DQ.lim||200)+200;dicRenderRes(D);});
  on("dicAsk",function(){
   var q=(DQ.q||"").trim();if(!q||typeof sample==="undefined"||!sample)return;
   var box=document.getElementById("dicRes");
@@ -67,14 +68,13 @@ function dicRenderRes(D){
   else h='<div class="card">No match for “'+esc(q)+'”'+(DQ.lvl||DQ.stat?' with these filters':'')+'.'
     +((!DQ.lvl&&!DQ.stat&&typeof sample!=="undefined"&&sample)?'<div style="margin-top:8px"><button class="pill" id="dicAsk">Look it up with Claude</button></div>':'')
     +'</div>';
- }else if(DQ.letter||DQ.lvl||DQ.stat){
-  dicIndex(D);
-  var lt=DQ.letter?DQ.letter.toLowerCase():"";
-  for(var i=0;i<D.words.length;i++){var e=D.words[i];if(lt&&D._keys[i].charAt(0)!==lt)continue;if(!dicMatch(e))continue;list.push({e:e});if(list.length>=CAP){capped=true;break;}}
-  var label=(DQ.letter?'“'+DQ.letter.toUpperCase()+'”':'')+(DQ.lvl?(DQ.letter?" · ":"")+DQ.lvl:"")+(DQ.stat?(DQ.letter||DQ.lvl?" · ":"")+({learning:"In My words",known:"Known","new":"Not marked"}[DQ.stat]):"");
-  h='<div class="muted">'+list.length+(capped?"+":"")+' words'+(label?" · "+esc(label):"")+(capped?' (showing first '+CAP+' — search to narrow)':'')+'</div>'+list.map(function(x){return dicCard(x.e,"");}).join("");
  }else{
-  h='<div class="card">Type a word above, pick a letter, or filter by level or status.</div>';
+  dicIndex(D);
+  var lt=DQ.letter?DQ.letter.toLowerCase():"",lim=DQ.lim||200,total=0;
+  for(var i=0;i<D.words.length;i++){var e=D.words[i];if(lt&&D._keys[i].charAt(0)!==lt)continue;if(!dicMatch(e))continue;total++;if(list.length<lim)list.push({e:e});}
+  var label=(DQ.letter?'“'+DQ.letter.toUpperCase()+'”':'')+(DQ.lvl?(DQ.letter?" · ":"")+DQ.lvl:"")+(DQ.stat?(DQ.letter||DQ.lvl?" · ":"")+({learning:"In My words",known:"Known","new":"Not marked"}[DQ.stat]):"");
+  h='<div class="muted">'+total+' words'+(label?" · "+esc(label):"")+'</div>'+list.map(function(x){return dicCard(x.e,"");}).join("")
+   +(total>list.length?'<button class="btn sec" id="dicMore" style="margin:8px 0">Show more ('+(total-list.length)+' left)</button>':'');
  }
  box.innerHTML=h;dicBindRes(D);
 }
@@ -102,12 +102,11 @@ function vDictionary(){
  h+='<div id="dicRes"></div>';
  app.innerHTML=h;on("back",function(){go({v:"learn"});});
  var inp=document.getElementById("dicQ");
- if(inp){inp.oninput=function(){DQ.q=inp.value;dicRenderRes(D);};inp.onkeydown=function(ev){if(ev.key==="Enter")ev.preventDefault();};}
+ if(inp){inp.oninput=function(){DQ.q=inp.value;DQ.lim=200;dicRenderRes(D);};inp.onkeydown=function(ev){if(ev.key==="Enter")ev.preventDefault();};}
  var reflect=function(attr,val){document.querySelectorAll("[data-"+attr+"]").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-"+attr)===val);});};
- onAll("[data-dl]",function(el){DQ.letter=el.getAttribute("data-dl");DQ.q="";if(inp)inp.value="";reflect("dl",DQ.letter);dicRenderRes(D);});
- onAll("[data-dlvl]",function(el){DQ.lvl=el.getAttribute("data-dlvl");reflect("dlvl",DQ.lvl);dicRenderRes(D);});
- onAll("[data-dstatf]",function(el){DQ.stat=el.getAttribute("data-dstatf");reflect("dstatf",DQ.stat);dicRenderRes(D);});
+ onAll("[data-dl]",function(el){DQ.letter=el.getAttribute("data-dl");DQ.q="";DQ.lim=200;if(inp)inp.value="";reflect("dl",DQ.letter);dicRenderRes(D);});
+ onAll("[data-dlvl]",function(el){DQ.lvl=el.getAttribute("data-dlvl");DQ.lim=200;reflect("dlvl",DQ.lvl);dicRenderRes(D);});
+ onAll("[data-dstatf]",function(el){DQ.stat=el.getAttribute("data-dstatf");DQ.lim=200;reflect("dstatf",DQ.stat);dicRenderRes(D);});
  dicRenderRes(D);
- if(inp&&!DQ.letter&&!DQ.lvl&&!DQ.stat)inp.focus();
 }
 try{window.__ieltsTest=window.__ieltsTest||{};window.__ieltsTest.x34=function(){var D=J(DICT);var byLv={};if(D)D.words.forEach(function(e){byLv[e.lv]=(byLv[e.lv]||0)+1;});return {n:D?D.n:0,byLv:byLv,stat:dicStatCounts()};};}catch(e){}
