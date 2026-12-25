@@ -262,7 +262,7 @@ function renderQuiz(){
  if(it.say)right+='<div class="row">'+sayBtn(it.say,"🔊 Play")+sayBtn(it.say,"🐢 Slow","slow")+'</div>';
  right+=questionHTML(it,picked!=null?{a:it.a,p:picked}:null)+'<div style="text-align:right;margin:-4px 0 2px">'+bmBtn(it)+'</div>';
  it.o.forEach(function(o,j){var cls="opt";if(picked!=null){if(j===it.a)cls+=" ok";else if(j===picked)cls+=" bad";}right+='<button class="'+cls+'" data-j="'+j+'"'+(picked!=null?' disabled':'')+'>'+optLabel(it,j)+'</button>';});
- if(picked!=null)right+=(it.sec==="S"||it.sec==="L"||it.sec==="R"?structExplain(it,picked):'<div class="expl">'+(picked===it.a?'✅ Correct. ':'❌ Not quite. ')+esc(it.e)+(it.sec==="S"&&it.fix?'<div style="margin-top:4px"><b>Correct sentence:</b> '+esc(it.fix)+'</div>':'')+'</div>')+'<button class="btn" id="next">'+(quiz.i+1<n||more?'Next question':'See my results')+'</button>';
+ if(picked!=null)right+=(it.sec==="S"||it.sec==="L"||it.sec==="R"?structExplain(it,picked):window.__xc?'<div class="expl xcx">'+window.__xc.card({q:it.q,o:it.o,a:it.a,e:it.e,s:"V"},picked,{g:false})+'</div>':'<div class="expl">'+(picked===it.a?'✅ Correct. ':'❌ Not quite. ')+esc(it.e)+(it.sec==="S"&&it.fix?'<div style="margin-top:4px"><b>Correct sentence:</b> '+esc(it.fix)+'</div>':'')+'</div>')+'<button class="btn" id="next">'+(quiz.i+1<n||more?'Next question':'See my results')+'</button>';
  right+='<button class="btn ghost" id="quit" style="margin-top:16px">'+(cfg.stopFinish&&quiz.ans.some(function(x){return x!=null;})?'Stop and see my score':'Stop')+'</button>';
  app.innerHTML=h+(p?'<div class="split">'+left+'<div>'+right+'</div></div>':right);
  bindSay();bindAudio(it);bindLessonLinks();
@@ -304,7 +304,7 @@ function reviewList(items,ans,wrongOnly,mode){
   if(it.script)h+='<details><summary>Script</summary><p style="font-size:14px;white-space:pre-line">'+esc(it.script)+'</p></details>';
   h+='<div style="font-weight:600;margin-top:4px">'+(it.t==="we"?weHTML(it.q,{a:it.a,p:x.a}):it.t==="sc"?scHTML(it.q):esc(it.q))+'</div>'+
   (x.a!=null&&x.a!==it.a?'<div style="color:var(--bad)">Your answer: '+optLabel(it,x.a)+'</div>':x.a==null?'<div style="color:var(--bad)">No answer</div>':'')+
-  '<div style="color:var(--ok)">Correct: '+optLabel(it,it.a)+'</div>'+(it.sec==="S"||it.sec==="L"||it.sec==="R"?structExplain(it,x.a):'<div class="muted" style="margin-top:4px">'+esc(it.e)+'</div>')+(mode!=="review"&&mode!=="words"&&mode!=="nonote"?whyHTML(it,x.a):'')+'</div>';});
+  '<div style="color:var(--ok)">Correct: '+optLabel(it,it.a)+'</div>'+(it.sec==="S"||it.sec==="L"||it.sec==="R"?structExplain(it,x.a):(window.__xc?window.__xc.card({q:it.q,o:it.o,a:it.a,e:it.e,s:"V"},x.a,{g:false}):'<div class="muted" style="margin-top:4px">'+esc(it.e)+'</div>'))+(mode!=="review"&&mode!=="words"&&mode!=="nonote"?whyHTML(it,x.a):'')+'</div>';});
  return h;
 }
 function bindReview(){bindSay();bindLessonLinks();bindWhy();}
@@ -4883,7 +4883,10 @@ var bootTimer=setTimeout(function(){if(!loaded){loaded=true;render();}},10000);
 var bootTries=0;
 function migrate(d){var copy=JSON.parse(JSON.stringify(d));Object.keys(DEFAULT).forEach(function(k){if(copy[k]==null)copy[k]=JSON.parse(JSON.stringify(DEFAULT[k]));});return copy;}
 function boot(){
- if(!window.claude||!window.claude.use){if(++bootTries<25){setTimeout(boot,200);return;}loaded=true;clearTimeout(bootTimer);render();return;}
+ if(!window.claude||!window.claude.use){
+  var inFrame=true;try{inFrame=window.top!==window.self;}catch(e){inFrame=true;}
+  if(window.__ic2LocalDB&&(!inFrame||bootTries>=25)){db=window.__ic2LocalDB("ic2w");who={u:null,id:null,owner:true};try{if(window.IELTS_AI_ENDPOINT&&window.__ic2RawHttp)sample=wrapSample(window.__ic2RawHttp(window.IELTS_AI_ENDPOINT));}catch(e){}startState();return;}
+  if(++bootTries<25){setTimeout(boot,200);return;}loaded=true;clearTimeout(bootTimer);render();return;}
  window.claude.use("sample").then(function(s){sample=s?wrapSample(s):null;},function(){});
  window.claude.use("db").then(function(d){
   db=d;if(!db){loaded=true;clearTimeout(bootTimer);render();return;}

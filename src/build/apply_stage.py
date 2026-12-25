@@ -18,6 +18,13 @@ assert t.count(BOOT) == 1
 t = t.replace(BOOT, stage.rstrip() + "\n\n" + BOOT)
 ROUTES = {  # new routes per stage: (after, insert)
     "trf:vTrf,": "progress:vProgress,",
+    "prtest:vPronTest,": "trf:vTrf,",
+    "learn:vLearn,": "home:vHome,",
+    "examhub:vExamhub,": "trf:vTrf,",
+    "basics:vBasics,": "basic:vBasic,",
+    "bskill:vBSkill,": "basic:vBasic,",
+    "blesson:vBLesson,": "basic:vBasic,",
+    "dictionary:vDictionary,": "learn:vLearn,",
 }
 for ins, after in ROUTES.items():
     if ins not in t:

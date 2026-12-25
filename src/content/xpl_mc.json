@@ -1,0 +1,1399 @@
+{
+ "L1_11": {
+  "trap": {
+   "bad": "B feels right because the centre is bigger and \"schools do love it\".",
+   "good": "The ranger states the real cause was the flooding, so A is correct."
+  },
+  "why": "People assume the centre was rebuilt for school groups and it is bigger now, but the ranger says \"the real reason was the flooding two winters ago\" — the old building was under water for nearly a month.",
+  "wrong": [
+   "",
+   "This is what people assume, and the centre is bigger, but the ranger says it is not the real reason.",
+   "Saving energy is never mentioned."
+  ]
+ },
+ "L1_12": {
+  "trap": {
+   "bad": "C is tempting because the ranger does mention school groups arriving at ten.",
+   "good": "The stated reason for coming early is that birds are most active after sunrise, so B is correct."
+  },
+  "why": "The ranger says \"the birds are at their most active in the first hours after sunrise, so that's when you'll see the most.\"",
+  "wrong": [
+   "Parking is \"rarely a problem ... even at weekends\", so that is not the reason to come early.",
+   "",
+   "School groups arrive around ten, but the reason the ranger gives for arriving early is the birds, not avoiding schools."
+  ]
+ },
+ "L1_13": {
+  "trap": {
+   "bad": "C is tempting because five pounds is said aloud.",
+   "good": "Five pounds was the former price; the walks are now free, so A is correct."
+  },
+  "why": "The ranger says the guided walks are now \"included free in your entry ticket\", so they cost nothing extra.",
+  "wrong": [
+   "",
+   "No three-pound price is mentioned for the walks.",
+   "Five pounds was the old price \"in the past\"; the walks are now free."
+  ]
+ },
+ "L1_14": {
+  "trap": {
+   "bad": "A and B are mentioned, so they sound possible.",
+   "good": "The ranger says most time goes on counting and recording birds, so C is correct."
+  },
+  "why": "The ranger says \"most of their time is spent counting and recording the birds on the lake\".",
+  "wrong": [
+   "Only \"a few\" volunteers help in the shop at weekends, not most.",
+   "Only \"some occasionally\" lead tours, so that is not where most time goes.",
+   ""
+  ]
+ },
+ "L2_11": {
+  "trap": {
+   "bad": "A is tempting because of the large doors at the front.",
+   "good": "The speaker states it was actually the customs house, so B is correct."
+  },
+  "why": "People assume the building was a warehouse because of the huge front doors, but the speaker says \"it was actually the old customs house\".",
+  "wrong": [
+   "This is what people assume because of the huge doors, but the speaker corrects it.",
+   "",
+   "A school is never mentioned."
+  ]
+ },
+ "L2_12": {
+  "trap": {
+   "bad": "A feels right because people assume volunteers work in the shop.",
+   "good": "The shop is now run by paid staff; most volunteers are in the archive."
+  },
+  "why": "The speaker says \"the largest group of our volunteers works in the archive, sorting and labelling old photographs and documents\".",
+  "wrong": [
+   "People think so, but the shop is now run by paid staff.",
+   "",
+   "Only \"a smaller group\" helps with school visits; the largest group is in the archive."
+  ]
+ },
+ "L2_13": {
+  "trap": {
+   "bad": "B sounds right because volunteers give a half-day a week.",
+   "good": "The firm requirement is staying at least six months, so C is correct."
+  },
+  "why": "The speaker says \"what we do insist on is that you stay with us for at least six months, because training takes a lot of our staff time\".",
+  "wrong": [
+   "The speaker says \"you don't need any previous experience\".",
+   "The speaker says \"we don't mind which day\", so it need not be a fixed day.",
+   ""
+  ]
+ },
+ "L2_14": {
+  "trap": {
+   "bad": "C is tempting because health and safety is part of the same course.",
+   "good": "Health and safety is day one; day two is handling objects."
+  },
+  "why": "The speaker says \"the second day focuses on handling objects, which is a real skill\".",
+  "wrong": [
+   "Answering visitors' questions is a separate evening session, not day two.",
+   "",
+   "Health and safety is covered on the first day, not the second."
+  ]
+ },
+ "L2_21": {
+  "trap": {
+   "bad": "C is tempting because the tutor is guiding the project.",
+   "good": "Lucy spotting the library hives led to the topic, so B is correct."
+  },
+  "why": "Ben says they first wanted city parks, but \"Lucy noticed the hives on the roof of the library\" — hives on a university building.",
+  "wrong": [
+   "There is no mention of the students having kept bees before.",
+   "",
+   "They first considered city parks; the tutor did not suggest the topic."
+  ]
+ },
+ "L2_22": {
+  "trap": {
+   "bad": "A and C feel right because both are mentioned as expectations.",
+   "good": "Both expectations are overturned; the real problem is too little food, so B is correct."
+  },
+  "why": "Ben says \"the real problem is that some cities now have too many hives, so there isn't enough food for all the bees\".",
+  "wrong": [
+   "Ben assumed pollution, but the studies say it \"isn't a major issue\".",
+   "",
+   "Disease is actually \"less common in cities than in the countryside\"."
+  ]
+ },
+ "L2_23": {
+  "trap": {
+   "bad": "A is tempting because a table is their first idea.",
+   "good": "They reject the table and choose the map, so C is correct."
+  },
+  "why": "They agree on \"a map of the city with the hives marked on it\", which the tutor says would be \"much clearer\".",
+  "wrong": [
+   "They considered a table but rejected it as \"a lot of numbers\".",
+   "Bar charts are \"fine for some things\", but they agree a map is clearer here.",
+   ""
+  ]
+ },
+ "L2_24": {
+  "trap": {
+   "bad": "A is tempting because beekeepers are associated with honey.",
+   "good": "She says the school visits (teaching children) are the most valuable part."
+  },
+  "why": "Ben says \"what she really wanted to discuss was education ... she says that's the most valuable part of the whole project\".",
+  "wrong": [
+   "They expected her to talk about honey, but she wanted to discuss education.",
+   "",
+   "Collecting data is not her focus; she values the school visits most."
+  ]
+ },
+ "L2_25": {
+  "trap": {
+   "bad": "C is tempting because 25 is the total time including questions.",
+   "good": "The question asks the talk length, which is twenty minutes, so B is correct."
+  },
+  "why": "The tutor corrects the time: \"it's twenty minutes this year, plus five for questions\" — so twenty minutes for the talk itself.",
+  "wrong": [
+   "Fifteen minutes was the earlier figure; the tutor corrects it to twenty.",
+   "",
+   "Twenty-five would include the five minutes for questions; the talk itself is twenty."
+  ]
+ },
+ "L3_16": {
+  "trap": {
+   "bad": "A is tempting because people assume the council set it up.",
+   "good": "The council only gave the land; local parents started it, so B is correct."
+  },
+  "why": "Maria says the farm was \"started twenty years ago by a group of local parents\".",
+  "wrong": [
+   "People often think the council set it up, but \"the council only gave us the land\".",
+   "",
+   "A farming college is never mentioned."
+  ]
+ },
+ "L3_17": {
+  "trap": {
+   "bad": "A is tempting because apple tasting is the obvious guess at an apple festival.",
+   "good": "She explicitly says the pie-making competition is the most popular, so B is correct."
+  },
+  "why": "Maria says \"the most popular activity isn't the apple tasting ... It's the competition to make the best apple pie.\"",
+  "wrong": [
+   "She says it is NOT the apple tasting, \"as you might expect\".",
+   "",
+   "Lambing weekends are a separate, smaller spring event, not a festival activity."
+  ]
+ },
+ "L3_18": {
+  "trap": {
+   "bad": "B sounds like a typical volunteering rule.",
+   "good": "The only requirement stated is the first-day safety talk, so C is correct."
+  },
+  "why": "Maria says \"every volunteer attends a short safety talk on their first day\".",
+  "wrong": [
+   "She says \"you don't need any experience\".",
+   "She says you \"can come for as little or as long as you like\", so there is no minimum.",
+   ""
+  ]
+ },
+ "L4_11": {
+  "trap": {
+   "bad": "A and B feel right because hotels are often busiest in summer.",
+   "good": "The manager says it is surprisingly December, so C is correct."
+  },
+  "why": "The manager says \"our busiest time of year isn't the summer. It's December, because of all the office parties and Christmas events.\"",
+  "wrong": [
+   "Summer (July) is explicitly ruled out as the busiest time.",
+   "Summer (August) is explicitly ruled out as the busiest time.",
+   ""
+  ]
+ },
+ "L4_12": {
+  "trap": {
+   "bad": "A is tempting because uniform cleaning is mentioned.",
+   "good": "Cleaning is free; staff pay only for lost items, so B is correct."
+  },
+  "why": "The manager says \"if you lose any part of your uniform, you'll have to pay for a replacement\".",
+  "wrong": [
+   "The hotel cleans uniforms \"for you at no cost\", not at home.",
+   "",
+   "Staff receive two sets, not three."
+  ]
+ },
+ "L4_13": {
+  "trap": {
+   "bad": "A is tempting because the guest restaurant is named.",
+   "good": "Staff eat in the basement canteen, so B is correct."
+  },
+  "why": "The manager says \"staff meals are served in the canteen in the basement, and they're free during your shift\".",
+  "wrong": [
+   "Staff are told \"don't eat in the guest restaurant, even on your break\".",
+   "",
+   "A staff room on each floor is never mentioned."
+  ]
+ },
+ "L4_21": {
+  "trap": {
+   "bad": "A is tempting because low prices often explain success.",
+   "good": "The owner credits the events, so B is correct."
+  },
+  "why": "The owner said \"the key is the events they run: author talks, children's reading mornings, book clubs\".",
+  "wrong": [
+   "They expected price, but the books are \"more expensive than online\".",
+   "",
+   "The shop is in the town centre, but location is not given as the reason for success."
+  ]
+ },
+ "L4_22": {
+  "trap": {
+   "bad": "B sounds plausible for a bookshop.",
+   "good": "Customers valued the staff's recommendations most, so A is correct."
+  },
+  "why": "Mia says \"most of them said the staff's recommendations were what they valued most\".",
+  "wrong": [
+   "",
+   "The range of books is not what customers valued most.",
+   "Opening hours are never mentioned."
+  ]
+ },
+ "L4_23": {
+  "trap": {
+   "bad": "A is tempting because they feared she would refuse.",
+   "good": "She surprised them by sharing the accounts, so B is correct."
+  },
+  "why": "Leo says \"we were worried she might not want to discuss money, but she actually showed us the shop's accounts\".",
+  "wrong": [
+   "The opposite happened — she was open and showed the accounts.",
+   "",
+   "She was a former teacher, not a former student."
+  ]
+ },
+ "L4_24": {
+  "trap": {
+   "bad": "A is tempting because Mia first assumed the café was \"just a small extra\".",
+   "good": "She corrects this: it is almost a third of income, so B is correct."
+  },
+  "why": "Mia says of the café \"it brings in almost a third of their income now\".",
+  "wrong": [
+   "A tenth understates it; the café brings in almost a third.",
+   "",
+   "More than half overstates it; it is almost a third."
+  ]
+ },
+ "L4_25": {
+  "trap": {
+   "bad": "A is tempting as a generic business weakness.",
+   "good": "The stated weakness is very low online sales, so B is correct."
+  },
+  "why": "Leo says \"their website is very basic, so they hardly sell anything online\".",
+  "wrong": [
+   "Staff are a strength (their recommendations are valued), not a weakness.",
+   "",
+   "Too few customers is not mentioned; the weakness is weak online sales."
+  ]
+ },
+ "L5_11": {
+  "trap": {
+   "bad": "C is tempting because light is mentioned.",
+   "good": "Light is a danger to the loaned paintings; the key reason is private ownership, so B is correct."
+  },
+  "why": "Ellen says \"photography isn't allowed in the Long Gallery, because the paintings there are on loan from private owners and the light can damage them\".",
+  "wrong": [
+   "The reason given is the loan and light damage, not the paintings' age.",
+   "",
+   "The room is not described as too dark; the problem is that light can damage the loaned paintings."
+  ]
+ },
+ "L5_12": {
+  "trap": {
+   "bad": "A is tempting because three o'clock is mentioned.",
+   "good": "Three o'clock is when hot food stops, not closing time, so B is correct."
+  },
+  "why": "Ellen says the tea room \"is open until five, though it stops serving hot food at three\".",
+  "wrong": [
+   "It closes at five, not three.",
+   "",
+   "The toilets (in the old stables) are behind the ticket office, not the tea room."
+  ]
+ },
+ "L5_13": {
+  "trap": {
+   "bad": "A is tempting because 1285 is the founding date.",
+   "good": "Most of what survives is sixteenth-century, so B is correct."
+  },
+  "why": "Ellen says \"what you see today is mostly from the sixteenth century, when the Harlow family turned it from a fortress into a comfortable home\".",
+  "wrong": [
+   "It was built in 1285, but \"very little of the original building survives\".",
+   "",
+   "1952 is when the family gave the castle to the nation, not when it was built."
+  ]
+ },
+ "L5_14": {
+  "trap": {
+   "bad": "C is tempting because the castle went to the nation.",
+   "good": "The family gave it up because they could not pay for repairs, so B is correct."
+  },
+  "why": "Ellen says they gave the castle to the nation \"because they could no longer afford to repair the roof\".",
+  "wrong": [
+   "Moving abroad is never mentioned.",
+   "",
+   "It was the family's decision for financial reasons, not a government request."
+  ]
+ },
+ "L5_21": {
+  "trap": {
+   "bad": "A is tempting because vegetables were the expected answer.",
+   "good": "The finding overturned that expectation: it was bread, so B is correct."
+  },
+  "why": "Omar says \"bread was the item students threw away most often\".",
+  "wrong": [
+   "They expected vegetables, but it was actually bread.",
+   "",
+   "Milk is never mentioned."
+  ]
+ },
+ "L5_22": {
+  "trap": {
+   "bad": "A is tempting as a common research problem.",
+   "good": "The bins could not be weighed because permission was refused, so B is correct."
+  },
+  "why": "Omar says \"the accommodation office didn't give us permission\" to weigh the bins.",
+  "wrong": [
+   "Time is not the reason; permission was refused.",
+   "",
+   "How often bins were emptied is never mentioned."
+  ]
+ },
+ "L5_23": {
+  "trap": {
+   "bad": "C is tempting as a typical study limitation.",
+   "good": "The problem was missing weekend entries, so B is correct."
+  },
+  "why": "Hannah says \"some students forgot to fill them in at weekends, so the weekend figures are probably too low\".",
+  "wrong": [
+   "Losing the diaries is never mentioned.",
+   "",
+   "Forty students took part, so numbers were not too few."
+  ]
+ },
+ "L5_24": {
+  "trap": {
+   "bad": "B is tempting because charts are part of the talk.",
+   "good": "The opening is a shocking photo, so A is correct."
+  },
+  "why": "Omar says \"we thought we'd start with a photo of one day's waste from a single kitchen\".",
+  "wrong": [
+   "",
+   "Charts are used later to present the results, not to open.",
+   "Opening with a question is never mentioned."
+  ]
+ },
+ "L6_11": {
+  "trap": {
+   "bad": "C is tempting because a supermarket is mentioned.",
+   "good": "The supermarket funded the work; the land was a car park, so B is correct."
+  },
+  "why": "Kofi says the garden \"opened in April on land that used to be a car park\".",
+  "wrong": [
+   "A school field is never mentioned.",
+   "",
+   "A supermarket gave money, but the land itself was a car park."
+  ]
+ },
+ "L6_12": {
+  "trap": {
+   "bad": "A and B are tempting because both contributed something.",
+   "good": "Most money came from the supermarket (a local business), so C is correct."
+  },
+  "why": "Kofi says \"most of the money for the work came from a local supermarket\" — a local business.",
+  "wrong": [
+   "The council gave the land free, but not the money.",
+   "Residents raised only \"a few thousand pounds\", not most of it.",
+   ""
+  ]
+ },
+ "L6_13": {
+  "trap": {
+   "bad": "C is tempting because 32 is a number just mentioned.",
+   "good": "Six is the number expected to free up, so A is correct."
+  },
+  "why": "Kofi says \"we expect about six plots to become free in the autumn\".",
+  "wrong": [
+   "",
+   "Ten pounds is the reduced yearly cost for people on benefits, not a number of plots.",
+   "Thirty-two is the total number of plots, all currently taken."
+  ]
+ },
+ "L6_14": {
+  "trap": {
+   "bad": "A is tempting because many plants are listed.",
+   "good": "Trees are the one thing banned, so B is correct."
+  },
+  "why": "Kofi says \"you can't plant trees, as their roots cause problems\".",
+  "wrong": [
+   "Growing flowers is explicitly allowed.",
+   "",
+   "The yearly fee includes \"the use of all the tools\", so tools are allowed."
+  ]
+ },
+ "L6_25": {
+  "trap": {
+   "bad": "A is tempting because it is also offered as an explanation.",
+   "good": "Mei's suggestion is that students re-studied the words, so B is correct."
+  },
+  "why": "Mei says \"it might be because some of them studied the words again. We didn't tell them not to.\"",
+  "wrong": [
+   "Sleeping more on later nights is Jack's idea, not Mei's.",
+   "",
+   "Forgetting to come to the test is never mentioned."
+  ]
+ },
+ "L6_26": {
+  "trap": {
+   "bad": "C is tempting because the students were taken out of the results.",
+   "good": "The main problem was that they fell asleep before three, so B is correct."
+  },
+  "why": "Jack says \"several students in the awake group fell asleep before three\".",
+  "wrong": [
+   "They had \"more volunteers than we needed\", so recruitment was fine.",
+   "",
+   "They were removed from the results, but the underlying problem was falling asleep early."
+  ]
+ },
+ "L6_27": {
+  "trap": {
+   "bad": "B is tempting because the group began with 30.",
+   "good": "After removals, 26 were left, so A is correct."
+  },
+  "why": "Jack says removing those who fell asleep \"left us with twenty-six in that group\".",
+  "wrong": [
+   "",
+   "Thirty was the starting size of each half before any were removed.",
+   "Thirty-four is not mentioned."
+  ]
+ },
+ "L6_28": {
+  "trap": {
+   "bad": "C is tempting because a questionnaire is mentioned earlier.",
+   "good": "The questionnaire was for a different purpose; sleep would be measured with a wristband, so B is correct."
+  },
+  "why": "Jack says future studies should \"measure sleep with a wristband rather than asking students\".",
+  "wrong": [
+   "A laboratory is never suggested.",
+   "",
+   "A questionnaire was suggested for checking re-study, not for measuring sleep."
+  ]
+ },
+ "L6_36": {
+  "trap": {
+   "bad": "A is tempting because sudden loss of strength is discussed.",
+   "good": "That describes steel; timber forms protective charcoal, so B is correct."
+  },
+  "why": "The lecturer says the outside \"forms a layer of charcoal, which protects the wood inside, so the structure keeps its strength\".",
+  "wrong": [
+   "Losing strength suddenly at high temperature describes steel, not timber.",
+   "",
+   "Covering with steel is never mentioned."
+  ]
+ },
+ "L6_37": {
+  "trap": {
+   "bad": "C is tempting because fire is a major theme.",
+   "good": "The concrete floors reduce movement in the wind, so A is correct."
+  },
+  "why": "The lecturer says \"wooden buildings can move in strong winds, so engineers add heavy concrete floors near the top\".",
+  "wrong": [
+   "",
+   "Cost is not the reason; the concrete is added for stability.",
+   "Fire is not the reason; charcoal protects against fire."
+  ]
+ },
+ "L6_38": {
+  "trap": {
+   "bad": "A is tempting as a plausible storage condition.",
+   "good": "The stated need is to keep timber dry, so B is correct."
+  },
+  "why": "The lecturer says \"the timber must be kept dry during construction, otherwise it can rot\".",
+  "wrong": [
+   "Keeping it cool is never mentioned.",
+   "",
+   "Covering it in oil is never mentioned."
+  ]
+ },
+ "L6_39": {
+  "trap": {
+   "bad": "A is tempting because it is called a wooden building.",
+   "good": "It has a concrete core, so B is correct."
+  },
+  "why": "The lecturer says the Milwaukee building is \"wooden structure with a concrete core containing the lifts and stairs\".",
+  "wrong": [
+   "It is a mix, not made only of wood.",
+   "",
+   "It is eighty-seven metres, not over 100."
+  ]
+ },
+ "L6_40": {
+  "trap": {
+   "bad": "A is tempting as a general sustainability idea.",
+   "good": "Sustainability depends on well-managed forests, so B is correct."
+  },
+  "why": "The lecturer says \"the benefits depend on how the forests are managed ... certification of forests is essential\".",
+  "wrong": [
+   "Building size is not the condition critics raise.",
+   "",
+   "Importing wood is never mentioned.",
+   ""
+  ]
+ },
+ "L7_11": {
+  "trap": {
+   "bad": "A and B feel right — birds are mentioned and deer are expected.",
+   "good": "Alan names the otters as what the reserve is best known for, so C is correct."
+  },
+  "why": "Alan says \"the animals we're best known for are the otters, which returned to the river about ten years ago\".",
+  "wrong": [
+   "It is a good place to see water birds, but otters are what it is best known for.",
+   "Visitors expect deer, but Alan says it is actually the otters.",
+   ""
+  ]
+ },
+ "L7_12": {
+  "trap": {
+   "bad": "A is tempting because entry is free.",
+   "good": "Entry is free but the car park costs three pounds, so B is correct."
+  },
+  "why": "Alan says \"the car park costs three pounds for the whole day\".",
+  "wrong": [
+   "Entry is free, but the car park is not.",
+   "",
+   "The reserve (not just the car park) is closed on Christmas Day; the question is about cost."
+  ]
+ },
+ "L7_13": {
+  "trap": {
+   "bad": "B and C are tempting as alternative trails.",
+   "good": "Only the blue trail is flat and wheelchair-suitable, so A is correct."
+  },
+  "why": "Alan says the blue trail \"is flat and suitable for wheelchairs\".",
+  "wrong": [
+   "",
+   "The red trail goes up the hill, so it is not wheelchair-friendly.",
+   "The green trail can be very muddy, so it is not suitable for wheelchairs."
+  ]
+ },
+ "L7_14": {
+  "trap": {
+   "bad": "A and C are tempting if you miss the restriction.",
+   "good": "Cyclists may use only the main path, so B is correct."
+  },
+  "why": "Alan says cyclists \"can only use the main path, not the trails\".",
+  "wrong": [
+   "Cyclists are specifically barred from the trails.",
+   "",
+   "Cycling anywhere is not allowed; only the main path is."
+  ]
+ },
+ "L7_21": {
+  "trap": {
+   "bad": "A and C are plausible fieldwork problems.",
+   "good": "The cause given is heavy rain, so B is correct."
+  },
+  "why": "Raj says \"on the second day it rained heavily, so the readings from the middle site aren't reliable\".",
+  "wrong": [
+   "A broken machine is never mentioned.",
+   "",
+   "Running out of time is never mentioned."
+  ]
+ },
+ "L7_22": {
+  "trap": {
+   "bad": "B is tempting because methods is mentioned alongside it.",
+   "good": "It goes after the introduction (and before methods), so A is correct."
+  },
+  "why": "The tutor says \"put it after the introduction and before the methods\".",
+  "wrong": [
+   "",
+   "It goes before the methods, not after.",
+   "It belongs near the start, not in the conclusion."
+  ]
+ },
+ "L7_23": {
+  "trap": {
+   "bad": "A is tempting because the students planned to use tables.",
+   "good": "For changes over time the tutor recommends a line graph, so B is correct."
+  },
+  "why": "The tutor says \"for the changes over the three days, I'd use a line graph\".",
+  "wrong": [
+   "Tables are fine for the raw figures, but not for showing changes over time.",
+   "",
+   "A diagram is mentioned only in the context of labelling, not for this data."
+  ]
+ },
+ "L7_24": {
+  "trap": {
+   "bad": "C is tempting as a common reason to lose marks.",
+   "good": "Students lost marks for unclear diagram labels, so B is correct."
+  },
+  "why": "The tutor warns to label diagrams clearly because \"last year a lot of students lost marks for that\".",
+  "wrong": [
+   "Poor conclusions are not mentioned as the reason.",
+   "",
+   "Handing work in late is not the reason given."
+  ]
+ },
+ "L7_25": {
+  "trap": {
+   "bad": "A is tempting because there is an official deadline.",
+   "good": "Extra time is possible if requested by Friday, so B is correct."
+  },
+  "why": "The tutor says \"if you need a few more days, let me know by Friday, not afterwards\".",
+  "wrong": [
+   "It can be extended if students ask in time.",
+   "",
+   "The official deadline is the end of this month, not next month."
+  ]
+ },
+ "L8_11": {
+  "trap": {
+   "bad": "B and C are tempting if you mishear the time.",
+   "good": "Priya says three weeks ago, so A is correct."
+  },
+  "why": "Priya says \"the centre opened just three weeks ago, replacing the old swimming baths\".",
+  "wrong": [
+   "",
+   "Three months is not what she says; it was three weeks.",
+   "It did not open last year; it opened three weeks ago."
+  ]
+ },
+ "L8_12": {
+  "trap": {
+   "bad": "A is tempting because community groups did contribute.",
+   "good": "Most of the money came from the local council, so B is correct."
+  },
+  "why": "Priya says of the cost \"most of which came from the local council, with the rest raised by community groups\".",
+  "wrong": [
+   "Community groups raised only the rest, not most.",
+   "",
+   "National government is never mentioned."
+  ]
+ },
+ "L8_13": {
+  "trap": {
+   "bad": "B and C are tempting if you miss the early opening.",
+   "good": "The pool opens at six, so A is correct."
+  },
+  "why": "Priya says \"the main pool is open from six in the morning ... so people can swim before work\".",
+  "wrong": [
+   "",
+   "Eight is not the opening time.",
+   "Nine is not the opening time."
+  ]
+ },
+ "L8_14": {
+  "trap": {
+   "bad": "A is tempting because classes are discussed.",
+   "good": "Only specialist sessions like climbing cost extra, so B is correct."
+  },
+  "why": "Priya says \"a few specialist ones, like the climbing sessions, cost extra\".",
+  "wrong": [
+   "Yoga is a regular class included in membership after the first month.",
+   "",
+   "Using the gym is covered by Standard membership."
+  ]
+ },
+ "L8_15": {
+  "trap": {
+   "bad": "A is tempting because climbing costs extra.",
+   "good": "The stated requirement before a first climb is the safety session, so B is correct."
+  },
+  "why": "Priya says \"everyone must attend a short safety session before their first climb\".",
+  "wrong": [
+   "A fee for climbing is mentioned, but the requirement before the first climb is the safety session.",
+   "",
+   "Booking online is never mentioned."
+  ]
+ },
+ "L8_21": {
+  "trap": {
+   "bad": "C is tempting, but the tutor actually calls it popular.",
+   "good": "The problem is that it has been studied so often, so B is correct."
+  },
+  "why": "The tutor says of the music topic \"it's been done so many times, it might be hard to find anything new\".",
+  "wrong": [
+   "It is not described as too difficult; it is over-researched.",
+   "",
+   "It is called \"a popular area\", not uninteresting."
+  ]
+ },
+ "L8_22": {
+  "trap": {
+   "bad": "C is tempting because the topic is about memory.",
+   "good": "The tutor names designing a fair test as the challenge, so B is correct."
+  },
+  "why": "The tutor says of the handwriting topic \"the challenge there would be designing a fair test\".",
+  "wrong": [
+   "Finding participants is not the stated challenge.",
+   "",
+   "Measuring memory is the challenge for a different topic, not the stated one here."
+  ]
+ },
+ "L8_23": {
+  "trap": {
+   "bad": "C is tempting as a dismissal.",
+   "good": "The stated problem is measuring mood reliably, so A is correct."
+  },
+  "why": "The tutor says of the room-colour topic \"the problem ... is measuring mood reliably. It's harder than it sounds.\"",
+  "wrong": [
+   "",
+   "Cost is not the reason given.",
+   "The tutor does not say it has no value, only that mood is hard to measure."
+  ]
+ },
+ "L8_24": {
+  "trap": {
+   "bad": "A and C are plausible research methods.",
+   "good": "The tutor recommends an experiment, so B is correct."
+  },
+  "why": "The tutor says \"I'd actually suggest an experiment rather than a questionnaire\".",
+  "wrong": [
+   "Interviews are never suggested.",
+   "",
+   "Observation is never suggested."
+  ]
+ },
+ "L8_25": {
+  "trap": {
+   "bad": "A is tempting because the students suggested twenty.",
+   "good": "The tutor advises at least thirty, so B is correct."
+  },
+  "why": "The tutor says \"I'd aim for at least thirty if you can, so your results mean something\".",
+  "wrong": [
+   "Twenty is what the students proposed; the tutor wants more.",
+   "",
+   "Fifty is not mentioned."
+  ]
+ },
+ "L9_11": {
+  "trap": {
+   "bad": "A and C are common ways to unlock things.",
+   "good": "The bikes are unlocked with the app, so B is correct."
+  },
+  "why": "The speaker says \"you unlock it with our app\".",
+  "wrong": [
+   "A card is never mentioned for unlocking.",
+   "",
+   "A key is never mentioned for unlocking."
+  ]
+ },
+ "L9_12": {
+  "trap": {
+   "bad": "A is tempting because one pound is a price that is mentioned.",
+   "good": "The first thirty minutes are free, so B is correct."
+  },
+  "why": "The speaker says \"the first thirty minutes of every journey are completely free\".",
+  "wrong": [
+   "One pound is charged only after the free thirty minutes.",
+   "",
+   "No pass is needed for the free thirty minutes."
+  ]
+ },
+ "L9_13": {
+  "trap": {
+   "bad": "A is tempting because it is a yearly pass.",
+   "good": "The pass gives the first hour free each time, so B is correct."
+  },
+  "why": "The speaker says the yearly pass \"gives you the first hour free every time\".",
+  "wrong": [
+   "It does not make all bikes free for a year.",
+   "",
+   "Helmets are not provided at all, let alone free."
+  ]
+ },
+ "L9_14": {
+  "trap": {
+   "bad": "A and B are tempting because they are bike equipment.",
+   "good": "Helmets are the one thing not provided, so C is correct."
+  },
+  "why": "The speaker says \"we don't provide helmets ... as they're difficult to share hygienically\".",
+  "wrong": [
+   "Lights come on automatically, so they are provided.",
+   "The bikes are fitted with a bell, so it is provided.",
+   ""
+  ]
+ },
+ "L9_21": {
+  "trap": {
+   "bad": "A and C are plausible general objections.",
+   "good": "The reason is that it appeals to no one, so B is correct."
+  },
+  "why": "The tutor says \"a plan aimed at everyone ends up appealing to no one\".",
+  "wrong": [
+   "Cost is not the reason given.",
+   "",
+   "Time is not the reason given."
+  ]
+ },
+ "L9_22": {
+  "trap": {
+   "bad": "B and C are plausible research methods.",
+   "good": "The tutor suggests a student survey, so A is correct."
+  },
+  "why": "The tutor says \"I'd also run a short survey of students, to find out what they'd actually pay\".",
+  "wrong": [
+   "",
+   "Interviews with shops are not suggested.",
+   "A focus group is not suggested."
+  ]
+ },
+ "L9_23": {
+  "trap": {
+   "bad": "B is tempting because targeting was discussed earlier.",
+   "good": "The warning is over-focus on advertising, so A is correct."
+  },
+  "why": "The tutor says \"don't let advertising crowd out the rest\" — price, product and place matter too.",
+  "wrong": [
+   "",
+   "They did choose a target group (students), so this is not the warning.",
+   "Length is not the warning."
+  ]
+ },
+ "L9_24": {
+  "trap": {
+   "bad": "A is tempting because the tutor adds a caution.",
+   "good": "The tutor says the logo will impress examiners, so B is correct."
+  },
+  "why": "The tutor says \"a strong brand image will impress the examiners\".",
+  "wrong": [
+   "The tutor encourages it, so it is not a waste of time.",
+   "",
+   "The tutor warns not to spend too long on it, not to do it first."
+  ]
+ },
+ "L9_25": {
+  "trap": {
+   "bad": "A is tempting because a budget involves numbers.",
+   "good": "A budget is essential because a plan without costs is not real, so B is correct."
+  },
+  "why": "The tutor says \"a plan with no costs isn't a real plan\".",
+  "wrong": [
+   "Marks for maths are not the reason.",
+   "",
+   "Being quick is not the reason."
+  ]
+ },
+ "R1_27": {
+  "trap": {
+   "bad": "A is tempting because the paragraph is critical of the model.",
+   "good": "The criticism is that habits are also shaped by wider conditions, so B is correct."
+  },
+  "why": "Paragraph G says the loop model \"can be too simple\" because \"human behaviour is influenced by social and economic factors that a three-part loop does not capture\".",
+  "wrong": [
+   "The paragraph refines habit research and calls for combining it with policy; it does not reject it completely.",
+   "",
+   "Walking is only an example of a barrier; the paragraph is not claiming it is the most useful habit.",
+   "The MIT study is described in paragraph B, not G."
+  ]
+ },
+ "R2_26": {
+  "trap": {
+   "bad": "C is tempting because city centres are hottest.",
+   "good": "The text names the poorest neighbourhoods first, so B is correct."
+  },
+  "why": "Paragraph G says \"the poorest neighbourhoods, which often have the fewest trees and the oldest buildings, should be the first to benefit\".",
+  "wrong": [
+   "The newest neighbourhoods are not mentioned as a priority.",
+   "",
+   "City centres are not named as the priority.",
+   "Cold-winter cities are a caution about white roofs, not a priority group."
+  ]
+ },
+ "R2_27": {
+  "trap": {
+   "bad": "C is tempting because exact figures for both sexes are given.",
+   "good": "The figures show more men than women; the real point is people chose discomfort over quiet, so B is correct."
+  },
+  "why": "The passage says a quarter of women and two thirds of men \"chose to shock themselves rather than sit quietly\".",
+  "wrong": [
+   "It shows the opposite — many found being alone with their thoughts uncomfortable.",
+   "",
+   "More men (two thirds) than women (a quarter) shocked themselves, so this reverses it.",
+   "The shock experiment was not about creativity."
+  ]
+ },
+ "R2_28": {
+  "trap": {
+   "bad": "A is tempting because pain suggests danger.",
+   "good": "Like pain, boredom works as a useful warning signal, so B is correct."
+  },
+  "why": "The writer says \"boredom is less a problem than a signal, much as pain tells us to remove our hand from a hot surface\".",
+  "wrong": [
+   "The point is that boredom usefully signals something, not that it is dangerous.",
+   "",
+   "The comparison is about boredom's function as a signal, not whether it can be avoided.",
+   "The comparison is functional, not a claim that boredom is physical like pain."
+  ]
+ },
+ "R2_29": {
+  "trap": {
+   "bad": "A is tempting because the study did find more ideas.",
+   "good": "The writer stresses its results have not always been repeated, so B is correct."
+  },
+  "why": "The writer says \"later attempts to repeat it have produced mixed results, so the link ... should be treated with some caution\".",
+  "wrong": [
+   "The writer urges caution, so it does not prove boredom causes creativity.",
+   "",
+   "The study was \"small\", not too large.",
+   "It is not described as the first study of boredom."
+  ]
+ },
+ "R2_30": {
+  "trap": {
+   "bad": "A is tempting as a common belief.",
+   "good": "The examples show ideas arriving in idle moments, so B is correct."
+  },
+  "why": "The writer says ideas often arrive \"during apparently idle moments: in the bath, on a walk or on a long train journey\".",
+  "wrong": [
+   "This reverses the point; ideas came in idle moments, not from hard work.",
+   "",
+   "The writer suggests filling idle moments with technology loses something, not that it helps.",
+   "The writer says the loss is \"hard to measure\", not easy."
+  ]
+ },
+ "R3_32": {
+  "trap": {
+   "bad": "A is tempting because it describes the real result.",
+   "good": "The question asks what he expected — a special ability — so B is correct."
+  },
+  "why": "The passage says \"Nass had expected them to have developed some special skill\".",
+  "wrong": [
+   "Being easily distracted is what he actually found, not what he expected.",
+   "",
+   "Improving memory is not what he expected.",
+   "Refusing to multitask is not mentioned."
+  ]
+ },
+ "R3_33": {
+  "trap": {
+   "bad": "A is tempting because the findings look negative.",
+   "good": "The writer stresses cause and effect are uncertain, so C is correct."
+  },
+  "why": "The passage says \"it is not clear ... whether multitasking caused these weaknesses or whether easily distracted people are simply more attracted to multitasking\".",
+  "wrong": [
+   "The writer says it is not clear, so the results do not prove damage.",
+   "The Utah work was a different study (supertaskers), not a repeat.",
+   "",
+   "The results are not said to apply only to students."
+  ]
+ },
+ "R3_34": {
+  "trap": {
+   "bad": "A is tempting as an optimistic reading.",
+   "good": "Supertaskers are rare, so most who think they are one are wrong — B is correct."
+  },
+  "why": "The passage says \"the great majority of people who believe they are supertaskers are mistaken\".",
+  "wrong": [
+   "Only about 2.5% were genuine supertaskers, so not anyone can learn it.",
+   "",
+   "The simulator's realism is not questioned.",
+   "Memory problems making driving dangerous is not the point of the supertasker study."
+  ]
+ },
+ "R3_35": {
+  "trap": {
+   "bad": "D is tempting because both are 'doing two things at once'.",
+   "good": "The writer finds music acceptable for routine work, so B is correct."
+  },
+  "why": "The writer says \"listening to music can make routine work more pleasant, and for some people it even improves concentration\".",
+  "wrong": [
+   "The writer does not say it always reduces concentration; for some it improves it.",
+   "",
+   "The writer does not call for banning it.",
+   "Music is not equated with phone conversations, which compete for the same resources."
+  ]
+ },
+ "R4_27": {
+  "trap": {
+   "bad": "A is tempting because closure is the usual debate.",
+   "good": "The writer shifts the focus to what zoos should be like, so B is correct."
+  },
+  "why": "The writer says \"the question is no longer whether zoos should exist but what kind of zoos we want\".",
+  "wrong": [
+   "The writer says the debate is no longer about whether zoos should exist/close.",
+   "",
+   "How many people visit is not the focus.",
+   "Which countries have the best zoos is not the focus."
+  ]
+ },
+ "R4_28": {
+  "trap": {
+   "bad": "B is tempting because the writer is critical elsewhere.",
+   "good": "Here the oryx shows zoos can save species, so A is correct."
+  },
+  "why": "The writer says the oryx \"survived only because a small number of animals had been bred in zoos\" — an example that zoos can save species.",
+  "wrong": [
+   "",
+   "The oryx is used to support breeding programmes, not criticise them.",
+   "It is not there to describe desert life.",
+   "It is not a comparison between countries."
+  ]
+ },
+ "R4_29": {
+  "trap": {
+   "bad": "C is tempting because elephants are popular animals.",
+   "good": "The writer's point is that they often live shorter lives, so B is correct."
+  },
+  "why": "The writer says elephants \"tend to live shorter lives in zoos than in protected areas in the wild\".",
+  "wrong": [
+   "Breeding is said to be difficult, not easier, in zoos.",
+   "",
+   "Their popularity with visitors is not the writer's point here.",
+   "Elephants are given as animals that should be phased out, not part of most release programmes."
+  ]
+ },
+ "R4_30": {
+  "trap": {
+   "bad": "B is tempting as a plausible methodological flaw.",
+   "good": "The criticism is that it depended on visitors' self-reports, so C is correct."
+  },
+  "why": "The writer says critics pointed out \"the study relied on visitors' own reports and did not measure any change in behaviour\".",
+  "wrong": [
+   "Being too old is not the criticism.",
+   "Too few zoos is not the criticism.",
+   "",
+   "Measuring only children is not mentioned."
+  ]
+ },
+ "R5_20": {
+  "trap": {
+   "bad": "C is tempting because Stanford appears nearby in the passage.",
+   "good": "Paragraph B links lost time to task complexity, so B is correct."
+  },
+  "why": "Paragraph B says \"the more complex the tasks were, the more time was lost\".",
+  "wrong": [
+   "The cost is not the same for all tasks; it grows with complexity.",
+   "",
+   "The switching cost was measured in 1990s experiments; Stanford was the separate attention study.",
+   "The estimate is as much as forty per cent, not under ten."
+  ]
+ },
+ "R5_21": {
+  "trap": {
+   "bad": "A is tempting because they believed they had that skill.",
+   "good": "They were actually slower at switching, so B is correct."
+  },
+  "why": "Paragraph C says the heavy multitaskers \"were slower to switch between tasks, the very skill they believed they had developed\".",
+  "wrong": [
+   "They had worse attention, not better.",
+   "",
+   "Using more technology at work is not the measured finding.",
+   "They were students, not mostly older adults."
+  ]
+ },
+ "R5_22": {
+  "trap": {
+   "bad": "A is tempting because phones can be fiddly.",
+   "good": "The danger is that the conversation uses the driver's attention, so B is correct."
+  },
+  "why": "Paragraph D says \"the conversation competes with the attention needed for the road\".",
+  "wrong": [
+   "Hands-free phones are not hard to operate; that is not the issue.",
+   "",
+   "Distracting other drivers is not mentioned.",
+   "Volume is not the issue."
+  ]
+ },
+ "R5_23": {
+  "trap": {
+   "bad": "D is tempting because 40% appears elsewhere.",
+   "good": "Supertaskers were about 2.5%, so A is correct."
+  },
+  "why": "Paragraph E says \"about two and a half per cent of participants performed just as well\".",
+  "wrong": [
+   "",
+   "Ten per cent is not the figure.",
+   "Twenty-five per cent is not the figure.",
+   "Forty per cent is the productivity-loss figure, not the share of supertaskers."
+  ]
+ },
+ "R5_27": {
+  "trap": {
+   "bad": "D is tempting because Thomas Paine was American.",
+   "good": "The point is the idea's long history, so B is correct."
+  },
+  "why": "The writer says the idea \"is not new\", citing Thomas More (16th century) and Thomas Paine (18th century).",
+  "wrong": [
+   "It was proposed centuries ago, not recently.",
+   "",
+   "It has moved from the margins towards the centre, so it was not always popular.",
+   "Being proposed by an American writer is not the same as being first tested in America."
+  ]
+ },
+ "R5_28": {
+  "trap": {
+   "bad": "C is tempting because benefits usually target the unemployed.",
+   "good": "It is cheaper because no one needs to check eligibility, so B is correct."
+  },
+  "why": "Supporters say it would be simpler than systems \"where officials must check whether each person qualifies\".",
+  "wrong": [
+   "Fewer people needing it is not the reason given.",
+   "",
+   "It would go to everyone, not only the unemployed.",
+   "Machines doing the work is a separate argument, not why it is cheaper to run."
+  ]
+ },
+ "R5_29": {
+  "trap": {
+   "bad": "C is tempting because livestock is mentioned in the passage.",
+   "good": "In Finland recipients worked slightly more, so A is correct."
+  },
+  "why": "The passage says of the Finnish recipients \"they worked slightly more, and they reported better health and less stress\".",
+  "wrong": [
+   "",
+   "They did not stop looking for work; they worked slightly more.",
+   "Buying livestock describes the Kenya project, not Finland.",
+   "They were unemployed people, not already in work."
+  ]
+ },
+ "R5_30": {
+  "trap": {
+   "bad": "B is tempting if you expect a negative verdict.",
+   "good": "The limitation is that they were small and temporary, so C is correct."
+  },
+  "why": "The writer says the experiments \"were small and temporary, and the people involved knew that the payments would end\".",
+  "wrong": [
+   "The writer does not call them badly organised.",
+   "The writer does not say the results were negative; recipients did well.",
+   "",
+   "The writer does not dismiss them for being in poor countries."
+  ]
+ },
+ "R6_24": {
+  "trap": {
+   "bad": "C is tempting if you misread the description.",
+   "good": "A stated problem is that shoes wore out quickly, so B is correct."
+  },
+  "why": "The passage says the running machine \"was heavy, and riders' shoes wore out quickly\".",
+  "wrong": [
+   "It was \"faster than walking\", not slower.",
+   "",
+   "It \"had two wheels and a seat\", so it did have a seat.",
+   "Its weight is mentioned, but not an inability to carry heavy riders."
+  ]
+ },
+ "R6_25": {
+  "trap": {
+   "bad": "C is tempting because tyres are mentioned in the same paragraph.",
+   "good": "The chain let the back wheel turn several times, so B is correct."
+  },
+  "why": "The passage says \"the chain allowed the back wheel to turn several times for each turn of the pedals, a small wheel could be as fast as a large one\".",
+  "wrong": [
+   "Being lighter is not the reason given for its speed.",
+   "",
+   "Air-filled tyres (Dunlop's later invention) added comfort, not this speed.",
+   "It was not electric."
+  ]
+ },
+ "R6_26": {
+  "trap": {
+   "bad": "D is tempting because Copenhagen and Amsterdam are flat.",
+   "good": "The stated factor is separate lanes and safe parking, so B is correct."
+  },
+  "why": "The last paragraph says cities \"with separate lanes and safe parking\" have shown a large share of journeys can be by bike.",
+  "wrong": [
+   "The passage does not say these cities ban cars.",
+   "",
+   "Making bicycles cheaper is not the stated factor.",
+   "Being flat is not the stated reason."
+  ]
+ },
+ "R7_26": {
+  "trap": {
+   "bad": "A is tempting because conservation often means preserving.",
+   "good": "Rewilding restores natural processes, so B is correct."
+  },
+  "why": "The final paragraph says rewilding \"aims to restore natural processes rather than manage every detail of the landscape\".",
+  "wrong": [
+   "It is the opposite of preserving the landscape exactly as it is.",
+   "",
+   "Removing all farms is not its aim.",
+   "It is wider than protecting only the beaver."
+  ]
+ },
+ "R7_27": {
+  "trap": {
+   "bad": "A is tempting because that is how multitasking is usually defined.",
+   "good": "The writer says it is really rapid switching, so B is correct."
+  },
+  "why": "The writer says \"what feels like multitasking is in fact rapid switching between tasks\".",
+  "wrong": [
+   "Doing two things at once is the illusion the writer rejects.",
+   "",
+   "It is not described as a sign of intelligence.",
+   "The writer says the brain cannot attend to two demanding tasks at once, not that it is impossible for anyone to do anything."
+  ]
+ },
+ "R7_28": {
+  "trap": {
+   "bad": "D is tempting because of the computer comparison.",
+   "good": "The reason is the brain reloading each task, so B is correct."
+  },
+  "why": "The writer says \"each time we return to a task, the brain has to reload what it was doing, like a computer opening a file again\".",
+  "wrong": [
+   "The tasks do not become harder; the brain must reload them.",
+   "",
+   "Growing tired is not the reason given.",
+   "The computer is only a comparison, not the cause."
+  ]
+ },
+ "R7_29": {
+  "trap": {
+   "bad": "A is tempting because it was the expectation.",
+   "good": "The surprise was that heavy multitaskers were more easily distracted, so B is correct."
+  },
+  "why": "The researchers \"expected that heavy multitaskers would have trained themselves to filter out distractions. They found the opposite\".",
+  "wrong": [
+   "Filtering distractions well is what they expected, not what they found.",
+   "",
+   "They did not find that nobody could multitask.",
+   "It did not save time; switching costs time."
+  ]
+ },
+ "R7_30": {
+  "trap": {
+   "bad": "D is tempting given the article's scepticism.",
+   "good": "It works when at least one task is automatic, so B is correct."
+  },
+  "why": "The writer says combining tasks works \"only when at least one of the tasks is automatic\".",
+  "wrong": [
+   "It fails when both tasks need conscious thought.",
+   "",
+   "Similarity of tasks is not the condition.",
+   "It is not never — it works when one task is automatic."
+  ]
+ },
+ "R8_26": {
+  "trap": {
+   "bad": "A is tempting if you expect a criticism of staff.",
+   "good": "The problem is that someone must always be present, so B is correct."
+  },
+  "why": "The passage says in hospitals, shops and factories \"where someone must always be present, reducing hours is far harder\".",
+  "wrong": [
+   "Laziness is never suggested.",
+   "",
+   "A lack of managers is not mentioned.",
+   "Being too small is not the problem raised."
+  ]
+ },
+ "R8_27": {
+  "trap": {
+   "bad": "C and D are tempting because each is a stated view.",
+   "good": "The writer says the truth is more complicated than either, so B is correct."
+  },
+  "why": "The writer says \"the truth, I would argue, is more complicated than either view allows\".",
+  "wrong": [
+   "The writer does not say both views are completely correct.",
+   "",
+   "\"Simply prisons\" is one of the two one-sided views the writer rejects.",
+   "\"Purely wonderful\" is the other one-sided view the writer rejects."
+  ]
+ },
+ "R8_28": {
+  "trap": {
+   "bad": "C is tempting if you assume pacing is natural movement.",
+   "good": "Pacing is understood as a sign of stress, so B is correct."
+  },
+  "why": "The passage says pacing is \"almost never seen in the wild and widely understood as a sign of stress\".",
+  "wrong": [
+   "It is a sign of stress, not health.",
+   "",
+   "It is \"almost never seen in the wild\", so not normal wild behaviour.",
+   "It is not described as play."
+  ]
+ },
+ "R8_29": {
+  "trap": {
+   "bad": "A is tempting if you misread the comparison.",
+   "good": "Modern enclosures resemble natural habitats, so C is correct."
+  },
+  "why": "The passage says enclosures \"are larger and designed to resemble natural habitats\".",
+  "wrong": [
+   "They are larger, not smaller.",
+   "Good zoos \"no longer take animals from the wild\".",
+   "",
+   "They still have keepers who provide puzzles and activities."
+  ]
+ },
+ "R8_30": {
+  "trap": {
+   "bad": "C is tempting because education is also praised.",
+   "good": "The strongest argument is saving species from extinction, so B is correct."
+  },
+  "why": "The writer calls saving species \"the strongest argument in the zoos' favour\", citing the oryx and condor that survived only through zoo breeding.",
+  "wrong": [
+   "Making money is not the argument.",
+   "",
+   "Entertaining children is a secondary point, not the strongest argument.",
+   "Being cheap to run is not claimed."
+  ]
+ },
+ "R9_26": {
+  "trap": {
+   "bad": "A is tempting because each method is described separately.",
+   "good": "Scientists now believe animals combine several methods, so B is correct."
+  },
+  "why": "Paragraph G says \"animals do not rely on a single method, but combine several, switching between them as conditions change\".",
+  "wrong": [
+   "The point is they use several methods, not only one.",
+   "",
+   "They can navigate at night by the stars.",
+   "Copying human maps is never suggested."
+  ]
+ },
+ "R9_27": {
+  "trap": {
+   "bad": "C is tempting because the writer later praises scientific mind-changing.",
+   "good": "Usually such people are accused of lacking principles, so B is correct."
+  },
+  "why": "The writer says politicians who change position \"are accused of lacking principles\".",
+  "wrong": [
+   "They are seen negatively, not as careful thinkers.",
+   "",
+   "Being called a good scientist is the writer's own later re-framing, not how they are usually seen.",
+   "They are not usually seen as very honest."
+  ]
+ },
+ "R9_28": {
+  "trap": {
+   "bad": "A is tempting because we often say theories are 'proved'.",
+   "good": "A theory holds only while it survives disproof, so B is correct."
+  },
+  "why": "The writer says a theory \"is accepted only for as long as it survives attempts to disprove it\".",
+  "wrong": [
+   "It is \"never simply proved once and for all\".",
+   "",
+   "It is abandoned when evidence changes, \"however famous the people who held it\".",
+   "It is accepted on evidence, not without it."
+  ]
+ },
+ "R9_29": {
+  "trap": {
+   "bad": "A is tempting because it appears in the same sentence.",
+   "good": "Grant says treat opinions like tools, so B is correct."
+  },
+  "why": "The writer says Adam Grant argues we should treat opinions \"less like treasured possessions and more like tools, to be replaced when they stop working\".",
+  "wrong": [
+   "Treasured possessions is exactly what he says we should NOT do.",
+   "",
+   "Thinking like a lawyer defending a case is the mistake he warns against.",
+   "Seeking votes like a politician is the mistake he warns against."
+  ]
+ },
+ "R9_30": {
+  "trap": {
+   "bad": "A is tempting as the logical response to counter-evidence.",
+   "good": "Research shows people often believe their views even more strongly, so B is correct."
+  },
+  "why": "The writer says when given evidence against their views, people \"often end up believing those views even more strongly\".",
+  "wrong": [
+   "They do not change their minds quickly; they dig in.",
+   "",
+   "They do not lose interest.",
+   "Becoming scientists is not what the research shows."
+  ]
+ }
+}

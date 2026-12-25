@@ -1,9 +1,65 @@
 {
 "t1": {
 "q": "The chart below shows the average number of minutes per day that people in four age groups spent on their smartphones in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-"d": "bar|Average daily smartphone use by age group, 2015 and 2025|minutes|16–24,25–39,40–59,60+|2015=150,110,70,25|2025=240,190,130,70"
+"d": "bar|Average daily smartphone use by age group, 2015 and 2025|minutes|16-24,25-39,40-59,60+|2015=150,110,70,25|2025=240,190,130,70"
+},
+"t2": {
+"q": "In many countries, more and more people are moving from rural areas to cities. Do the advantages of this trend outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+},
+"sets": [
+{
+"t1": {
+"q": "The chart below shows the average number of minutes per day that people in four age groups spent on their smartphones in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+"d": "bar|Average daily smartphone use by age group, 2015 and 2025|minutes|16-24,25-39,40-59,60+|2015=150,110,70,25|2025=240,190,130,70"
 },
 "t2": {
 "q": "In many countries, more and more people are moving from rural areas to cities. Do the advantages of this trend outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
 }
+},
+{
+"t1": {
+"q": "The graph below shows the number of international tourist arrivals (in millions) in three countries between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+"d": "line|International tourist arrivals in three countries, 2000-2020|millions|2000,2005,2010,2015,2020|Spain=46,56,52,68,83|France=77,76,76,83,90|Turkey=10,20,27,40,51"
+},
+"t2": {
+"q": "Some people believe that unpaid community service should be a compulsory part of high school programmes. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+}
+},
+{
+"t1": {
+"q": "The pie charts below show the main reasons people gave for visiting a city library in 2010 and in 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+"d": "pie|Reasons for visiting a city library, 2010 and 2020|%|Borrowing books,Using computers,Attending events,Studying|2010=55,20,10,15|2020=35,30,20,15"
+},
+"t2": {
+"q": "In many countries, the amount of rubbish that people produce is increasing. Why do you think this is happening, and what measures could be taken to reduce the amount of waste? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+}
+},
+{
+"t1": {
+"q": "The table below shows the percentage of households that owned selected appliances in one country in 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+"d": "table|Households owning selected appliances|%|2000,2020|Smartphone=5,92|Washing machine=72,95|Air conditioner=18,61|Dishwasher=10,34"
+},
+"t2": {
+"q": "Some people think that schools should teach children how to manage money as a compulsory subject. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+}
+},
+{
+"t1": {
+"q": "The bar chart below shows the average number of hours per week that men and women spent on housework in four countries. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+"d": "bar|Average weekly hours spent on housework, by gender|hours|Japan,UK,Sweden,Mexico|Men=5,9,12,8|Women=18,14,13,25"
+},
+"t2": {
+"q": "An increasing number of people now work from home rather than in an office. Do the advantages of working from home outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+}
+},
+{
+"t1": {
+"q": "The graph below shows the population (in millions) of three cities between 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+"d": "line|Population of three cities, 1990-2020|millions|1990,2000,2010,2020|City X=3.2,4.1,5.5,7.0|City Y=5.0,5.4,5.8,6.1|City Z=1.1,2.0,3.8,6.5"
+},
+"t2": {
+"q": "Some people think that governments should spend more money on improving public transport, while others believe that building more roads is a better solution. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+}
+}
+]
 }
