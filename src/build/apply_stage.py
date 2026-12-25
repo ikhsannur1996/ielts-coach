@@ -24,6 +24,7 @@ ROUTES = {  # new routes per stage: (after, insert)
     "basics:vBasics,": "basic:vBasic,",
     "bskill:vBSkill,": "basic:vBasic,",
     "blesson:vBLesson,": "basic:vBasic,",
+    "dictionary:vDictionary,": "learn:vLearn,",
 }
 for ins, after in ROUTES.items():
     if ins not in t:
