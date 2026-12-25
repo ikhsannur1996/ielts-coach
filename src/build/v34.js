@@ -1,9 +1,9 @@
 /* ---------- v34: Dictionary — Known/Learning marks + CEFR level & status filters ---------- */
 /* supersedes the v33 Dictionary view functions (same route `dictionary`). */
 DQ.lvl="";DQ.stat="";
-function dicStatVal(w){return (S.dicStat||{})[(w||"").toLowerCase()]||0;}  /* 0 none, 1 learning, 2 known */
+function dicStatVal(w){return (S.dicStat||{})[(w||"").toLowerCase()]||0;}  /* 0 none, 2 known. Learning = word is in My words (inBank). */
 function dicSetStat(w,v){S.dicStat=S.dicStat||{};var k=(w||"").toLowerCase();if(dicStatVal(w)===v)delete S.dicStat[k];else S.dicStat[k]=v;save();}
-function dicStatCounts(){var l=0,k=0,m=S.dicStat||{};for(var w in m){if(m[w]===1)l++;else if(m[w]===2)k++;}return {l:l,k:k};}
+function dicStatCounts(){var k=0,m=S.dicStat||{};for(var w in m){if(m[w]===2)k++;}return {k:k,l:(S.wordBank||[]).length};}
 
 function dicCard(e,note){
  var w=e.w,st=dicStatVal(w);
@@ -18,17 +18,16 @@ function dicCard(e,note){
   +(e.syn?'<div class="muted" style="margin-top:4px">Synonym: '+esc(e.syn)+'</div>':'')
   +(e.ex?'<div class="muted" style="margin-top:4px">“'+esc(e.ex)+'”</div>':'')
   +'<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px">'
-   +'<button class="pill'+(st===1?' on':'')+'" data-dstat="1|'+esc(w)+'">📘 Learning</button>'
    +'<button class="pill'+(st===2?' on':'')+'" data-dstat="2|'+esc(w)+'">✓ Known</button>'
-   +'<button class="pill" data-dadd="'+esc(w)+'">'+(inBank(w)?'✓ In My words':'➕ My words')+'</button>'
+   +'<button class="pill'+(inBank(w)?' on':'')+'" data-dadd="'+esc(w)+'">'+(inBank(w)?'✓ In My words':'➕ Add to My words')+'</button>'
   +'</div></div>';
 }
 function dicMatch(e){
  if(DQ.lvl&&e.lv!==DQ.lvl)return false;
- if(DQ.stat){var v=dicStatVal(e.w);
-  if(DQ.stat==="new"&&v)return false;
-  if(DQ.stat==="learning"&&v!==1)return false;
-  if(DQ.stat==="known"&&v!==2)return false;}
+ if(DQ.stat){var known=dicStatVal(e.w)===2,inb=inBank(e.w);
+  if(DQ.stat==="known"&&!known)return false;
+  if(DQ.stat==="learning"&&!inb)return false;
+  if(DQ.stat==="new"&&(known||inb))return false;}
  return true;
 }
 function dicBindRes(D){
@@ -36,7 +35,7 @@ function dicBindRes(D){
  onAll("[data-dadd]",function(el){
   var w=el.getAttribute("data-dadd"),lw=w.toLowerCase();dicIndex(D);
   var e=(D._map[lw]!=null)?D.words[D._map[lw]]:DEXTRA[lw];
-  if(e){dicAddBank(e);el.textContent="✓ In My words";}
+  if(e&&!inBank(w)){dicAddBank(e);dicRenderRes(D);dicUpdateCounts();}
  });
  onAll("[data-dstat]",function(el){
   var parts=el.getAttribute("data-dstat").split("|"),v=+parts[0],w=parts.slice(1).join("|");
@@ -57,7 +56,7 @@ function dicBindRes(D){
 }
 function dicUpdateCounts(){
  var el=document.getElementById("dicCounts");if(!el)return;var c=dicStatCounts();
- el.textContent=c.k+" known · "+c.l+" learning";
+ el.textContent=c.k+" known · "+c.l+" in My words";
 }
 function dicRenderRes(D){
  var box=document.getElementById("dicRes");if(!box)return;
@@ -72,7 +71,7 @@ function dicRenderRes(D){
   dicIndex(D);
   var lt=DQ.letter?DQ.letter.toLowerCase():"";
   for(var i=0;i<D.words.length;i++){var e=D.words[i];if(lt&&D._keys[i].charAt(0)!==lt)continue;if(!dicMatch(e))continue;list.push({e:e});if(list.length>=CAP){capped=true;break;}}
-  var label=(DQ.letter?'“'+DQ.letter.toUpperCase()+'”':'')+(DQ.lvl?(DQ.letter?" · ":"")+DQ.lvl:"")+(DQ.stat?(DQ.letter||DQ.lvl?" · ":"")+({learning:"Learning",known:"Known","new":"Not marked"}[DQ.stat]):"");
+  var label=(DQ.letter?'“'+DQ.letter.toUpperCase()+'”':'')+(DQ.lvl?(DQ.letter?" · ":"")+DQ.lvl:"")+(DQ.stat?(DQ.letter||DQ.lvl?" · ":"")+({learning:"In My words",known:"Known","new":"Not marked"}[DQ.stat]):"");
   h='<div class="muted">'+list.length+(capped?"+":"")+' words'+(label?" · "+esc(label):"")+(capped?' (showing first '+CAP+' — search to narrow)':'')+'</div>'+list.map(function(x){return dicCard(x.e,"");}).join("");
  }else{
   h='<div class="card">Type a word above, pick a letter, or filter by level or status.</div>';
@@ -97,7 +96,7 @@ function vDictionary(){
  h+='<div class="muted" style="margin:2px 0">Level</div><div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px">'
    +pill("","",'dlvl',"All")+["A1","A2","B1","B2","C1","C2"].map(function(l){return pill(l,DQ.lvl,'dlvl',l);}).join("")+'</div>';
  h+='<div class="muted" style="margin:2px 0">Status</div><div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px">'
-   +pill("",DQ.stat,'dstatf',"All")+pill("learning",DQ.stat,'dstatf',"📘 Learning")+pill("known",DQ.stat,'dstatf',"✓ Known")+pill("new",DQ.stat,'dstatf',"◻ New")+'</div>';
+   +pill("",DQ.stat,'dstatf',"All")+pill("known",DQ.stat,'dstatf',"✓ Known")+pill("learning",DQ.stat,'dstatf',"📘 In My words")+pill("new",DQ.stat,'dstatf',"◻ New")+'</div>';
  var A="ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
  h+='<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px">'+pill("",DQ.letter,'dl',"A–Z")+A.map(function(ch){return pill(ch,DQ.letter,'dl',ch);}).join("")+'</div>';
  h+='<div id="dicRes"></div>';
