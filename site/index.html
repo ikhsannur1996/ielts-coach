@@ -7033,6 +7033,68 @@ function startState(){
   after(snap);
  },function(e){loaded=true;clearTimeout(bootTimer);diagAdd("load",e);toast("Progress could not be loaded ("+(e&&e.code||"error")+").");render();});
 }
+/* ---------- v38: Preposition & Word Choice special menu (Academic) ---------- */
+var PWC="content/prepwc.json";
+function pwcRun(list,title){
+ runQuiz({title:title,src:"Preposition & Word Choice",items:list.map(function(x){return Object.assign({s:"G"},{q:x.q,o:x.o,a:x.a,e:x.e});}),back:{v:"prepwc"},onFinish:function(r){try{logAct("Grammar",title,r.c,r.n);}catch(e){}return "";}});
+}
+function vPrepWC(){
+ var h=backBtn("Learn")+'<h1>🧭 Preposition &amp; Word Choice</h1>';
+ if(!J(PWC)){
+  app.innerHTML=h+'<div class="card">Loading…</div>';
+  on("back",function(){go({v:"learn"});});
+  loadJSON(PWC).then(function(){if(route.v==="prepwc")render();},function(){
+   if(route.v!=="prepwc")return;
+   app.innerHTML=h+'<div class="card">Could not load this section. Check your connection.<div style="margin-top:8px"><button class="btn" id="pwcRetry">Retry</button></div></div>';
+   on("back",function(){go({v:"learn"});});on("pwcRetry",function(){delete EXD[PWC];render();});
+  });
+  return;
+ }
+ var D=J(PWC),Q=(D&&D.q)||[],L=(D&&D.lessons)||[];
+ h+='<div class="muted">Master the small words that cost Academic marks: dependent prepositions, in/on/at, Task 1 data language and commonly confused words.</div>';
+ h+='<h2>Lessons</h2>';
+ L.forEach(function(les,i){
+  h+='<details class="card"'+(i===0?' open':'')+'><summary style="cursor:pointer;font-weight:600;list-style:none">'+(les.icon?les.icon+' ':'')+esc(les.title)+'</summary><div style="margin-top:8px">'+md(les.md)+'</div></details>';
+ });
+ var cats=[["dep","Dependent prepositions"],["tp","Prepositions of time & place"],["t1","Describing data (Task 1)"],["wc","Word choice: confused words"]];
+ h+='<h2>Practice</h2><div class="card"><div class="muted" style="margin-bottom:8px">Instant feedback on every answer, with why each option is right or wrong — offline.</div><button class="btn" id="pwcAll">Practice all ('+Q.length+' questions)</button></div>';
+ h+='<div class="card"><ul class="list">'+cats.map(function(c){var n=Q.filter(function(q){return q.cat===c[0];}).length;return '<li class="tap" data-pc="'+c[0]+'"><div class="between"><div><b>'+esc(c[1])+'</b><div class="muted">'+n+' questions</div></div><span>›</span></div></li>';}).join("")+'</ul></div>';
+ app.innerHTML=h;
+ on("back",function(){go({v:"learn"});});
+ on("pwcAll",function(){pwcRun(shuffle(Q.slice()),"Preposition & Word Choice · All");});
+ var names={dep:"Dependent prepositions",tp:"Time & place",t1:"Task 1 data",wc:"Word choice"};
+ onAll("[data-pc]",function(el){var c=el.getAttribute("data-pc");pwcRun(shuffle(Q.filter(function(q){return q.cat===c;})),"Preposition & Word Choice · "+names[c]);});
+}
+/* route dispatch for prepwc (render is called by name, so wrapping the binding works) */
+var _renderPWC=render;
+render=function(){
+ if(route&&route.v==="prepwc"&&loaded&&!quiz){
+  if(app.classList)app.classList.remove("wide");
+  applyTheme();vPrepWC();bindSay();
+  if(typeof p4AfterRender==="function")p4AfterRender();
+  return;
+ }
+ return _renderPWC();
+};
+/* tab highlight: Preposition & Word Choice lives under Learn */
+var _tabOfPWC=tabOf;
+tabOf=function(r){if(r&&r.v==="prepwc")return "learn";return _tabOfPWC(r);};
+/* Learn hub: insert the card BEFORE Dictionary, so Dictionary stays last */
+var _vLearnPWC=vLearn;
+vLearn=function(){
+ _vLearnPWC();
+ if(route&&route.v!=="learn")return;
+ var grids=document.querySelectorAll(".skillgrid");
+ if(grids&&grids[0]){
+  var card=document.createElement("div");
+  card.className="card tap";card.setAttribute("role","button");card.tabIndex=0;
+  card.innerHTML='<div class="big">🧭</div><b>Preposition &amp; Word Choice</b><div class="muted">'+esc("Prepositions, Task 1 data language and commonly confused words")+'</div>';
+  card.onclick=function(){go({v:"prepwc"});};
+  var last=grids[0].lastElementChild;
+  if(last)grids[0].insertBefore(card,last);else grids[0].appendChild(card);
+ }
+};
+try{SRCH_PAGES.push(["Preposition and word choice","prepwc"]);}catch(e){}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();
 window.__coach={get S(){return S;},go:go,parseDoc:parseDoc,md:md,audio:function(){return {on:APLAY.on,ok:AUD.ok,t:AEL?AEL.currentTime:null,src:AEL?String(AEL.src).slice(0,30):null,aix:!!AIX,tts:TTS};}};
 })();
