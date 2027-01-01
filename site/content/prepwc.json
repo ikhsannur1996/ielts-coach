@@ -332,6 +332,363 @@
         {"q":"I would strongly ___ you to start revising early.","o":["advise","advice","advised"],"a":0,"e":"advise = the verb.","wx":["","'advice' is the noun, not the verb needed here.","'advised' is past tense and does not fit 'would ___'."]},
         {"q":"Be careful not to ___ your boarding pass.","o":["lose","loose","loss"],"a":0,"e":"lose = to fail to keep something.","wx":["","'loose' means not tight, an adjective.","'loss' is a noun, not the verb needed here."]}
       ]
+    },
+    {
+      "k": "purpose-cond",
+      "icon": "🎯",
+      "name": "Purpose and condition",
+      "blurb": "in order to, so that, unless, provided that",
+      "secs": {
+        "rules": "#### Purpose (why something is done)\n- **to / in order to / so as to** + base verb — She studied hard *to* pass. *In order to* reduce waste, we recycle.\n- **so that** + clause (subject + verb) — We left early *so that* we would not be late.\n- **for** + noun / -ing (general purpose) — a tool *for* cutting.\n\n#### Condition (when or if something happens)\n- **if** + clause — *If* prices rise, demand falls.\n- **unless** (= if not) — You will fail *unless* you practise.\n- **provided that / as long as** + clause — You may pass *provided that* you score 80%.\n- **in case of** + noun / **in case** + clause — *In case of* fire, leave at once.",
+        "tables": "| Linker | Role | Followed by |\n| --- | --- | --- |\n| to, in order to, so as to | purpose | base verb |\n| so that | purpose | clause |\n| for | purpose | noun / -ing |\n| if, unless | condition | clause |\n| provided that, as long as | condition | clause |\n| in case of | condition | noun |",
+        "examples": "- Governments raise taxes *in order to* fund public services.\n- Cities build cycle lanes *so that* more people will cycle.\n- *Unless* action is taken, pollution will worsen.\n- Students can improve quickly *provided that* they practise daily.\n- *In case of* an emergency, call the given number.",
+        "mistakes": "- ❌ *for to reduce costs* → ✅ **to reduce costs** / **in order to reduce costs**\n- ❌ *in order that reduce* → ✅ **in order to reduce** (verb) or **so that we reduce** (clause)\n- ❌ *unless you don't study* → ✅ **unless you study** (unless already means 'if not')\n- ❌ *in case of it rains* → ✅ **in case it rains** (clause) / **in case of rain** (noun)\n- ❌ *so that to pass* → ✅ **so that I can pass** (clause)",
+        "ielts": "- Use **in order to** for purpose in Task 2 — it is clearer and more formal than a bare *to*.\n- Remember **unless = if not**, so never add another negative after it."
+      },
+      "q": [
+        {"q":"Governments raise taxes ___ fund public services.","o":["in order to","in order","for to"],"a":0,"e":"in order to + base verb (purpose).","wx":["","'in order' alone is incomplete; add 'to'.","'for to' is never correct in English."]},
+        {"q":"Cities build cycle lanes ___ more people will cycle.","o":["so that","so as to","to"],"a":0,"e":"so that + a clause (subject + verb).","wx":["","'so as to' is followed by a base verb, not a clause.","'to' is followed by a base verb, not a clause."]},
+        {"q":"Air quality will not improve ___ strong action is taken.","o":["unless","if","so that"],"a":0,"e":"unless = if not (the condition for no improvement).","wx":["","'if' would reverse the meaning here.","'so that' shows purpose, not condition."]},
+        {"q":"Learners progress quickly ___ they practise every day.","o":["provided that","in case of","so as to"],"a":0,"e":"provided that + clause = on condition that.","wx":["","'in case of' is followed by a noun, not a clause.","'so as to' shows purpose and takes a base verb."]},
+        {"q":"___ fire, passengers must use the nearest exit.","o":["In case of","In case","Unless"],"a":0,"e":"in case of + noun (fire).","wx":["","'in case' is followed by a clause, not just a noun.","'unless' shows condition differently and needs a clause."]},
+        {"q":"She took an umbrella ___ it rained later.","o":["in case","in case of","so that"],"a":0,"e":"in case + clause (as a precaution).","wx":["","'in case of' needs a noun, not the clause 'it rained'.","'so that' shows purpose, not precaution."]}
+      ]
+    },
+    {
+      "k": "duration",
+      "icon": "⏳",
+      "name": "Duration: for, since, during, by",
+      "blurb": "for / since / during / while / until",
+      "secs": {
+        "rules": "These prepositions answer 'how long?' or 'when within a period?'\n\n- **for** + a length of time — *for* three hours, *for* ten years.\n- **since** + a starting point — *since* 2010, *since* Monday (used with the present perfect).\n- **during** + a noun / period — *during* the lesson, *during* summer.\n- **while** + a clause — *while* I was studying.\n- **by** + a deadline (not later than) — finish *by* Friday.\n- **until / till** + an end point (up to that time) — wait *until* 5 p.m.",
+        "tables": "| Preposition | Answers | Example |\n| --- | --- | --- |\n| for | how long (length) | for two years |\n| since | from when (start) | since 2015 |\n| during | within a period (noun) | during the war |\n| while | within a period (clause) | while he slept |\n| by | deadline (point) | by Monday |\n| until / till | up to (end point) | until noon |",
+        "examples": "- The company has operated *for* over fifty years.\n- Sales have grown steadily *since* 2015.\n- Attendance fell *during* the winter months.\n- *While* the economy grew, wages stayed flat.\n- The report must be submitted *by* Friday.\n- The shop stays open *until* midnight.",
+        "mistakes": "- ❌ *since three years* → ✅ **for three years** (length) / **since 2021** (start)\n- ❌ *during I was young* → ✅ **while I was young** (clause) / **during my youth** (noun)\n- ❌ *until Friday* (for a deadline) → ✅ **by Friday** (finish not later than Friday)\n- ❌ *for 2010* → ✅ **since 2010**\n- ❌ *by the lesson* → ✅ **during the lesson**",
+        "ielts": "- **by vs until**: *by* = a deadline (one action), *until* = a situation that continues up to a time.\n- **for vs since**: *for* + a length (three years), *since* + a start point (2020), usually with the present perfect."
+      },
+      "q": [
+        {"q":"The company has operated ___ over fifty years.","o":["for","since","during"],"a":0,"e":"for + a length of time.","wx":["","'since' needs a starting point, not a length.","'during' needs a noun period, not a length."]},
+        {"q":"Online sales have grown steadily ___ 2015.","o":["since","for","during"],"a":0,"e":"since + a starting point (2015).","wx":["","'for' needs a length of time, not a start point.","'during' needs a noun period, not a start point."]},
+        {"q":"Attendance dropped sharply ___ the winter months.","o":["during","while","for"],"a":0,"e":"during + a noun period.","wx":["","'while' is followed by a clause, not a noun.","'for' shows length, not 'within this period'."]},
+        {"q":"___ the economy grew, average wages stayed flat.","o":["While","During","Since"],"a":0,"e":"while + a clause (the economy grew).","wx":["","'during' needs a noun, not a clause.","'since' marks a start point, not a contrast period."]},
+        {"q":"The assignment must be submitted ___ Friday at the latest.","o":["by","until","for"],"a":0,"e":"by + a deadline (not later than).","wx":["","'until' means continuing up to a time, not a deadline.","'for' shows length, not a deadline."]},
+        {"q":"The library stays open ___ midnight during exams.","o":["until","by","since"],"a":0,"e":"until + the end point of a continuing situation.","wx":["","'by' marks a deadline for one action, not a continuing state.","'since' marks a start point, not an end point."]}
+      ]
+    },
+    {
+      "k": "reporting",
+      "icon": "🗣️",
+      "name": "Reporting and citation verbs",
+      "blurb": "according to, argue that, suggest that",
+      "secs": {
+        "rules": "In academic writing you report other people's ideas. Most reporting verbs are followed by **that + a clause**; sources use **according to**.\n\n- **according to** + a source (not a person's opinion of your own) — *According to* the study, …\n- **argue / claim / suggest / state / point out / note that** + clause — Smith *argues that* costs will rise.\n- **suggest / recommend** + that + (should) — The report *recommends that* funding (should) increase.\n- **based on** + noun — conclusions *based on* data.\n- Avoid *say* in formal writing; prefer *state, argue, claim, maintain*.",
+        "tables": "| Verb / phrase | Followed by | Example |\n| --- | --- | --- |\n| according to | a source (noun) | according to the report |\n| argue, claim, state, note | that + clause | argues that it works |\n| suggest, point out | that + clause | suggests that demand fell |\n| recommend, propose | that + (should) | recommends that it be changed |\n| based on | noun | based on evidence |",
+        "examples": "- *According to* the latest data, unemployment is falling.\n- The authors *argue that* online learning is effective.\n- The study *suggests that* diet affects concentration.\n- The report *points out that* costs have doubled.\n- These conclusions are *based on* a large survey.",
+        "mistakes": "- ❌ *according to me* → ✅ **in my opinion** (use *according to* for sources)\n- ❌ *according to the report says* → ✅ **according to the report, …** or **the report says that …** (not both)\n- ❌ *suggest to increase funding* → ✅ **suggest increasing funding** / **suggest that funding increase**\n- ❌ *argue about that costs rise* → ✅ **argue that costs rise**\n- ❌ *based in evidence* → ✅ **based on evidence**",
+        "ielts": "- Vary your reporting verbs (*argue, claim, suggest, maintain, point out*) instead of repeating *say* — it lifts Lexical Resource.\n- Keep **according to** for external sources and **in my opinion / in my view** for your own stance."
+      },
+      "q": [
+        {"q":"___ the latest survey, online learning is expanding rapidly.","o":["According to","According","Based"],"a":0,"e":"according to + a source.","wx":["","'according' alone is incomplete; add 'to'.","'based' needs 'on' and a different structure."]},
+        {"q":"The researchers ___ that early education improves outcomes.","o":["argue","argue about","argue on"],"a":0,"e":"argue that + clause (no preposition before 'that').","wx":["","'argue about' is followed by a topic, not a 'that' clause.","'argue on' is not used before a 'that' clause."]},
+        {"q":"The study ___ that diet affects concentration.","o":["suggests","suggests to","suggests about"],"a":0,"e":"suggest that + clause.","wx":["","'suggests to' + verb is incorrect for reporting an idea.","'suggests about' is not a valid structure."]},
+        {"q":"These conclusions are ___ a large national survey.","o":["based on","based in","based of"],"a":0,"e":"based on + noun.","wx":["","'based in' refers to location.","'based of' is incorrect."]},
+        {"q":"The report ___ that energy costs have doubled.","o":["points out","points","points on"],"a":0,"e":"point out that + clause.","wx":["","'points' alone is incomplete here; use 'points out'.","'points on' is not the correct phrasal form."]},
+        {"q":"The committee ___ that the rule be reviewed.","o":["recommends","recommends to","recommends about"],"a":0,"e":"recommend that + (should) + base verb.","wx":["","'recommends to' + verb is not used in this reporting pattern.","'recommends about' is incorrect."]}
+      ]
+    },
+    {
+      "k": "set-phrases",
+      "icon": "📎",
+      "name": "Set academic phrases",
+      "blurb": "with regard to, in favour of, on behalf of",
+      "secs": {
+        "rules": "Fixed prepositional phrases that sound formal and precise in academic writing. Learn each as a chunk.\n\n- **with regard to / regarding / in relation to** (= about) — *With regard to* cost, …\n- **in favour of / against** — most people are *in favour of* the plan.\n- **on behalf of** (= representing) — speaking *on behalf of* the group.\n- **in response to** (= reacting) — *in response to* demand.\n- **in the case of** (= for this example) — *In the case of* large cities, …\n- **with the exception of** (= except) — all regions, *with the exception of* the north.\n- **in line with** (= matching) — *in line with* the trend.",
+        "tables": "| Phrase | Meaning | Example |\n| --- | --- | --- |\n| with regard to | about | with regard to safety |\n| in relation to | about / compared with | in relation to income |\n| in favour of | supporting | in favour of reform |\n| on behalf of | representing | on behalf of students |\n| in response to | reacting to | in response to demand |\n| with the exception of | except | with the exception of June |",
+        "examples": "- *With regard to* cost, the first option is cheaper.\n- A clear majority are *in favour of* stricter laws.\n- The speaker accepted the award *on behalf of* the team.\n- Prices were cut *in response to* falling demand.\n- Every month rose, *with the exception of* December.",
+        "mistakes": "- ❌ *with regards to* (in formal writing) → ✅ **with regard to** (singular)\n- ❌ *in favour for* → ✅ **in favour of**\n- ❌ *on behalf from* → ✅ **on behalf of**\n- ❌ *in response of* → ✅ **in response to**\n- ❌ *with exception of* → ✅ **with the exception of**",
+        "ielts": "- These phrases add formality and precision in Task 2, but use them sparingly — one or two per essay is enough.\n- **In the case of** and **with the exception of** are very useful for describing specific data points in Task 1."
+      },
+      "q": [
+        {"q":"___ cost, the first option is clearly the cheaper one.","o":["With regard to","With regards to","In regard of"],"a":0,"e":"with regard to (singular 'regard') = about.","wx":["","'with regards to' is informal; use singular 'regard' in writing.","'in regard of' is not standard."]},
+        {"q":"A clear majority of citizens are ___ stricter environmental laws.","o":["in favour of","in favour for","in favour to"],"a":0,"e":"in favour of + noun.","wx":["","'in favour for' is incorrect.","'in favour to' is incorrect."]},
+        {"q":"She accepted the prize ___ the whole research team.","o":["on behalf of","on behalf from","in behalf to"],"a":0,"e":"on behalf of = representing.","wx":["","'on behalf from' is incorrect.","'in behalf to' is incorrect."]},
+        {"q":"Prices were reduced ___ a sharp fall in demand.","o":["in response to","in response of","in response for"],"a":0,"e":"in response to = reacting to.","wx":["","'in response of' is incorrect.","'in response for' is incorrect."]},
+        {"q":"Every month saw growth, ___ December, which fell.","o":["with the exception of","with exception of","with the exception to"],"a":0,"e":"with the exception of = except.","wx":["","'with exception of' is missing 'the'.","'with the exception to' is incorrect."]},
+        {"q":"The results are broadly ___ the national trend.","o":["in line with","in line of","on line with"],"a":0,"e":"in line with = matching / consistent with.","wx":["","'in line of' is incorrect.","'on line with' changes the meaning (online)."]}
+      ]
+    },
+    {
+      "k": "proportion",
+      "icon": "🥧",
+      "name": "Proportion and quantity",
+      "blurb": "the majority of, a proportion of, two-thirds of",
+      "secs": {
+        "rules": "Language for parts of a whole — essential in Task 1 and Task 2.\n\n#### Proportion phrases\n- **the majority of / a minority of** + plural noun — *the majority of* students.\n- **a (large/small) proportion of / percentage of** + noun.\n- **fractions**: *half of, a third of, two-thirds of, a quarter of* + noun.\n\n#### Agreement (singular or plural?)\n- With these phrases, the verb matches the noun after *of*: *The majority of people **are** …*; *A third of the water **is** …*\n- **the number of** + plural → singular verb: *The number of cars **is** rising.*\n- **a number of** + plural → plural verb: *A number of studies **have** shown …*",
+        "tables": "| Phrase | Used with | Example |\n| --- | --- | --- |\n| the majority of | countable plural | the majority of voters |\n| a minority of | countable plural | a minority of firms |\n| a proportion of | count / uncount | a large proportion of income |\n| two-thirds of | count / uncount | two-thirds of the budget |\n| the number of | plural (→ singular verb) | the number of users is |\n| a number of | plural (→ plural verb) | a number of issues are |",
+        "examples": "- *The majority of* respondents supported the plan.\n- Only *a small proportion of* energy comes from solar power.\n- Nearly *two-thirds of* the budget is spent on salaries.\n- *The number of* international students *has* risen sharply.\n- *A number of* factors *contribute* to this trend.",
+        "mistakes": "- ❌ *the majority of people is* → ✅ **the majority of people are**\n- ❌ *the number of cars are rising* → ✅ **the number of cars is rising**\n- ❌ *a large amount of students* → ✅ **a large number of students** (countable)\n- ❌ *two third of* → ✅ **two-thirds of**\n- ❌ *majority of the* (no article) in formal writing → ✅ **the majority of the** / **most of the**",
+        "ielts": "- Vary your proportion language in Task 1: *the majority of, roughly half of, a significant proportion of, only a fraction of*.\n- Watch the verb: **the number of … is** (singular) but **a number of … are** (plural)."
+      },
+      "q": [
+        {"q":"The majority of respondents ___ the new policy.","o":["support","supports","is supporting"],"a":0,"e":"the majority of + plural noun takes a plural verb.","wx":["","'supports' is singular; the noun after 'of' is plural.","'is supporting' is singular and does not agree with 'respondents'."]},
+        {"q":"The number of international students ___ risen sharply.","o":["has","have","are"],"a":0,"e":"'the number of' takes a singular verb (has).","wx":["","'have' is plural; 'the number of' is treated as singular.","'are' is plural and does not fit here."]},
+        {"q":"Only a small ___ of energy comes from renewable sources.","o":["proportion","number","amount"],"a":0,"e":"a proportion of works for uncountable 'energy'.","wx":["","'number of' needs a countable plural noun.","'amount of' is possible but 'proportion' fits 'a small ___ of energy' best for a share."]},
+        {"q":"Nearly ___ of the budget is spent on salaries.","o":["two-thirds","two-third","two thirds of"],"a":0,"e":"two-thirds (hyphenated, plural) + of.","wx":["","'two-third' should be plural: two-thirds.","'two thirds of' repeats 'of', which is already in the sentence."]},
+        {"q":"A number of factors ___ to this trend.","o":["contribute","contributes","is contributing"],"a":0,"e":"'a number of' takes a plural verb (contribute).","wx":["","'contributes' is singular; 'a number of' is plural.","'is contributing' is singular and does not agree."]},
+        {"q":"A large ___ of students now study online.","o":["number","amount","deal"],"a":0,"e":"a number of + countable plural (students).","wx":["","'amount of' is for uncountable nouns.","'a deal of' is incomplete (only 'a great deal of')."]}
+      ]
+    },
+    {
+      "k": "quantifiers",
+      "icon": "🔢",
+      "name": "Quantifiers: much, many, few, little",
+      "blurb": "much/many, few/little, some/any",
+      "secs": {
+        "rules": "Quantifiers must match countable or uncountable nouns.\n\n- **many / few / a few** + countable plural — *many* cars, *few* options.\n- **much / little / a little** + uncountable — *much* time, *little* water.\n- **a lot of / plenty of / some** + both (informal *a lot of*).\n- **few** (= almost none, negative) vs **a few** (= some, positive): *Few* people came. *A few* people stayed.\n- **little** (= almost none) vs **a little** (= some).\n- Use **much** mainly in questions/negatives; in positive sentences prefer *a lot of / a great deal of*.",
+        "tables": "| Quantifier | Noun type | Example |\n| --- | --- | --- |\n| many, few, a few | countable plural | many students |\n| much, little, a little | uncountable | much progress |\n| a lot of, plenty of | both | a lot of data |\n| few (almost none) | countable | few jobs remain |\n| a few (some) | countable | a few options exist |",
+        "examples": "- *Many* countries have reduced emissions.\n- There is *little* evidence for this claim.\n- *A few* studies support the idea, but most do not.\n- The project made *a great deal of* progress.\n- *Few* people walk to work in modern cities.",
+        "mistakes": "- ❌ *much cars* → ✅ **many cars** (countable)\n- ❌ *many money* → ✅ **much money / a lot of money** (uncountable)\n- ❌ *She has much friends* → ✅ **many friends / a lot of friends**\n- ❌ *few water* → ✅ **little water**\n- Note meaning: *few* = almost none; *a few* = some.",
+        "ielts": "- In positive statements, **a lot of / a great deal of** sounds more natural than *much*.\n- The *few / a few* and *little / a little* contrast can change your meaning — choose carefully in Writing."
+      },
+      "q": [
+        {"q":"___ countries have successfully reduced their emissions.","o":["Many","Much","A little"],"a":0,"e":"many + countable plural (countries).","wx":["","'much' is for uncountable nouns, not 'countries'.","'a little' is for uncountable nouns."]},
+        {"q":"There is ___ evidence to support this claim.","o":["little","few","many"],"a":0,"e":"little + uncountable (evidence).","wx":["","'few' is for countable plural nouns.","'many' is for countable plural nouns."]},
+        {"q":"The researchers made ___ progress in just one year.","o":["a great deal of","many","a great number of"],"a":0,"e":"a great deal of + uncountable (progress).","wx":["","'many' is for countable nouns, but progress is uncountable.","'a great number of' is for countable nouns."]},
+        {"q":"___ people walk to work in large modern cities.","o":["Few","Little","Much"],"a":0,"e":"Few + countable plural (people), meaning almost none.","wx":["","'little' is for uncountable nouns.","'much' is for uncountable nouns."]},
+        {"q":"She has ___ friends at her new university already.","o":["a few","a little","much"],"a":0,"e":"a few + countable plural (friends), meaning some.","wx":["","'a little' is for uncountable nouns.","'much' is for uncountable nouns."]},
+        {"q":"How ___ time do we have before the deadline?","o":["much","many","few"],"a":0,"e":"much + uncountable (time), common in questions.","wx":["","'many' is for countable nouns.","'few' is for countable nouns."]}
+      ]
+    },
+    {
+      "k": "change-adv",
+      "icon": "📉",
+      "name": "Describing change (adverbs)",
+      "blurb": "sharply, steadily, gradually, slightly",
+      "secs": {
+        "rules": "In Task 1 you describe *how* something changes using adverbs, and the matching adjectives with nouns.\n\n#### Degree of change\n- big/fast change: **sharply, dramatically, rapidly, significantly, steeply**.\n- small change: **slightly, marginally, gradually**.\n- steady change: **steadily, consistently, gradually**.\n\n#### Two structures\n- **verb + adverb**: Prices rose *sharply*.\n- **a/an + adjective + noun**: There was *a sharp rise* in prices.\n- **Fluctuate / remain stable / level off** for no clear direction.",
+        "tables": "| Meaning | Adverb (verb +) | Adjective (+ noun) |\n| --- | --- | --- |\n| large, fast | sharply, dramatically | a sharp, dramatic … |\n| small | slightly, marginally | a slight, marginal … |\n| steady | steadily, gradually | a steady, gradual … |\n| no change | remained stable | — |\n| up and down | fluctuated | a fluctuation |",
+        "examples": "- Sales rose *sharply* in the first quarter.\n- The figure fell *slightly* before recovering.\n- Prices increased *steadily* over the decade.\n- Equivalent noun form: There was *a sharp rise* in sales.\n- Temperatures *fluctuated* throughout the year.",
+        "mistakes": "- ❌ *rose sharp* → ✅ **rose sharply** (verb needs an adverb)\n- ❌ *a sharply rise* → ✅ **a sharp rise** (noun needs an adjective)\n- ❌ *increased in a sharp way* → ✅ **increased sharply** (more concise)\n- ❌ *dramatically increase of 5%* → ✅ **a dramatic increase of 5%**\n- ❌ *remained stable at … by 5%* → ✅ **remained stable at 5%**",
+        "ielts": "- Pair the right form: **verb + adverb** (*rose sharply*) OR **adjective + noun** (*a sharp rise*). Do not mix them.\n- Vary your words so you do not repeat *increased* every sentence: *climbed, surged, dipped, levelled off*."
+      },
+      "q": [
+        {"q":"Between 2000 and 2005, sales rose ___.","o":["sharply","sharp","a sharp"],"a":0,"e":"a verb (rose) needs an adverb (sharply).","wx":["","'sharp' is an adjective; verbs take adverbs.","'a sharp' starts a noun phrase, not an adverb."]},
+        {"q":"There was a ___ rise in unemployment that year.","o":["sharp","sharply","sharpen"],"a":0,"e":"a noun (rise) needs an adjective (sharp).","wx":["","'sharply' is an adverb; nouns take adjectives.","'sharpen' is a verb, not an adjective."]},
+        {"q":"Prices increased ___ over the whole decade.","o":["steadily","steady","a steady"],"a":0,"e":"the verb 'increased' needs an adverb (steadily).","wx":["","'steady' is an adjective, not an adverb.","'a steady' begins a noun phrase, not an adverb."]},
+        {"q":"The figure fell ___ before recovering later in the year.","o":["slightly","slight","a slight"],"a":0,"e":"the verb 'fell' needs an adverb (slightly).","wx":["","'slight' is an adjective, not an adverb.","'a slight' begins a noun phrase, not an adverb."]},
+        {"q":"After 2010, the unemployment rate remained ___.","o":["stable","stably","a stable"],"a":0,"e":"'remained' is a linking verb, so it takes an adjective (stable).","wx":["","'stably' is an adverb; linking verbs take adjectives.","'a stable' begins a noun phrase, which does not fit here."]},
+        {"q":"Temperatures ___ throughout the year, with no clear trend.","o":["fluctuated","fluctuate","fluctuating"],"a":0,"e":"past simple 'fluctuated' matches the past description.","wx":["","'fluctuate' is present tense and does not match.","'fluctuating' is a participle and needs an auxiliary verb."]}
+      ]
+    },
+    {
+      "k": "confused3",
+      "icon": "🧠",
+      "name": "Commonly confused words 3",
+      "blurb": "percent/percentage, rate/ratio, data",
+      "secs": {
+        "rules": "Academic near-synonyms that learners mix up — getting them right shows precision.\n\n- **percent / per cent** (with a number) vs **percentage** (general): *20 percent*; a high *percentage*.\n- **rate** (speed/frequency) vs **ratio** (one number to another): the birth *rate*; a *ratio* of 3 to 1.\n- **number** vs **figure** (a specific value) vs **amount** (uncountable): the *figure* for 2020.\n- **e.g.** (for example) vs **i.e.** (that is): fruit, *e.g.* apples; the capital, *i.e.* Jakarta.\n- **data** is usually treated as plural in academic writing: *the data show* (not *shows*, in formal style).\n- **affect / effect / influence**: an *influence on*; *affect* (verb); *effect* (noun).",
+        "tables": "| Word | Use | Example |\n| --- | --- | --- |\n| percent | after a number | 40 percent |\n| percentage | general | a small percentage |\n| rate | speed / frequency | crime rate |\n| ratio | one to another | a 2:1 ratio |\n| figure | a specific value | the figure for May |\n| e.g. | for example | fruit, e.g. apples |\n| i.e. | that is | the first, i.e. 2001 |",
+        "examples": "- About 40 *percent* of adults exercise, a higher *percentage* than before.\n- The literacy *rate* rose, and the *ratio* of teachers to students improved.\n- The *figure* for 2020 was the highest on record.\n- Healthy foods, *e.g.* vegetables, should be cheaper.\n- The *data* suggest that the trend will continue.",
+        "mistakes": "- ❌ *a percent of people* (general) → ✅ **a percentage of people**\n- ❌ *the ratio increased by 5%* (for a single figure) → ✅ **the rate increased by 5%**\n- ❌ *e.g. apples, oranges etc.* → ✅ drop *etc.* after *e.g.* (it already means 'for example')\n- ❌ *i.e.* used for examples → ✅ use **e.g.** for examples, **i.e.** for 'that is'\n- In formal writing: *the data **are** / **show**, not *is/shows*.",
+        "ielts": "- Use **percentage** for general statements and **percent** only with a number.\n- **figure** is a handy word in Task 1 to avoid repeating *number*: *the figure for March…*"
+      },
+      "q": [
+        {"q":"A small ___ of students chose science subjects.","o":["percentage","percent","per cent"],"a":0,"e":"percentage is used generally, without a number.","wx":["","'percent' is used directly after a number (20 percent).","'per cent' is also used after a number, not generally."]},
+        {"q":"The crime ___ fell by 10% after the new policy.","o":["rate","ratio","amount"],"a":0,"e":"rate = frequency over time (crime rate).","wx":["","'ratio' compares one number to another, not a single trend.","'amount' is for uncountable mass, not a measured rate."]},
+        {"q":"The ___ for 2020 was the highest in the series.","o":["figure","number","ratio"],"a":0,"e":"figure = a specific recorded value.","wx":["","'number' is possible but 'figure' is the precise Task 1 term here.","'ratio' compares two values, not a single recorded value."]},
+        {"q":"Eat more healthy foods, ___ vegetables and fruit.","o":["e.g.","i.e.","etc."],"a":0,"e":"e.g. = for example.","wx":["","'i.e.' means 'that is', used to restate, not to give examples.","'etc.' means 'and so on' and cannot introduce examples."]},
+        {"q":"The ___ of boys to girls in the class was three to one.","o":["ratio","rate","percentage"],"a":0,"e":"ratio compares one quantity to another (3:1).","wx":["","'rate' is frequency over time, not a comparison of two groups.","'percentage' is a share of a whole, not a 3-to-1 comparison."]},
+        {"q":"In formal academic writing, the data ___ a clear upward trend.","o":["show","shows","is showing"],"a":0,"e":"data is treated as plural in formal writing (data show).","wx":["","'shows' treats data as singular, avoided in formal style.","'is showing' treats data as singular and is less formal."]}
+      ]
+    },
+    {
+      "k": "approximation",
+      "icon": "≈",
+      "name": "Approximation language",
+      "blurb": "approximately, just over, nearly, around",
+      "secs": {
+        "rules": "Task 1 rarely uses exact figures, so you need ways to say 'about'.\n\n- **approximately / about / around / roughly** + figure — *approximately* 40%.\n- **just over / just under** + figure — *just over* 50%.\n- **nearly / almost** + figure — *nearly* 1,000.\n- **well over / well under** (clearly more/less) — *well over* half.\n- **a little / slightly more than / less than** — *slightly more than* a quarter.\n- These go **before** the number, and you do not add *about … approximately* together.",
+        "tables": "| Phrase | Means | Example |\n| --- | --- | --- |\n| approximately / about | roughly equal | about 40% |\n| just over | a little more | just over 200 |\n| just under | a little less | just under 50% |\n| nearly / almost | close to, below | nearly 1,000 |\n| well over | clearly more | well over half |\n| roughly | approximately | roughly a third |",
+        "examples": "- *Approximately* 40% of adults own a car.\n- The figure reached *just over* 200,000 in 2010.\n- *Nearly* half of all students live on campus.\n- Sales were *well over* a million units.\n- *Roughly* a third of energy came from coal.",
+        "mistakes": "- ❌ *approximately about 40%* → ✅ **approximately 40%** (use one)\n- ❌ *more than just over 50%* → ✅ **just over 50%**\n- ❌ *around of 1,000* → ✅ **around 1,000**\n- ❌ *nearly of half* → ✅ **nearly half**\n- ❌ *figures was approximately* → ✅ **the figure was approximately**",
+        "ielts": "- Exact numbers in Task 1 can look copied from the chart; using *approximately, just over, nearly* shows control of language.\n- Vary them across the report rather than repeating *about* every time."
+      },
+      "q": [
+        {"q":"___ 40% of adults in the city own a car.","o":["Approximately","Approximately about","Around of"],"a":0,"e":"approximately + figure (use one approximator).","wx":["","'approximately about' doubles the approximator; use one.","'around of' is incorrect; say 'around 40%'."]},
+        {"q":"The figure reached ___ 200,000 units in 2010.","o":["just over","just more","over just"],"a":0,"e":"just over = a little more than.","wx":["","'just more' is not the fixed phrase; use 'just over'.","'over just' is the wrong word order."]},
+        {"q":"___ half of all students live on campus.","o":["Nearly","Nearly of","Near"],"a":0,"e":"nearly + a quantity (close to, just below).","wx":["","'nearly of' is incorrect.","'near' means close in space, not 'almost' before a number."]},
+        {"q":"Sales were ___ a million units at the peak.","o":["well over","well more","over well"],"a":0,"e":"well over = clearly more than.","wx":["","'well more' is not a phrase.","'over well' is the wrong word order."]},
+        {"q":"___ a third of the country's energy came from coal.","o":["Roughly","Roughly of","Rough"],"a":0,"e":"roughly = approximately.","wx":["","'roughly of' is incorrect.","'rough' is an adjective, not an approximator here."]},
+        {"q":"The unemployment rate stood at ___ 5% that year.","o":["just under","under just","just less"],"a":0,"e":"just under = a little less than.","wx":["","'under just' is the wrong order.","'just less' is not the fixed phrase; use 'just under'."]}
+      ]
+    },
+    {
+      "k": "register",
+      "icon": "🎩",
+      "name": "Formal vs informal vocabulary",
+      "blurb": "obtain, children, considerably",
+      "secs": {
+        "rules": "Task 2 and academic speaking need a formal register. Replace everyday words with academic ones, and avoid contractions, slang and vague words.\n\n#### Swap informal → formal\n- *get* → **obtain, receive, achieve**\n- *kids* → **children / young people**\n- *things / stuff* → **factors, aspects, issues, items**\n- *a lot* → **considerably, significantly**\n- *big* → **substantial, considerable**\n- *nowadays* → **these days / in recent years** (in moderation)\n- *etc.* → avoid; write the full idea\n\n#### Also avoid\n- Contractions (*don't, can't*) → **do not, cannot**.\n- Phrasal verbs where a formal verb exists: *find out* → **discover**, *cut down on* → **reduce**.",
+        "tables": "| Informal | Formal (academic) |\n| --- | --- |\n| get | obtain, receive |\n| kids | children |\n| things, stuff | factors, aspects |\n| a lot | considerably |\n| big | substantial |\n| find out | discover |\n| cut down on | reduce |",
+        "examples": "- Students can *obtain* better results with regular practice.\n- *Young people* are heavily influenced by social media.\n- Several *factors* contribute to this problem.\n- Costs have risen *considerably* in recent years.\n- Governments should *reduce* harmful emissions.",
+        "mistakes": "- ❌ *Kids get a lot of stuff from the internet* → ✅ **Children obtain a great deal of information from the internet.**\n- ❌ *don't / can't* in essays → ✅ **do not / cannot**\n- ❌ *and so on / etc.* → ✅ write the idea in full\n- ❌ *a big problem* → ✅ **a significant / serious problem**\n- ❌ *nowadays* overused → ✅ **in recent years / today**",
+        "ielts": "- Lexical Resource and Task Response both reward a consistent formal register in Task 2.\n- Keep a short swap list of the informal words you tend to use and their formal replacements."
+      },
+      "q": [
+        {"q":"Students can ___ better results through regular practice.","o":["obtain","get","grab"],"a":0,"e":"obtain is the formal choice for academic writing.","wx":["","'get' is correct but informal for Task 2.","'grab' is very informal and wrong in register."]},
+        {"q":"Several ___ contribute to traffic congestion in cities.","o":["factors","things","stuff"],"a":0,"e":"factors is precise and formal.","wx":["","'things' is vague and informal.","'stuff' is uncountable and very informal."]},
+        {"q":"Living costs have risen ___ over the past decade.","o":["considerably","a lot","loads"],"a":0,"e":"considerably is the formal adverb for a large change.","wx":["","'a lot' is informal for academic writing.","'loads' is slang and wrong in register."]},
+        {"q":"___ are strongly influenced by social media.","o":["Young people","Kids","Guys"],"a":0,"e":"young people / children suit a formal register.","wx":["","'kids' is informal for Task 2.","'guys' is slang and inappropriate."]},
+        {"q":"Governments should ___ harmful emissions.","o":["reduce","cut down on","slash"],"a":0,"e":"reduce is the formal one-word verb.","wx":["","'cut down on' is a phrasal verb, less formal for essays.","'slash' is journalistic and too informal."]},
+        {"q":"In an essay, 'cannot afford it' is better than which informal form?","o":["can't afford it","is unable to afford it","cannot afford it"],"a":0,"e":"'can't' is the informal contraction to avoid.","wx":["","'is unable to afford it' is formal, not the informal one.","'cannot afford it' is the formal full form, not informal."]}
+      ]
+    },
+    {
+      "k": "academic-verbs",
+      "icon": "🔧",
+      "name": "Stronger academic verbs",
+      "blurb": "demonstrate, reveal, trigger, address",
+      "secs": {
+        "rules": "Precise verbs make your writing clearer and lift Lexical Resource. Choose the verb that fits the exact meaning.\n\n#### Data and evidence\n- *show* → **demonstrate, illustrate, indicate, reveal, highlight**.\n- *go up / down* → **rise, climb, surge / fall, decline, drop**.\n\n#### Arguments and problems\n- *cause* → **trigger, generate, bring about, give rise to**.\n- *deal with* → **address, tackle, resolve**.\n- *make better / worse* → **improve, enhance / worsen, aggravate**.\n- *stop* → **prevent, halt, curb**.",
+        "tables": "| Everyday verb | Academic alternatives |\n| --- | --- |\n| show | demonstrate, indicate, reveal |\n| cause | trigger, generate, give rise to |\n| deal with | address, tackle |\n| make better | improve, enhance |\n| stop / reduce | prevent, curb, reduce |\n| go up | rise, climb, surge |",
+        "examples": "- The graph *reveals* a steady rise in demand.\n- Rapid growth can *give rise to* new problems.\n- Governments must *address* the housing shortage.\n- New technology can *enhance* productivity.\n- Stricter rules may *curb* dangerous driving.",
+        "mistakes": "- ❌ *make a solution* → ✅ **find / provide a solution**\n- ❌ *do a problem* → ✅ **cause / address a problem**\n- ❌ *the graph says* → ✅ **the graph shows / reveals**\n- ❌ *more better* → ✅ **better / greatly improved**\n- ❌ overusing *show* → ✅ vary with *demonstrate, indicate, highlight*",
+        "ielts": "- Do not force rare verbs — accuracy first. One well-chosen *reveal* or *address* beats a misused rare word.\n- Match the verb to the subject: data *indicate/reveal*; problems are *addressed/tackled*; growth *gives rise to* effects."
+      },
+      "q": [
+        {"q":"The chart clearly ___ a steady rise in demand.","o":["reveals","says","talks"],"a":0,"e":"reveal / show / indicate suit data.","wx":["","'says' is informal and odd for a chart.","'talks' cannot take a direct object like this."]},
+        {"q":"Rapid urban growth can ___ new social problems.","o":["give rise to","do","make"],"a":0,"e":"give rise to = cause (formal).","wx":["","'do' does not collocate with 'problems' in this sense.","'make' problems is informal and imprecise."]},
+        {"q":"Governments must ___ the housing shortage urgently.","o":["address","do","make"],"a":0,"e":"address / tackle a problem.","wx":["","'do the shortage' is not a collocation.","'make the shortage' changes the meaning (to create it)."]},
+        {"q":"New technology can ___ workplace productivity.","o":["enhance","make better","do better"],"a":0,"e":"enhance / improve productivity.","wx":["","'make better' is informal and wordy.","'do better' does not take 'productivity' as an object here."]},
+        {"q":"Stricter penalties may ___ dangerous driving.","o":["curb","stop up","cut"],"a":0,"e":"curb = restrain / reduce (formal).","wx":["","'stop up' means to block a hole, wrong meaning.","'cut' is vague and informal here."]},
+        {"q":"The study was designed to ___ the causes of the decline.","o":["investigate","look","find out"],"a":0,"e":"investigate is precise and academic.","wx":["","'look' needs 'into' and is less formal.","'find out' is a phrasal verb, less formal than 'investigate'."]}
+      ]
+    },
+    {
+      "k": "hedging",
+      "icon": "🛡️",
+      "name": "Hedging and certainty",
+      "blurb": "may, tend to, likely to, it is argued that",
+      "secs": {
+        "rules": "Academic writing avoids sounding too absolute. **Hedging** softens claims so they are easier to defend.\n\n#### Soften a claim\n- **may / might / could** — This *may* lead to problems.\n- **tend to / be likely to** — Prices *tend to* rise in winter.\n- **appear to / seem to** — The trend *appears to* be slowing.\n- **it is argued / believed / thought that** — *It is argued that* fees deter students.\n- **generally / often / in many cases** — This is *often* true.\n\n#### Avoid absolutes\n- Be careful with *always, never, all, everyone, prove* — they are hard to defend.",
+        "tables": "| Device | Function | Example |\n| --- | --- | --- |\n| may, might, could | possibility | may improve health |\n| tend to | general tendency | tend to agree |\n| be likely to | probability | likely to rise |\n| appear / seem to | cautious claim | appears to fall |\n| it is argued that | distance the claim | it is argued that … |\n| generally, often | limit the scope | often the case |",
+        "examples": "- A higher minimum wage *may* reduce poverty.\n- Wealthier countries *tend to* produce more waste.\n- Online study *is likely to* become more common.\n- *It is widely believed that* exercise improves mood.\n- This approach *appears to* work in most cases.",
+        "mistakes": "- ❌ *This proves that…* (too strong) → ✅ **This suggests / indicates that…**\n- ❌ *Everyone agrees that…* → ✅ **Many people argue that…**\n- ❌ *It will definitely happen* → ✅ **It is likely to happen**\n- ❌ *tend to rises* → ✅ **tend to rise** (base verb after 'to')\n- ❌ *may to improve* → ✅ **may improve** (no 'to' after may)",
+        "ielts": "- Hedging raises your band because overly absolute claims (*always, never, prove*) are easy to attack.\n- Balance it: hedge your claims, but still take a clear position in opinion essays."
+      },
+      "q": [
+        {"q":"A higher minimum wage ___ reduce poverty over time.","o":["may","may to","proves to"],"a":0,"e":"may + base verb expresses possibility (hedging).","wx":["","'may to' is incorrect; no 'to' after 'may'.","'proves to' is too strong and changes the meaning."]},
+        {"q":"Wealthier countries ___ produce more waste per person.","o":["tend to","tends to","tend"],"a":0,"e":"tend to + base verb shows a general tendency.","wx":["","'tends to' is singular and does not agree with 'countries'.","'tend' alone is incomplete; use 'tend to'."]},
+        {"q":"Online study ___ become more common in the future.","o":["is likely to","likely to","is likely"],"a":0,"e":"is likely to + base verb expresses probability.","wx":["","'likely to' is missing the verb 'is'.","'is likely' is incomplete without 'to + verb'."]},
+        {"q":"It is widely ___ that exercise improves mental health.","o":["believed","believing","believe"],"a":0,"e":"it is believed that = a cautious, impersonal claim.","wx":["","'believing' is a participle and does not fit here.","'believe' does not fit the passive 'it is ___ that'."]},
+        {"q":"Which sentence is appropriately hedged for academic writing?","o":["This suggests that costs will rise.","This proves costs will always rise.","Everyone knows costs will rise."],"a":0,"e":"'suggests' is a cautious, defensible claim.","wx":["","'proves … always' is too absolute to defend.","'everyone knows' is an overgeneralisation."]},
+        {"q":"The trend ___ to be slowing in recent years.","o":["appears","appear","appearing"],"a":0,"e":"appears to = seems to (cautious claim).","wx":["","'appear' is plural; the subject 'trend' is singular.","'appearing' is a participle and needs an auxiliary."]}
+      ]
+    },
+    {
+      "k": "confused4",
+      "icon": "🔍",
+      "name": "Commonly confused words 4",
+      "blurb": "accept/except, beside/besides, historic/historical",
+      "secs": {
+        "rules": "More look-alike words. Learn a quick difference for each.\n\n- **accept** (to receive/agree) vs **except** (apart from): She *accepted* the offer, *except* for one condition.\n- **beside** (next to) vs **besides** (in addition to): sit *beside* me; *besides* cost, time matters.\n- **historic** (important in history) vs **historical** (relating to the past): a *historic* decision; a *historical* document.\n- **continuous** (without a break) vs **continual** (repeated): *continuous* rain; *continual* interruptions.\n- **complement** (to complete) vs **compliment** (praise): colours that *complement*; a kind *compliment*.\n- **sensible** (showing good sense) vs **sensitive** (easily affected): a *sensible* plan; *sensitive* skin.",
+        "tables": "| Word | Meaning | Example |\n| --- | --- | --- |\n| accept | to receive/agree | accept an offer |\n| except | apart from | all except one |\n| beside | next to | beside the river |\n| besides | in addition to | besides cost |\n| historic | important in history | a historic event |\n| historical | about the past | historical records |\n| continuous | no break | continuous growth |\n| continual | repeated | continual delays |",
+        "examples": "- The committee *accepted* every proposal *except* the last one.\n- *Besides* the cost, the long travel time is a problem.\n- The treaty was a *historic* turning point.\n- The region saw *continuous* growth for a decade.\n- Bright colours *complement* the simple design.",
+        "mistakes": "- ❌ *I except your apology* → ✅ **accept your apology**\n- ❌ *Beside cost, time matters* (meaning 'in addition') → ✅ **Besides cost, …**\n- ❌ *a historical moment* (for an important event) → ✅ **a historic moment**\n- ❌ *continual rain for hours* (no break) → ✅ **continuous rain**\n- ❌ *a nice complement* (praise) → ✅ **a nice compliment**",
+        "ielts": "- These pairs are easy marks to lose or gain; learn the one-word difference and check them when proofreading.\n- **besides** (= in addition) is useful for adding points; **beside** (= next to) is only about position."
+      },
+      "q": [
+        {"q":"The committee approved every proposal ___ the final one.","o":["except","accept","expect"],"a":0,"e":"except = apart from.","wx":["","'accept' means to receive or agree, wrong here.","'expect' means to anticipate, wrong meaning."]},
+        {"q":"___ the high cost, the long travel time is a problem.","o":["Besides","Beside","Beneath"],"a":0,"e":"besides = in addition to.","wx":["","'beside' means next to (position), not 'in addition'.","'beneath' means under, wrong meaning."]},
+        {"q":"The signing of the treaty was a ___ moment for the nation.","o":["historic","historical","history"],"a":0,"e":"historic = important in history.","wx":["","'historical' means relating to the past, not 'important'.","'history' is a noun and cannot describe 'moment' here."]},
+        {"q":"The region experienced ___ economic growth for ten years without interruption.","o":["continuous","continual","continue"],"a":0,"e":"continuous = without a break.","wx":["","'continual' means repeated with breaks.","'continue' is a verb, not the adjective needed here."]},
+        {"q":"Bright colours can ___ a simple, modern design.","o":["complement","compliment","complance"],"a":0,"e":"complement = to complete or go well with.","wx":["","'compliment' means to praise, wrong meaning.","'complance' is not a real word."]},
+        {"q":"A ___ budget plan avoids unnecessary spending.","o":["sensible","sensitive","sensation"],"a":0,"e":"sensible = showing good sense.","wx":["","'sensitive' means easily affected, wrong meaning.","'sensation' is a noun, not the adjective needed."]}
+      ]
+    },
+    {
+      "k": "articles",
+      "icon": "🅰️",
+      "name": "Articles: a, an, the",
+      "blurb": "a / an / the, and when to use none",
+      "secs": {
+        "rules": "Articles are one of the most common error areas for IELTS learners.\n\n- **a / an** — one, not specific; first mention. Use **an** before a vowel *sound* (an hour, an MP) and **a** before a consonant sound (a university, a European).\n- **the** — specific, already known, or unique: *the* government, *the* sun, *the* first.\n- **no article** — general plural or uncountable ideas: *Cars* cause pollution; *Education* is important.\n- Use **the** with superlatives (*the best*), ordinals (*the first*), and ranges (*the 1990s*).",
+        "tables": "| Article | Use | Example |\n| --- | --- | --- |\n| a / an | one, first mention | a problem, an idea |\n| the | specific / unique | the economy, the sun |\n| (none) | general plural | children learn fast |\n| (none) | uncountable idea | pollution is harmful |\n| the | superlative / ordinal | the best, the first |",
+        "examples": "- *A* new policy was introduced. *The* policy aimed to cut costs.\n- *The* government should invest in *education*. (the government = specific; education = general)\n- *Cars* are a major source of pollution. (general plural, no article)\n- It takes *an* hour to finish *the* first task.\n- Solar power is *the* cleanest option available.",
+        "mistakes": "- ❌ *The cars cause pollution* (general) → ✅ **Cars cause pollution**\n- ❌ *She is best student* → ✅ **the best student** (superlative)\n- ❌ *a university* vs *an university* → ✅ **a university** (y sound)\n- ❌ *an hour* vs *a hour* → ✅ **an hour** (silent h)\n- ❌ *Government should act* → ✅ **The government should act** (specific)",
+        "ielts": "- Article errors are frequent but fixable; proofread nouns and ask: specific (the), one/new (a/an), or general (none)?\n- Remember it is the *sound*, not the letter: **an hour, a university, an MBA**."
+      },
+      "q": [
+        {"q":"___ cause a large share of urban air pollution.","o":["Cars","The cars","A cars"],"a":0,"e":"General plural statements take no article.","wx":["","'the cars' refers to specific cars, not cars in general.","'a cars' mixes singular 'a' with a plural noun."]},
+        {"q":"It takes about ___ hour to complete the first task.","o":["an","a","the"],"a":0,"e":"an before a vowel sound (hour has a silent h).","wx":["","'a' is used before a consonant sound; 'hour' sounds like 'our'.","'the' would make it specific, which does not fit here."]},
+        {"q":"She was ___ best student in her year.","o":["the","a","an"],"a":0,"e":"superlatives take 'the' (the best).","wx":["","'a' does not fit before a superlative.","'an' does not fit before a superlative."]},
+        {"q":"He is studying at ___ university in London.","o":["a","an","the"],"a":0,"e":"'a' before a consonant sound ('university' starts with a 'y' sound).","wx":["","'an' is for vowel sounds; 'university' begins with a 'y' sound.","'the' would make it a specific university, not introduced here."]},
+        {"q":"___ should invest more in public transport.","o":["The government","Government","A government"],"a":0,"e":"'the government' refers to a specific, known body.","wx":["","'Government' with no article sounds incomplete here.","'A government' suggests any unspecified one, which is odd here."]},
+        {"q":"___ is essential for a country's development.","o":["Education","The education","An education"],"a":0,"e":"general uncountable ideas take no article.","wx":["","'the education' refers to specific education, not the general idea.","'an education' means one particular course of education."]}
+      ]
+    },
+    {
+      "k": "gerund-inf",
+      "icon": "🔁",
+      "name": "Gerund or infinitive",
+      "blurb": "enjoy doing, want to do, stop doing/to do",
+      "secs": {
+        "rules": "After some verbs you use the **-ing** form (gerund); after others the **to + base** form (infinitive).\n\n#### Verb + -ing\n- **enjoy, avoid, suggest, consider, involve, risk, practise, finish, mind** — I *enjoy learning*.\n\n#### Verb + to + base\n- **want, decide, hope, plan, agree, need, aim, fail, manage, offer** — They *decided to move*.\n\n#### After prepositions → always -ing\n- *interested in learning, good at writing, instead of driving*.\n\n#### Meaning change\n- **stop doing** (end it) vs **stop to do** (pause in order to do).\n- **remember doing** (a memory) vs **remember to do** (a task).",
+        "tables": "| Pattern | Verbs | Example |\n| --- | --- | --- |\n| verb + -ing | enjoy, avoid, suggest, consider | avoid making errors |\n| verb + to | want, decide, hope, plan, need | plan to travel |\n| preposition + -ing | in, at, of, about | good at writing |\n| stop + -ing / to | (meaning changes) | stop smoking / stop to rest |",
+        "examples": "- Many people *enjoy learning* a new language.\n- The company *decided to invest* in training.\n- Students should *avoid making* the same mistake twice.\n- She is *interested in studying* abroad.\n- He *stopped smoking* last year. (he ended it)",
+        "mistakes": "- ❌ *enjoy to read* → ✅ **enjoy reading**\n- ❌ *want learning* → ✅ **want to learn**\n- ❌ *avoid to make mistakes* → ✅ **avoid making mistakes**\n- ❌ *interested in to learn* → ✅ **interested in learning** (after a preposition)\n- ❌ *suggest to do* → ✅ **suggest doing**",
+        "ielts": "- After a preposition, always use **-ing** (*by reducing, in addition to improving*).\n- Learn the common verb lists so these patterns become automatic under time pressure."
+      },
+      "q": [
+        {"q":"Many people enjoy ___ new languages.","o":["learning","to learn","learn"],"a":0,"e":"enjoy + -ing.","wx":["","'to learn' is wrong; 'enjoy' takes the -ing form.","'learn' (base form) cannot follow 'enjoy' directly."]},
+        {"q":"The company decided ___ in staff training.","o":["to invest","investing","invest"],"a":0,"e":"decide + to + base verb.","wx":["","'investing' is wrong; 'decide' takes 'to + verb'.","'invest' needs 'to' after 'decided'."]},
+        {"q":"Students should avoid ___ the same mistakes.","o":["making","to make","make"],"a":0,"e":"avoid + -ing.","wx":["","'to make' is wrong; 'avoid' takes the -ing form.","'make' (base) cannot follow 'avoid' directly."]},
+        {"q":"She is interested in ___ abroad after graduation.","o":["studying","to study","study"],"a":0,"e":"after a preposition (in), use -ing.","wx":["","'to study' is wrong after the preposition 'in'.","'study' (base) cannot follow a preposition here."]},
+        {"q":"The government plans ___ a new railway line.","o":["to build","building","build"],"a":0,"e":"plan + to + base verb.","wx":["","'building' is wrong; 'plan' takes 'to + verb'.","'build' needs 'to' after 'plans'."]},
+        {"q":"We can cut costs by ___ less paper.","o":["using","to use","use"],"a":0,"e":"after the preposition 'by', use -ing.","wx":["","'to use' is wrong after the preposition 'by'.","'use' (base) cannot follow a preposition here."]}
+      ]
+    },
+    {
+      "k": "between-among",
+      "icon": "↔️",
+      "name": "between, among, and relationships",
+      "blurb": "between/among, difference between, link between",
+      "secs": {
+        "rules": "#### between vs among\n- **between** — two things, or each item seen separately — the gap *between* 2010 and 2020; cooperation *between* the three countries (seen individually).\n- **among** — within a group seen as a whole — popular *among* teenagers.\n\n#### Relationship nouns + between\n- **a difference / gap / link / relationship / connection / correlation BETWEEN** A and B — the *link between* diet and health.\n\n#### Range\n- **from … to …** / **between … and …** — *between* 2000 *and* 2010 (not *between 2000 to 2010*).",
+        "tables": "| Word / phrase | Use | Example |\n| --- | --- | --- |\n| between | two, or each separately | between two options |\n| among | within a larger group | among young people |\n| difference between | contrast of two | difference between A and B |\n| relationship between | link of two | relationship between X and Y |\n| between … and … | a range | between 5 and 10 |",
+        "examples": "- There is a clear *difference between* the two methods.\n- Smartphones are very popular *among* young people.\n- The study found a strong *link between* diet and health.\n- Sales stayed *between* 200 *and* 300 units.\n- Cooperation *between* the member states improved.",
+        "mistakes": "- ❌ *among the two options* → ✅ **between the two options**\n- ❌ *difference among A and B* → ✅ **difference between A and B**\n- ❌ *between 2000 to 2010* → ✅ **between 2000 and 2010** / **from 2000 to 2010**\n- ❌ *relationship of diet and health* → ✅ **relationship between diet and health**\n- ❌ *popular between teenagers* → ✅ **popular among teenagers**",
+        "ielts": "- Use **between** for two items or a range, and **among** for a larger group.\n- In Task 2, *the relationship / link between X and Y* is a strong way to introduce a cause–effect idea."
+      },
+      "q": [
+        {"q":"There is a clear difference ___ the two teaching methods.","o":["between","among","from"],"a":0,"e":"difference between + two things.","wx":["","'among' is for a larger group, not two items.","'from' does not fit 'difference ___ the two methods'."]},
+        {"q":"Smartphones are extremely popular ___ young people.","o":["among","between","in"],"a":0,"e":"among + a larger group.","wx":["","'between' is for two items, not a whole group.","'in young people' is not the right collocation here."]},
+        {"q":"The study found a strong link ___ diet and health.","o":["between","among","of"],"a":0,"e":"a link between A and B.","wx":["","'among' is for groups, not a link of two things.","'link of' is not the standard collocation."]},
+        {"q":"Sales remained ___ 200 and 300 units all year.","o":["between","from","among"],"a":0,"e":"between … and … for a range.","wx":["","'from' needs 'to', not 'and' (from 200 to 300).","'among' is for groups, not a numeric range."]},
+        {"q":"The figures were collected ___ 2000 and 2010.","o":["between","from","during"],"a":0,"e":"between … and … marks the two end years.","wx":["","'from' must pair with 'to', not 'and'.","'during' takes a single period, not 'X and Y'."]},
+        {"q":"Cooperation ___ the three neighbouring countries has improved.","o":["between","among","within"],"a":0,"e":"between is used when the members are seen separately, even for three.","wx":["","'among' views them as one mass; here they act individually.","'within' means inside one country, wrong meaning."]}
+      ]
+    },
+    {
+      "k": "by-with",
+      "icon": "🧰",
+      "name": "by and with (how things happen)",
+      "blurb": "by + method, with + tool, by the passive",
+      "secs": {
+        "rules": "**by** and **with** both answer 'how?', but differently.\n\n- **by** + method / means / -ing — travel *by* train; improve *by* practising; made *by* hand.\n- **by** + the doer in the passive — the report was written *by* the committee.\n- **with** + a tool or instrument — cut it *with* scissors; written *with* a pen.\n- **by** for transport (no article): *by* car, *by* bus, *by* plane — but **on foot**.",
+        "tables": "| Preposition | Use | Example |\n| --- | --- | --- |\n| by | method / means | by email, by studying |\n| by | doer (passive) | built by workers |\n| by | transport | by train, by car |\n| with | tool / instrument | with a knife |\n| on | exception: foot | on foot |",
+        "examples": "- Most commuters travel *by* train.\n- You can improve your writing *by* reading widely.\n- The bridge was designed *by* a famous engineer.\n- She cut the paper *with* a pair of scissors.\n- They went to the station *on foot*.",
+        "mistakes": "- ❌ *by scissors* → ✅ **with scissors** (a tool)\n- ❌ *with train* → ✅ **by train** (a means of transport)\n- ❌ *by foot* → ✅ **on foot**\n- ❌ *improve by to read* → ✅ **improve by reading** (by + -ing)\n- ❌ *written by a pen* → ✅ **written with a pen** (instrument)",
+        "ielts": "- Use **by + -ing** to explain how something is achieved in Task 2: *Pollution can be reduced by investing in public transport.*\n- Remember **with** for tools and **by** for methods and the passive doer."
+      },
+      "q": [
+        {"q":"Most commuters in the city travel ___ train.","o":["by","with","on"],"a":0,"e":"by + means of transport.","wx":["","'with' is for tools, not transport.","'on train' is not standard (but 'on the train' shows position)."]},
+        {"q":"You can improve your writing ___ reading widely.","o":["by","with","on"],"a":0,"e":"by + -ing shows the method.","wx":["","'with reading' is not the method pattern.","'on reading' does not show method here."]},
+        {"q":"The bridge was designed ___ a famous engineer.","o":["by","with","from"],"a":0,"e":"by + the doer in a passive sentence.","wx":["","'with' marks a tool, not the doer.","'from' does not mark the doer of a passive verb."]},
+        {"q":"She cut the thick card ___ a sharp knife.","o":["with","by","on"],"a":0,"e":"with + a tool or instrument.","wx":["","'by a knife' is wrong; use 'with' for a tool.","'on a knife' is incorrect."]},
+        {"q":"They reached the nearby station ___.","o":["on foot","by foot","with foot"],"a":0,"e":"on foot is the fixed phrase (walking).","wx":["","'by foot' is a common error; the phrase is 'on foot'.","'with foot' is incorrect."]},
+        {"q":"Air pollution can be reduced ___ investing in clean energy.","o":["by","with","for"],"a":0,"e":"by + -ing explains how something is achieved.","wx":["","'with investing' is not the method pattern.","'for investing' shows purpose, not method."]}
+      ]
     }
   ]
 }

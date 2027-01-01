@@ -7036,9 +7036,11 @@ function startState(){
 /* ---------- v38: Preposition & Word Choice special menu (Academic) ---------- */
 var PWC="content/prepwc.json";
 var PWGROUPS=[
- ["Prepositions",["pv","adj","noun","time","place","data"]],
- ["Linking & academic phrases",["cause","contrast","addition","phrases-in","opinion-ref","comparison"]],
- ["Word choice",["confused","wordchoice","confused2"]]];
+ ["Prepositions",["pv","adj","noun","time","place","duration","data"]],
+ ["Linking & academic phrases",["cause","contrast","addition","purpose-cond","phrases-in","opinion-ref","reporting","set-phrases","comparison"]],
+ ["Quantity & data language",["proportion","quantifiers","change-adv","approximation"]],
+ ["Word choice & style",["confused","wordchoice","confused2","confused3","confused4","register","academic-verbs","hedging"]],
+ ["Usage & accuracy",["articles","gerund-inf","between-among","by-with"]]];
 var PSECS=[["rules","Rules"],["tables","Tables"],["examples","Examples"],["mistakes","Common mistakes"],["ielts","IELTS tips"],["practice","Practice"]];
 function pwData(){return J(PWC);}
 function pwTopic(k){var d=pwData();if(!d)return null;for(var i=0;i<d.topics.length;i++)if(d.topics[i].k===k)return d.topics[i];return null;}
