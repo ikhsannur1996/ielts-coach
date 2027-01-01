@@ -1,75 +1,337 @@
 {
-  "lessons": [
+  "topics": [
     {
-      "title": "Dependent prepositions",
+      "k": "pv",
       "icon": "🔗",
-      "md": "Many English words take a fixed preposition. There is no rule for which one, so learn them as a pair. Using the wrong preposition is one of the most common IELTS errors.\n\n#### Verb + preposition\n- **depend on**, **rely on** — Success depends *on* effort.\n- **invest in**, **believe in** — Governments should invest *in* education.\n- **contribute to**, **lead to** — Cars contribute *to* pollution.\n- **benefit from**, **suffer from** — Students benefit *from* feedback.\n- **focus on**, **concentrate on** — Focus *on* the main idea.\n\n#### Adjective + preposition\n- **interested in**, **good at**, **aware of**, **capable of**\n- **responsible for**, **similar to**, **different from**\n\n#### Noun + preposition\n- **an impact on**, **a solution to**, **a reason for**, **an increase in**, **the cause of**\n\n#### IELTS tip\nWrite these as whole phrases in your notebook: *an impact on*, *a solution to*, *interested in*. Examiners reward accurate prepositions under Grammatical Range and Accuracy."
+      "name": "Verbs + preposition",
+      "blurb": "depend on, invest in, contribute to",
+      "secs": {
+        "rules": "Some verbs are almost always followed by a particular preposition. There is no logical rule, so the safest way is to learn the verb and its preposition together as one unit.\n\n#### High-frequency pairs for IELTS\n- **depend on / rely on** — Success *depends on* effort.\n- **invest in / believe in** — Governments should *invest in* education.\n- **contribute to / lead to** — Cars *contribute to* pollution.\n- **result in** (= cause) / **result from** (= be caused by) — Stress can *result in* illness.\n- **benefit from / suffer from** — Students *benefit from* feedback.\n- **focus on / concentrate on / insist on** — *Focus on* the main idea.\n- **apply for** (a job) / **apply to** (a university) — She *applied for* a scholarship.\n- **deal with / cope with** — We must *deal with* climate change.",
+        "tables": "| Verb | Preposition | Example |\n| --- | --- | --- |\n| depend, rely | on | It depends on the weather. |\n| invest, believe, succeed | in | They invested in solar power. |\n| contribute, lead, respond | to | Diet contributes to health. |\n| benefit, suffer, result | from | Children benefit from sport. |\n| focus, concentrate, insist | on | Focus on accuracy. |\n| apply | for / to | Apply for the job; apply to the university. |",
+        "examples": "#### In Academic writing\n- Economic growth *depends on* a skilled workforce.\n- Many countries have *invested in* renewable energy.\n- Deforestation *contributes to* climate change.\n- Poor planning often *results in* wasted resources.\n- Rural communities *suffer from* a lack of services.\n\n#### In Speaking\n- \"It really *depends on* the situation.\"\n- \"I'd like to *focus on* improving my fluency.\"",
+        "mistakes": "- ❌ *depend of* / *depend to* → ✅ **depend on**\n- ❌ *discuss about* → ✅ **discuss** (no preposition): *We discussed the problem.*\n- ❌ *contribute in* → ✅ **contribute to**\n- ❌ *result to* → ✅ **result in** (cause) or **result from** (be caused by)\n- ❌ *emphasise on* → ✅ **emphasise** (no preposition)\n- ❌ *apply on a job* → ✅ **apply for a job**",
+        "ielts": "- Accurate prepositions lift your **Grammatical Range and Accuracy** score. One wrong preposition is a small but visible error.\n- Keep a personal list of verb + preposition pairs you misuse, and review it before the test.\n- In Task 2, strong cause–effect verbs (*contribute to, result in, lead to*) help you write clear argument sentences."
+      },
+      "q": [
+        {"q":"The government should invest more ___ renewable energy.","o":["in","on","to"],"a":0,"e":"We invest in something.","wx":["","'invest on' is not standard.","'invest to' is incorrect."]},
+        {"q":"Developing countries often rely ___ foreign aid.","o":["on","in","at"],"a":0,"e":"rely on / depend on something.","wx":["","'rely in' is incorrect.","'rely at' is incorrect."]},
+        {"q":"Success often depends ___ hard work and planning.","o":["on","of","from"],"a":0,"e":"depend on something.","wx":["","'depend of' is incorrect.","'depend from' is incorrect."]},
+        {"q":"Tourism contributes ___ the local economy.","o":["to","in","for"],"a":0,"e":"contribute to something.","wx":["","'contribute in' is incorrect.","'contribute for' is incorrect."]},
+        {"q":"Children benefit ___ regular physical activity.","o":["from","of","in"],"a":0,"e":"benefit from something.","wx":["","'benefit of' is incorrect as a verb.","'benefit in' is incorrect."]},
+        {"q":"Careless planning can result ___ wasted money.","o":["in","to","from"],"a":0,"e":"result in = to cause a result.","wx":["","'result to' is incorrect.","'result from' means 'be caused by', the opposite direction."]},
+        {"q":"Thousands of people applied ___ the new jobs.","o":["for","to","on"],"a":0,"e":"apply for a job or position.","wx":["","'apply to' is used for an institution, not a job.","'apply on' is incorrect."]},
+        {"q":"Every country must deal ___ the effects of climate change.","o":["with","to","in"],"a":0,"e":"deal with a problem.","wx":["","'deal to' is incorrect.","'deal in' means to trade, a different meaning."]}
+      ]
     },
     {
-      "title": "Prepositions of time and place",
+      "k": "adj",
+      "icon": "🏷️",
+      "name": "Adjectives + preposition",
+      "blurb": "interested in, good at, aware of",
+      "secs": {
+        "rules": "Many adjectives are followed by a fixed preposition. Learn the adjective together with its preposition.\n\n#### Common pairs\n- **interested in**, **keen on** — interested *in* politics.\n- **good at / bad at / skilled at** — good *at* maths.\n- **aware of / conscious of / capable of** — aware *of* the risks.\n- **responsible for / famous for / known for** — responsible *for* the decision.\n- **similar to / identical to / related to** — similar *to* the original.\n- **different from** (UK) — different *from* the others.\n- **dependent on / reliant on** — dependent *on* parents.",
+        "tables": "| Adjective | Preposition | Example |\n| --- | --- | --- |\n| interested, skilled, experienced | in | interested in science |\n| good, bad, skilled | at | good at writing |\n| aware, capable, afraid, proud | of | aware of the danger |\n| responsible, famous, suitable | for | famous for its beaches |\n| similar, related, equal | to | similar to last year |\n| different | from | different from the rest |",
+        "examples": "- Young people are increasingly *interested in* environmental issues.\n- Students should be *aware of* the risks of plagiarism.\n- This result is *similar to* the one from last year.\n- The city is *famous for* its architecture.\n- Modern life is heavily *dependent on* technology.",
+        "mistakes": "- ❌ *interested on / about* → ✅ **interested in**\n- ❌ *good in maths* → ✅ **good at maths**\n- ❌ *aware about* → ✅ **aware of**\n- ❌ *responsible of* → ✅ **responsible for**\n- ❌ *different than* (avoid in Academic) → ✅ **different from**\n- ❌ *similar with* → ✅ **similar to**",
+        "ielts": "- In Speaking Part 1, adjective + preposition phrases sound natural: \"I'm *keen on* cooking\", \"I'm not very *good at* drawing\".\n- In Writing, *aware of, responsible for, dependent on* help you write precise, formal sentences."
+      },
+      "q": [
+        {"q":"Many students are interested ___ studying abroad.","o":["in","on","at"],"a":0,"e":"We say interested in (doing) something.","wx":["","'interested on' is not used.","'interested at' is incorrect."]},
+        {"q":"She is very good ___ solving problems.","o":["at","in","on"],"a":0,"e":"good at (doing) something.","wx":["","'good in' is not standard here.","'good on' is incorrect."]},
+        {"q":"Parents are responsible ___ their children's behaviour.","o":["for","of","to"],"a":0,"e":"responsible for something or someone.","wx":["","'responsible of' is incorrect.","'responsible to' has a different meaning (answerable to a person)."]},
+        {"q":"Students should be aware ___ the risks of plagiarism.","o":["of","about","on"],"a":0,"e":"aware of something.","wx":["","'aware about' is incorrect.","'aware on' is incorrect."]},
+        {"q":"This result is similar ___ the one from last year.","o":["to","with","as"],"a":0,"e":"similar to something.","wx":["","'similar with' is incorrect.","'similar as' is incorrect."]},
+        {"q":"Modern medicine is very different ___ traditional methods.","o":["from","than","of"],"a":0,"e":"different from something (Academic English).","wx":["","'different than' is better avoided in Academic writing.","'different of' is incorrect."]},
+        {"q":"With training, people are capable ___ remarkable achievements.","o":["of","to","for"],"a":0,"e":"capable of (doing) something.","wx":["","'capable to' is incorrect.","'capable for' is incorrect."]},
+        {"q":"Many teenagers are keen ___ social media.","o":["on","in","at"],"a":0,"e":"keen on something.","wx":["","'keen in' is incorrect.","'keen at' is incorrect."]}
+      ]
+    },
+    {
+      "k": "noun",
+      "icon": "🧱",
+      "name": "Nouns + preposition",
+      "blurb": "an impact on, a solution to, an increase in",
+      "secs": {
+        "rules": "Many nouns take a fixed preposition before the thing they relate to. These phrases are very common in Academic writing.\n\n#### Common pairs\n- **an impact / effect / influence ON** — an impact *on* health.\n- **a solution / answer / approach TO** — a solution *to* the problem.\n- **an increase / rise / fall / decline IN** — an increase *in* demand.\n- **a reason / need / demand / responsibility FOR** — the reason *for* the delay.\n- **the cause / risk / advantage / lack OF** — the cause *of* the accident.\n- **access / damage / reaction TO** — access *to* clean water.",
+        "tables": "| Noun | Preposition | Example |\n| --- | --- | --- |\n| impact, effect, influence | on | an impact on society |\n| solution, answer, approach | to | a solution to poverty |\n| increase, rise, fall, decline | in | a rise in prices |\n| reason, need, demand | for | the demand for housing |\n| cause, risk, lack, advantage | of | the cause of the problem |\n| access, damage, reaction | to | access to education |",
+        "examples": "- Air pollution has a serious *impact on* public health.\n- Technology offers a *solution to* many everyday problems.\n- There has been a sharp *increase in* house prices.\n- The main *reason for* the change was economic.\n- Millions of people lack *access to* clean water.",
+        "mistakes": "- ❌ *impact to / impact in* → ✅ **impact on**\n- ❌ *solution of the problem* → ✅ **solution to the problem**\n- ❌ *increase of students* (for the thing) → ✅ **increase in students**\n- ❌ *reason of* → ✅ **reason for**\n- ❌ *access of / access for* → ✅ **access to**\n- Note: use **increase OF** only before an amount (*an increase of 10%*).",
+        "ielts": "- These noun phrases are essential for **Task 2**: *the main cause of…, a practical solution to…, a significant impact on…*\n- In **Task 1**, *an increase in / a rise in* describe what changes; *of* goes before the amount."
+      },
+      "q": [
+        {"q":"Air pollution has a serious impact ___ public health.","o":["on","to","in"],"a":0,"e":"The fixed phrase is an impact on something.","wx":["","'impact to' is incorrect.","'impact in' is incorrect."]},
+        {"q":"Technology offers a solution ___ many everyday problems.","o":["to","for","of"],"a":0,"e":"a solution to a problem.","wx":["","'solution for' is less standard than 'to'.","'solution of' is incorrect."]},
+        {"q":"There has been a sharp increase ___ house prices.","o":["in","of","on"],"a":0,"e":"an increase in something (the thing that changes).","wx":["","'increase of' is used for an amount, not the thing.","'increase on' is incorrect."]},
+        {"q":"The main reason ___ the change was economic.","o":["for","of","to"],"a":0,"e":"a reason for something.","wx":["","'reason of' is incorrect.","'reason to' is used before a verb (a reason to stay), not a noun."]},
+        {"q":"Millions of people still lack access ___ clean water.","o":["to","of","for"],"a":0,"e":"access to something.","wx":["","'access of' is incorrect.","'access for' is incorrect."]},
+        {"q":"There is a growing demand ___ affordable housing.","o":["for","of","to"],"a":0,"e":"demand for something.","wx":["","'demand of' is incorrect.","'demand to' is used before a verb, not a noun."]},
+        {"q":"Exercise can have a positive effect ___ mental health.","o":["on","to","in"],"a":0,"e":"an effect on something.","wx":["","'effect to' is incorrect.","'effect in' is incorrect."]}
+      ]
+    },
+    {
+      "k": "time",
       "icon": "🗓️",
-      "md": "Three small words carry most time and place meaning: **in**, **on**, **at**. Go from the largest to the smallest.\n\n#### Time\n- **in** — long periods: *in* July, *in* 2020, *in* summer, *in* the morning.\n- **on** — days and dates: *on* Monday, *on* 5 May, *on* my birthday.\n- **at** — clock times and points: *at* 9 o'clock, *at* night, *at* the weekend (UK).\n- **No preposition** before *last, next, this, every*: last year, every day.\n\n#### Place\n- **in** — inside an area or space: *in* London, *in* a room, *in* a car.\n- **on** — on a surface or line: *on* the wall, *on* the table, *on* the coast, *on* a bus.\n- **at** — a point or place: *at* the station, *at* school, *at* the door.\n\n#### IELTS tip\nSpeaking Part 1 and Task 1 both need these: *at* 9 a.m., *in* 2015, *on* the left of the chart."
+      "name": "Prepositions of time",
+      "blurb": "in / on / at, and when to use none",
+      "secs": {
+        "rules": "Use **in**, **on**, **at** by size: the larger the time, the larger the word.\n\n- **in** — long periods: *in* July, *in* 2020, *in* summer, *in* the morning, *in* the 1990s.\n- **on** — days and dates: *on* Monday, *on* 5 May, *on* my birthday, *on* weekdays.\n- **at** — clock times and points: *at* 9 o'clock, *at* night, *at* the weekend (UK), *at* the moment.\n- **No preposition** before *last, next, this, every, tomorrow, yesterday*: *last year, every day, this morning*.",
+        "tables": "| Preposition | Used for | Examples |\n| --- | --- | --- |\n| in | months, years, seasons, parts of day | in May, in 2020, in winter, in the evening |\n| on | days, dates, named days | on Friday, on 1 June, on New Year's Day |\n| at | clock times, festivals, fixed phrases | at 7 p.m., at night, at the weekend |\n| (none) | last/next/this/every | last week, every morning |",
+        "examples": "- The course begins *in* September.\n- The results are published *on* Monday.\n- The library opens *at* 9 o'clock.\n- Owls usually hunt *at* night.\n- I study best *in* the morning, but I relax *at* the weekend.",
+        "mistakes": "- ❌ *in Monday* → ✅ **on Monday**\n- ❌ *on 2020 / at 2020* → ✅ **in 2020**\n- ❌ *in 9 o'clock* → ✅ **at 9 o'clock**\n- ❌ *in last year* → ✅ **last year** (no preposition)\n- ❌ *at morning* → ✅ **in the morning** (but **at night**)",
+        "ielts": "- You need these in **Speaking Part 1** (\"*at* the weekend\", \"*in* the evening\") and in **Task 1** dates (\"*in* 2015\", \"*between* 2010 *and* 2020\").\n- Remember the special phrase **at night** (not *in the night* in general statements)."
+      },
+      "q": [
+        {"q":"The meeting is scheduled ___ Monday.","o":["on","in","at"],"a":0,"e":"on + days and dates.","wx":["","'in Monday' is incorrect.","'at Monday' is incorrect."]},
+        {"q":"The company was founded ___ 1998.","o":["in","on","at"],"a":0,"e":"in + years.","wx":["","'on 1998' is incorrect.","'at 1998' is incorrect."]},
+        {"q":"The library opens ___ 9 o'clock.","o":["at","in","on"],"a":0,"e":"at + clock times.","wx":["","'in 9 o'clock' is incorrect.","'on 9 o'clock' is incorrect."]},
+        {"q":"Many birds migrate ___ winter.","o":["in","on","at"],"a":0,"e":"in + seasons and long periods.","wx":["","'on winter' is incorrect.","'at winter' is incorrect."]},
+        {"q":"Owls usually hunt ___ night.","o":["at","on","in"],"a":0,"e":"Fixed phrase: at night.","wx":["","'on night' is incorrect.","'in night' is incorrect (but 'in the night' exists)."]},
+        {"q":"Final exams take place ___ June.","o":["in","on","at"],"a":0,"e":"in + months.","wx":["","'on June' is incorrect.","'at June' is incorrect."]},
+        {"q":"The train departs ___ 6 p.m.","o":["at","in","on"],"a":0,"e":"at + exact times.","wx":["","'in 6 p.m.' is incorrect.","'on 6 p.m.' is incorrect."]},
+        {"q":"I usually relax ___ the weekend.","o":["at","on","in"],"a":0,"e":"at the weekend (British English).","wx":["","'on the weekend' is American; IELTS prefers 'at'.","'in the weekend' is incorrect."]}
+      ]
     },
     {
-      "title": "Describing data (Task 1 prepositions)",
+      "k": "place",
+      "icon": "📍",
+      "name": "Prepositions of place & movement",
+      "blurb": "in / on / at, to / into",
+      "secs": {
+        "rules": "Use **in**, **on**, **at** by how you picture the place.\n\n- **in** — inside an area or space: *in* London, *in* a room, *in* a car, *in* the world.\n- **on** — on a surface or a line: *on* the table, *on* the wall, *on* the coast, *on* a bus, *on* the left.\n- **at** — a point or specific place: *at* the station, *at* school, *at* the door, *at* the top.\n\n#### Movement\n- **to** — direction towards: go *to* school, travel *to* Japan.\n- **into / onto** — movement inside / onto a surface: walk *into* the room, put it *onto* the shelf.\n- **No 'to'** with *home*: go **home** (not *go to home*).",
+        "tables": "| Preposition | Used for | Examples |\n| --- | --- | --- |\n| in | areas, spaces, cities, countries | in Jakarta, in a box |\n| on | surfaces, lines, transport | on the floor, on a train, on the right |\n| at | points, buildings as a point | at the bus stop, at university |\n| to | direction / destination | go to work, fly to London |\n| into / onto | movement in / onto | go into the hall, step onto the stage |",
+        "examples": "- Most of the population lives *in* large cities.\n- The results are shown *on* the left of the chart.\n- The passengers waited *at* the station.\n- Every morning she travels *to* work by train.\n- The students walked *into* the examination hall.",
+        "mistakes": "- ❌ *in the left* → ✅ **on the left**\n- ❌ *on the station* → ✅ **at the station**\n- ❌ *go to home* → ✅ **go home**\n- ❌ *arrive to* → ✅ **arrive at** (a place) / **arrive in** (a city or country)\n- ❌ *enter into a room* → ✅ **enter a room** (no preposition)",
+        "ielts": "- **Task 1 maps** need place and movement prepositions: *to the north of, on the coast, next to, opposite, into the city centre*.\n- In Speaking, describe where you live accurately: \"I live *in* a small town *on* the coast.\""
+      },
+      "q": [
+        {"q":"Most of the population lives ___ large cities.","o":["in","on","at"],"a":0,"e":"in + a city or area.","wx":["","'on large cities' is incorrect.","'at large cities' is incorrect."]},
+        {"q":"The results are shown ___ the left of the chart.","o":["on","in","at"],"a":0,"e":"on the left / on the right.","wx":["","'in the left' is incorrect.","'at the left' is incorrect."]},
+        {"q":"The passengers waited ___ the station.","o":["at","on","in"],"a":0,"e":"at + a point or public place like a station.","wx":["","'on the station' is incorrect.","'in the station' is less natural than 'at'."]},
+        {"q":"They first met ___ an international conference.","o":["at","in","on"],"a":0,"e":"at + an event.","wx":["","'in a conference' is less natural than 'at'.","'on a conference' is incorrect."]},
+        {"q":"A large map was fixed ___ the wall.","o":["on","in","at"],"a":0,"e":"on + a surface like a wall.","wx":["","'in the wall' means inside it.","'at the wall' is incorrect."]},
+        {"q":"The students walked quietly ___ the examination hall.","o":["into","in","to"],"a":0,"e":"into = movement to the inside of a place.","wx":["","'in the hall' shows position, not movement.","'to the hall' does not show going inside."]},
+        {"q":"After the lesson, the children went ___ by bus.","o":["home","to home","at home"],"a":0,"e":"go home — 'home' takes no preposition here.","wx":["","'to home' is incorrect.","'at home' shows position, not movement."]}
+      ]
+    },
+    {
+      "k": "data",
       "icon": "📈",
-      "md": "Task 1 has its own preposition patterns for movement and amounts. Mixing them up is a very common mistake.\n\n#### Movement\n- **rise / increase / fall / decrease BY** an amount of change — rose *by* 10% (from 20% to 30%).\n- **rise / fall TO** a final level — increased *to* 50%.\n- **rise FROM … TO …** — fell *from* $80 *to* $50.\n- **peak / stand AT** a figure — peaked *at* 9%, stood *at* 30%.\n\n#### Amounts as nouns\n- **an increase / a rise IN** something — a rise *in* temperatures.\n- **an increase / a rise OF** an amount — a rise *of* 20 percentage points.\n- **account FOR** a share — food accounted *for* 15%.\n\n#### Periods\n- **OVER / DURING** a period — rents rose steadily *over* the period.\n\n#### IELTS tip\nRemember the pair *by* (the size of the change) vs *to* (the end point): *rose by 10% to 50%*."
+      "name": "Describing data (Task 1)",
+      "blurb": "rise by/to, increase in/of, peak at",
+      "secs": {
+        "rules": "Task 1 has its own preposition patterns for movement and amounts. Mixing them up is very common.\n\n#### Movement\n- **rise / increase / fall / decrease BY** an amount of change — rose *by* 10%.\n- **rise / fall TO** a final level — increased *to* 50%.\n- **rise FROM … TO …** — fell *from* $80 *to* $50.\n- **peak / stand / remain AT** a figure — peaked *at* 9%.\n\n#### Amounts as nouns\n- **an increase / a rise IN** something — a rise *in* temperatures.\n- **a rise OF** an amount — a rise *of* 20 points.\n- **account FOR** a share — food accounted *for* 15%.\n\n#### Periods\n- **OVER / DURING** a period — rose steadily *over* the period.\n- **compared WITH / TO** — compared *with* 2010.",
+        "tables": "| Pattern | Means | Example |\n| --- | --- | --- |\n| by + amount | size of change | rose by 5% |\n| to + figure | end level | rose to 40% |\n| from … to … | start and end | fell from 60 to 30 |\n| at + figure | a fixed level | peaked at 80 |\n| in + thing | what changes | a rise in sales |\n| of + amount | size (noun) | a rise of 5% |\n| for + share | proportion | accounted for 20% |",
+        "examples": "- Sales rose *by* 10% between 2019 and 2020.\n- The figure increased *to* 50% *by* 2015.\n- House prices fell *from* $200,000 *to* $150,000.\n- Unemployment peaked *at* 9% in 2009.\n- Food accounted *for* 15% *of* total spending.",
+        "mistakes": "- ❌ *rose to 10%* (for a change) → ✅ **rose by 10%**\n- ❌ *increased of 50%* → ✅ **increased by 50%** or **a rise of 50%**\n- ❌ *peaked to* → ✅ **peaked at**\n- ❌ *a rise in 20 points* → ✅ **a rise of 20 points**\n- ❌ *compared than* → ✅ **compared with / to**",
+        "ielts": "- The pair to memorise: **by** = the *size* of the change, **to** = the *end point*. *Rose by 10% to 50%.*\n- Vary your language across the report so you do not repeat *increase* every sentence: *rise, grow, climb, surge*."
+      },
+      "q": [
+        {"q":"Sales rose ___ 10% between 2019 and 2020.","o":["by","to","at"],"a":0,"e":"rise by + the size of the change.","wx":["","'rose to 10%' means the final level, not the change.","'rose at 10%' is incorrect for a change."]},
+        {"q":"The figure increased ___ 50% by 2015.","o":["to","by","in"],"a":0,"e":"increase to + the final level reached.","wx":["","'by 50%' means the size of the change, not the end level.","'increase in 50%' is incorrect."]},
+        {"q":"Unemployment peaked ___ 9% in 2009.","o":["at","to","by"],"a":0,"e":"peak at / stand at + a figure.","wx":["","'peaked to 9%' is incorrect.","'peaked by 9%' is incorrect."]},
+        {"q":"House prices fell ___ $200,000 to $150,000.","o":["from","by","at"],"a":0,"e":"fall from … to … shows the start and end.","wx":["","'by' needs only one amount (the change), not two.","'at' marks one figure, not a range."]},
+        {"q":"The population grew ___ two million over the decade.","o":["by","to","at"],"a":0,"e":"grow by + the amount of growth.","wx":["","'to two million' would be the final total, not the growth.","'at two million' marks a level, not growth."]},
+        {"q":"The chart shows a rise ___ 20 percentage points.","o":["of","by","in"],"a":0,"e":"a rise of + an amount (noun pattern).","wx":["","'a rise by' is not the noun pattern; use 'of'.","'a rise in' is used before the thing, not the amount."]},
+        {"q":"Spending on health accounted ___ 15% of the budget.","o":["for","to","in"],"a":0,"e":"account for + a share or proportion.","wx":["","'accounted to' is incorrect.","'accounted in' is incorrect."]},
+        {"q":"Rents increased steadily ___ the whole period.","o":["over","at","by"],"a":0,"e":"over / during + a period of time.","wx":["","'at the period' is incorrect.","'by the period' is incorrect."]},
+        {"q":"At the start of the period, the figure stood ___ 30%.","o":["at","on","by"],"a":0,"e":"stand at + a figure.","wx":["","'stood on 30%' is incorrect.","'stood by 30%' is incorrect."]},
+        {"q":"There was a steady rise ___ the number of visitors.","o":["in","of","at"],"a":0,"e":"a rise in + the thing that changes.","wx":["","'rise of' is for an amount, not the thing.","'rise at' is incorrect."]},
+        {"q":"The number of cars was twice as high ___ the number of buses.","o":["as","than","to"],"a":0,"e":"twice as high as — the comparison uses 'as … as'.","wx":["","'as high than' mixes two structures.","'as high to' is incorrect."]},
+        {"q":"Compared ___ 2010, sales had doubled by 2020.","o":["with","than","of"],"a":0,"e":"compared with (or to) something.","wx":["","'compared than' is incorrect.","'compared of' is incorrect."]}
+      ]
     },
     {
-      "title": "Word choice: commonly confused words",
+      "k": "confused",
       "icon": "🎯",
-      "md": "Choosing the exact word lifts your Lexical Resource score. These pairs trap many candidates.\n\n#### Grammar pairs\n- **affect** (verb = to change) vs **effect** (noun = a result): Taxes *affect* spending; taxes have an *effect* on spending.\n- **rise** (goes up by itself, no object) vs **raise** (to lift something, needs an object): Prices *rise*; companies *raise* prices.\n- **fewer** (countable) vs **less** (uncountable): *fewer* cars, *less* traffic.\n- **number of** (countable) vs **amount of** (uncountable): a *number of* students, an *amount of* water.\n\n#### Register and precision\n- **economic** (about the economy) vs **economical** (money-saving).\n- **do research / make a decision** — fixed collocations; not *make research*.\n- Replace weak words: *big → significant*, *a lot of → numerous*, *good → beneficial*.\n\n#### IELTS tip\nPrecise, correct word choice beats rare words used wrongly. Keep a short list of your own confused pairs and review it."
+      "name": "Commonly confused words",
+      "blurb": "affect/effect, rise/raise, fewer/less",
+      "secs": {
+        "rules": "These word pairs sound or look similar but behave differently. Choosing the right one protects your **Grammatical Range** and **Lexical Resource** scores.\n\n- **affect** (verb = to change) vs **effect** (noun = a result): Taxes *affect* spending; taxes have an *effect* on spending.\n- **rise** (goes up by itself, no object) vs **raise** (to lift something, needs an object): Prices *rise*; companies *raise* prices.\n- **fewer** (countable) vs **less** (uncountable): *fewer* cars, *less* traffic.\n- **number of** (countable) vs **amount of** (uncountable): a *number of* students, an *amount of* water.",
+        "tables": "| Word | Type | Key test | Example |\n| --- | --- | --- | --- |\n| affect | verb | an action | It affects me. |\n| effect | noun | after a/an/the | It has an effect. |\n| rise | verb, no object | nothing after it | Prices rise. |\n| raise | verb, needs object | something after it | Raise prices. |\n| fewer | countable | can you count it? | fewer jobs |\n| less | uncountable | can't count it | less money |\n| number of | countable | plural noun | number of people |\n| amount of | uncountable | mass noun | amount of time |",
+        "examples": "- Higher taxes *affect* people's spending, so they have a clear *effect* on the economy.\n- Global temperatures *rise* every year, which forces governments to *raise* awareness.\n- *Fewer* people drive today, so there is *less* pollution.\n- A large *number of* students and a huge *amount of* data were involved.",
+        "mistakes": "- ❌ *It effects the result* → ✅ **It affects the result** (verb).\n- ❌ *The government will rise taxes* → ✅ **raise taxes** (needs an object).\n- ❌ *less cars* → ✅ **fewer cars**.\n- ❌ *amount of people* → ✅ **number of people**.\n- Tip: if you can count it (1 car, 2 cars), use **fewer / number of**.",
+        "ielts": "- These errors are easy for an examiner to spot, so fixing them is a quick win for accuracy.\n- In **Task 1**, *fewer / less* and *number / amount* appear constantly when comparing groups — get them right every time."
+      },
+      "q": [
+        {"q":"Higher taxes can ___ people's spending habits.","o":["affect","effect","effort"],"a":0,"e":"affect = verb (to change); effect = noun (a result).","wx":["","'effect' here is a noun, but a verb is needed.","'effort' means trying hard; wrong meaning."]},
+        {"q":"The new policy had a positive ___ on the economy.","o":["effect","affect","affection"],"a":0,"e":"effect = noun (a result); after 'a positive' we need a noun.","wx":["","'affect' is a verb, not the noun needed here.","'affection' means fondness; wrong meaning."]},
+        {"q":"Global temperatures continue to ___ every year.","o":["rise","raise","arise"],"a":0,"e":"rise = go up by itself (no object).","wx":["","'raise' needs an object (to lift something).","'arise' means to happen or appear, not go up."]},
+        {"q":"The company plans to ___ wages next year.","o":["raise","rise","rose"],"a":0,"e":"raise = to lift something; it needs an object (wages).","wx":["","'rise' cannot take an object like 'wages'.","'rose' is the past form and does not fit 'to ___'."]},
+        {"q":"___ people walk to work than ten years ago.","o":["Fewer","Less","Lesser"],"a":0,"e":"fewer + countable nouns (people).","wx":["","'less' is for uncountable nouns, not 'people'.","'lesser' means lower in importance, not smaller in number."]},
+        {"q":"The government now spends ___ money on public transport.","o":["less","fewer","few"],"a":0,"e":"less + uncountable nouns (money).","wx":["","'fewer' is for countable nouns, but money is uncountable.","'few' needs a plural countable noun."]},
+        {"q":"A large ___ of students passed the final exam.","o":["number","amount","deal"],"a":0,"e":"a number of + countable nouns (students).","wx":["","'amount of' is for uncountable nouns, not students.","'a deal of' is incomplete (only 'a great deal of')."]},
+        {"q":"A huge ___ of water is wasted every day.","o":["amount","number","many"],"a":0,"e":"an amount of + uncountable nouns (water).","wx":["","'number of' is for countable nouns, not water.","'many' cannot follow 'a huge' before an uncountable noun."]}
+      ]
+    },
+    {
+      "k": "wordchoice",
+      "icon": "✨",
+      "name": "Word choice for higher bands",
+      "blurb": "precise academic words & collocations",
+      "secs": {
+        "rules": "Band 7+ writing uses precise, formal words and natural collocations. Choose the exact word rather than a rare one used wrongly.\n\n#### Precise over vague\n- *big* → **significant, substantial, considerable**\n- *a lot of* → **numerous, a great deal of, considerable**\n- *good* → **beneficial, valuable, effective**\n- *bad* → **harmful, detrimental, negative**\n- *show* → **demonstrate, illustrate, indicate, reveal**\n\n#### Register (formal vs informal)\n- **economic** (about the economy) vs **economical** (money-saving).\n- Avoid contractions and slang in Task 2: write *cannot*, not *can't*.\n\n#### Natural collocations\n- **do** research / homework · **make** a decision / progress · **have** an impact · **play** a role · **take** measures / action.",
+        "tables": "| Weak word | Stronger academic choice |\n| --- | --- |\n| big / large | significant, substantial |\n| a lot of | numerous, considerable |\n| good | beneficial, effective |\n| bad | harmful, detrimental |\n| show | demonstrate, illustrate |\n| get | obtain, receive, achieve |",
+        "examples": "- The data *demonstrate* a *significant* increase in demand.\n- Pollution has a *detrimental* effect on public health.\n- Governments should *take measures* to reduce waste.\n- Education *plays* a key *role* in economic development.\n- Before writing, students should *do* more research.",
+        "mistakes": "- ❌ *make research* → ✅ **do research**\n- ❌ *do a decision* → ✅ **make a decision**\n- ❌ *economic car* (meaning cheap to run) → ✅ **economical car**\n- ❌ overusing *big/good/bad* → ✅ vary with precise words\n- ❌ *This essay will talk about…* → ✅ **This essay will discuss / examine…**",
+        "ielts": "- **Lexical Resource** rewards precise, natural word choice — not long rare words used incorrectly.\n- Learn collocations as whole chunks (*have a significant impact on*) and reuse them accurately.\n- Keep a short list of your own overused words and their stronger replacements."
+      },
+      "q": [
+        {"q":"The country is facing serious ___ problems.","o":["economic","economical","economy"],"a":0,"e":"economic = about the economy.","wx":["","'economical' means money-saving, not about the economy.","'economy' is a noun and cannot describe 'problems' here."]},
+        {"q":"A small car is usually more ___ than a large one.","o":["economical","economic","economy"],"a":0,"e":"economical = money-saving / efficient.","wx":["","'economic' means about the economy, not money-saving.","'economy' is a noun, not an adjective here."]},
+        {"q":"Before writing, students should ___ more research.","o":["do","make","take"],"a":0,"e":"do research is the fixed collocation.","wx":["","'make research' is a common error; use 'do'.","'take research' is not a collocation."]},
+        {"q":"Candidates must ___ a decision about their options.","o":["make","do","have"],"a":0,"e":"make a decision is the fixed collocation.","wx":["","'do a decision' is not a collocation.","'have a decision' is not standard; use 'make'."]},
+        {"q":"The report suggests a ___ increase in demand, not a small one.","o":["significant","big","good"],"a":0,"e":"significant is precise and academic for a large change.","wx":["","'big' is correct but informal for IELTS writing.","'good' describes quality, not size."]},
+        {"q":"The graph clearly ___ a steady fall in sales.","o":["demonstrates","tells","talks"],"a":0,"e":"demonstrate / illustrate / show is used for data.","wx":["","'tells' is not used for what a graph shows.","'talks' cannot take a direct object like this."]},
+        {"q":"Smoking has a ___ effect on health.","o":["detrimental","bad","nice"],"a":0,"e":"detrimental = harmful; precise and formal.","wx":["","'bad' is correct but too informal for Academic writing.","'nice' has the wrong meaning here."]},
+        {"q":"Governments should take ___ to reduce air pollution.","o":["measures","decisions","researches"],"a":0,"e":"take measures / take action is the collocation.","wx":["","we 'make' decisions, not 'take' them.","'research' is uncountable; 'researches' is incorrect."]}
+      ]
+    },
+    {
+      "k": "cause",
+      "icon": "🔀",
+      "name": "Cause and effect language",
+      "blurb": "due to, because of, lead to, result in",
+      "secs": {
+        "rules": "Cause–effect language is essential in Task 2. The key is what follows the linker: a **noun** or a **clause**.\n\n#### Followed by a NOUN (or -ing)\n- **due to / because of / owing to / as a result of** + noun — *Due to* the rain, the match stopped.\n- **thanks to** + noun (positive cause).\n\n#### Followed by a CLAUSE (subject + verb)\n- **because / since / as** + clause — *Because* it rained, the match stopped.\n\n#### Verbs of cause and effect\n- **lead to / result in / cause / contribute to** + noun — Smoking *leads to* illness.\n- **result from / stem from / arise from** (effect first) — Illness *results from* smoking.",
+        "tables": "| Linker | Followed by | Example |\n| --- | --- | --- |\n| because of, due to, owing to | noun | due to traffic |\n| as a result of | noun | as a result of the delay |\n| because, since, as | clause | because traffic was heavy |\n| lead to, result in, cause | noun | leads to pollution |\n| result from, stem from | noun | stems from poverty |",
+        "examples": "- *Because of* heavy traffic, many people arrive late.\n- Air pollution is largely *due to* vehicle emissions.\n- Poor diet can *lead to* serious health problems.\n- Many social issues *result from* a lack of education.\n- *As a result of* the new policy, crime fell sharply.",
+        "mistakes": "- ❌ *due to the traffic was heavy* → ✅ **because the traffic was heavy** (clause) / **due to heavy traffic** (noun)\n- ❌ *because of it rained* → ✅ **because it rained**\n- ❌ *lead to illnesses happen* → ✅ **lead to illnesses**\n- ❌ *result to* → ✅ **result in**\n- ❌ *due of* → ✅ **due to**",
+        "ielts": "- Test yourself: if a full clause follows, use **because/since/as**; if only a noun follows, use **because of/due to/as a result of**.\n- Vary your cause–effect phrases across the essay so you do not repeat *because* every sentence."
+      },
+      "q": [
+        {"q":"___ heavy traffic, many commuters arrive late.","o":["Because of","Because","So"],"a":0,"e":"because of + noun phrase (heavy traffic).","wx":["","'because' must be followed by a clause, not just a noun.","'so' shows result, not cause, and starts differently."]},
+        {"q":"The flight was delayed ___ the bad weather.","o":["due to","due","because"],"a":0,"e":"due to + noun.","wx":["","'due' alone is incomplete; use 'due to'.","'because' needs a clause, not just 'the bad weather'."]},
+        {"q":"A poor diet can ___ serious health problems.","o":["lead to","lead","result"],"a":0,"e":"lead to + noun (the effect).","wx":["","'lead' alone is incomplete; use 'lead to'.","'result' needs 'in' to mean cause."]},
+        {"q":"Many social problems ___ a lack of education.","o":["result from","result in","lead to"],"a":0,"e":"result from = are caused by (effect first).","wx":["","'result in' points the other way (cause to effect).","'lead to' also points from cause to effect, wrong direction here."]},
+        {"q":"___ the new policy, air quality improved significantly.","o":["As a result of","As a result","Result of"],"a":0,"e":"as a result of + noun.","wx":["","'as a result' is used alone, not before a noun phrase here.","'result of' is incomplete without 'as a'."]},
+        {"q":"Crime rates fell ___ the recession ended.","o":["because","because of","due to"],"a":0,"e":"because + clause (the recession ended).","wx":["","'because of' needs a noun, not a full clause.","'due to' needs a noun, not a full clause."]}
+      ]
+    },
+    {
+      "k": "contrast",
+      "icon": "⚖️",
+      "name": "Contrast and concession",
+      "blurb": "despite, in spite of, unlike, whereas",
+      "secs": {
+        "rules": "Contrast linkers also depend on what follows: a **noun** or a **clause**.\n\n#### Followed by a NOUN (or -ing)\n- **despite / in spite of** + noun — *Despite* the rain, they played.\n- **unlike** + noun — *Unlike* her sister, she enjoys sport.\n\n#### Followed by a CLAUSE\n- **although / even though / though** + clause — *Although* it rained, they played.\n- **whereas / while** + clause (two contrasting ideas) — Cities are busy, *whereas* villages are quiet.\n\n#### Between two sentences\n- **However, / On the other hand, / In contrast,** + sentence.",
+        "tables": "| Linker | Followed by | Example |\n| --- | --- | --- |\n| despite, in spite of | noun / -ing | despite the cost |\n| although, even though | clause | although it was late |\n| whereas, while | clause | whereas others disagree |\n| however, in contrast | new sentence | However, costs rose. |\n| unlike | noun | unlike the first study |",
+        "examples": "- *Despite* the high cost, more people are buying electric cars.\n- *Although* the data is limited, a clear trend appears.\n- Urban areas grew quickly, *whereas* rural areas declined.\n- The first plan failed. *However*, the second succeeded.\n- *Unlike* traditional methods, the new approach is fast.",
+        "mistakes": "- ❌ *despite of* → ✅ **despite** (no 'of') or **in spite of**\n- ❌ *despite it was expensive* → ✅ **despite the expense** / **although it was expensive**\n- ❌ *although … but …* → ✅ use only one: *Although it rained, they played.*\n- ❌ *However it was late, we went* → ✅ **Although it was late, we went** (however is not a clause linker)",
+        "ielts": "- A classic error is **despite of** — remember *despite* never takes *of*, but *in spite of* does.\n- Use **whereas/while** to contrast two ideas in one sentence — a strong Band 7 structure for comparison essays."
+      },
+      "q": [
+        {"q":"___ the high cost, electric cars are becoming popular.","o":["Despite","Despite of","Although"],"a":0,"e":"despite + noun (no 'of').","wx":["","'despite of' is always incorrect.","'although' needs a clause, not just a noun phrase."]},
+        {"q":"___ it was raining heavily, the event continued.","o":["Although","Despite","In spite of"],"a":0,"e":"although + clause (it was raining).","wx":["","'despite' needs a noun, not a full clause.","'in spite of' needs a noun, not a full clause."]},
+        {"q":"Cities are crowded, ___ rural areas are quiet.","o":["whereas","despite","because of"],"a":0,"e":"whereas + clause to contrast two ideas.","wx":["","'despite' needs a noun, not a clause.","'because of' shows cause, not contrast."]},
+        {"q":"The first method was slow. ___, the new one is fast.","o":["However","Although","Despite"],"a":0,"e":"However + a new sentence, to contrast.","wx":["","'although' joins clauses; it does not start a separate sentence like this.","'despite' needs a noun phrase, not a new sentence."]},
+        {"q":"___ her colleagues, she prefers working alone.","o":["Unlike","Although","Despite of"],"a":0,"e":"unlike + noun to show a difference.","wx":["","'although' needs a clause, not just a noun.","'despite of' is always incorrect."]},
+        {"q":"They succeeded ___ the many difficulties they faced.","o":["in spite of","in spite","although"],"a":0,"e":"in spite of + noun.","wx":["","'in spite' alone is incomplete; use 'in spite of'.","'although' needs a clause, not a noun phrase."]}
+      ]
+    },
+    {
+      "k": "addition",
+      "icon": "➕",
+      "name": "Addition and exception",
+      "blurb": "in addition to, apart from, as well as",
+      "secs": {
+        "rules": "These phrases add ideas or mark exceptions. Most are followed by a **noun** or **-ing**.\n\n#### Addition\n- **in addition to / as well as / besides** + noun/-ing — *In addition to* cost, time matters.\n- **In addition, / Moreover, / Furthermore,** + new sentence.\n\n#### Exception / exclusion\n- **apart from / except for** + noun — *Apart from* a few errors, it is good.\n- **instead of** + noun/-ing — Walk *instead of* driving.",
+        "tables": "| Phrase | Role | Followed by |\n| --- | --- | --- |\n| in addition to, as well as | add | noun / -ing |\n| besides | add | noun / -ing |\n| in addition, moreover | add | new sentence |\n| apart from, except for | exception | noun |\n| instead of | replacement | noun / -ing |",
+        "examples": "- *In addition to* financial cost, there is an environmental cost.\n- *As well as* improving health, exercise reduces stress.\n- *Apart from* a few minor issues, the plan is sound.\n- Many people now cycle *instead of* driving to work.\n- The policy saves money. *Moreover*, it protects the environment.",
+        "mistakes": "- ❌ *in addition of* → ✅ **in addition to**\n- ❌ *as well as to improve* → ✅ **as well as improving** (use -ing)\n- ❌ *instead to drive* → ✅ **instead of driving**\n- ❌ *Moreover the cost is high* → ✅ **Moreover, the cost is high** (use a comma, new sentence)\n- ❌ *apart of* → ✅ **apart from**",
+        "ielts": "- Use **in addition to / as well as** to combine points in one sentence, and **Moreover/Furthermore** to start a new supporting sentence.\n- After these phrases, a verb usually takes the **-ing** form: *as well as reducing costs*."
+      },
+      "q": [
+        {"q":"___ financial cost, there is an environmental cost to consider.","o":["In addition to","In addition of","Moreover"],"a":0,"e":"in addition to + noun.","wx":["","'in addition of' is incorrect.","'moreover' starts a new sentence, not a phrase before a noun."]},
+        {"q":"Exercise reduces stress ___ improving physical health.","o":["as well as","as well","instead"],"a":0,"e":"as well as + -ing (improving).","wx":["","'as well' alone is incomplete here.","'instead' needs 'of' and means replacement, not addition."]},
+        {"q":"Many commuters now cycle ___ driving.","o":["instead of","instead","apart from"],"a":0,"e":"instead of + -ing (driving).","wx":["","'instead' alone is incomplete; use 'instead of'.","'apart from' marks an exception, not a replacement."]},
+        {"q":"___ a few small errors, the report is excellent.","o":["Apart from","Apart of","In addition"],"a":0,"e":"apart from + noun (an exception).","wx":["","'apart of' is incorrect.","'in addition' adds ideas, it does not mark an exception."]},
+        {"q":"The plan saves money. ___, it is better for the environment.","o":["Moreover","As well as","Apart from"],"a":0,"e":"Moreover + a new sentence to add a point.","wx":["","'as well as' joins items in one sentence, not a new one.","'apart from' marks an exception, not addition."]},
+        {"q":"___ cost, comfort is also important to travellers.","o":["Besides","Beside","Instead"],"a":0,"e":"besides + noun = in addition to.","wx":["","'beside' means next to (position), a different word.","'instead' needs 'of' and means replacement."]}
+      ]
+    },
+    {
+      "k": "phrases-in",
+      "icon": "🧩",
+      "name": "Academic phrases with 'in'",
+      "blurb": "in terms of, in particular, in general",
+      "secs": {
+        "rules": "Fixed phrases with **in** are very common in academic writing and speaking. Learn them as whole chunks.\n\n- **in terms of** (= regarding) — *In terms of* cost, it is cheap.\n- **in particular** (= especially) — Young people, *in particular*, use apps.\n- **in general / in most cases** — *In general*, prices rose.\n- **in fact / in reality** — It looks hard; *in fact*, it is simple.\n- **in contrast / in comparison** — *In contrast*, rural areas fell.\n- **in addition** — *In addition*, costs rose.\n- **in conclusion / in summary** — *In conclusion*, the benefits outweigh the costs.",
+        "tables": "| Phrase | Meaning | Use |\n| --- | --- | --- |\n| in terms of | regarding | in terms of quality |\n| in particular | especially | this group in particular |\n| in general | usually | in general, it works |\n| in fact | actually | in fact, it fell |\n| in contrast | by difference | in contrast, it rose |\n| in conclusion | to finish | in conclusion, … |",
+        "examples": "- *In terms of* cost, public transport is the best option.\n- Students, *in particular*, benefit from online resources.\n- *In general*, the standard of living improved.\n- The task seems complex; *in fact*, the steps are simple.\n- *In conclusion*, the advantages clearly outweigh the drawbacks.",
+        "mistakes": "- ❌ *in term of* → ✅ **in terms of** (plural 'terms')\n- ❌ *in the particular* → ✅ **in particular**\n- ❌ *in the conclusion* → ✅ **in conclusion**\n- ❌ *in the general* → ✅ **in general**\n- ❌ *on conclusion* → ✅ **in conclusion**",
+        "ielts": "- **In terms of** is a flexible phrase to introduce a specific aspect in Task 2 and Speaking Part 3.\n- Use **In conclusion / In summary** to signal your final paragraph clearly — examiners look for it."
+      },
+      "q": [
+        {"q":"___ cost, public transport is the cheapest option.","o":["In terms of","In term of","In case of"],"a":0,"e":"in terms of = regarding (note the plural 'terms').","wx":["","'in term of' is incorrect; 'terms' must be plural.","'in case of' means 'if ... happens', a different meaning."]},
+        {"q":"Young people ___ are the heaviest users of social media.","o":["in particular","in the particular","particularly of"],"a":0,"e":"in particular = especially.","wx":["","'in the particular' is incorrect.","'particularly of' is not a phrase."]},
+        {"q":"___, the standard of living rose across the region.","o":["In general","In the general","On general"],"a":0,"e":"in general = usually / overall.","wx":["","'in the general' is incorrect.","'on general' is incorrect."]},
+        {"q":"It seems difficult, but ___ the method is quite simple.","o":["in fact","in the fact","on fact"],"a":0,"e":"in fact = actually.","wx":["","'in the fact' is incorrect.","'on fact' is incorrect."]},
+        {"q":"___, the benefits clearly outweigh the drawbacks.","o":["In conclusion","In the conclusion","On conclusion"],"a":0,"e":"in conclusion signals the final paragraph.","wx":["","'in the conclusion' is incorrect.","'on conclusion' is incorrect."]},
+        {"q":"Urban incomes rose; ___, rural incomes fell.","o":["in contrast","in the contrast","on contrast"],"a":0,"e":"in contrast shows a difference between two ideas.","wx":["","'in the contrast' is incorrect.","'on contrast' is incorrect."]}
+      ]
+    },
+    {
+      "k": "opinion-ref",
+      "icon": "💬",
+      "name": "Opinion and reference phrases",
+      "blurb": "according to, on the other hand, based on",
+      "secs": {
+        "rules": "These phrases introduce opinions, sources and two sides of an argument.\n\n#### Opinion\n- **in my opinion / in my view** — *In my opinion*, this is essential.\n- **from my point of view** — *From my point of view*, both matter.\n\n#### Source / reference\n- **according to** + source — *According to* the report, sales fell.\n- **based on** + noun — a decision *based on* evidence.\n\n#### Two sides\n- **on the one hand … on the other hand** — balance two views.\n- **on the whole** (= generally) — *On the whole*, the plan works.",
+        "tables": "| Phrase | Role | Example |\n| --- | --- | --- |\n| in my opinion | give a view | In my opinion, … |\n| from my point of view | give a view | From my point of view, … |\n| according to | cite a source | According to the data, … |\n| based on | source of a decision | based on research |\n| on the other hand | second view | On the other hand, … |\n| on the whole | generally | On the whole, it helps. |",
+        "examples": "- *According to* the latest survey, online learning is growing.\n- *In my opinion*, governments should fund public transport.\n- The conclusion is *based on* reliable evidence.\n- Cars are convenient. *On the other hand*, they cause pollution.\n- *On the whole*, the advantages are greater than the drawbacks.",
+        "mistakes": "- ❌ *according to me* → ✅ **in my opinion** (use 'according to' for other sources)\n- ❌ *in my opinion, I think* → ✅ choose one, not both\n- ❌ *based in* → ✅ **based on**\n- ❌ *in the other hand* → ✅ **on the other hand**\n- ❌ *from my point of view of* → ✅ **from my point of view**",
+        "ielts": "- Avoid *according to me*; use **in my opinion / in my view** for your own stance and **according to** only for external sources.\n- **On the one hand … on the other hand** is a clean way to structure a discussion (both views) essay."
+      },
+      "q": [
+        {"q":"___ the latest report, online sales rose sharply.","o":["According to","According","Based"],"a":0,"e":"according to + a source.","wx":["","'according' alone is incomplete; use 'according to'.","'based' needs 'on' and a different structure."]},
+        {"q":"___, the government should invest more in railways.","o":["In my opinion","According to me","In my opinion I think"],"a":0,"e":"in my opinion gives your own view clearly.","wx":["","'according to me' is not natural; use 'in my opinion'.","'in my opinion I think' repeats the idea; use one."]},
+        {"q":"The decision was ___ solid scientific evidence.","o":["based on","based in","based of"],"a":0,"e":"based on + noun.","wx":["","'based in' refers to location (a company based in Jakarta).","'based of' is incorrect."]},
+        {"q":"Cars are fast. ___, they pollute the air.","o":["On the other hand","In the other hand","On other hand"],"a":0,"e":"on the other hand introduces the opposite view.","wx":["","'in the other hand' is incorrect.","'on other hand' is missing 'the'."]},
+        {"q":"___, the new system works well for most users.","o":["On the whole","In the whole","On whole"],"a":0,"e":"on the whole = generally.","wx":["","'in the whole' is incorrect.","'on whole' is missing 'the'."]},
+        {"q":"___, education is the key to development.","o":["From my point of view","From my point view","In my point of view"],"a":0,"e":"from my point of view is the fixed phrase.","wx":["","'from my point view' is missing 'of'.","'in my point of view' is non-standard; use 'from'."]}
+      ]
+    },
+    {
+      "k": "comparison",
+      "icon": "📊",
+      "name": "Comparison language",
+      "blurb": "compared with, than, as ... as",
+      "secs": {
+        "rules": "Comparison language appears in both Task 1 and Task 2.\n\n#### Comparatives\n- **-er / more … than** — cheaper *than*, more expensive *than*.\n- **as … as** (equal) — *as* high *as*, *as* many *as*.\n- **twice / three times as … as** — twice *as* high *as*.\n\n#### Phrases\n- **compared with / compared to** + noun.\n- **in comparison with / by comparison** — *In comparison with* 2010, sales doubled.\n- **relative to** + noun (formal).\n- **the same as** — the result is the same *as* before.",
+        "tables": "| Structure | Use | Example |\n| --- | --- | --- |\n| more/-er … than | unequal | higher than |\n| as … as | equal | as high as |\n| twice as … as | multiples | twice as many as |\n| compared with/to | contrast | compared with 2010 |\n| the same as | equality | the same as last year |",
+        "examples": "- Car use was higher *than* bus use throughout the period.\n- The figure for men was twice *as* high *as* that for women.\n- *Compared with* 2010, online sales had doubled by 2020.\n- Rural spending was the same *as* urban spending in 2015.\n- *In comparison with* other cities, housing here is cheap.",
+        "mistakes": "- ❌ *higher as* → ✅ **higher than**\n- ❌ *as high than* → ✅ **as high as**\n- ❌ *twice higher than* → ✅ **twice as high as**\n- ❌ *compared than* → ✅ **compared with / to**\n- ❌ *the same like* → ✅ **the same as**\n- ❌ *more cheaper* → ✅ **cheaper** (never double a comparative)",
+        "ielts": "- For multiples in Task 1, use **'times as … as'** (*three times as many as*), not *three times more than*, which is ambiguous.\n- Mix *than*, *as … as* and *compared with* so your comparisons do not sound repetitive."
+      },
+      "q": [
+        {"q":"Car use was consistently higher ___ bus use.","o":["than","as","of"],"a":0,"e":"comparative + than (higher than).","wx":["","'higher as' is incorrect; use 'than'.","'higher of' is incorrect."]},
+        {"q":"The figure for men was twice as high ___ that for women.","o":["as","than","to"],"a":0,"e":"twice as high as — the 'as … as' structure.","wx":["","'as high than' mixes two structures.","'as high to' is incorrect."]},
+        {"q":"___ 2010, online sales had doubled by 2020.","o":["Compared with","Compared than","Comparing of"],"a":0,"e":"compared with (or to) + noun.","wx":["","'compared than' is incorrect.","'comparing of' is incorrect."]},
+        {"q":"In 2015, rural spending was the same ___ urban spending.","o":["as","like","than"],"a":0,"e":"the same as is the fixed comparison.","wx":["","'the same like' is incorrect.","'the same than' is incorrect."]},
+        {"q":"Electric cars are ___ than petrol cars to run.","o":["cheaper","more cheaper","cheap"],"a":0,"e":"cheaper is the comparative; never double it.","wx":["","'more cheaper' doubles the comparative, which is wrong.","'cheap' is not comparative and needs 'than' with a comparative."]},
+        {"q":"The city produces three times ___ waste as it did in 2000.","o":["as much","more much","as many"],"a":0,"e":"three times as much as + uncountable (waste).","wx":["","'more much' is not a valid structure.","'as many' is for countable nouns, but waste is uncountable."]}
+      ]
+    },
+    {
+      "k": "confused2",
+      "icon": "🔤",
+      "name": "Commonly confused words 2",
+      "blurb": "principal/principle, practice/practise, its/it's",
+      "secs": {
+        "rules": "More look-alike or sound-alike words that cost easy marks. Learn a quick test for each.\n\n- **its** (belonging to it) vs **it's** (it is / it has): The company raised *its* prices. *It's* a big change.\n- **than** (comparison) vs **then** (time / next): bigger *than*; first this, *then* that.\n- **principal** (main; a head teacher) vs **principle** (a rule or belief): the *principal* reason; a moral *principle*.\n- **practice** (noun) vs **practise** (verb, UK): daily *practice*; you must *practise* daily.\n- **advice** (noun) vs **advise** (verb): good *advice*; I *advise* you to rest.\n- **lose** (to not keep) vs **loose** (not tight): don't *lose* it; a *loose* screw.",
+        "tables": "| Word | Type / meaning | Quick test |\n| --- | --- | --- |\n| its | possessive | no apostrophe = belongs to it |\n| it's | it is / it has | can you say 'it is'? |\n| than | comparison | after bigger, more, less |\n| then | time / next | means 'after that' |\n| principal | main / head | 'the principAL city' = mAIn |\n| principle | a rule/belief | a principLE = a ruLE |\n| practice / practise | noun / verb (UK) | 'ice' = noun; 'ise' = verb |",
+        "examples": "- The firm increased *its* budget because *it's* expanding.\n- Studying is more effective *than* cramming, so plan first, *then* revise.\n- The *principal* cause of the problem is a lack of funding.\n- Students should *practise* speaking every day; regular *practice* helps.\n- I would *advise* you to follow the doctor's *advice*.",
+        "mistakes": "- ❌ *The company raised it's prices* → ✅ **its prices** (possessive)\n- ❌ *bigger then before* → ✅ **bigger than before**\n- ❌ *a moral principal* → ✅ **a moral principle**\n- ❌ *I advice you* → ✅ **I advise you** (verb)\n- ❌ *I need to loose weight* → ✅ **lose weight**",
+        "ielts": "- **its vs it's** and **than vs then** are among the most common slips in timed writing — check them when you proofread.\n- In British-style IELTS writing, keep **practise/advise** (verbs) and **practice/advice** (nouns) apart."
+      },
+      "q": [
+        {"q":"The company increased ___ marketing budget last year.","o":["its","it's","its'"],"a":0,"e":"its = belonging to it (possessive, no apostrophe).","wx":["","'it's' means 'it is', which does not fit here.","'its'' is not a real word."]},
+        {"q":"Careful planning is more effective ___ last-minute work.","o":["than","then","that"],"a":0,"e":"than is used for comparison (more effective than).","wx":["","'then' means 'after that' (time), not comparison.","'that' does not fit a comparison here."]},
+        {"q":"The ___ reason for the decline was rising costs.","o":["principal","principle","principles"],"a":0,"e":"principal = main (the main reason).","wx":["","'principle' means a rule or belief, not 'main'.","'principles' is a plural noun, not an adjective here."]},
+        {"q":"Students should ___ speaking English every day.","o":["practise","practice","practises"],"a":0,"e":"practise = the verb (British spelling).","wx":["","'practice' is the noun form in British English.","'practises' is third person (he practises), not after 'should'."]},
+        {"q":"I would strongly ___ you to start revising early.","o":["advise","advice","advised"],"a":0,"e":"advise = the verb.","wx":["","'advice' is the noun, not the verb needed here.","'advised' is past tense and does not fit 'would ___'."]},
+        {"q":"Be careful not to ___ your boarding pass.","o":["lose","loose","loss"],"a":0,"e":"lose = to fail to keep something.","wx":["","'loose' means not tight, an adjective.","'loss' is a noun, not the verb needed here."]}
+      ]
     }
-  ],
-  "q": [
-    {"cat":"dep","q":"Many students are interested ___ studying abroad.","o":["in","on","at"],"a":0,"e":"We say interested in (doing) something.","wx":["","'interested on' is not used.","'interested at' is incorrect."]},
-    {"cat":"dep","q":"Air pollution has a serious impact ___ public health.","o":["on","to","in"],"a":0,"e":"The fixed phrase is an impact on something.","wx":["","'impact to' is incorrect.","'impact in' is incorrect."]},
-    {"cat":"dep","q":"The government should invest more ___ renewable energy.","o":["in","on","to"],"a":0,"e":"We invest in something.","wx":["","'invest on' is not standard.","'invest to' is incorrect."]},
-    {"cat":"dep","q":"Developing countries often rely ___ foreign aid.","o":["on","in","at"],"a":0,"e":"rely on / depend on something.","wx":["","'rely in' is incorrect.","'rely at' is incorrect."]},
-    {"cat":"dep","q":"She is very good ___ solving problems.","o":["at","in","on"],"a":0,"e":"good at (doing) something.","wx":["","'good in' is not standard here.","'good on' is incorrect."]},
-    {"cat":"dep","q":"Parents are responsible ___ their children's behaviour.","o":["for","of","to"],"a":0,"e":"responsible for something or someone.","wx":["","'responsible of' is incorrect.","'responsible to' has a different meaning (answerable to a person)."]},
-    {"cat":"dep","q":"Tourism contributes ___ the local economy.","o":["to","in","for"],"a":0,"e":"contribute to something.","wx":["","'contribute in' is incorrect.","'contribute for' is incorrect."]},
-    {"cat":"dep","q":"Children benefit ___ regular physical activity.","o":["from","of","in"],"a":0,"e":"benefit from something.","wx":["","'benefit of' is incorrect as a verb.","'benefit in' is incorrect."]},
-    {"cat":"dep","q":"Technology offers a solution ___ many everyday problems.","o":["to","for","of"],"a":0,"e":"a solution to a problem.","wx":["","'solution for' is less standard than 'to'.","'solution of' is incorrect."]},
-    {"cat":"dep","q":"Students should be aware ___ the risks of plagiarism.","o":["of","about","on"],"a":0,"e":"aware of something.","wx":["","'aware about' is incorrect.","'aware on' is incorrect."]},
-    {"cat":"dep","q":"This result is similar ___ the one from last year.","o":["to","with","as"],"a":0,"e":"similar to something.","wx":["","'similar with' is incorrect.","'similar as' is incorrect."]},
-    {"cat":"dep","q":"There has been a sharp increase ___ house prices.","o":["in","of","on"],"a":0,"e":"an increase in something (the thing that changes).","wx":["","'increase of' is used for an amount, not the thing.","'increase on' is incorrect."]},
-    {"cat":"tp","q":"The meeting is scheduled ___ Monday.","o":["on","in","at"],"a":0,"e":"on + days and dates.","wx":["","'in Monday' is incorrect.","'at Monday' is incorrect."]},
-    {"cat":"tp","q":"The company was founded ___ 1998.","o":["in","on","at"],"a":0,"e":"in + years.","wx":["","'on 1998' is incorrect.","'at 1998' is incorrect."]},
-    {"cat":"tp","q":"The library opens ___ 9 o'clock.","o":["at","in","on"],"a":0,"e":"at + clock times.","wx":["","'in 9 o'clock' is incorrect.","'on 9 o'clock' is incorrect."]},
-    {"cat":"tp","q":"Many birds migrate ___ winter.","o":["in","on","at"],"a":0,"e":"in + seasons and long periods.","wx":["","'on winter' is incorrect.","'at winter' is incorrect."]},
-    {"cat":"tp","q":"Most of the population lives ___ large cities.","o":["in","on","at"],"a":0,"e":"in + a city or area.","wx":["","'on large cities' is incorrect.","'at large cities' is incorrect."]},
-    {"cat":"tp","q":"The results are shown ___ the left of the chart.","o":["on","in","at"],"a":0,"e":"on the left / on the right.","wx":["","'in the left' is incorrect.","'at the left' is incorrect."]},
-    {"cat":"tp","q":"Owls usually hunt ___ night.","o":["at","on","in"],"a":0,"e":"Fixed phrase: at night.","wx":["","'on night' is incorrect.","'in night' is incorrect (but 'in the night' exists)."]},
-    {"cat":"tp","q":"The passengers waited ___ the station.","o":["at","on","in"],"a":0,"e":"at + a point or public place like a station.","wx":["","'on the station' is incorrect.","'in the station' is less natural than 'at'."]},
-    {"cat":"tp","q":"Final exams take place ___ June.","o":["in","on","at"],"a":0,"e":"in + months.","wx":["","'on June' is incorrect.","'at June' is incorrect."]},
-    {"cat":"tp","q":"The train departs ___ 6 p.m.","o":["at","in","on"],"a":0,"e":"at + exact times.","wx":["","'in 6 p.m.' is incorrect.","'on 6 p.m.' is incorrect."]},
-    {"cat":"tp","q":"They first met ___ an international conference.","o":["at","in","on"],"a":0,"e":"at + an event.","wx":["","'in a conference' is less natural than 'at'.","'on a conference' is incorrect."]},
-    {"cat":"tp","q":"I usually relax ___ the weekend.","o":["at","on","in"],"a":0,"e":"at the weekend (British English).","wx":["","'on the weekend' is American; IELTS prefers 'at'.","'in the weekend' is incorrect."]},
-    {"cat":"t1","q":"Sales rose ___ 10% between 2019 and 2020.","o":["by","to","at"],"a":0,"e":"rise by + the size of the change.","wx":["","'rose to 10%' means the final level, not the change.","'rose at 10%' is incorrect for a change."]},
-    {"cat":"t1","q":"The figure increased ___ 50% by 2015.","o":["to","by","in"],"a":0,"e":"increase to + the final level reached.","wx":["","'by 50%' means the size of the change, not the end level.","'increase in 50%' is incorrect."]},
-    {"cat":"t1","q":"Unemployment peaked ___ 9% in 2009.","o":["at","to","by"],"a":0,"e":"peak at / stand at + a figure.","wx":["","'peaked to 9%' is incorrect.","'peaked by 9%' is incorrect."]},
-    {"cat":"t1","q":"House prices fell ___ $200,000 to $150,000.","o":["from","by","at"],"a":0,"e":"fall from … to … shows the start and end.","wx":["","'by' needs only one amount (the change), not two.","'at' marks one figure, not a range."]},
-    {"cat":"t1","q":"The population grew ___ two million over the decade.","o":["by","to","at"],"a":0,"e":"grow by + the amount of growth.","wx":["","'to two million' would be the final total, not the growth.","'at two million' marks a level, not growth."]},
-    {"cat":"t1","q":"The chart shows a rise ___ 20 percentage points.","o":["of","by","in"],"a":0,"e":"a rise of + an amount (noun pattern).","wx":["","'a rise by' is not the noun pattern; use 'of'.","'a rise in' is used before the thing, not the amount."]},
-    {"cat":"t1","q":"Spending on health accounted ___ 15% of the budget.","o":["for","to","in"],"a":0,"e":"account for + a share or proportion.","wx":["","'accounted to' is incorrect.","'accounted in' is incorrect."]},
-    {"cat":"t1","q":"Rents increased steadily ___ the whole period.","o":["over","at","by"],"a":0,"e":"over / during + a period of time.","wx":["","'at the period' is incorrect.","'by the period' is incorrect."]},
-    {"cat":"t1","q":"At the start of the period, the figure stood ___ 30%.","o":["at","on","by"],"a":0,"e":"stand at + a figure.","wx":["","'stood on 30%' is incorrect.","'stood by 30%' is incorrect."]},
-    {"cat":"t1","q":"There was a steady rise ___ the number of visitors.","o":["in","of","at"],"a":0,"e":"a rise in + the thing that changes.","wx":["","'rise of' is for an amount, not the thing.","'rise at' is incorrect."]},
-    {"cat":"t1","q":"The number of cars was twice as high ___ the number of buses.","o":["as","than","to"],"a":0,"e":"twice as high as — the comparison uses 'as … as'.","wx":["","'as high than' mixes two structures.","'as high to' is incorrect."]},
-    {"cat":"t1","q":"Compared ___ 2010, sales had doubled by 2020.","o":["with","than","of"],"a":0,"e":"compared with (or to) something.","wx":["","'compared than' is incorrect.","'compared of' is incorrect."]},
-    {"cat":"wc","q":"Higher taxes can ___ people's spending habits.","o":["affect","effect","effort"],"a":0,"e":"affect = verb (to change); effect = noun (a result).","wx":["","'effect' here is a noun, but a verb is needed.","'effort' means trying hard; wrong meaning."]},
-    {"cat":"wc","q":"The new policy had a positive ___ on the economy.","o":["effect","affect","affection"],"a":0,"e":"effect = noun (a result); after 'a positive' we need a noun.","wx":["","'affect' is a verb, not the noun needed here.","'affection' means fondness; wrong meaning."]},
-    {"cat":"wc","q":"The country is facing serious ___ problems.","o":["economic","economical","economy"],"a":0,"e":"economic = about the economy.","wx":["","'economical' means money-saving, not about the economy.","'economy' is a noun and cannot describe 'problems' here."]},
-    {"cat":"wc","q":"A small car is usually more ___ than a large one.","o":["economical","economic","economy"],"a":0,"e":"economical = money-saving / efficient.","wx":["","'economic' means about the economy, not money-saving.","'economy' is a noun, not an adjective here."]},
-    {"cat":"wc","q":"Global temperatures continue to ___ every year.","o":["rise","raise","arise"],"a":0,"e":"rise = go up by itself (no object).","wx":["","'raise' needs an object (to lift something).","'arise' means to happen or appear, not go up."]},
-    {"cat":"wc","q":"The company plans to ___ wages next year.","o":["raise","rise","rose"],"a":0,"e":"raise = to lift something; it needs an object (wages).","wx":["","'rise' cannot take an object like 'wages'.","'rose' is the past form and does not fit 'to ___'."]},
-    {"cat":"wc","q":"___ people walk to work than ten years ago.","o":["Fewer","Less","Lesser"],"a":0,"e":"fewer + countable nouns (people).","wx":["","'less' is for uncountable nouns, not 'people'.","'lesser' means lower in importance, not smaller in number."]},
-    {"cat":"wc","q":"The government now spends ___ money on public transport.","o":["less","fewer","few"],"a":0,"e":"less + uncountable nouns (money).","wx":["","'fewer' is for countable nouns, but money is uncountable.","'few' needs a plural countable noun."]},
-    {"cat":"wc","q":"A large ___ of students passed the final exam.","o":["number","amount","deal"],"a":0,"e":"a number of + countable nouns (students).","wx":["","'amount of' is for uncountable nouns, not students.","'a deal of' is incomplete (only 'a great deal of')."]},
-    {"cat":"wc","q":"A huge ___ of water is wasted every day.","o":["amount","number","many"],"a":0,"e":"an amount of + uncountable nouns (water).","wx":["","'number of' is for countable nouns, not water.","'many' cannot follow 'a huge' before an uncountable noun."]},
-    {"cat":"wc","q":"Before writing, students should ___ more research.","o":["do","make","take"],"a":0,"e":"do research is the fixed collocation.","wx":["","'make research' is a common error; use 'do'.","'take research' is not a collocation."]},
-    {"cat":"wc","q":"Candidates must ___ a decision about their options.","o":["make","do","have"],"a":0,"e":"make a decision is the fixed collocation.","wx":["","'do a decision' is not a collocation.","'have a decision' is not standard; use 'make'."]},
-    {"cat":"wc","q":"The report suggests a ___ increase in demand, not a small one.","o":["significant","big","good"],"a":0,"e":"significant is precise and academic for a large change.","wx":["","'big' is correct but informal for IELTS writing.","'good' describes quality, not size."]}
   ]
 }
